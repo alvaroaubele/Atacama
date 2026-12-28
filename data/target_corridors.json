@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "description": "High-probability, sparsely surveyed archaeomorphological corridors targeting 10-35 degree dark desert-varnish hillslopes overlooking pre-Columbian caravan routes.",
+  "sectors": {
+    "sector_a_tarapaca_north": {
+      "name": "Northern Tarapaca & Quebrada Interfluves (Chile)",
+      "rationale": "Intermediate quebrada walls and pampa-edge escarpments along historical coast-to-precordillera caravan routes outside the core Chiza, Tiliviche, Unitas, and Pintados tourist panels.",
+      "waypoints": [
+        {"id": "A1", "name": "Quebrada Tana / Camina mid-flanks", "lat": -19.4520, "lon": -69.8550},
+        {"id": "A2", "name": "Quebrada de Retamilla / Pisagua interior", "lat": -19.5650, "lon": -70.0620},
+        {"id": "A3", "name": "Quebrada de Aroma lower mouth", "lat": -19.6580, "lon": -69.6750},
+        {"id": "A4", "name": "Pampa Tana / Cerro Negro flanks", "lat": -19.3550, "lon": -69.9250},
+        {"id": "A5", "name": "Quebrada de Suca upper benches", "lat": -19.1850, "lon": -69.9450},
+        {"id": "A6", "name": "Cerros de la Cordillera de la Costa (S of Tiliviche)", "lat": -19.7250, "lon": -69.9400},
+        {"id": "A7", "name": "Quebrada de Tarapaca lower alluvial terraces", "lat": -19.9950, "lon": -69.5450},
+        {"id": "A8", "name": "Sierra de Huatacondo western alluvial fans", "lat": -20.9150, "lon": -69.3650},
+        {"id": "A9", "name": "Pampa del Tamarugal western coastal range foothills", "lat": -20.4350, "lon": -69.7450},
+        {"id": "A10", "name": "Quebrada de Guatacondo / Mani trail approaches", "lat": -21.0550, "lon": -69.3450}
+      ]
+    },
+    "sector_b_loa_antofagasta": {
+      "name": "Rio Loa Canyon, Salar de Llamara & Antofagasta Margins (Chile)",
+      "rationale": "Sparse hyper-arid slopes flanking the Rio Loa caravan artery and coastal cordillera passes between Quillagua, Calate, Tocopilla passes, and Sierra Gorda.",
+      "waypoints": [
+        {"id": "B1", "name": "Rio Loa mid-canyon south of Quillagua", "lat": -21.8150, "lon": -69.5450},
+        {"id": "B2", "name": "Quebrada Amarga / Salar de Llamara north rim", "lat": -21.2950, "lon": -69.6150},
+        {"id": "B3", "name": "Rio Loa bend near Calate / coastal pass", "lat": -21.4550, "lon": -69.8250},
+        {"id": "B4", "name": "Pampa de Toco / Rio Loa east escarpments", "lat": -22.0250, "lon": -69.5850},
+        {"id": "B5", "name": "Sierra del Medio / south of Chug-Chug passes", "lat": -22.3150, "lon": -69.2150},
+        {"id": "B6", "name": "Quebrada de Miscanti / Cerro Soledad foothills", "lat": -21.0850, "lon": -69.6850},
+        {"id": "B7", "name": "Coastal Cordillera caravan pass (Tocopilla-Quillagua)", "lat": -21.7450, "lon": -69.8850},
+        {"id": "B8", "name": "Cerros de Montecristo / Rio San Salvador margins", "lat": -22.3250, "lon": -69.3650}
+      ]
+    },
+    "sector_c_southern_peru": {
+      "name": "Southern Peru Desert Pampas & Coastal Valley Flanks (Tacna / Moquegua / Arequipa)",
+      "rationale": "Hyper-arid pampa edges and dark cobble-mantled hillsides flanking Quebrada Locumba, Sama, Caplina, Osmore/Moquegua, and Rio Tambo — far south of UNESCO Nazca/Palpa.",
+      "waypoints": [
+        {"id": "C1", "name": "Valle de Sama middle desert terraces", "lat": -17.8150, "lon": -70.5150},
+        {"id": "C2", "name": "Quebrada Locumba / Pampa Sitana ridges", "lat": -17.6450, "lon": -70.7950},
+        {"id": "C3", "name": "Rio Osmore / Ilo-Moquegua dry valley slopes", "lat": -17.3650, "lon": -71.0650},
+        {"id": "C4", "name": "Pampa Clemesi / Clemesi-Tambo rim", "lat": -17.1650, "lon": -71.2450},
+        {"id": "C5", "name": "Rio Tambo lower canyon desert margins", "lat": -17.0450, "lon": -71.6450},
+        {"id": "C6", "name": "Quebrada de Honda / Tacna-Sama interfluve", "lat": -17.9150, "lon": -70.4250},
+        {"id": "C7", "name": "Pampa La Yarada / Quebrada Vilavilani foothills", "lat": -18.0850, "lon": -70.2950},
+        {"id": "C8", "name": "Rio Ocona / Camana coastal desert ridges", "lat": -16.4150, "lon": -73.0650}
+      ]
+    },
+    "sector_d_arica_bolivia_altiplano": {
+      "name": "Arica Hinterland & SW Bolivia Altiplano-Atacama Transition",
+      "rationale": "Sparsely surveyed upper quebradas of Arica-Parinacota (Codpa/Vitor/Camarones upper benches) and SW Bolivia peripheral plains outside the 25 km Sajama core (Sabaya, Coipasa margins, Llica/Uyuni dry slopes).",
+      "waypoints": [
+        {"id": "D1", "name": "Quebrada de Vitor / Chaca upper canyon flanks", "lat": -18.7850, "lon": -70.1150},
+        {"id": "D2", "name": "Quebrada de Camarones mid-valley (Conanoxa-Esquina)", "lat": -18.9950, "lon": -69.9850},
+        {"id": "D3", "name": "Pampa Camarones / Chiza north interfluve", "lat": -19.0850, "lon": -70.0650},
+        {"id": "D4", "name": "Quebrada Garza / Codpa approach ridges", "lat": -18.8250, "lon": -69.8550},
+        {"id": "D5", "name": "SW Bolivia - Sabaya / Tata Sabaya southern foothills", "lat": -19.1650, "lon": -68.4850},
+        {"id": "D6", "name": "SW Bolivia - Salar de Coipasa western paleoshore ridges", "lat": -19.3450, "lon": -68.2650},
+        {"id": "D7", "name": "SW Bolivia - Llica / Salar de Uyuni NW terraces", "lat": -19.8350, "lon": -68.2450},
+        {"id": "D8", "name": "SW Bolivia - Turco / Cosapa outer ritual lines margin", "lat": -18.5850, "lon": -68.2650}
+      ]
+    }
+  }
+}

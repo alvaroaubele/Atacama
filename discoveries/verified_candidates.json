@@ -1,0 +1,297 @@
+{
+  "audit_metadata": {
+    "date": "2026-12-28",
+    "auditor": "verifier (independent red-team remote-sensing auditor)",
+    "total_proposed": 6,
+    "total_admitted": 4,
+    "total_rejected": 2,
+    "hard_gates": {
+      "inside_known_exclusion": false,
+      "dual_sensor_persistence_required": true,
+      "min_modern_exclusion_score": 12,
+      "min_total_score": 68
+    },
+    "regional_coverage_note": "All 6 audited proposals lie in Oruro Department, SW Bolivia (Carangas, Litoral, and Sabaya provinces), 51.0–121.9 km SE/ESE of Nevado Sajama (BO-SAJAMA-CORE, 25 km buffer). The 4 admitted sites span two distinct pre-Columbian highland monumental traditions: (1) unbuilt scraped linear/trapezoidal siq'i geoglyph complexes in the eastern Carangas pampas (ATC-01, ATC-02, separated by 4.90 km and >105 km ESE of Sajama), and (2) unbuilt piled-stone concentric hilltop ceremonial enclosures / pukara de los wak'a (Sitios con Cercos Concéntricos, SCC) crowning isolated volcanic cones in western Carangas and the Sabaya-Coipasa margin (ATC-03, ATC-04).",
+    "literature_framework_note": "Scholarly honesty requires separating regional phenomenon awareness from individual site documentation. Both the broader Oruro/Carangas siq'i linear network (Morrison 1978; Rivière 1982; Proyecto Sajama / Tierra Sajama / UPenn; Birge 2016; Michel 1999) and the Carangas concentric hilltop ceremonial enclosures (135 satellite-detected SCCs counted in Cruz & Joffre 2020, Journal de la Société des américanistes 106-2, and Cruz, Joffre & Vacher 2023, Antiquity) are established regional archaeological traditions. However, bilingual ES/EN web, academic, OSM, and coordinate searches confirmed zero published GPS records, individual site names, or field descriptions for any of the 4 admitted coordinates (and verified both SCC hills are morphologically distinct from Waskiri and spatially distinct from Cerro Pumiri's 4 mapped SCCs OrSab06/08/09/18). Residual field-verification caveats (surface ceramic/lithic dating and verification against unpublished Cruz & Joffre regional dot inventories) are explicitly recorded."
+  },
+  "admitted": [
+    {
+      "source_proposal_id": "BOL-03",
+      "id": "ATC-01",
+      "title": "Opoqueri-Corque Unbuilt Trapezoidal Wedge & Radial Siq'i Geoglyph Hub",
+      "region": "Bolivia — Oruro Department, Carangas-Litoral Transition Plains (~105.2 km ESE of Nevado Sajama)",
+      "lat": -18.5693,
+      "lon": -68.0103,
+      "google_maps_url": "https://www.google.com/maps/@-18.569300,-68.010300,550m/data=!3m1!1e3",
+      "google_maps_url_tight": "https://www.google.com/maps/@-18.569300,-68.010300,250m/data=!3m1!1e3",
+      "classification": "complex_panel",
+      "typology_subtype": "trapezoidal_wedge_and_radial_siqi_hub",
+      "technique": "extractive",
+      "technique_detail": "Extractive clearing/scraping of dark altiplano thola scrub and topsoil to expose pale substrate across a broad tapered trapezoidal plaza-wedge, parallel double-line WNW corridor, and 4+ intersecting single-band linear siq'i geoglyphs.",
+      "approx_dimensions_m": "115 m x 14-18 m tapered trapezoidal wedge extending >500 m WNW as a parallel double-line corridor, intersected by 4+ kilometer-scale radial siq'i lines (1.8-2.5 m wide, >2500 m span)",
+      "orientation_deg": "WNW-ESE primary trapezoidal/double-line axis (~285/105 deg), intersected by WSW-ENE (~245/065 deg), NNW-SSE (~335/155 deg), and NW-SE (~305/125 deg) rays",
+      "visual_description": "A sharply bounded ~14-18 m wide cleared trapezoidal wedge tapers smoothly ESE over ~115 m into an unbuilt geometric vertex where 4+ razor-straight single-band scraped siq'i alignments converge across untouched dark thola scrubland. West-northwest of the wedge, the clearing continues >500 m as a parallel double-line corridor. At full-resolution z19 CLAHE (0.283 m/px), the cleared wedge and rays exhibit softly weathered margins with sparse ancient shrub recolonization and zero vehicle wheel ruts, bulldozer berms, or built structures. Wide z15 macro-context (2.9 km x 2.9 km) reveals zero roads, villages, chapels, corrals, or agriculture anywhere in the landscape, while exposing additional unbuilt multi-ray siq'i hubs ~1.1 km SW and ~1.2 km NNW linked by kilometer-scale straight alignments.",
+      "nearest_known_site": "Sajama Lines Core Network (Nevado Sajama / Curahuara) — 105.16 km WNW",
+      "nearest_known_km": 105.16,
+      "inside_known_exclusion": false,
+      "literature_check": {
+        "queries_run": [
+          "\"-18.57\" \"-68.01\" OR \"-18.569\" \"-68.010\"",
+          "\"Corque\" OR \"Opoqueri\" OR \"Huachacalla\" OR \"Turco\" \"líneas de Sajama\" OR \"siq'i\" OR \"geoglifos\" Oruro",
+          "\"Sajama lines\" \"trapezoid\" OR \"wedge\" OR \"double line\" Bolivia Oruro",
+          "\"geoglifos\" OR \"líneas\" \"Opoqueri\" OR \"Corque\" OR \"Huachacalla\" OR \"Sabaya\" OR \"Cosapa\""
+        ],
+        "summary": "Zero coordinate, OSM/Wikidata, or individual site matches in Spanish or English archaeological literature. Located 105.16 km ESE of Nevado Sajama (80.16 km beyond the 25 km Sajama core buffer) and 4.90 km WSW of ATC-02. While regionally affiliated with the broader Oruro/Carangas siq'i linear tradition, this specific eastern trapezoidal wedge + double-line corridor complex appears undocumented in public literature."
+      },
+      "rubric_scores": {
+        "morphology": 23,
+        "technique": 19,
+        "context": 14,
+        "modern_exclusion": 20,
+        "dual_sensor": 10,
+        "novelty": 8,
+        "total": 94
+      },
+      "confidence_tier": "HIGH (>=80)",
+      "confidence_note": "Highest-ranked candidate (94/100). Rare combination of a broad cleared trapezoidal wedge, parallel double-line corridor, and multi-ray siq'i convergence in 100% roadless, unbuilt desert terrain (20/20 modern exclusion across a 2.9 km x 2.9 km z15 audit) with 100% dual-sensor persistence on Google and Esri. Residual caveat: surface clearing dates cannot be established from optical imagery alone and require ground survey for associated lithics/ceramics or OSL dating.",
+      "verification_board_path": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-03/verification_board.png",
+      "panels": {
+        "google_z15_wide": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-03/google_z15_wide.png",
+        "google_z16_context": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-03/google_z16_context.png",
+        "google_z18_raw": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-03/google_z18_raw.png",
+        "google_z19_clahe": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-03/google_z19_clahe.png",
+        "esri_z18_raw": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-03/esri_z18_raw.png",
+        "esri_z18_clahe": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-03/esri_z18_clahe.png"
+      }
+    },
+    {
+      "source_proposal_id": "BOL-01",
+      "id": "ATC-02",
+      "title": "Corque-Carangas West Six-Ray Unbuilt Siq'i Star Vertex",
+      "region": "Bolivia — Oruro Department, Carangas Western Plains near Corque (~108.1 km ESE of Nevado Sajama)",
+      "lat": -18.5504,
+      "lon": -67.9683,
+      "google_maps_url": "https://www.google.com/maps/@-18.550400,-67.968300,550m/data=!3m1!1e3",
+      "google_maps_url_tight": "https://www.google.com/maps/@-18.550400,-67.968300,250m/data=!3m1!1e3",
+      "classification": "linear",
+      "typology_subtype": "unbuilt_radial_linear_geoglyph_vertex",
+      "technique": "extractive",
+      "technique_detail": "Extractive single-band scraped/cleared linear siq'i alignments cutting through dense dark thola scrubland to a completely unbuilt central convergence vertex.",
+      "approx_dimensions_m": ">2500 m multi-ray star network (6 crisp rays, 1.8-2.8 m wide) converging on a ~6 m x 4 m unbuilt central vertex",
+      "orientation_deg": "6-ray star convergence along 3 through-axes: NNW-SSE (~326/146 deg), SW-NE (~232/052 deg), and W-E (~270/090 deg)",
+      "visual_description": "Six razor-straight extractive linear geoglyphs (siq'is) slice continuously across undisturbed dark altiplano scrubland and converge cleanly on a completely unbuilt ~6 m x 4 m cleared central vertex. Wide z15 macro-context (2.9 km x 2.9 km) confirms an entirely roadless, unbuilt sacred landscape with zero highways, villages, tin-roofed chapels, corrals, or farms, plus two subtle ~60-80 m pale circular cleared anomalies aligned along the NNW (~1.1 km) and SSW (~0.9 km) axes. At full-resolution z19 CLAHE (0.283 m/px), the SSE, W, E, and NE arms are weathered single-band cleared strips with zero vehicle ruts, while the NNW and SW arms show a narrow single-file centerline footpath/light-use trace (no paired twin-wheel 4x4 ruts). All 6 arms and the central vertex persist sharply on both Google Satellite and Esri World Imagery.",
+      "nearest_known_site": "Sajama Lines Core Network (Nevado Sajama / Curahuara) — 108.10 km WNW",
+      "nearest_known_km": 108.1,
+      "inside_known_exclusion": false,
+      "literature_check": {
+        "queries_run": [
+          "\"-18.55\" \"-67.97\" OR \"-18.550\" \"-67.968\"",
+          "\"Sajama lines\" \"Corque\" OR \"Opoqueri\" OR \"Huachacalla\" OR \"Turco\" OR \"Sabaya\"",
+          "\"siq'i\" OR \"ceque\" OR \"líneas\" \"Corque\" OR \"Huachacalla\" OR \"Opoqueri\" OR \"Turco\" Bolivia arqueología",
+          "\"Proyecto Sajama\" OR \"Tierra Sajama\" OR \"Morrison\" OR \"Rivière\" \"siq'i\" OR \"ceque\" OR \"líneas\" Carangas Oruro"
+        ],
+        "summary": "Zero coordinate, OSM/Wikidata, or individual site matches in Spanish or English literature. Located 108.10 km ESE of Nevado Sajama (83.10 km outside the 25 km core buffer) and 4.90 km ENE of ATC-01 within the same unbuilt eastern Carangas siq'i plain. Acknowledged as an eastern peripheral node of the broader Carangas/Sajama siq'i linear phenomenon."
+      },
+      "rubric_scores": {
+        "morphology": 22,
+        "technique": 19,
+        "context": 14,
+        "modern_exclusion": 18,
+        "dual_sensor": 10,
+        "novelty": 8,
+        "total": 91
+      },
+      "confidence_tier": "HIGH (>=80)",
+      "confidence_note": "Pristine, completely unbuilt 6-ray siq'i star vertex (91/100) in a 2.9 km x 2.9 km roadless desert plain with 100% dual-sensor persistence. Minor caveat: z19 CLAHE shows a narrow single-file footpath trace along the NNW-SW axis (no 4x4 twin-wheel ruts), consistent with enduring local foot/camelid travel along ancient thaki/siq'i alignments; field verification required for chronological dating.",
+      "verification_board_path": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-01/verification_board.png",
+      "panels": {
+        "google_z15_wide": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-01/google_z15_wide.png",
+        "google_z16_context": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-01/google_z16_context.png",
+        "google_z18_raw": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-01/google_z18_raw.png",
+        "google_z19_clahe": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-01/google_z19_clahe.png",
+        "esri_z18_raw": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-01/esri_z18_raw.png",
+        "esri_z18_clahe": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-01/esri_z18_clahe.png"
+      }
+    },
+    {
+      "source_proposal_id": "ALT-01",
+      "id": "ATC-03",
+      "title": "Macaya-Cosapa Five-Ring Concentric Hilltop Wak'a (Ceremonial Pukara)",
+      "region": "Bolivia — Oruro Department, Carangas Highlands near Macaya-Cosapa (~51.0 km SE of Nevado Sajama)",
+      "lat": -18.5096,
+      "lon": -68.64345,
+      "google_maps_url": "https://www.google.com/maps/@-18.509600,-68.643450,550m/data=!3m1!1e3",
+      "google_maps_url_tight": "https://www.google.com/maps/@-18.509600,-68.643450,250m/data=!3m1!1e3",
+      "classification": "geometric",
+      "typology_subtype": "concentric_hilltop_enclosure_waka_scc",
+      "technique": "additive",
+      "technique_detail": "Additive piled dry-stone (pirca) concentric hilltop walls (5 nested rings) encircling a cleared inner ceremonial terrace and oval summit sanctuary (Sitio con Cercos Concéntricos / pukara de los wak'a typology).",
+      "approx_dimensions_m": "140 m x 105 m outer concentric ovoid ring stepping symmetrically through 5 nested walls (~140 m, ~96 m, ~72 m, ~48 m) to a 22 m x 17 m central summit ring",
+      "orientation_deg": "SW-NE elongated concentric ovoid (~055 deg major axis) crowning an isolated volcanic cone",
+      "visual_description": "Five crisp, symmetrically nested concentric dry-stone (pirca) walls crown an isolated conical volcanic hill, stepping inward from a ~140 m x 105 m outer oval enclosure through three intermediate concentric rings to a pale cleared inner ceremonial terrace and a ~22 m x 17 m oval central summit enclosure completely free of modern roofs or chapels. Zero modern roads, buildings, or cultivation occur on the volcanic cone itself; wide z15/z16 inspection reveals only small abandoned dry-stone pastoralist estancia/corral walls ~380 m WNW and distant narrow agricultural parcels ~1.0-1.2 km NNW (typical of Carangas SCC settings). All five concentric rings and the summit enclosure persist unmistakably on both Google Satellite (z16/z18/z19 CLAHE) and Esri World Imagery (z16/z17->z18).",
+      "nearest_known_site": "Sajama Lines Core Network (Nevado Sajama / Curahuara) — 51.03 km NW",
+      "nearest_known_km": 51.03,
+      "inside_known_exclusion": false,
+      "literature_check": {
+        "queries_run": [
+          "\"-18.51\" \"-68.64\" OR \"-18.509\" \"-68.643\"",
+          "\"Macaya\" OR \"Cosapa\" pukara OR waka OR \"cercos concéntricos\" Oruro",
+          "\"Carangas\" \"cercos concéntricos\" OR \"pukara\" Pablo Cruz Oruro",
+          "\"Waskiri\" \"Antiquity\" \"Cruz\" \"140\" OR \"diameter\" OR \"Sabaya\" OR \"Lauca\" OR \"Carangas\""
+        ],
+        "summary": "Zero coordinate, OSM/Wikidata, or named-site hits in public literature. Confirmed morphologically distinct from Waskiri (Cruz et al. 2023, Antiquity: single perimeter ring of 39 adjoining enclosures). Scholarly caveat: lies within the broader Carangas / Río Lauca region where Cruz & Joffre (2020, JSA 106-2) mapped 135 unlabeled satellite-detected SCC dots (only 10 field-studied and named) without publishing a public coordinate table; thus undocumented in public catalogs by coordinate or name, though potentially represented among the 125 unpublished regional dots."
+      },
+      "rubric_scores": {
+        "morphology": 23,
+        "technique": 17,
+        "context": 14,
+        "modern_exclusion": 18,
+        "dual_sensor": 10,
+        "novelty": 7,
+        "total": 89
+      },
+      "confidence_tier": "HIGH (>=80)",
+      "confidence_note": "Textbook 5-ring concentric hilltop wak'a monument (89/100) with zero modern disturbance on the hill and 100% dual-sensor persistence. Explicit typological and novelty caveats: (1) architectural dry-stone ceremonial enclosure (SCC / pukara de los wak'a, Late Intermediate–Inca period) rather than a scraped desert-varnish geoglyph; (2) no published coordinate/name exists, though field/archive verification against Cruz & Joffre's unpublished 135-site GIS layer is recommended.",
+      "verification_board_path": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-01/verification_board.png",
+      "panels": {
+        "google_z15_wide": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-01/google_z15_wide.png",
+        "google_z16_context": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-01/google_z16_context.png",
+        "google_z18_raw": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-01/google_z18_raw.png",
+        "google_z19_clahe": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-01/google_z19_clahe.png",
+        "esri_z18_raw": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-01/esri_z18_raw.png",
+        "esri_z18_clahe": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-01/esri_z18_clahe.png"
+      }
+    },
+    {
+      "source_proposal_id": "BOL-02",
+      "id": "ATC-04",
+      "title": "Sabaya-Coipasa NW Four-Ring Concentric Volcanic Cone Wak'a",
+      "region": "Bolivia — Oruro Department, Sabaya-Coipasa Northwestern Margin (~121.9 km SE of Nevado Sajama, ~15 km SE of Cerro Pumiri)",
+      "lat": -19.082,
+      "lon": -68.348,
+      "google_maps_url": "https://www.google.com/maps/@-19.082000,-68.348000,550m/data=!3m1!1e3",
+      "google_maps_url_tight": "https://www.google.com/maps/@-19.082000,-68.348000,250m/data=!3m1!1e3",
+      "classification": "geometric",
+      "typology_subtype": "concentric_hilltop_enclosure_waka_scc",
+      "technique": "additive",
+      "technique_detail": "Additive piled dry-stone (pirca) concentric hilltop walls (4 nested rings), integrated NE ovoid stone annex enclosure, and flanking radial dry-stone approach walls descending the SE and NW/SW volcanic slopes.",
+      "approx_dimensions_m": "165 m x 125 m outer elliptical stone ring stepping inward through 4 nested concentric walls (~165 m, ~115 m, ~75 m, ~30 m x 22 m inner summit oval), plus a 16 m x 10 m NE ovoid annex enclosure",
+      "orientation_deg": "SW-NE elongated concentric oval (~055 deg major axis) crowning a dark isolated volcanic cone",
+      "visual_description": "Four nested concentric dry-stone (pirca) walls crown an isolated dark volcanic cone overlooking the northwestern margin of the Salar de Coipasa, paired with a crisp ~16 m x 10 m ovoid/trapezoidal dry-stone annex enclosure (cayan-like precinct) tucked into the northeastern arc of the third ring and linear dry-stone radial walls descending the SE and NW/SW flanks. The summit monument itself is completely unbuilt with zero modern tin roofs, chapels, or roads crossing the rings. Wide z15 macro-context reveals two small rural hamlets (~1.3 km SSE and ~1.6 km NNW), a dirt road skirting the lower NE massif margin (~700 m NE), quinoa/agricultural plots on the surrounding flats (~500-800 m away), and one rectangular stone field/corral enclosure on the NW mid-slope (~350 m NW) — matching the classic ethnoarchaeological setting of Carangas wak'a hills overlooking local communities and fields. All four concentric rings, the NE annex, and radial flank walls persist clearly across Google Satellite and Esri World Imagery.",
+      "nearest_known_site": "Sajama Lines Core Network (Nevado Sajama / Curahuara) — 121.89 km NW",
+      "nearest_known_km": 121.89,
+      "inside_known_exclusion": false,
+      "literature_check": {
+        "queries_run": [
+          "\"-19.08\" \"-68.35\" OR \"-19.082\" \"-68.348\"",
+          "\"Sabaya\" OR \"Coipasa\" OR \"Pumiri\" \"cercos concéntricos\" OR pukara OR geoglifo Oruro",
+          "\"OrSab06\" OR \"OrSab08\" OR \"OrSab09\" OR \"OrSab18\" Sabaya",
+          "\"Sabaya\" \"pukara\" OR \"cercos concéntricos\" \"Parajaya\" OR \"Cahuana\" OR \"Alaroco\" OR \"Villa Vitalina\" OR \"Pisiga\" OR \"Pagador\" OR \"Tunupa\""
+        ],
+        "summary": "Zero coordinate, OSM/Wikidata, or individually named site matches in Spanish or English literature. Confirmed spatially distinct (~15 km SE) from Cerro Pumiri de Sabaya and its four named Cruz & Joffre (2020) SCCs (OrSab06, OrSab08, OrSab09, OrSab18) as well as Villa Pucarani (-19.325, -68.314, ~27 km SSE). Scholarly caveat: lies within the broader Sabaya/Carangas satellite-survey region of Cruz & Joffre (2020) and may be one of the 125 unnamed regional SCC dots lacking published coordinates."
+      },
+      "rubric_scores": {
+        "morphology": 22,
+        "technique": 17,
+        "context": 14,
+        "modern_exclusion": 15,
+        "dual_sensor": 10,
+        "novelty": 7,
+        "total": 85
+      },
+      "confidence_tier": "HIGH (>=80)",
+      "confidence_note": "Well-preserved, unbuilt 4-ring concentric volcanic-cone wak'a (85/100) with NE ovoid annex and radial stone flank walls, 100% dual-sensor persistence, and zero modern structures on the summit. Deductions applied for architectural SCC typology (vs scraped desert-varnish geoglyph), proximity to two rural hamlets (~1.3-1.6 km) and lower-slope dirt road/plots visible in z15, and possible overlap with Cruz & Joffre's unpublished 135-site regional dot map.",
+      "verification_board_path": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-02/verification_board.png",
+      "panels": {
+        "google_z15_wide": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-02/google_z15_wide.png",
+        "google_z16_context": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-02/google_z16_context.png",
+        "google_z18_raw": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-02/google_z18_raw.png",
+        "google_z19_clahe": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-02/google_z19_clahe.png",
+        "esri_z18_raw": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-02/esri_z18_raw.png",
+        "esri_z18_clahe": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/BOL-02/esri_z18_clahe.png"
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "source_proposal_id": "ALT-02",
+      "verdict": "REJECTED (Hard-Gate Failure: modern_exclusion < 12/20)",
+      "title": "Huachacalla East Ten-Ray Radial Calvario Shrine & Syncretic Siq'i Hub",
+      "region": "Bolivia — Oruro Department, Litoral / Carangas Eastern Margin (~101.0 km SE of Nevado Sajama)",
+      "lat": -18.68955,
+      "lon": -68.14385,
+      "google_maps_url": "https://www.google.com/maps/@-18.689550,-68.143850,550m/data=!3m1!1e3",
+      "google_maps_url_tight": "https://www.google.com/maps/@-18.689550,-68.143850,250m/data=!3m1!1e3",
+      "nearest_known_site": "Sajama Lines Core Network (Nevado Sajama / Curahuara) — 101.04 km NW",
+      "nearest_known_km": 101.04,
+      "inside_known_exclusion": false,
+      "rejection_rationale": "Fails mandatory modern_exclusion hard gate (10/20 < 12/20). Full-resolution Google z19 CLAHE exposes a bright white rectangular corrugated-metal (calamina) roofed modern rural chapel/calvario (~7 m x 4.5 m) sitting dead-center on the radial convergence vertex, casting a prominent wall shadow over a freshly trampled forecourt. Cross-sensor epoch comparison (Google vs Esri) reveals the bright white metal roof is substantially newer/brighter on Google than on Esri, confirming active modern maintenance/re-roofing. Additionally, a curved rutted approach track winds in from the NW past a ~12 m stone enclosure (45 m N), and z15 macro-context shows a graded modern highway/road corridor ~850 m SE. While the 10+ ray starburst is a genuine syncretic Andean calvario/siq'i pilgrimage hub, Colonial-to-modern chapel reuse and pathway clearing cannot be reliably separated from pre-Columbian geoglyphs via satellite imagery alone.",
+      "literature_check": {
+        "queries_run": [
+          "\"-18.69\" \"-68.14\" OR \"-18.689\" \"-68.143\"",
+          "\"Huachacalla\" OR \"Escara\" OR \"Sabaya\" \"calvario\" OR \"capilla\" \"líneas\" OR \"caminos\" Oruro",
+          "\"Birge\" \"Sajama\" lines Bolivia shrine OR radial OR hub"
+        ],
+        "summary": "Zero coordinate or named-site hits in public literature, though syncretic capilla/calvario hubs with radiating pilgrimage lines are explicitly documented as a Colonial-to-contemporary Carangas phenomenon (Rivière 1982; Birge 2016; Cruz & Joffre 2020)."
+      },
+      "rubric_scores": {
+        "morphology": 21,
+        "technique": 14,
+        "context": 13,
+        "modern_exclusion": 10,
+        "dual_sensor": 9,
+        "novelty": 7,
+        "total": 74
+      },
+      "verification_board_path": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-02/verification_board.png",
+      "panels": {
+        "google_z15_wide": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-02/google_z15_wide.png",
+        "google_z16_context": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-02/google_z16_context.png",
+        "google_z18_raw": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-02/google_z18_raw.png",
+        "google_z19_clahe": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-02/google_z19_clahe.png",
+        "esri_z18_raw": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-02/esri_z18_raw.png",
+        "esri_z18_clahe": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-02/esri_z18_clahe.png"
+      }
+    },
+    {
+      "source_proposal_id": "ALT-03",
+      "verdict": "REJECTED (Hard-Gate Failure: modern_exclusion < 12/20 AND total < 68/100)",
+      "title": "Turco South Five-Ray Linear Intersection (Overprinted by Modern 4x4 Vehicle Tracks)",
+      "region": "Bolivia — Oruro Department, Sajama-Turco Corridor (~64.5 km ESE of Nevado Sajama)",
+      "lat": -18.29215,
+      "lon": -68.30075,
+      "google_maps_url": "https://www.google.com/maps/@-18.292150,-68.300750,550m/data=!3m1!1e3",
+      "google_maps_url_tight": "https://www.google.com/maps/@-18.292150,-68.300750,250m/data=!3m1!1e3",
+      "nearest_known_site": "Sajama Lines Core Network (Nevado Sajama / Curahuara) — 64.52 km WNW",
+      "nearest_known_km": 64.52,
+      "inside_known_exclusion": false,
+      "rejection_rationale": "Fails both the modern_exclusion hard gate (9/20 < 12/20) and total score threshold (65/100 < 68/100). Full-resolution Google z19 CLAHE reveals unmistakable paired parallel 4x4 vehicle tire ruts (~1.6 m wheelbase with a dark vegetation median strip) running directly through the vertex along BOTH the SW-NE arm (~228/048 deg) and the WNW arm (~292 deg), with a subtle vehicular turning flare at the junction. Wide z15 macro-context further exposes a major paved asphalt highway just ~1.0 km north, complete with a modern rectangular gravel borrow pit / construction pad ~750 m NNE connected by a spur road, and direct continuity of the NNE and SW-NE tracks into that modern highway corridor. Violates the Hard False-Positive Exclusion Taxonomy for 4x4 vehicle tracks and road-connected linear scars.",
+      "literature_check": {
+        "queries_run": [
+          "\"-18.29\" \"-68.30\" OR \"-18.292\" \"-68.300\"",
+          "\"Turco\" \"18°17'\" OR \"68°18'\" Bolivia Oruro arqueología OR carretera",
+          "\"Sajama lines\" \"Corque\" OR \"Opoqueri\" OR \"Huachacalla\" OR \"Turco\" OR \"Sabaya\""
+        ],
+        "summary": "Zero coordinate or named-site hits in archaeological literature; situated immediately south of the modern paved highway corridor near Turco."
+      },
+      "rubric_scores": {
+        "morphology": 17,
+        "technique": 11,
+        "context": 11,
+        "modern_exclusion": 9,
+        "dual_sensor": 10,
+        "novelty": 7,
+        "total": 65
+      },
+      "verification_board_path": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-03/verification_board.png",
+      "panels": {
+        "google_z15_wide": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-03/google_z15_wide.png",
+        "google_z16_context": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-03/google_z16_context.png",
+        "google_z18_raw": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-03/google_z18_raw.png",
+        "google_z19_clahe": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-03/google_z19_clahe.png",
+        "esri_z18_raw": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-03/esri_z18_raw.png",
+        "esri_z18_clahe": "/home/antigravity/alvaroaubele/Atacama/discoveries/verification/ALT-03/esri_z18_clahe.png"
+      }
+    }
+  ]
+}

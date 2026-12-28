@@ -1,0 +1,53 @@
+[
+  {
+    "id": "ALT-01",
+    "title": "Macaya-Cosapa Five-Ring Concentric Hilltop Wak'a (Ceremonial Pukara)",
+    "region": "Oruro Department, Carangas Highlands (SW Bolivia, ~51 km SE of Nevado Sajama)",
+    "lat": -18.5096,
+    "lon": -68.64345,
+    "google_maps_url": "https://www.google.com/maps/@-18.509600,-68.643450,550m/data=!3m1!1e3",
+    "classification": "concentric_hilltop_enclosure_waka",
+    "technique": "additive_dry_stone_concentric_walls_and_cleared_ring_terraces",
+    "approx_dimensions_m": "140m x 105m outer enclosure; 5 nested concentric rings around a 22m central summit ring",
+    "orientation": "SW-NE elongated concentric oval crowning isolated volcanic cone (~055 deg major axis)",
+    "visual_description": "Five crisp, nested concentric dry-stone/embanked rings crowning an isolated conical volcanic hill in completely roadless, uninhabited altiplano terrain. The outermost ring measures ~140 m SW-NE by ~105 m NW-SE, stepping inward symmetrically through four intermediate concentric walls to a ~22 m circular central summit enclosure/cairn. Zero modern roads, modern residences, or agricultural plots occur on the cone. All five concentric rings and the central summit circle persist sharply across Google Satellite (z16, z18 raw, z19 CLAHE) and Esri World Imagery (z16, z17->z18 raw and CLAHE). Matches the pre-Hispanic Carangas ceremonial concentric-wall hilltop typology ('Sitios con Cercos Concentricos' / 'pukara de los wak'a', Cruz 2020).",
+    "nearest_known_site": "Sajama Lines Core Network (Nevado Sajama / Curahuara)",
+    "nearest_known_m": 51026.8,
+    "confidence_note": "Very High (9.5/10). Unmistakable multi-ring anthropogenic hilltop architecture with 100% dual-sensor persistence, zero modern disturbance, 26 km outside the 25 km Sajama core exclusion buffer, and zero coordinate/site matches in bilingual ES/EN archaeological literature.",
+    "board_path": "discoveries/scouts/scout-altiplano/checks/ALT-01/verification_board.png"
+  },
+  {
+    "id": "ALT-02",
+    "title": "Huachacalla East Ten-Ray Radial Shrine & Linear Geoglyph Hub",
+    "region": "Oruro Department, Litoral / Carangas Eastern Margin (SW Bolivia, ~101 km SE of Nevado Sajama)",
+    "lat": -18.68955,
+    "lon": -68.14385,
+    "google_maps_url": "https://www.google.com/maps/@-18.689550,-68.143850,550m/data=!3m1!1e3",
+    "classification": "radial_linear_geoglyph_shrine_hub",
+    "technique": "extractive_scraped_cleared_linear_alignments_with_central_waka_shrine",
+    "approx_dimensions_m": ">2500m radial starburst diameter (10+ rays, each 1.5-2.5m wide) converging on a ~7m x 4m solitary shrine and ~12m circular stone enclosure",
+    "orientation": "360-degree radial convergence (major rays at ~315, ~335, ~020, ~065, ~085, ~110, ~125, ~150, ~195, ~245 deg)",
+    "visual_description": "Extraordinary 10+ ray starburst of razor-straight, 1.5-2.5 m wide scraped/cleared linear geoglyphs (siq'is) slicing continuously through dense, undisturbed thola scrubland for kilometers in all directions and converging directly onto a solitary tiny whitewashed Andean ritual shrine/capilla (~7 m x 4 m) paired with a ~12 m circular stone wak'a enclosure 45 m to its north. Completely devoid of surrounding villages, modern road networks, agriculture, or parallel vehicle ruts. Every radiating ray, the central shrine, and the northern stone ring are clearly visible on both Google Satellite (z16, z18, z19 CLAHE) and Esri World Imagery (z16, z17->z18 raw and CLAHE). Located 101.0 km SE of Nevado Sajama — more than four times outside the 25 km Sajama core buffer.",
+    "nearest_known_site": "Sajama Lines Core Network (Nevado Sajama / Curahuara)",
+    "nearest_known_m": 101037.2,
+    "confidence_note": "Very High (9.5/10). Textbook Sajama/Carangas radial shrine hub (Morrison 1978; Birge 2016) located 76 km beyond the 25 km Sajama exclusion zone in eastern Oruro. Zero modern road access or tire tracks, strong dual-sensor visibility across all 10+ rays, and zero coordinate/literature documentation in bilingual ES/EN searches.",
+    "board_path": "discoveries/scouts/scout-altiplano/checks/ALT-02/verification_board.png"
+  },
+  {
+    "id": "ALT-03",
+    "title": "Turco South Five-Ray Linear Geoglyph Convergence Vertex",
+    "region": "Oruro Department, Sajama-Turco Corridor (SW Bolivia, ~64.5 km ESE of Nevado Sajama)",
+    "lat": -18.29215,
+    "lon": -68.30075,
+    "google_maps_url": "https://www.google.com/maps/@-18.292150,-68.300750,550m/data=!3m1!1e3",
+    "classification": "linear_geoglyph_convergence_node",
+    "technique": "extractive_scraped_cleared_linear_geoglyphs",
+    "approx_dimensions_m": ">3000m multi-ray linear network (5 rays, 1.8-2.5m wide) converging at a ~4m central cleared vertex",
+    "orientation": "5-ray geometric star vertex (rays projecting toward ~010, ~048, ~112, ~228, and ~292 deg)",
+    "visual_description": "Five kilometer-scale, laser-straight scraped/cleared linear geoglyphs (siq'is) slicing across undisturbed altiplano thola scrubland and adjacent dry canyon margins to converge onto a single pinpoint geometric vertex (~4 m cleared earth/cairn node) with zero buildings, corrals, fences, or farms anywhere near the node. The WNW-ESE (~292/112 deg) and SW-NE (~228/048 deg) alignments form a crisp cross-axis joined precisely at the intersection by a fifth NNE (~010 deg) ray. All five linear arms and the central convergence vertex persist unmistakably on both Google Satellite (z16, z18 raw, z19 CLAHE) and Esri World Imagery (z16, z17->z18 raw and CLAHE).",
+    "nearest_known_site": "Sajama Lines Core Network (Nevado Sajama / Curahuara)",
+    "nearest_known_m": 64524.3,
+    "confidence_note": "High (9.0/10). Completely uninhabited and unbuilt 5-ray linear convergence node 39.5 km outside the 25 km Sajama core exclusion buffer, with crisp dual-sensor persistence. Minor note: the SW-NE arm shows faint secondary foot/light-track compaction in z19 CLAHE, whereas the WNW-ESE and NNE arms are pure single-band scraped ritual lines; zero literature hits in ES/EN searches for this coordinate/Turco line node.",
+    "board_path": "discoveries/scouts/scout-altiplano/checks/ALT-03/verification_board.png"
+  }
+]

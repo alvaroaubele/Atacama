@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "description": "Major documented pre-Columbian geoglyph complexes across Northern Chile, Southern Peru, and Southwest Bolivia used as spatial exclusion zones for novelty screening.",
+  "sites": [
+    {
+      "id": "CL-UNITAS",
+      "name": "Cerro Unitas (Atacama Giant / Gigante de Tarapaca)",
+      "country": "Chile",
+      "region": "Tarapaca",
+      "lat": -19.9491,
+      "lon": -69.6339,
+      "exclusion_radius_m": 2500,
+      "reference": "CMN Chile; Briones 2006; UNESCO Tentative / Major Monument"
+    },
+    {
+      "id": "CL-PINTADOS",
+      "name": "Geoglifos de Pintados (Cerros Pintados)",
+      "country": "Chile",
+      "region": "Tarapaca",
+      "lat": -20.6238,
+      "lon": -69.6633,
+      "exclusion_radius_m": 4500,
+      "reference": "CMN Monumento Historico; >400 documented figures across 4 km slope"
+    },
+    {
+      "id": "CL-CHUGCHUG",
+      "name": "Geoglifos de Chug-Chug",
+      "country": "Chile",
+      "region": "Antofagasta",
+      "lat": -22.1725,
+      "lon": -69.1820,
+      "exclusion_radius_m": 4000,
+      "reference": "World Monuments Watch 2016; Fundacion Desierto de Atacama (~500 figures)"
+    },
+    {
+      "id": "CL-TILIVICHE",
+      "name": "Geoglifos de Tiliviche",
+      "country": "Chile",
+      "region": "Tarapaca",
+      "lat": -19.5469,
+      "lon": -69.9564,
+      "exclusion_radius_m": 2500,
+      "reference": "CMN; Briones & Alvarez 1984; Route 5 camelid panels"
+    },
+    {
+      "id": "CL-CHIZA",
+      "name": "Geoglifos de Chiza (Confluencia Chiza-Suca)",
+      "country": "Chile",
+      "region": "Tarapaca",
+      "lat": -19.2040,
+      "lon": -70.0088,
+      "exclusion_radius_m": 3000,
+      "reference": "CMN; Correa et al. 2019; Briones 2003 (visually verified beside Route 5)"
+    },
+    {
+      "id": "CL-LLUTA",
+      "name": "Geoglifos del Valle de Lluta (Aguila, Gigante de Lluta, El Hombre)",
+      "country": "Chile",
+      "region": "Arica y Parinacota",
+      "lat": -18.4140,
+      "lon": -70.2150,
+      "exclusion_radius_m": 6000,
+      "reference": "CMN; Briones Geoglifos del Norte de Chile"
+    },
+    {
+      "id": "CL-AZAPA-SAGRADO",
+      "name": "Cerro Sagrado / Cerro Sombrero / La Tropilla (Valle de Azapa)",
+      "country": "Chile",
+      "region": "Arica y Parinacota",
+      "lat": -18.5150,
+      "lon": -70.2050,
+      "exclusion_radius_m": 6500,
+      "reference": "Bird 1943; Schaedel 1957; Briones 2003"
+    },
+    {
+      "id": "CL-ALTO-BARRANCO",
+      "name": "Alto Barranco / Chaca / Camarones Lower Panels",
+      "country": "Chile",
+      "region": "Arica y Parinacota",
+      "lat": -18.9650,
+      "lon": -70.1850,
+      "exclusion_radius_m": 4000,
+      "reference": "Briones CMN Arica y Parinacota inventory"
+    },
+    {
+      "id": "CL-QUILLAGUA-EXAURA",
+      "name": "Quillagua / Ex-Aura / Calate / Cerro Mono Corridor",
+      "country": "Chile",
+      "region": "Antofagasta / Tarapaca",
+      "lat": -21.6550,
+      "lon": -69.5350,
+      "exclusion_radius_m": 5000,
+      "reference": "Nunez 1976; Clarkson & Briones; Valenzuela et al."
+    },
+    {
+      "id": "CL-CERRO-ROSITA",
+      "name": "Cerro Rosita / Quebrada de Aroma-Tarapaca Core Panels",
+      "country": "Chile",
+      "region": "Tarapaca",
+      "lat": -19.8350,
+      "lon": -69.5200,
+      "exclusion_radius_m": 2500,
+      "reference": "Nunez 1976; Briones 2006"
+    },
+    {
+      "id": "CL-CERRO-ESMERALDA",
+      "name": "Cerro Esmeralda / Alto Hospicio Coastal Escarpment",
+      "country": "Chile",
+      "region": "Tarapaca",
+      "lat": -20.1750,
+      "lon": -70.1050,
+      "exclusion_radius_m": 2500,
+      "reference": "Published coastal geoglyphs above Iquique"
+    },
+    {
+      "id": "CL-CHACANCE",
+      "name": "Chacance / Maria Elena / Rio Loa-San Salvador Confluence",
+      "country": "Chile",
+      "region": "Antofagasta",
+      "lat": -22.3950,
+      "lon": -69.5350,
+      "exclusion_radius_m": 3500,
+      "reference": "Published Rio Loa confluence caravan geoglyphs"
+    },
+    {
+      "id": "CL-ARIANOS-ALTO-RAMIREZ",
+      "name": "Pampa Alto Ramirez / Atoka Panels",
+      "country": "Chile",
+      "region": "Arica y Parinacota",
+      "lat": -18.5450,
+      "lon": -70.2400,
+      "exclusion_radius_m": 3000,
+      "reference": "Briones CMN inventory"
+    },
+    {
+      "id": "PE-NAZCA-PALPA",
+      "name": "Nazca & Palpa Lines UNESCO World Heritage Core",
+      "country": "Peru",
+      "region": "Ica",
+      "lat": -14.7390,
+      "lon": -75.1300,
+      "exclusion_radius_m": 35000,
+      "reference": "UNESCO World Heritage Site 700"
+    },
+    {
+      "id": "PE-SIGUAS",
+      "name": "Geoglifos de Pampa de Siguas / Tambillo / Pitay",
+      "country": "Peru",
+      "region": "Arequipa",
+      "lat": -16.3600,
+      "lon": -72.1400,
+      "exclusion_radius_m": 8000,
+      "reference": "Bikoulis et al. 2018; Jennings et al.; Siguas Valley surveys"
+    },
+    {
+      "id": "PE-MAJES-TORO-MUERTO",
+      "name": "Toro Muerto / Majes Valley Geoglyphs & Petroglyphs",
+      "country": "Peru",
+      "region": "Arequipa",
+      "lat": -16.2250,
+      "lon": -72.5000,
+      "exclusion_radius_m": 8000,
+      "reference": "Ministerio de Cultura Peru; Majes Valley inventory"
+    },
+    {
+      "id": "PE-VITOR-GROSS",
+      "name": "Quebrada de Vitor / La Joya Documented Geoglyphs",
+      "country": "Peru",
+      "region": "Arequipa",
+      "lat": -16.4600,
+      "lon": -71.8800,
+      "exclusion_radius_m": 5000,
+      "reference": "Arequipa regional rock art surveys"
+    },
+    {
+      "id": "PE-CHENCHEN-MOQUEGUA",
+      "name": "Cerro Chen Chen / Moquegua Valley Panels",
+      "country": "Peru",
+      "region": "Moquegua",
+      "lat": -17.2050,
+      "lon": -70.9150,
+      "exclusion_radius_m": 4000,
+      "reference": "Moquegua Valley archaeological surveys"
+    },
+    {
+      "id": "PE-MICULLA-TACNA",
+      "name": "Miculla / Pachia Petroglyph & Geoglyph Zone",
+      "country": "Peru",
+      "region": "Tacna",
+      "lat": -17.8750,
+      "lon": -70.1150,
+      "exclusion_radius_m": 4000,
+      "reference": "Complejo Arqueologico Miculla"
+    },
+    {
+      "id": "BO-SAJAMA-CORE",
+      "name": "Sajama Lines Core Network (Nevado Sajama / Curahuara)",
+      "country": "Bolivia",
+      "region": "Oruro",
+      "lat": -18.1100,
+      "lon": -68.8800,
+      "exclusion_radius_m": 25000,
+      "reference": "Morrison 1978; Proyecto Sajama (UPenn / Earthwatch)"
+    }
+  ]
+}

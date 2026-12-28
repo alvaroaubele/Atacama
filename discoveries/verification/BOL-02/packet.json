@@ -1,0 +1,41 @@
+{
+  "candidate_id": "BOL-02",
+  "lat": -19.082,
+  "lon": -68.348,
+  "maps_url_550m": "https://www.google.com/maps/@-19.082000,-68.348000,550m/data=!3m1!1e3",
+  "maps_url_250m": "https://www.google.com/maps/@-19.082000,-68.348000,250m/data=!3m1!1e3",
+  "inside_known_exclusion": false,
+  "nearest_known_sites": [
+    {
+      "id": "BO-SAJAMA-CORE",
+      "name": "Sajama Lines Core Network (Nevado Sajama / Curahuara)",
+      "distance_m": 121894.5,
+      "exclusion_radius_m": 25000,
+      "inside_exclusion": false
+    },
+    {
+      "id": "CL-CERRO-ROSITA",
+      "name": "Cerro Rosita / Quebrada de Aroma-Tarapaca Core Panels",
+      "distance_m": 148857.7,
+      "exclusion_radius_m": 2500,
+      "inside_exclusion": false
+    },
+    {
+      "id": "CL-UNITAS",
+      "name": "Cerro Unitas (Atacama Giant / Gigante de Tarapaca)",
+      "distance_m": 165893.1,
+      "exclusion_radius_m": 2500,
+      "inside_exclusion": false
+    }
+  ],
+  "mpp_z18": 0.564,
+  "mpp_z19": 0.282,
+  "board_path": "discoveries/verification/BOL-02/verification_board.png",
+  "panels": {
+    "google_z16_context": "discoveries/verification/BOL-02/google_z16_context.png",
+    "google_z18_raw": "discoveries/verification/BOL-02/google_z18_raw.png",
+    "google_z19_clahe": "discoveries/verification/BOL-02/google_z19_clahe.png",
+    "esri_z18_raw": "discoveries/verification/BOL-02/esri_z18_raw.png",
+    "esri_z18_clahe": "discoveries/verification/BOL-02/esri_z18_clahe.png"
+  }
+}

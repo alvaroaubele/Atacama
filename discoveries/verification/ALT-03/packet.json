@@ -1,0 +1,41 @@
+{
+  "candidate_id": "ALT-03",
+  "lat": -18.29215,
+  "lon": -68.30075,
+  "maps_url_550m": "https://www.google.com/maps/@-18.292150,-68.300750,550m/data=!3m1!1e3",
+  "maps_url_250m": "https://www.google.com/maps/@-18.292150,-68.300750,250m/data=!3m1!1e3",
+  "inside_known_exclusion": false,
+  "nearest_known_sites": [
+    {
+      "id": "BO-SAJAMA-CORE",
+      "name": "Sajama Lines Core Network (Nevado Sajama / Curahuara)",
+      "distance_m": 64524.3,
+      "exclusion_radius_m": 25000,
+      "inside_exclusion": false
+    },
+    {
+      "id": "PE-MICULLA-TACNA",
+      "name": "Miculla / Pachia Petroglyph & Geoglyph Zone",
+      "distance_m": 197520.4,
+      "exclusion_radius_m": 4000,
+      "inside_exclusion": false
+    },
+    {
+      "id": "CL-AZAPA-SAGRADO",
+      "name": "Cerro Sagrado / Cerro Sombrero / La Tropilla (Valle de Azapa)",
+      "distance_m": 202661.7,
+      "exclusion_radius_m": 6500,
+      "inside_exclusion": false
+    }
+  ],
+  "mpp_z18": 0.567,
+  "mpp_z19": 0.283,
+  "board_path": "discoveries/verification/ALT-03/verification_board.png",
+  "panels": {
+    "google_z16_context": "discoveries/verification/ALT-03/google_z16_context.png",
+    "google_z18_raw": "discoveries/verification/ALT-03/google_z18_raw.png",
+    "google_z19_clahe": "discoveries/verification/ALT-03/google_z19_clahe.png",
+    "esri_z18_raw": "discoveries/verification/ALT-03/esri_z18_raw.png",
+    "esri_z18_clahe": "discoveries/verification/ALT-03/esri_z18_clahe.png"
+  }
+}

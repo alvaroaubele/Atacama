@@ -1,0 +1,41 @@
+{
+  "candidate_id": "ALT-02",
+  "lat": -18.68955,
+  "lon": -68.14385,
+  "maps_url_550m": "https://www.google.com/maps/@-18.689550,-68.143850,550m/data=!3m1!1e3",
+  "maps_url_250m": "https://www.google.com/maps/@-18.689550,-68.143850,250m/data=!3m1!1e3",
+  "inside_known_exclusion": false,
+  "nearest_known_sites": [
+    {
+      "id": "BO-SAJAMA-CORE",
+      "name": "Sajama Lines Core Network (Nevado Sajama / Curahuara)",
+      "distance_m": 101037.2,
+      "exclusion_radius_m": 25000,
+      "inside_exclusion": false
+    },
+    {
+      "id": "CL-CERRO-ROSITA",
+      "name": "Cerro Rosita / Quebrada de Aroma-Tarapaca Core Panels",
+      "distance_m": 192800.1,
+      "exclusion_radius_m": 2500,
+      "inside_exclusion": false
+    },
+    {
+      "id": "CL-CHIZA",
+      "name": "Geoglifos de Chiza (Confluencia Chiza-Suca)",
+      "distance_m": 204536.5,
+      "exclusion_radius_m": 3000,
+      "inside_exclusion": false
+    }
+  ],
+  "mpp_z18": 0.566,
+  "mpp_z19": 0.283,
+  "board_path": "discoveries/verification/ALT-02/verification_board.png",
+  "panels": {
+    "google_z16_context": "discoveries/verification/ALT-02/google_z16_context.png",
+    "google_z18_raw": "discoveries/verification/ALT-02/google_z18_raw.png",
+    "google_z19_clahe": "discoveries/verification/ALT-02/google_z19_clahe.png",
+    "esri_z18_raw": "discoveries/verification/ALT-02/esri_z18_raw.png",
+    "esri_z18_clahe": "discoveries/verification/ALT-02/esri_z18_clahe.png"
+  }
+}

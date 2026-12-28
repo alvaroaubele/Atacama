@@ -1,0 +1,53 @@
+[
+  {
+    "id": "BOL-01",
+    "title": "Corque-Carangas West Six-Ray Unbuilt Siq'i Star Vertex",
+    "region": "Oruro Department, Carangas Western Plains (SW Bolivia, ~108.1 km ESE of Nevado Sajama)",
+    "lat": -18.5504,
+    "lon": -67.9683,
+    "google_maps_url": "https://www.google.com/maps/@-18.550400,-67.968300,550m/data=!3m1!1e3",
+    "classification": "unbuilt_radial_linear_geoglyph_vertex",
+    "technique": "extractive_scraped_cleared_linear_geoglyphs",
+    "approx_dimensions_m": ">2500m multi-ray linear network (6+ crisp rays, each 1.8-2.8m wide) converging cleanly onto a ~5m unbuilt central vertex",
+    "orientation": "6-ray star convergence (major axes at ~326/146 deg NNW-SSE, ~232/052 deg SW-NE, and ~270/090 deg W-E)",
+    "visual_description": "Six razor-straight, single-band cleared/scraped pre-Columbian linear geoglyphs (siq'is) slicing continuously through dense, undisturbed dark thola scrubland for kilometers and converging precisely onto a completely unbuilt central geometric vertex with zero chapels, tin roofs, houses, corrals, farms, or gravel roads anywhere in the 1.2 km z16 context. At z19 CLAHE, the cleared corridors show uniform scraped desert earth devoid of parallel vehicle tire ruts or bulldozer berms. Every single ray and the central geometric intersection persist sharply across Google Satellite (z16, z18 raw, z19 CLAHE) and Esri World Imagery (z16, z17->z18 raw and CLAHE).",
+    "nearest_known_site": "Sajama Lines Core Network (Nevado Sajama / Curahuara)",
+    "nearest_known_m": 108096.5,
+    "confidence_note": "Very High (9.6/10). Completely unbuilt, roadless 6-ray siq'i star vertex 108.1 km ESE of Sajama Core (83.1 km outside the 25 km exclusion buffer) and >24 km from all Wave-1 hits (ALT-02: 24.15 km, ALT-03: 45.38 km, ALT-01: 71.41 km). 100% dual-sensor persistence on Google and Esri with zero literature hits in bilingual ES/EN searches.",
+    "board_path": "discoveries/scouts/scout-bolivia-outer/checks/BOL-01/verification_board.png"
+  },
+  {
+    "id": "BOL-02",
+    "title": "Sabaya-Coipasa NW Four-Ring Concentric Volcanic Cone Wak'a",
+    "region": "Oruro Department, Sabaya-Coipasa Northwestern Margin (SW Bolivia, ~121.9 km SE of Nevado Sajama)",
+    "lat": -19.082,
+    "lon": -68.348,
+    "google_maps_url": "https://www.google.com/maps/@-19.082000,-68.348000,550m/data=!3m1!1e3",
+    "classification": "concentric_hilltop_enclosure_waka",
+    "technique": "additive_dry_stone_concentric_walls_and_radial_approach_walls",
+    "approx_dimensions_m": "170m x 125m outer elliptical enclosure; 4 nested concentric dry-stone rings (~170m, ~120m, ~78m, ~42m) plus a ~15m NE inner ovoid enclosure and radial slope walls",
+    "orientation": "SW-NE elongated concentric oval (~055 deg major axis) crowning isolated dark volcanic cone",
+    "visual_description": "Four crisp, symmetrically nested concentric dry-stone walls crowning the summit of an isolated dark volcanic cone north of the Salar de Coipasa margin, paired with a distinct ~15 m ovoid dry-stone enclosure integrated into the northeastern arc of the inner rings and linear stone radial walls descending the SE and NW flanks. Completely unbuilt at the summit with zero modern tin roofs, chapels, houses, or active roads cutting through the monument. All four concentric rings, the inner ovoid enclosure, and flanking linear walls are unmistakably visible on both Google Satellite (z16, z18 raw, z19 CLAHE) and Esri World Imagery (z16, z17->z18 raw and CLAHE). Matches the pre-Hispanic Carangas/Sabaya ceremonial hilltop wak'a typology (Sitios con Cercos Concentricos, Cruz & Joffre 2020) while sitting ~15 km SE of Cerro Pumiri de Sabaya (-18.967, -68.42).",
+    "nearest_known_site": "Sajama Lines Core Network (Nevado Sajama / Curahuara)",
+    "nearest_known_m": 121894.5,
+    "confidence_note": "Very High (9.6/10). Museum-grade, completely unbuilt 4-ring concentric hilltop wak'a 121.9 km SE of Sajama Core (96.9 km outside exclusion buffer) and >48 km from all Wave-1 hits (ALT-02: 48.68 km, ALT-01: 70.92 km, ALT-03: 88.06 km). Confirmed distinct from Cerro Pumiri (~15 km NW) with zero coordinate or site matches in bilingual ES/EN archaeological literature and 100% dual-sensor persistence.",
+    "board_path": "discoveries/scouts/scout-bolivia-outer/checks/BOL-02/verification_board.png"
+  },
+  {
+    "id": "BOL-03",
+    "title": "Opoqueri-Corque Unbuilt Trapezoidal Wedge & Radial Siq'i Convergence Hub",
+    "region": "Oruro Department, Carangas-Litoral Transition Plains (SW Bolivia, ~105.2 km ESE of Nevado Sajama)",
+    "lat": -18.5693,
+    "lon": -68.0103,
+    "google_maps_url": "https://www.google.com/maps/@-18.569300,-68.010300,550m/data=!3m1!1e3",
+    "classification": "trapezoidal_wedge_and_radial_siqi_hub",
+    "technique": "extractive_cleared_trapezoidal_band_and_scraped_linear_geoglyphs",
+    "approx_dimensions_m": "120m x 12-18m cleared trapezoidal wedge tapering into vertex, extending >500m WNW as a parallel double-line corridor, intersected by 4+ kilometer-scale radial siq'i rays",
+    "orientation": "WNW-ESE primary trapezoidal/double-line axis (~285/105 deg) intersected by WSW-ENE (~245/065 deg), NNW-SSE (~335/155 deg), and NW-SE (~305/125 deg) rays",
+    "visual_description": "Extraordinary, completely unbuilt geometric ground complex where a sharply bounded ~12-18 m wide cleared trapezoidal wedge (continuing WNW for >500 m as a crisp parallel double-line corridor) tapers directly into an unbuilt convergence hub intersected by four additional razor-straight single-band siq'i alignments across undisturbed dark thola scrubland. Completely devoid of modern buildings, tin-roofed chapels, corrals, houses, agricultural fields, or gravel roads throughout the entire 1.2 km z16 footprint, with zero parallel tire ruts at z19 CLAHE. Both the broad cleared trapezoidal wedge and every radiating linear geoglyph persist unmistakably across Google Satellite (z16, z18 raw, z19 CLAHE) and Esri World Imagery (z16, z17->z18 raw and CLAHE).",
+    "nearest_known_site": "Sajama Lines Core Network (Nevado Sajama / Curahuara)",
+    "nearest_known_m": 105162.7,
+    "confidence_note": "Very High (9.5/10). Rare combination of a broad cleared trapezoidal wedge / parallel double-line corridor and multi-ray siq'i convergence in 100% unbuilt, roadless desert terrain 105.2 km ESE of Sajama Core (80.2 km outside exclusion buffer) and >19 km from all Wave-1 hits (ALT-02: 19.44 km, ALT-03: 43.51 km, ALT-01: 67.16 km). 100% dual-sensor persistence and zero literature matches in bilingual ES/EN searches.",
+    "board_path": "discoveries/scouts/scout-bolivia-outer/checks/BOL-03/verification_board.png"
+  }
+]
