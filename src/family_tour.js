@@ -1,9 +1,10 @@
 // Bilingual (ES / EN) Family Guided Tour, Colorbar Legends, and Plain-Language Glossary
+// Calibrated to Official CMPC Plano de Uso de Suelo (11/12/2023) — ROL SII 443-6 (1,008.46 ha)
 
 export const UI_COPY = {
   es: {
     appTitle: "Fundo Pantanillos — Gemelo Digital 3D",
-    appSub: "~1,109 ha · Constitución, Maule · Modelo HD en Tiempo Real",
+    appSub: "1,008.46 ha · ROL SII 443-6 Oficial · Sucesión Aníbal León E.",
     controls: "Capas",
     tourBtn: "Guía Familiar",
     glossaryBtn: "¿Qué significa?",
@@ -17,7 +18,7 @@ export const UI_COPY = {
     exag: "Relieve Vertical",
     contours: "Curvas de Nivel (10m / 50m)",
     autoOrbit: "Órbita Automática",
-    helpNote: "Arrastra para girar · Shift/Clic derecho para mover · Rueda o pellizco para zoom · Toca cualquier pin para volar al lugar. Deslinde ~1,109 ha es estimación operacional (pendiente verificación CBR/SII).",
+    helpNote: "Arrastra para girar · Shift/Clic derecho para mover · Rueda o pellizco para zoom · Toca cualquier pin para volar al lugar. Deslinde oficial ROL SII 443-6 (1,008.46 ha · Plano CMPC 11/12/2023, WGS84 UTM 18S).",
     tourNext: "Siguiente →",
     tourPrev: "← Anterior",
     tourDone: "¡Listo, explorar!",
@@ -25,29 +26,30 @@ export const UI_COPY = {
     stepOf: (i, n) => `Paso ${i} de ${n}`,
     cams: {
       overview: "Vista General",
-      north66: "Línea 66 kV",
-      z1wind: "Filo Eólico Z1",
+      sewind: "Meseta SE 585m",
+      lat66: "Faja LAT y Ruta",
       casco: "Casco y Tranque",
-      eco01: "Bosque Nativo",
+      eco01: "Cuencas Qb",
       topdown: "Vista Aérea",
     },
     surfs: {
       satellite: "Satélite HD Real (2048px)",
-      cadastre: "Deslindes (~1,109 ha) y Caminos",
-      wind: "Viento en Vivo y Franja 66 kV",
+      rodales: "Plano Oficial CMPC / Rodales",
+      cadastre: "Deslinde Oficial ROL 443-6",
+      wind: "Viento en Vivo y Meseta SE",
       geology: "Geología y Terrazas (Maicillo)",
-      erosion: "Erosión y Cárcavas en Laderas",
-      hydrology: "Agua, Incendios y Bosque Nativo",
+      erosion: "Erosión y Cárcavas (41°)",
+      hydrology: "Cuencas Qb (125 ha) y Agua",
     },
     toggles: {
-      boundaries: "Deslindes del Campo (~1,109 ha)",
-      turbines: "Aerogeneradores 140 m (Escala Real)",
+      boundaries: "Deslinde Oficial ROL 443-6 (1,008 ha)",
+      turbines: "7 Aerogeneradores 140 m (SE + Z1)",
       windFlow: "Animación de Viento y Estelas",
-      grid66: "Torres 2×66 kV y Resguardo 330 m",
+      grid66: "Faja LAT Oficial y Torres Vecinas",
       geology: "Fallas Geológicas 3D",
-      erosion: "Tranque POND-01, Escorrentía y ERO-03",
-      eco: "Casco Histórico y Bosque Maulino",
-      pins: "12 Pines Verificados",
+      erosion: "Tranque POND-01 y Escarpes 41°",
+      eco: "Casco (SC 2.1 ha) y Quebradas Qb",
+      pins: "12 Pines Oficiales Verificados",
     },
     lights: { golden: "Atardecer", morning: "Mañana", midday: "Mediodía" },
     glossaryTitle: "¿Qué significa cada capa y símbolo?",
@@ -56,14 +58,14 @@ export const UI_COPY = {
     inspCopied: "¡Copiado!",
     elevUnit: "m s.n.m.",
     familyModalTitle: "Lista de Acceso Familiar",
-    familyModalDesc: "Solo las cuentas de Google listadas aquí pueden abrir el modelo 3D y los datos del Fundo Pantanillos.",
+    familyModalDesc: "Solo las cuentas de Google listadas aquí pueden abrir el modelo 3D y los datos oficiales del Fundo Pantanillos (ROL 443-6).",
     familyAddBtn: "Agregar Familiar",
     familyEmailPh: "familiar@gmail.com",
     familyNamePh: "Nombre / relación (ej. Papá, Hermana)",
   },
   en: {
     appTitle: "Fundo Pantanillos — 3D Digital Twin",
-    appSub: "~1,109 ha · Constitución, Maule · Real-Time HD Model",
+    appSub: "1,008.46 ha · Official ROL SII 443-6 · Sucesión Aníbal León E.",
     controls: "Controls",
     tourBtn: "Family Tour",
     glossaryBtn: "Guide / Glossary",
@@ -77,7 +79,7 @@ export const UI_COPY = {
     exag: "Vertical Relief",
     contours: "Topographic Contours (10m / 50m)",
     autoOrbit: "Cinematic Auto-Orbit",
-    helpNote: "Drag to orbit · Shift/Right-drag to pan · Scroll or pinch to zoom · Tap any pin to fly & inspect. Operational boundary (~1,109 ha) pending official CBR/SII deed overlay.",
+    helpNote: "Drag to orbit · Shift/Right-drag to pan · Scroll or pinch to zoom · Tap any pin to fly & inspect. Official boundary ROL SII 443-6 (1,008.46 ha · CMPC Survey 11/12/2023, WGS84 UTM 18S).",
     tourNext: "Next →",
     tourPrev: "← Back",
     tourDone: "Start Exploring",
@@ -85,29 +87,30 @@ export const UI_COPY = {
     stepOf: (i, n) => `Step ${i} of ${n}`,
     cams: {
       overview: "Overview",
-      north66: "North 66 kV",
-      z1wind: "Z1 Wind Spine",
+      sewind: "SE Plateau 585m",
+      lat66: "LAT Corridor",
       casco: "Casco & Pond",
-      eco01: "Bosque ECO-01",
+      eco01: "Qb Canyons",
       topdown: "Top-Down",
     },
     surfs: {
       satellite: "True-Color Satellite HD",
-      cadastre: "Estate Boundaries & Roads",
-      wind: "Live Wind Flow & 66 kV",
+      rodales: "Official CMPC Stands Map",
+      cadastre: "Official ROL 443-6 Cadastre",
+      wind: "Live Wind & 585m SE Plateau",
       geology: "Geology & 3-Tier Terraces",
-      erosion: "Erosion & Steep Gullies",
-      hydrology: "Water, Wildfire & Native Forest",
+      erosion: "Erosion & 41° Steep Gullies",
+      hydrology: "Qb Watersheds (125 ha) & Water",
     },
     toggles: {
-      boundaries: "Estate Boundaries (~1,109 ha)",
-      turbines: "140 m Wind Turbines (Real Scale)",
+      boundaries: "Official ROL 443-6 Boundary (1,008 ha)",
+      turbines: "7×140 m Wind Turbines (SE + Z1)",
       windFlow: "Live Wind Streamlines & Wakes",
-      grid66: "2×66 kV Lattice Pylons & 330m Zone",
+      grid66: "Official LAT Strip & Neighbor Pylons",
       geology: "3D Dipping Fault Planes",
-      erosion: "POND-01, Storm Runoff & ERO-03",
-      eco: "Historic Casco & Bosque Maulino",
-      pins: "12 Verified Landmarks",
+      erosion: "POND-01 & Internal 41° Scarps",
+      eco: "Casco (SC 2.1 ha) & Qb Ravines",
+      pins: "12 Official Verified Landmarks",
     },
     lights: { golden: "Golden Hour", morning: "Morning", midday: "Midday" },
     glossaryTitle: "What Everything Means (Family Guide)",
@@ -116,7 +119,7 @@ export const UI_COPY = {
     inspCopied: "Copied!",
     elevUnit: "m ASL",
     familyModalTitle: "Family Access Allowlist",
-    familyModalDesc: "Only Google accounts listed below can view the Fundo Pantanillos 3D model and estate data.",
+    familyModalDesc: "Only Google accounts listed below can view the official Fundo Pantanillos (ROL 443-6) 3D model and survey data.",
     familyAddBtn: "Add Family Member",
     familyEmailPh: "family.member@gmail.com",
     familyNamePh: "Optional name / relation (e.g. Dad, Sister)",
@@ -125,52 +128,52 @@ export const UI_COPY = {
 
 export const PIN_TRANSLATIONS_ES = {
   "PIN-01": {
-    name: "Casco de Fundo Pantanillos (HER-01 / CAD-01 / WET-01) y Cruce Ruta L-30-M",
-    summary: "CONFIRMADO DENTRO del Bloque Sur (355 m s.n.m.). Conjunto patronal tradicional intacto de 6 estructuras alrededor del patio central, con camino recto de 250–290 m hacia el cruce de la Ruta L-30-M que une los bloques Sur (~646 ha) y Norte (~463 ha). Se ubica sobre la divisoria de aguas Maule/Purapel junto a la vega perenne occidental (pantanillo).",
+    name: "Casco de Fundo Pantanillos (SC 2.10 ha / HER-01)",
+    summary: "CONFIRMADO DENTRO del deslinde oficial ROL 443-6 (Sector Construcciones y Huertos 'SC': 2.10 ha, 355 m s.n.m.). Conjunto patronal histórico de la familia León de 6 estructuras alrededor del patio central, ubicado justo al sur del rodal EUG-199001 (3.77 ha) y del acceso directo desde la Ruta L-30-M asfaltada.",
   },
   "PIN-02": {
-    name: "Torre Metálica 2×66 kV Instalada WIND-TWR-N3 (Bloque Norte)",
-    summary: "CONFIRMADA DENTRO del Bloque Norte (~445 m s.n.m.). Nueva torre de alta tensión de 4 patas en celosía de acero sobre plataforma recién despejada de maicillo (~30×20 m), alineada en el eje exacto 140.1° SE de la Nueva Línea 2×66 kV Nueva Nirivilo–Constitución (DE 104–168/2025). Se ubica a 103.8 m al SE del escarpe empinado ERO-02 (39°), requiriendo drenaje pluvial inmediato.",
+    name: "Cumbre Eólica N.º 1 del Campo — Meseta SE (584.7 m s.n.m., ¡DENTRO de ROL 443-6!)",
+    summary: "GRAN HALLAZGO DEL PLANO OFICIAL: esta meseta plana (584.7 m s.n.m., pendiente suave 1.1°, a 463 m dentro del deslinde, rodales PI-201902/PI-201301) es 42 metros más alta que PK-05 y concentra los vientos más fuertes del campo (>7.2–8.4 m/s a 140 m). Permite instalar 4 turbinas de gran escala (WTG-SE1..SE4) totalmente libres de la faja LAT y quebradas Qb.",
   },
   "PIN-03": {
-    name: "Plataforma y Fundaciones 2×66 kV WIND-TWR-N1 — Restricción en Cerro PK-12",
-    summary: "CONFIRMADA DENTRO del Bloque Norte. Nuevo ramal de acceso (~110 m) y plataforma de ~35×25 m con 4 excavaciones simétricas para fundaciones de torre. Queda a solo 255.6 m al SE de la cumbre PK-12 (su eje proyectado pasa a 41.5 m de PK-12, bloqueando la instalación de aerogeneradores en esa cumbre por resguardo de 330 m) y a 341.9 m al NE del bosque nativo ECO-01.",
+    name: "Filo Eólico Meseta SE Norte — WTG-SE2 (576 m s.n.m., Dentro de ROL 443-6)",
+    summary: "CONFIRMADO DENTRO del deslinde oficial ROL 443-6 (576 m s.n.m., loma despejada en rodal PI-201902 con ~200 m de resguardo respecto al deslinde este). Forma el ancla norte del bloque eólico de mayor producción en la meseta sureste, perpendicular al viento dominante SSE.",
   },
   "PIN-04": {
-    name: "Torre 2×66 kV de Doble Cruceta Instalada WIND-TWR-N4 (Corredor SE Norte)",
-    summary: "CONFIRMADA DENTRO del Bloque Norte (~420 m s.n.m.). Plataforma despejada (~30×25 m) con torre de celosía ya montada y doble cruceta proyectando sombra nítida hacia el SO, ubicada a 601 m al SE de TWR-N3, confirmando el avance del tendido eléctrico hacia la Ruta L-30-M y la S/E Nueva Nirivilo.",
+    name: "Filo Eólico Central Z1 — PK-05, PK-08 y Espolón 547 m (Dentro de ROL 443-6)",
+    summary: "CONFIRMADO DENTRO del deslinde oficial ROL 443-6 (PK-05 a 542.1 m, PK-08 a 537.0 m y espolón sur a 546.8 m; entre 530 y 827 m dentro de los deslindes). Corredor secundario de 3 turbinas (WTG-Z1A..Z1C) que junto a la Meseta SE suma 7 aerogeneradores (~46.2 MW estimados) 100% dentro de ROL 443-6.",
   },
   "PIN-05": {
-    name: "Corredor Eólico N.º 1 del Campo — Filo Central Cerro Pantanillos (Z1: PK-05 a PK-08)",
-    summary: "CONFIRMADO DENTRO del Bloque Sur (PK-05 a 543 m s.n.m., prominencia 41.4 m, aceleración 1.116×, pendiente suave 1.3°; PK-08 a 538 m en vértice SE). Es el filo de mayor densidad energética dentro del predio estimado (~4×6.6 MW = 26.4 MW; est. 6.3–6.8+ m/s a 120–140 m), perpendicular al viento dominante SSE, a 951 m al ESE del centro de El Guanaco y 655 m al sur de ECO-02.",
+    name: "Centroide SEIA Parque Eólico El Guanaco (CAD-04, Dentro de ROL 443-6)",
+    summary: "CONFIRMADO DENTRO del deslinde oficial ROL 443-6 (427 m s.n.m., rodal PI-201701 de 33.3 ha). Punto de referencia publicado de la RCA 20240700182/2024 de Atlas Energía SpA; las imágenes satelitales confirman plantaciones continuas de pino sin obras civiles construidas a la fecha: prioridad revisar contratos/servidumbres en CBR.",
   },
   "PIN-06": {
-    name: "Cumbre Eólica Norte N.º 4 — PK-11 (Libre de Restricción 66 kV)",
-    summary: "CONFIRMADA en el borde de cumbre del Bloque Norte (514 m s.n.m., prominencia 34.6 m, aceleración 1.097×). Completamente desacoplada de estelas (>4 km) respecto del Bloque Sur, cumple holgadamente el resguardo de 330 m frente a la línea 2×66 kV (464.5 m al NE del eje TWR-N1..N4) y el resguardo acústico de La Pitra (1,823 m al NE de HER-03).",
+    name: "Faja Oficial de Alta Tensión 'LAT' (7.48 ha) junto a Ruta L-30-M",
+    summary: "CONFIRMADA EN PLANO OFICIAL CMPC 2023: 'LAT — Faja Línea Eléctrica Alta Tensión' de 7.48 ha que atraviesa de ONO a ESE pegada a la Ruta L-30-M asfaltada, separando el lóbulo norte (~150 ha) del cuerpo principal sur (~858 ha). Ofrece cercanía para futura conexión eléctrica manteniendo los 7 aerogeneradores a más de 1.2 km al sur.",
   },
   "PIN-07": {
-    name: "Centro de Referencia SEIA Parque Eólico El Guanaco / El Maucho (CAD-04)",
-    summary: "CONFIRMADO DENTRO del Bloque Sur (427 m s.n.m., a 1,245 m al sur del casco). Centroide publicado de la RCA 20240700182/2024 de Atlas Energía SpA (42×6.6 MW = 277.2 MW + 190 MW BESS). Las imágenes satelitales confirman plantaciones continuas de pino sin obras civiles eólicas construidas a la fecha: prioridad urgente revisar arriendos/servidumbres en CBR.",
+    name: "Tranque Pantanillos — Embalse Perenne (POND-01, Borde Norte L-30-M)",
+    summary: "CONFIRMADO en el margen noroeste del lóbulo norte (a 429 m al norte del casco, inmediatamente al norte de la Ruta L-30-M junto al rodal PI-201901). Embalse perenne de ~105×32 m (volumen est. 3,000–5,000 m³ [HYP-FIELD]): punto estratégico N.º 1 para carga rápida de helicópteros y carros bomba contra incendios forestales.",
   },
   "PIN-08": {
-    name: "Tranque Pantanillos — Embalse Perenne de Valle (POND-01)",
-    summary: "CONFIRMADO DENTRO del Bloque Norte (a 429 m al norte del casco y 45 m al norte de la Ruta L-30-M asfaltada). Embalse perenne de ~105×30–35 m (volumen estimado 3,000–5,000 m³ [HYP-FIELD]) con camino de acceso para camiones; punto estratégico N.º 1 para carga rápida de helicópteros y carros bomba contra incendios forestales, además de resguardo hídrico DGA PAS 156.",
+    name: "Rodal Histórico de Eucaliptus EUG-199001 (3.77 ha, Plantado en 1990)",
+    summary: "CONFIRMADO DENTRO de ROL 443-6 (3.77 ha, plantado en 1990 — es el ÚNICO rodal de Eucalyptus globulus en las 1,008.46 ha del campo, frente a 817.06 ha de Pino Radiata). Se ubica justo detrás del casco patronal (SC 2.10 ha) y pradera VG (9.6 ha), validando la georreferenciación exacta (<3 m).",
   },
   "PIN-09": {
-    name: "Refugio Intacto de Bosque Maulino Nativo — Quebrada Norte L-30-M (ECO-01)",
-    summary: "CONFIRMADO DENTRO del Bloque Norte (más de 400 m × 100–220 m de dosel nativo multiestrato con copas de 8–15 m). Núcleo principal para conservación voluntaria (Zona B / DRC) y máxima prioridad de prospección botánica (hualo, peumo, ruil, queule, pitao). Requiere protección inmediata contra arrastre de sedimentos desde los movimientos de tierra de TWR-N1/N2 (324 m al NE).",
+    name: "Red Oficial Protección de Cuencas 'Qb' (124.78 ha) y Alto Purapel (ECO-02)",
+    summary: "CONFIRMADA DENTRO de ROL 443-6: CMPC delimita oficialmente 124.78 ha (12.4% de todo el campo) como 'Qb — Protección de Cuencas y Cursos de Agua' (incluyendo quebradas de 41.3 ha al SO, 29.9 ha al centro, 16.2 ha al norte y 14.2 ha al este). Constituye la columna vertebral legal (Ley 20.283 Art. 17) para conservar el Bosque Maulino nativo.",
   },
   "PIN-10": {
-    name: "Corredor Ribereño Alto del Río Purapel entre Talas Activas (ECO-02)",
-    summary: "CONFIRMADO DENTRO del Bloque Sur (810 m al ENE de El Guanaco y 655 m al norte de PK-05). Angosta galería ribereña nativa de 30–60 m rodeada a solo 20–30 m por cosechas recientes de pino; punto sensible bajo Ley 20.283 Art. 17 y DGA PAS 156, y excelente banco de restauración ecológica en terreno (Zona A / PAS 148).",
+    name: "Escarpe Crítico de Erosión en Maicillo (41.3° — ¡DENTRO de ROL 443-6!)",
+    summary: "CONFIRMADO DENTRO de ROL 443-6 (451 m s.n.m., máxima pendiente interna del predio: 41.3° drenando hacia la gran quebrada Qb de 41.3 ha, más un segundo escarpe de 36.9° a 650 m al SSE). Reemplaza al antiguo punto externo ERO-03 como la prioridad N.º 1 de control de cárcavas ante tormentas invernales (118 mm/24h).",
   },
   "PIN-11": {
-    name: "Cárcava Activa en Tala Empinada — Borde Oeste en Revisión (ERO-03 / CAD-05)",
-    summary: "CONFIRMADO CON SALVEDAD en el límite oeste (133 m al oeste del polígono visual estimado, 181 m al NE de la discontinuidad de tala CAD-05). Cosecha reciente en ladera de 37.0° (LS=39.8) exponiendo una cárcava activa de ~90 m iniciada por huella de madereo sobre maicillo desnudo. Confirmar deslinde legal CBR antes de ejecutar diques de contención pre-invierno.",
+    name: "Torres Nuevas 2×66 kV Vecinas TWR-N3/N4 (¡FUERA de ROL 443-6 — 542 m al Norte!)",
+    summary: "CORRECCIÓN LEGAL CLAVE: al superponer el plano oficial ROL 443-6 se comprueba que las torres nuevas 2×66 kV (DE 104–168/2025, TWR-N1..N4) se levantaron entre 506 m y 1,043 m AL NORTE FUERA de Fundo Pantanillos en predios vecinos, dejando al lóbulo norte del campo completamente libre de su franja de resguardo de 330 m.",
   },
   "PIN-12": {
-    name: "Sector Rural La Pitra y Humedal Pitranto en Ruta L-30-M (HER-03)",
-    summary: "CONFIRMADO en el margen NO del Bloque Norte junto a la Ruta L-30-M asfaltada. Agrupa 4–5 viviendas y galpones rurales activos junto a un pequeño humedal de borde (~45×25 m). Receptor clave para modelación de ruido (DS 38/11), sombra intermitente y relacionamiento comunitario (1,315 m al SO de PK-12 y 1,823 m al SO de PK-11).",
+    name: "Estación Experimental Dr. Justo Pastor León — U. de Chile (392 ha, Vecino Este)",
+    summary: "PREDIO VECINO EXTERNO AL ESTE (392 ha donadas por la familia León a la Universidad de Chile en 1978). Colinda directamente con el deslinde oriental oficial de ROL 443-6 junto a los rodales PI-201801, PI-201802 y PI-201902.",
   },
 };
 
@@ -178,22 +181,31 @@ export function getLayerLegendHTML(mode, lang) {
   const es = lang === "es";
   const legends = {
     satellite: es
-      ? `<strong>Satélite HD Real (2048px):</strong> Imagen satelital real con sombras solares dinámicas sobre el relieve 3D del campo (147–589 m s.n.m.).`
-      : `<strong>True-Color Satellite HD (2048px):</strong> High-resolution orthophoto with real-time solar ridge shadows cast across the 3D terrain (147–589 m ASL).`,
-    cadastre: `
-      <strong>${es ? "Deslindes y Caminos:" : "Boundaries & Roads:"}</strong>
+      ? `<strong>Satélite HD Real (2048px):</strong> Ortofoto satelital real sobre el relieve 3D oficial de Fundo Pantanillos (ROL 443-6 · 271–587 m s.n.m.) con sombras solares dinámicas.`
+      : `<strong>True-Color Satellite HD (2048px):</strong> High-resolution satellite orthophoto draped over the official ROL 443-6 3D terrain (271–587 m ASL) with dynamic ridge shadows.`,
+    rodales: `
+      <strong>${es ? "Plano Oficial CMPC (11/12/2023 · 1,008.46 ha):" : "Official CMPC Survey (11/12/2023 · 1,008.46 ha):"}</strong>
       <div class="swatch-row">
-        <span class="swatch-chip"><i style="background:#22d3ee"></i>${es ? "Bloque Sur 646 ha" : "South 646 ha"}</span>
-        <span class="swatch-chip"><i style="background:#fbbf24"></i>${es ? "Bloque Norte 463 ha" : "North 463 ha"}</span>
+        <span class="swatch-chip"><i style="background:#bbf7d0"></i>${es ? "Pino 817 ha" : "Pine 817 ha"}</span>
+        <span class="swatch-chip"><i style="background:#0284c7"></i>${es ? "Eucaliptus 3.8 ha" : "Eucalyptus 3.8 ha"}</span>
+        <span class="swatch-chip"><i style="background:#99f6e4"></i>${es ? "Cuencas Qb 125 ha" : "Qb Canyons 125 ha"}</span>
+        <span class="swatch-chip"><i style="background:#fdba74"></i>${es ? "Pradera/Casco" : "Pasture/Casco"}</span>
+      </div>
+      <div>${es ? "Plano oficial georreferenciado en WGS84 UTM 18S superpuesto en 3D con sombras reales sobre cada rodal (PI-2003 a PI-2021)." : "Georeferenced official WGS84 UTM 18S land-use map draped in 3D with live shadows across all 20 forestry stands."}</div>
+    `,
+    cadastre: `
+      <strong>${es ? "Deslinde Oficial ROL SII 443-6:" : "Official ROL SII 443-6 Boundary:"}</strong>
+      <div class="swatch-row">
+        <span class="swatch-chip"><i style="background:#fbbf24"></i>${es ? "ROL 443-6 (1,008.46 ha)" : "ROL 443-6 (1,008.46 ha)"}</span>
         <span class="swatch-chip"><i style="background:#34d399"></i>${es ? "U. de Chile 392 ha" : "U. de Chile 392 ha"}</span>
       </div>
-      <div>${es ? "Curvas cada 50 m + Ruta L-30-M asfaltada (línea amarilla). Estimación visual pendiente de CBR/SII." : "50 m elevation contours + paved Ruta L-30-M highway. Operational estimate pending official CBR/SII survey."}</div>
+      <div>${es ? "Límite legal exacto (Código Fundo 9998 · Sucesión Aníbal León E.), curvas cada 50 m y Ruta L-30-M asfaltada." : "Exact surveyed perimeter (Estate Code 9998 · Sucesión Aníbal León E.), 50 m contours, and paved Ruta L-30-M."}</div>
     `,
     wind: `
       <strong>${es ? "Velocidad del Viento (140 m altura):" : "Wind Intensity (140 m Hub Height):"}</strong>
       <div class="colorbar-track" style="background:linear-gradient(90deg,#0e7490 0%,#22d3ee 36%,#f59e0b 72%,#fde047 100%)"></div>
       <div class="colorbar-ticks"><span>&lt;4.5 m/s</span><span>5.5</span><span>7.0</span><span>8.5+ m/s</span></div>
-      <div>${es ? "Estelas doradas = viento fuerte acelerando en los filos (87% SSE↔N). Zona roja achurada = resguardo 330 m de línea 66 kV (bloquea PK-12, libera PK-11)." : "Glowing gold ribbons = fast ridge winds (87% SSE↔N energy). Red hatched zone = 330 m 66 kV safety buffer (blocks PK-12, keeps PK-11 clear)."}</div>
+      <div>${es ? "Estelas doradas = viento fuerte acelerando sobre la nueva Meseta SE (585 m) y Filo Z1 (542–547 m), 100% dentro de ROL 443-6." : "Glowing gold ribbons = fast ridge winds accelerating over the 585 m SE Plateau and Z1 Spine (542–547 m), 100% inside ROL 443-6."}</div>
     `,
     geology: `
       <strong>${es ? "Terrazas Geológicas y Perfil del Suelo:" : "3-Tier Etchplains & Bedrock Profile:"}</strong>
@@ -205,16 +217,16 @@ export function getLayerLegendHTML(mode, lang) {
       <strong>${es ? "Riesgo de Erosión en Maicillo (Pendiente):" : "Maicillo Erosion Risk (Slope Threshold):"}</strong>
       <div class="colorbar-track" style="background:linear-gradient(90deg,rgba(255,255,255,0.12) 0%,#f59e0b 45%,#f97316 72%,#e11d48 100%)"></div>
       <div class="colorbar-ticks"><span>&lt;15° ${es ? "Seguro" : "Safe"}</span><span>18°</span><span>25°</span><span>&gt;35° ${es ? "Crítico" : "Critical"}</span></div>
-      <div>${es ? "Lomas seguras quedan en satélite limpio. Pulsos animados muestran escorrentía en tormentas (118 mm/24h) bajando por ERO-03 y ERO-02." : "Safe gentle ridges stay clear satellite. Animated pulses trace storm runoff (118 mm/24h) cascading down ERO-03 & ERO-02 gullies."}</div>
+      <div>${es ? "Lomas seguras quedan en satélite limpio. Anillos rojos marcan los escarpes internos de 41.3° y 36.9° drenando hacia la quebrada Qb SO." : "Safe gentle ridges stay clear satellite. Red rings flag internal 41.3° and 36.9° maicillo scarps draining into the SW Qb canyon."}</div>
     `,
     hydrology: `
-      <strong>${es ? "Red Hídrica, Incendios y Bosque Nativo:" : "Hydrology, Wildfire & Bosque Maulino:"}</strong>
+      <strong>${es ? "Red Oficial Qb (124.78 ha), Agua e Incendios:" : "Official Qb Network (124.78 ha), Water & Fire:"}</strong>
       <div class="swatch-row">
         <span class="swatch-chip"><i style="background:#38bdf8"></i>${es ? "Flujo Quebradas" : "Stream Flow"}</span>
-        <span class="swatch-chip"><i style="background:#34d399"></i>${es ? "Bosque Nativo" : "Native Forest"}</span>
+        <span class="swatch-chip"><i style="background:#34d399"></i>${es ? "Cuencas Qb 125 ha" : "Qb Canyons 125 ha"}</span>
         <span class="swatch-chip"><i style="background:#fbbf24"></i>${es ? "Radio 1.5 km Helo" : "1.5 km Fire Ring"}</span>
       </div>
-      <div>${es ? "Pulsos celestes bajan hacia el Río Purapel. El anillo dorado de 1.5 km desde POND-01 marca la cobertura rápida contra incendios." : "Cyan pulses flow downstream toward Río Purapel. The 1.5 km gold ring around POND-01 marks rapid wildfire helicopter/tanker reach."}</div>
+      <div>${es ? "Pulsos celestes bajan por las 124.78 ha de protección de cuencas Qb hacia el Río Purapel. El anillo dorado de 1.5 km desde POND-01 marca cobertura rápida contra incendios." : "Cyan pulses flow downstream through 124.78 ha of official Qb watershed canyons toward Río Purapel. The 1.5 km gold ring around POND-01 marks rapid fire response."}</div>
     `,
   };
   return legends[mode] || legends.satellite;
@@ -223,92 +235,92 @@ export function getLayerLegendHTML(mode, lang) {
 export const TOUR_STEPS = [
   {
     id: "welcome",
-    cam: { yaw: 0.62, pitch: 0.42, dist: 7.5, tx: -0.15, ty: 0.36, tz: 0.10 },
+    cam: { yaw: 0.45, pitch: 0.46, dist: 6.4, tx: -0.15, ty: 0.34, tz: 0.12 },
     surface: "satellite",
     lighting: "golden",
     layers: { boundaries: true, turbines: true, windFlow: true, grid66: true, geology: false, erosion: true, eco: true, pins: true },
     title: {
-      es: "Bienvenidos a Fundo Pantanillos",
-      en: "Welcome to Fundo Pantanillos",
+      es: "Bienvenidos a Fundo Pantanillos (ROL 443-6)",
+      en: "Welcome to Fundo Pantanillos (ROL 443-6)",
     },
     body: {
-      es: "Este es el gemelo digital 3D en alta definición de nuestro campo en Constitución (~1,109 ha). Pueden girar la vista arrastrando con el mouse o un dedo, acercar con la rueda o dos dedos, y tocar cualquier pin para volar directo al lugar.",
-      en: "Welcome to the high-definition 3D digital twin of our family estate in Constitución (~1,109 ha). Drag with your mouse or one finger to orbit, scroll or pinch to zoom, and tap any colored pin to fly straight there.",
+      es: "Este es el gemelo digital 3D oficial del campo de la Sucesión Aníbal León E. (1,008.46 ha exactas según plano CMPC 2023). Arrastra para girar, acerca con la rueda o dos dedos, y toca cualquier pin para volar directo al lugar.",
+      en: "Welcome to the official 3D digital twin of Sucesión Aníbal León E.'s estate (exact 1,008.46 ha per CMPC 2023 survey). Drag to orbit, scroll or pinch to zoom, and tap any pin to fly straight there.",
     },
   },
   {
-    id: "cadastre",
-    cam: { yaw: 0.24, pitch: 0.90, dist: 8.2, tx: 0.08, ty: 0.35, tz: 0.02 },
-    surface: "cadastre",
+    id: "rodales",
+    cam: { yaw: 0.16, pitch: 0.92, dist: 6.8, tx: -0.15, ty: 0.32, tz: 0.08 },
+    surface: "rodales",
     lighting: "morning",
+    layers: { boundaries: true, turbines: true, windFlow: false, grid66: true, geology: false, erosion: false, eco: true, pins: true },
+    title: {
+      es: "Plano Oficial de Rodales CMPC en 3D",
+      en: "Official CMPC Forestry Stands in 3D",
+    },
+    body: {
+      es: "Aquí proyectamos el plano oficial de uso de suelo (11/12/2023) directo sobre el relieve 3D: 817.06 ha de Pino Radiata en 20 rodales (verde), 3.77 ha del rodal histórico de Eucaliptus 1990 (azul), 124.78 ha de Protección de Cuencas Qb (calipso) y 2.10 ha del Casco SC (naranjo).",
+      en: "Here the official 2023 land-use map is draped directly onto 3D terrain: 817.06 ha of Pinus radiata across 20 stands (green), 3.77 ha of 1990 Eucalyptus (blue), 124.78 ha of Qb watershed protection (teal), and 2.10 ha Casco SC (orange).",
+    },
+  },
+  {
+    id: "sewind",
+    cam: { yaw: 0.55, pitch: 0.30, dist: 2.15, tx: 0.85, ty: 0.54, tz: 1.15 },
+    surface: "wind",
+    lighting: "golden",
+    layers: { boundaries: true, turbines: true, windFlow: true, grid66: true, geology: false, erosion: false, eco: true, pins: true },
+    title: {
+      es: "Gran Hallazgo: Meseta Eólica SE (585 m) Dentro del Campo",
+      en: "Major Discovery: 585 m SE Wind Plateau Inside ROL 443-6",
+    },
+    body: {
+      es: "El plano oficial reveló que toda la meseta alta del sureste (hasta 584.7 m s.n.m., 42 m más alta que PK-05) está 100% dentro de ROL 443-6. Las estelas doradas muestran el viento acelerando sobre los 7 aerogeneradores de 140 m (4 en Meseta SE + 3 en Filo Central Z1).",
+      en: "The official survey revealed that the entire SE high plateau (up to 584.7 m ASL — 42 m higher than PK-05) sits 100% inside ROL 443-6. Glowing gold ribbons trace fast winds accelerating across all 7 turbines (4 on SE Plateau + 3 on Z1 Spine).",
+    },
+  },
+  {
+    id: "lat66",
+    cam: { yaw: -0.35, pitch: 0.34, dist: 2.15, tx: -0.35, ty: 0.25, tz: -1.15 },
+    surface: "cadastre",
+    lighting: "golden",
     layers: { boundaries: true, turbines: true, windFlow: false, grid66: true, geology: false, erosion: true, eco: true, pins: true },
     title: {
-      es: "Los Deslindes y el Vecino U. de Chile",
-      en: "Estate Blocks & U. de Chile Neighbor",
+      es: "Faja Oficial LAT (7.48 ha) y Corrección de Torres 2×66 kV",
+      en: "Official LAT Corridor (7.48 ha) & External 2×66 kV Correction",
     },
     body: {
-      es: "La línea celeste marca el Bloque Sur (~646 ha) y la dorada el Bloque Norte (~463 ha), cruzados por la Ruta L-30-M asfaltada (estimación operacional pendiente de verificación CBR/SII). Al este, achurado en verde, está la Estación Experimental de 392 ha donada por la familia León a la U. de Chile en 1978.",
-      en: "Cyan marks our South Block (~646 ha) and gold marks the North Block (~463 ha) straddling paved Ruta L-30-M (operational estimate pending official CBR/SII survey). Immediately east in hatched green is the 392 ha Experimental Station donated by the León family to Universidad de Chile in 1978.",
-    },
-  },
-  {
-    id: "wind",
-    cam: { yaw: 0.44, pitch: 0.30, dist: 2.35, tx: 0.36, ty: 0.65, tz: 1.85 },
-    surface: "wind",
-    lighting: "golden",
-    layers: { boundaries: true, turbines: true, windFlow: true, grid66: true, geology: false, erosion: false, eco: true, pins: true },
-    title: {
-      es: "Energía Eólica y Viento en Vivo",
-      en: "Wind Energy & Live Airflow Intensity",
-    },
-    body: {
-      es: "Las estelas animadas muestran la intensidad real del viento sobre cada loma: calmo y azul en las quebradas (<4.5 m/s) y rápido y dorado en los filos altos (7–8.5 m/s), donde el corredor Sur-Sureste ↔ Norte concentra el 87% de la energía. Los aerogeneradores de 140 m aprovechan estos filos despejados.",
-      en: "Animated ribbons show live wind intensity across the terrain: calm teal in sheltered valleys (<4.5 m/s) accelerating into glowing gold jets (7–8.5 m/s) over our highest ridges, where the SSE↔N corridor delivers 87% of annual energy. The 140 m turbines sit cleanly on these open spines.",
-    },
-  },
-  {
-    id: "grid66",
-    cam: { yaw: -0.52, pitch: 0.30, dist: 1.75, tx: 0.62, ty: 0.56, tz: -1.35 },
-    surface: "wind",
-    lighting: "golden",
-    layers: { boundaries: true, turbines: true, windFlow: true, grid66: true, geology: false, erosion: false, eco: true, pins: true },
-    title: {
-      es: "Línea Eléctrica 2×66 kV y Resguardo 330 m",
-      en: "New 2×66 kV Power Line & 330 m Setback",
-    },
-    body: {
-      es: "En el Bloque Norte ya se levantaron 4 torres metálicas de alta tensión (2×66 kV) con 7 cables cruzando en diagonal. La franja roja de 330 m marca el resguardo obligatorio donde no caben turbinas (bloqueando el cerro PK-12, pero dejando libre la cumbre PK-11 al noreste).",
-      en: "Across the North Block, four brand-new 2×66 kV steel lattice towers already cross diagonally. The red 330 m safety corridor prevents turbines right next to the cables—sterilizing western peak PK-12 while leaving eastern peak PK-11 wide open and clear.",
+      es: "A lo largo de la Ruta L-30-M corre la faja oficial LAT de 7.48 ha dividiendo el lóbulo norte (~150 ha) del cuerpo sur (~858 ha). Además, el deslinde oficial confirmó que las torres nuevas 2×66 kV (TWR-N3/N4 al fondo) están más de 500 m FUERA del predio hacia el norte.",
+      en: "Running beside paved Ruta L-30-M is the official 7.48 ha LAT high-voltage corridor dividing the northern lobe (~150 ha) from the main southern body (~858 ha). Crucially, the official perimeter proves new 2×66 kV pylons TWR-N3/N4 sit >500 m NORTH outside our property.",
     },
   },
   {
     id: "water_erosion",
-    cam: { yaw: 0.42, pitch: 0.44, dist: 3.45, tx: -0.45, ty: 0.42, tz: 0.08 },
+    cam: { yaw: 0.25, pitch: 0.38, dist: 2.40, tx: -0.45, ty: 0.34, tz: 0.55 },
     surface: "hydrology",
     lighting: "morning",
     layers: { boundaries: true, turbines: false, windFlow: false, grid66: false, geology: false, erosion: true, eco: true, pins: true },
     title: {
-      es: "Agua, Erosión y Defensa contra Incendios",
-      en: "Water, Erosion & Wildfire Defense",
+      es: "124.78 ha de Cuencas Qb, Erosión 41° y Defensa contra Incendios",
+      en: "124.78 ha Qb Canyons, 41° Erosion & Wildfire Defense",
     },
     body: {
-      es: "Los pulsos celestes bajan por nuestras quebradas hacia el Río Purapel, mientras el anillo rojo en el borde oeste (ERO-03) alerta una cárcava activa en maicillo muy empinado (37°). Al centro, el Tranque Pantanillos (POND-01) proyecta un anillo dorado de 1.5 km: su radio rápido de abastecimiento para helicópteros y carros bomba.",
-      en: "Luminous cyan pulses trace rain flowing downstream toward Río Purapel, while the red caliper ring on the west edge (ERO-03) flags an active 37° maicillo gully. At center, Tranque Pantanillos (POND-01) casts a 1.5 km gold circle showing rapid helicopter and fire-truck water reach.",
+      es: "Los pulsos celestes recorren las 124.78 ha de quebradas protegidas Qb (Bosque Maulino nativo) hacia el Río Purapel, mientras los anillos rojos alertan las laderas más empinadas dentro del campo (41.3° y 36.9°) en maicillo. El anillo dorado de 1.5 km desde el tranque POND-01 muestra la cobertura rápida contra incendios.",
+      en: "Cyan pulses flow down our 124.78 ha of official Qb native ravines toward Río Purapel, while red rings flag the steepest internal maicillo scarps (41.3° & 36.9°). The 1.5 km gold ring around POND-01 shows rapid wildfire helicopter/tanker reach.",
     },
   },
   {
     id: "heritage_eco",
-    cam: { yaw: 0.62, pitch: 0.34, dist: 0.68, tx: -0.49, ty: 0.39, tz: 0.44 },
+    cam: { yaw: 0.55, pitch: 0.34, dist: 0.72, tx: -1.38, ty: 0.18, tz: -1.08 },
     surface: "satellite",
     lighting: "golden",
     layers: { boundaries: true, turbines: true, windFlow: false, grid66: true, geology: false, erosion: true, eco: true, pins: true },
     title: {
-      es: "Casco Histórico y Bosque Maulino Nativo",
-      en: "Historic Casco de Fundo & Bosque Maulino",
+      es: "Casco Histórico (SC 2.1 ha), Eucaliptus 1990 y Tranque POND-01",
+      en: "Historic Casco (SC 2.1 ha), 1990 Eucalyptus & POND-01",
     },
     body: {
-      es: "Aquí vemos el antiguo casco de fundo con sus techos de teja, corredor de madera y galpón junto al tranque POND-01, corazón histórico de la familia León. Y en las quebradas sombrías (ECO-01 y ECO-02) sobreviven refugios de Bosque Maulino nativo (hualo y peumo) que debemos resguardar intactos.",
-      en: "Up close sits our historic tile-roofed casco de fundo, timber veranda, and barn next to POND-01—the León family heart of the estate. Tucked in the shaded ravines (ECO-01 & ECO-02) survive irreplaceable native Bosque Maulino refuges (hualo & peumo) to keep untouched.",
+      es: "Aquí vemos el corazón histórico de la familia León: el casco patronal de teja y corredor (SC 2.10 ha), justo al sur del rodal único de Eucaliptus de 1990 (3.77 ha) y a 429 metros del Tranque Pantanillos (POND-01) al borde norte de la Ruta L-30-M.",
+      en: "Up close sits the León family heart of the estate: our tile-roofed casco de fundo and veranda (SC 2.10 ha), right behind the estate's sole 1990 Eucalyptus stand (3.77 ha) and 429 m south of Tranque Pantanillos (POND-01).",
     },
   },
 ];
@@ -318,38 +330,38 @@ export function renderGlossaryHTML(lang) {
   return `
     <div class="glossary-grid">
       <div class="gloss-card">
-        <h3>${es ? "1. Colores y Zonas en el Terreno" : "1. Colors & Outlines on the Map"}</h3>
+        <h3>${es ? "1. Deslinde Oficial ROL 443-6 (1,008.46 ha)" : "1. Official ROL 443-6 Survey (1,008.46 ha)"}</h3>
         <ul>
-          <li><strong style="color:#22d3ee">${es ? "Celeste" : "Cyan"}:</strong> ${es ? "Bloque Sur del campo (~646 ha, al sur de la Ruta L-30-M)." : "South Block of the estate (~646 ha, south of Ruta L-30-M)."}</li>
-          <li><strong style="color:#fbbf24">${es ? "Dorado" : "Gold"}:</strong> ${es ? "Bloque Norte (~463 ha, al norte de la Ruta L-30-M)." : "North Block (~463 ha, north of Ruta L-30-M)."}</li>
-          <li><strong style="color:#34d399">${es ? "Verde achurado" : "Hatched Green"}:</strong> ${es ? "Estación Experimental U. de Chile (392 ha, donada en 1978 — fuera del predio actual)." : "U. de Chile Experimental Station (392 ha, donated in 1978 — excluded)."}</li>
-          <li><strong style="color:#f43f5e">${es ? "Rojo achurado" : "Red Hatched"}:</strong> ${es ? "Franja de resguardo 330 m alrededor de la nueva línea 2×66 kV." : "Mandatory 330 m safety setback around the new 2×66 kV line."}</li>
+          <li><strong style="color:#fbbf24">${es ? "Dorado (ROL 443-6)" : "Gold (ROL 443-6)"}:</strong> ${es ? "Perímetro legal oficial CMPC 11/12/2023 (Sucesión Aníbal León E. · Código 9998)." : "Official CMPC 11/12/2023 surveyed boundary (Sucesión Aníbal León E. · Code 9998)."}</li>
+          <li><strong style="color:#84cc16">${es ? "Plantaciones (820.83 ha)" : "Plantations (820.83 ha)"}:</strong> ${es ? "817.06 ha de Pino Radiata en 20 rodales + 3.77 ha de Eucaliptus (EUG-199001)." : "817.06 ha Pinus radiata across 20 stands + 3.77 ha Eucalyptus (EUG-199001)."}</li>
+          <li><strong style="color:#2dd4bf">${es ? "Cuencas Qb (124.78 ha)" : "Qb Canyons (124.78 ha)"}:</strong> ${es ? "Protección oficial de quebradas y Bosque Maulino nativo (12.4% del campo)." : "Official watershed protection ravines & native Bosque Maulino (12.4% of estate)."}</li>
+          <li><strong style="color:#34d399">${es ? "Verde achurado (Este)" : "Hatched Green (East)"}:</strong> ${es ? "Estación Experimental U. de Chile (392 ha, donada en 1978 — vecino directo al este)." : "U. de Chile Experimental Station (392 ha, donated in 1978 — direct eastern neighbor)."}</li>
         </ul>
       </div>
       <div class="gloss-card">
         <h3>${es ? "2. Animaciones en Vivo" : "2. Live 3D Animations"}</h3>
         <ul>
-          <li><strong>${es ? "Estelas de Viento" : "Wind Streamlines"}:</strong> ${es ? "Cintas que se mueven rápido y en dorado donde el viento supera 7–8.5 m/s en cumbres, y lento en azul (<4.5 m/s) en quebradas." : "Flowing ribbons turning bright gold & fast where wind exceeds 7–8.5 m/s on ridges, and slow teal (<4.5 m/s) in sheltered valleys."}</li>
-          <li><strong>${es ? "Pulsos de Agua" : "Stream Pulses"}:</strong> ${es ? "Muestran el drenaje natural cuesta abajo hacia el Río Purapel y quebradas." : "Show natural downhill drainage toward Río Purapel and ravines."}</li>
-          <li><strong>${es ? "Escorrentía de Tormenta" : "Storm Runoff"}:</strong> ${es ? "Trayectorias rápidas en laderas >20° donde las lluvias de invierno erosionan el maicillo." : "Fast runoff streaks on >20° slopes where winter storms carve gullies."}</li>
+          <li><strong>${es ? "Estelas de Viento" : "Wind Streamlines"}:</strong> ${es ? "Cintas que se mueven rápido y en dorado donde el viento supera 7–8.5 m/s en la Meseta SE (585 m) y Filo Z1, y lento en azul (<4.5 m/s) en quebradas." : "Flowing ribbons turning bright gold & fast where wind exceeds 7–8.5 m/s on the 585 m SE Plateau and Z1 Spine, and slow teal (<4.5 m/s) in sheltered valleys."}</li>
+          <li><strong>${es ? "Pulsos de Agua" : "Stream Pulses"}:</strong> ${es ? "Muestran el drenaje natural cuesta abajo por las quebradas Qb hacia el Río Purapel." : "Show natural downhill drainage through Qb ravines toward Río Purapel."}</li>
+          <li><strong>${es ? "Escorrentía de Tormenta" : "Storm Runoff"}:</strong> ${es ? "Trayectorias rápidas en escarpes internos de 37°–41° donde las lluvias erosionan el maicillo." : "Fast runoff streaks on internal 37°–41° slopes where winter storms carve maicillo gullies."}</li>
         </ul>
       </div>
       <div class="gloss-card">
-        <h3>${es ? "3. Términos Locales Clave" : "3. Key Local Terms"}</h3>
+        <h3>${es ? "3. Siglas del Plano Oficial CMPC" : "3. Official CMPC Map Codes"}</h3>
         <ul>
-          <li><strong>Casco de Fundo (HER-01):</strong> ${es ? "Casa patronal de teja, corredor, patio y galpón forestal histórico." : "Historic tile-roofed farmhouse, veranda, courtyard & forestry barn."}</li>
-          <li><strong>Bosque Maulino (ECO-01/02):</strong> ${es ? "Bosque nativo costero (hualo, peumo, copihue), distinto de las plantaciones de pino." : "Rare native coastal forest (hualo, peumo), distinct from pine plantations."}</li>
-          <li><strong>Maicillo y Cárcava (ERO-03):</strong> ${es ? "Granito descompuesto arenoso que forma zanjas profundas si se corta el bosque en pendiente." : "Crumbly weathered granite soil that erodes into deep gullies when cleared on steep slopes."}</li>
-          <li><strong>Tranque (POND-01):</strong> ${es ? "Embalse perenne de agua junto a L-30-M, clave para combatir incendios forestales." : "Year-round farm reservoir next to L-30-M, critical for wildfire defense."}</li>
+          <li><strong>SC (2.10 ha):</strong> ${es ? "Sector Construcciones y Huertos — el casco patronal de teja, corredor y galpón." : "Historic tile-roofed casco de fundo, veranda, courtyard & forestry barn."}</li>
+          <li><strong>LAT (7.48 ha):</strong> ${es ? "Faja oficial de Línea Eléctrica de Alta Tensión junto a la Ruta L-30-M." : "Official High-Voltage Power Line corridor alongside paved Ruta L-30-M."}</li>
+          <li><strong>CPF (23.50 ha) / VG (13.03 ha):</strong> ${es ? "Red de caminos forestales interiores y praderas despejadas." : "Internal forestry road network and open pastures."}</li>
+          <li><strong>Tranque (POND-01):</strong> ${es ? "Embalse perenne al norte de L-30-M, ancla estratégica contra incendios forestales." : "Year-round farm reservoir north of L-30-M, critical for wildfire defense."}</li>
         </ul>
       </div>
       <div class="gloss-card">
         <h3>${es ? "4. Etiquetas de Evidencia en los Pines" : "4. Evidence Badges on Pins"}</h3>
         <ul>
+          <li><code>[LIT-SURVEY]</code> ${es ? "Extraído directamente del Plano Oficial CMPC (ROL 443-6 · 11/12/2023)." : "Extracted directly from the Official CMPC Survey Map (ROL 443-6 · 11/12/2023)."}</li>
           <li><code>[OBS-SAT]</code> ${es ? "Confirmado visualmente en imágenes satelitales de alta resolución." : "Visually verified on high-resolution satellite imagery."}</li>
-          <li><code>[CALC-DEM]</code> ${es ? "Medido matemáticamente desde el modelo digital de elevación 3D." : "Measured directly from the 3D elevation model."}</li>
-          <li><code>[CALC-ERA5]</code> ${es ? "Calculado con 5 años (2021–2025) de datos meteorológicos horarios." : "Computed from 5 years (2021–2025) of hourly weather reanalysis."}</li>
-          <li><code>[LIT-SEIA]</code> / <code>[HYP-FIELD]</code> ${es ? "Respaldado en permisos/estudios públicos o pendiente de visita a terreno (CBR/SII)." : "Backed by public SEIA permits/studies or pending on-site field/CBR check."}</li>
+          <li><code>[CALC-DEM]</code> / <code>[CALC-ERA5]</code> ${es ? "Medido desde el modelo 3D de elevación y 5 años (2021–2025) de viento horario." : "Measured from the 3D elevation model and 5 years (2021–2025) of hourly wind reanalysis."}</li>
+          <li><code>[LIT-SEIA]</code> / <code>[HYP-FIELD]</code> ${es ? "Respaldado en expedientes públicos SEIA o pendiente de medición directa en terreno." : "Backed by public SEIA filings or pending direct field measurement."}</li>
         </ul>
       </div>
     </div>

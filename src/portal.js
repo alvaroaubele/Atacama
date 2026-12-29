@@ -293,14 +293,15 @@ onAuthStateChanged(auth, async (user) => {
 
     if (!viewerStarted) {
       viewerStarted = true;
-      const [dataRes, satUrl, demAoUrl] = await Promise.all([
+      const [dataRes, satUrl, demAoUrl, rodalesUrl] = await Promise.all([
         apiFetch('/api/assets/site_data.json'),
         fetchProtectedBlobUrl('/api/assets/sat_hd.jpg'),
         fetchProtectedBlobUrl('/api/assets/dem_ao.png'),
+        fetchProtectedBlobUrl('/api/assets/rodales_official.png'),
       ]);
       if (!dataRes.ok) throw new Error('Could not load estate terrain metadata.');
       const siteData = await dataRes.json();
-      startPbrViewer(siteData, satUrl, demAoUrl);
+      startPbrViewer(siteData, satUrl, demAoUrl, rodalesUrl);
     }
   } catch (err) {
     console.error('Portal boot error:', err);

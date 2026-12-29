@@ -585,7 +585,9 @@ export function buildBosqueMaulinoInstances() {
       });
     }
   }
-  seed(-35.427875, -72.324715, 80, 0.0022, 0.0027, 11);  // ECO-01 Tier-1 Bosque Maulino canyon
-  seed(-35.452500, -72.326000, 35, 0.0014, 0.0022, 113); // ECO-02 Rio Purapel riparian gallery
+  seed(-35.452500, -72.326000, 32, 0.0018, 0.0022, 11);  // ECO-02 Upper Purapel Qb riparian gallery
+  seed(-35.455500, -72.317500, 38, 0.0024, 0.0018, 57);  // Central Qb (29.9 ha) native ravine
+  seed(-35.462800, -72.326500, 35, 0.0022, 0.0025, 113); // SW Qb (41.3 ha) native watershed canyon
+  seed(-35.441800, -72.319200, 20, 0.0016, 0.0016, 179); // North Qb (16.2 ha) ravine near L-30-M
   return out;
 }

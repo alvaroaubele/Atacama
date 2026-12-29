@@ -16,7 +16,7 @@ import {
   UI_COPY,
 } from './family_tour.js';
 
-export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
+export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
   const N = PAYLOAD.grid_n; // 256
   const W_KM = PAYLOAD.width_m / 1000.0;
   const D_KM = PAYLOAD.depth_m / 1000.0;
@@ -64,7 +64,8 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
     }
     return pts;
   }
-  function buildCapsule330m(towers, radiusM = 330) {
+  function buildCapsule330m(towers, radiusM = 120) {
+    if (!towers || towers.length < 2) return [];
     const a = towers[0], b = towers[towers.length - 1];
     const midLat = (a.lat + b.lat) * 0.5;
     const mPerLat = 110946.0;
@@ -84,7 +85,20 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
     }
     return pts;
   }
-  const CAPSULE_66KV = buildCapsule330m(PAYLOAD.towers_66kv, 330);
+  function corridorYaw(towers) {
+    if (!towers || towers.length < 2) return PYLON_YAW;
+    const a = towers[0], b = towers[towers.length - 1];
+    const [ua, va] = latLonToUV(a.lat, a.lon);
+    const [ub, vb] = latLonToUV(b.lat, b.lon);
+    const dx = (ub - ua) * W_KM, dz = (vb - va) * D_KM;
+    return Math.atan2(dx, dz);
+  }
+  const OFFICIAL_RING = PAYLOAD.polygons.official_rol443_6_wgs84 || PAYLOAD.polygons.south_block_wgs84;
+  const LAT_YAW = corridorYaw(PAYLOAD.towers_66kv);
+  const EXT_TOWERS = PAYLOAD.towers_ext_66kv || [];
+  const EXT_YAW = corridorYaw(EXT_TOWERS);
+  const CAPSULE_LAT = buildCapsule330m(PAYLOAD.towers_66kv, 120);
+  const CAPSULE_EXT = EXT_TOWERS.length >= 2 ? buildCapsule330m(EXT_TOWERS, 330) : [];
 
   // =========================================================================
   // 1. Matrix Math
@@ -970,16 +984,16 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
 
   // 7 ultra-fine weathered ACSR metallic catenary cables (6 phase + 1 top OPGW shield wire)
   let aviationBallPositions = [];
-  function buildMultiCatenary66kV(towers) {
+  function buildMultiCatenary66kV(towers, yaw = PYLON_YAW, addBalls = true) {
+    if (!towers || towers.length < 2) return null;
     const g = new GeomBuilder();
-    const cosY = Math.cos(PYLON_YAW), sinY = Math.sin(PYLON_YAW);
+    const cosY = Math.cos(yaw), sinY = Math.sin(yaw);
     const offsets = [];
     for (const arm of PYLON_ARMS) {
       offsets.push([-arm.span, arm.y - PYLON_INSUL_LEN, false]);
       offsets.push([ arm.span, arm.y - PYLON_INSUL_LEN, false]);
     }
     offsets.push([0.0, PYLON_PEAK_Y, true]); // Top OPGW ground wire
-    aviationBallPositions = [];
 
     for (let i = 0; i < towers.length - 1; i++) {
       const baseA = latLonToWorld(towers[i].lat, towers[i].lon, exag, 0);
@@ -995,7 +1009,7 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
           const sag = maxSag * 4.0 * t * (1.0 - t);
           const cur = [ax + (bx - ax) * t, ay + (by - ay) * t + sag, az + (bz - az) * t];
           g.addStrut3(prev, cur, isTop ? 0.00014 : 0.00019);
-          if (isTop && (s === 5 || s === 11)) aviationBallPositions.push(cur);
+          if (addBalls && isTop && (s === 5 || s === 11)) aviationBallPositions.push(cur);
           prev = cur;
         }
       }
@@ -1041,12 +1055,12 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
     return { bP, bF, count: pos.length / 3 };
   }
 
-  // Trace steepest-descent storm runoff paths around ERO-03, ERO-02 & steepest incised gullies
+  // Trace steepest-descent storm runoff paths around internal 41.3° & 36.9° maicillo scarps inside ROL 443-6
   function buildStormRunoffMesh() {
     const seeds = [
-      [-35.44319, -72.35132], [-35.44280, -72.35080], [-35.44360, -72.35100],
-      [-35.44240, -72.35190], [-35.44390, -72.35180],
-      [-35.43018, -72.31819], [-35.42960, -72.31760], [-35.43080, -72.31860],
+      [-35.46560, -72.32080], [-35.46510, -72.32020], [-35.46620, -72.32120],
+      [-35.47110, -72.31600], [-35.47060, -72.31540],
+      [-35.45586, -72.30400], [-35.45904, -72.31920], [-35.45649, -72.31120],
     ];
     // Add top steep concave gully cells automatically
     for (let r = 12; r < N - 12; r += 14) {
@@ -1081,6 +1095,7 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
 
   let ribbons = {};
   let wire66Mesh = null;
+  let wireExt66Mesh = null;
   let hydroFlowMesh = null;
   let stormRunoffMesh = null;
 
@@ -1096,29 +1111,30 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
   function rebuildOverlayRibbons() {
     Object.values(ribbons).forEach(deleteMesh);
     deleteMesh(wire66Mesh);
+    deleteMesh(wireExt66Mesh);
     deleteMesh(hydroFlowMesh);
     deleteMesh(stormRunoffMesh);
 
     ribbons = {
-      // Lowered 22m crisp ground-hugging laser curtains (no chunky giant walls!)
-      south: buildRibbonMesh(PAYLOAD.polygons.south_block_wgs84, 0.022, true),
-      north: buildRibbonMesh(PAYLOAD.polygons.north_block_wgs84, 0.022, true),
+      // Crisp 22m ground-hugging laser curtain along exact official ROL 443-6 (1,008.46 ha) perimeter
+      officialRol: buildRibbonMesh(OFFICIAL_RING, 0.024, true),
       uchile: buildRibbonMesh(PAYLOAD.polygons.excluded_uchile_station_wgs84, 0.018, true),
-      setback66: buildRibbonMesh(CAPSULE_66KV, 0.062, true),
-      pk12Block: buildRibbonMesh(buildGeoCirclePts(-35.423749, -72.324886, 105, 36), 0.030, true),
-      pk11Clear: buildRibbonMesh(buildGeoCirclePts(-35.422350, -72.319050, 105, 36), 0.026, true),
+      setbackLat: CAPSULE_LAT.length ? buildRibbonMesh(CAPSULE_LAT, 0.036, true) : null,
+      setbackExt: CAPSULE_EXT.length ? buildRibbonMesh(CAPSULE_EXT, 0.048, true) : null,
       fault0: buildDippingFaultMesh(PAYLOAD.faults[0].pts, 0.060, 0.050, 75, 1),
       fault1: buildDippingFaultMesh(PAYLOAD.faults[1].pts, 0.060, 0.050, 75, -1),
-      // Terrain-conformed engineering caliper rings replacing old cartoon lollipop!
-      ero03Inner: buildRibbonMesh(buildGeoCirclePts(-35.44319, -72.351322, 48, 36), 0.018, true),
-      ero03Outer: buildRibbonMesh(buildGeoCirclePts(-35.44319, -72.351322, 95, 42), 0.014, true),
-      ero02Ring: buildRibbonMesh(buildGeoCirclePts(-35.430183, -72.318192, 45, 32), 0.015, true),
-      // Bosque Maulino emerald buffer rings + 1.5 km POND-01 wildfire defense ring
-      ecoAura01: buildRibbonMesh(buildGeoCirclePts(-35.427875, -72.324715, 220, 48), 0.024, true),
-      ecoAura02: buildRibbonMesh(buildGeoCirclePts(-35.452500, -72.326000, 160, 40), 0.022, true),
-      fireRadius1500: buildRibbonMesh(buildGeoCirclePts(-35.4400, -72.3328, 1500, 72), 0.032, true),
+      // Terrain-conformed caliper rings on steepest on-estate maicillo scarps (41.3° & 36.9°)
+      ero41Inner: buildRibbonMesh(buildGeoCirclePts(-35.465600, -72.320800, 48, 36), 0.018, true),
+      ero41Outer: buildRibbonMesh(buildGeoCirclePts(-35.465600, -72.320800, 95, 42), 0.014, true),
+      ero37Ring: buildRibbonMesh(buildGeoCirclePts(-35.471106, -72.316000, 55, 32), 0.015, true),
+      // Official Qb watershed protection rings (29.9 ha central & 41.3 ha SW) + 1.5 km POND-01 wildfire defense ring
+      ecoAuraQb1: buildRibbonMesh(buildGeoCirclePts(-35.455500, -72.317500, 210, 48), 0.022, true),
+      ecoAuraQb2: buildRibbonMesh(buildGeoCirclePts(-35.462800, -72.326500, 240, 48), 0.022, true),
+      fireRadius1500: buildRibbonMesh(buildGeoCirclePts(-35.4400, -72.3328, 1500, 72), 0.030, true),
     };
-    wire66Mesh = buildMultiCatenary66kV(PAYLOAD.towers_66kv);
+    aviationBallPositions = [];
+    wire66Mesh = buildMultiCatenary66kV(PAYLOAD.towers_66kv, LAT_YAW, true);
+    wireExt66Mesh = buildMultiCatenary66kV(EXT_TOWERS, EXT_YAW, true);
     hydroFlowMesh = buildFlowStripMesh(PAYLOAD.seremi_hydro, 0.011, 0.008);
     stormRunoffMesh = buildStormRunoffMesh();
     rebuildForestInstancePositions();
@@ -1429,7 +1445,9 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
   }
 
   const satImg = new Image();
+  const rodalesImg = new Image();
   let satReady = false;
+  let rodalesReady = !rodalesUrl;
   let currentSurface = 'satellite';
   let currentLang = 'es';
 
@@ -1441,20 +1459,38 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
 
     if (mode === 'satellite') {
       drawLinesOnTex(PAYLOAD.seremi_roads, 'rgba(255,255,255,0.22)', 2.5);
+    } else if (mode === 'rodales') {
+      // Drape the exact georeferenced CMPC Official Plano de Uso de Suelo (11/12/2023) over 3D relief!
+      if (rodalesReady && rodalesUrl) {
+        tctx.save();
+        tctx.globalAlpha = 0.90;
+        tctx.drawImage(rodalesImg, 0, 0, TEX_SZ, TEX_SZ);
+        tctx.restore();
+      }
+      drawPolyOnTex(OFFICIAL_RING, null, '#fbbf24', 6.0, false, 'rgba(15,23,42,0.82)');
+      drawPolyOnTex(PAYLOAD.polygons.excluded_uchile_station_wgs84, makeHatchPattern('rgba(52,211,153,0.26)', 28, 3.2), '#34d399', 4.5, true);
+      drawPavedHighway(PAYLOAD.seremi_roads);
     } else if (mode === 'cadastre') {
+      if (rodalesReady && rodalesUrl) {
+        tctx.save();
+        tctx.globalAlpha = 0.30;
+        tctx.drawImage(rodalesImg, 0, 0, TEX_SZ, TEX_SZ);
+        tctx.restore();
+      }
       drawDemContours(50, 100, { minor: 'rgba(255,255,255,0.22)', major: 'rgba(255,255,255,0.44)', wMinor: 1.5, wMajor: 2.5 });
-      drawPolyOnTex(PAYLOAD.polygons.south_block_wgs84, 'rgba(34,211,238,0.06)', '#22d3ee', 5.5, false, 'rgba(8,47,73,0.72)');
-      drawPolyOnTex(PAYLOAD.polygons.north_block_wgs84, 'rgba(251,191,36,0.06)', '#fbbf24', 5.5, false, 'rgba(69,26,3,0.72)');
+      drawPolyOnTex(OFFICIAL_RING, 'rgba(251,191,36,0.06)', '#fbbf24', 6.0, false, 'rgba(15,23,42,0.78)');
       drawPolyOnTex(PAYLOAD.polygons.excluded_uchile_station_wgs84, makeHatchPattern('rgba(52,211,153,0.26)', 28, 3.5), '#34d399', 5.0, true);
       drawPavedHighway(PAYLOAD.seremi_roads);
     } else if (mode === 'wind') {
       rasterizeGridToTex((i) => windLutColor(WIND_SPD[i]), 'source-over', 0.50);
       drawDemContours(50, 100, { minor: 'rgba(255,255,255,0.18)', major: 'rgba(255,255,255,0.34)', wMinor: 1.3, wMajor: 2.2 });
-      drawPolyOnTex(PAYLOAD.polygons.south_block_wgs84, null, 'rgba(255,255,255,0.82)', 4.5);
-      drawPolyOnTex(PAYLOAD.polygons.north_block_wgs84, null, 'rgba(255,255,255,0.82)', 4.5);
-      // True 330 m rounded stadium capsule with subtle architectural blueprint hatching
-      drawPolyOnTex(CAPSULE_66KV, 'rgba(244,63,94,0.09)', null, 0);
-      drawPolyOnTex(CAPSULE_66KV, makeHatchPattern('rgba(244,63,94,0.22)', 28, 2.0), '#f43f5e', 4.5, true);
+      drawPolyOnTex(OFFICIAL_RING, null, 'rgba(255,255,255,0.88)', 5.0, false, 'rgba(15,23,42,0.55)');
+      if (CAPSULE_LAT.length) {
+        drawPolyOnTex(CAPSULE_LAT, makeHatchPattern('rgba(244,63,94,0.20)', 26, 2.0), '#f43f5e', 4.0, true);
+      }
+      if (CAPSULE_EXT.length) {
+        drawPolyOnTex(CAPSULE_EXT, makeHatchPattern('rgba(244,63,94,0.14)', 30, 1.8), 'rgba(244,63,94,0.65)', 3.5, true);
+      }
     } else if (mode === 'geology') {
       // Luminance-preserving hypsometric etchplain tinting keeping satellite texture sharp
       rasterizeGridToTex((i) => {
@@ -1477,8 +1513,7 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
         wMinor: 1.1, wMajor: 2.1, wSpecial: 3.4,
       });
       drawLinesOnTex(PAYLOAD.faults.map((f) => f.pts), '#f0abfc', 6.5, true);
-      drawPolyOnTex(PAYLOAD.polygons.south_block_wgs84, null, 'rgba(255,255,255,0.70)', 4.0);
-      drawPolyOnTex(PAYLOAD.polygons.north_block_wgs84, null, 'rgba(255,255,255,0.70)', 4.0);
+      drawPolyOnTex(OFFICIAL_RING, null, 'rgba(255,255,255,0.78)', 4.5);
     } else if (mode === 'erosion') {
       // Slope-thresholded RUSLE mask: safe ridges (<15 deg) remain 100% pure satellite!
       rasterizeGridToTex((i) => {
@@ -1495,8 +1530,7 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
       }, 'source-over', 1.0);
       drawLinesOnTex(PAYLOAD.seremi_hydro, 'rgba(56,189,248,0.62)', 3.5);
       drawPavedHighway(PAYLOAD.seremi_roads);
-      drawPolyOnTex(PAYLOAD.polygons.south_block_wgs84, null, '#22d3ee', 4.5);
-      drawPolyOnTex(PAYLOAD.polygons.north_block_wgs84, null, '#fbbf24', 4.5);
+      drawPolyOnTex(OFFICIAL_RING, null, '#fbbf24', 5.0);
     } else if (mode === 'hydrology') {
       rasterizeGridToTex((i) => {
         const c = CONCAVITY[i];
@@ -1506,8 +1540,9 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
       }, 'source-over', 0.85);
       drawLinesOnTex(PAYLOAD.seremi_hydro, 'rgba(56,189,248,0.85)', 5.0);
       drawLinesOnTex(PAYLOAD.seremi_roads, 'rgba(255,255,255,0.45)', 3.5);
-      // Soft radial emerald auras around ECO-01 & ECO-02
-      [[-35.427875, -72.324715, 92], [-35.4525, -72.326, 68]].forEach(([lat, lon, rad]) => {
+      drawPolyOnTex(OFFICIAL_RING, null, 'rgba(251,191,36,0.78)', 4.5);
+      // Soft radial emerald auras around official Qb canyons (29.9 ha central & 41.3 ha SW)
+      [[-35.4555, -72.3175, 92], [-35.4628, -72.3265, 104]].forEach(([lat, lon, rad]) => {
         const [u, v] = latLonToUV(lat, lon);
         const cx = u * TEX_SZ, cy = v * TEX_SZ;
         const grad = tctx.createRadialGradient(cx, cy, rad * 0.15, cx, cy, rad);
@@ -1534,15 +1569,15 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
   }
 
   // =========================================================================
-  // 8. Camera Presets (Tightened for True 1:1 Metric Architecture!) & Input
+  // 8. Camera Presets (Centered on Official ROL 443-6 1,008.46 ha Survey!)
   // =========================================================================
   const CAM_PRESETS = {
-    overview: { yaw: 0.62, pitch: 0.42, dist: 7.5, tx: -0.15, ty: 0.36, tz: 0.10 },
-    north66:  { yaw: -0.52, pitch: 0.30, dist: 1.55, tx: 0.62, ty: 0.56, tz: -1.35 },
-    z1wind:   { yaw: 0.44, pitch: 0.30, dist: 2.30, tx: 0.36, ty: 0.65, tz: 1.85 },
-    casco:    { yaw: 0.62, pitch: 0.34, dist: 0.65, tx: -0.49, ty: 0.39, tz: 0.44 },
-    eco01:    { yaw: -0.30, pitch: 0.36, dist: 1.45, tx: 0.28, ty: 0.50, tz: -1.20 },
-    topdown:  { yaw: 0.0, pitch: 1.48, dist: 9.0, tx: -0.15, ty: 0.35, tz: 0.0 },
+    overview: { yaw: 0.45, pitch: 0.46, dist: 6.4, tx: -0.15, ty: 0.34, tz: 0.12 },
+    sewind:   { yaw: 0.55, pitch: 0.30, dist: 2.15, tx: 0.85, ty: 0.54, tz: 1.15 },
+    lat66:    { yaw: -0.35, pitch: 0.34, dist: 2.15, tx: -0.35, ty: 0.25, tz: -1.15 },
+    casco:    { yaw: 0.55, pitch: 0.34, dist: 0.72, tx: -1.38, ty: 0.18, tz: -1.08 },
+    eco01:    { yaw: 0.25, pitch: 0.38, dist: 2.40, tx: -0.45, ty: 0.34, tz: 0.55 },
+    topdown:  { yaw: 0.0, pitch: 1.48, dist: 7.4, tx: -0.18, ty: 0.30, tz: 0.06 },
   };
   const LIGHT_PRESETS = {
     golden:  { elev: 20, azim: 298 },
@@ -1871,7 +1906,7 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
     gl.uniform3fv(gl.getUniformLocation(progTerrain, 'uSunDir'), sunDir);
     gl.uniform3fv(gl.getUniformLocation(progTerrain, 'uCamPos'), eye);
     gl.uniform1f(gl.getUniformLocation(progTerrain, 'uSunElev01'), sunElev01);
-    const photoWeight = currentSurface === 'satellite' || currentSurface === 'cadastre' ? 1.0 : currentSurface === 'geology' ? 0.82 : 0.72;
+    const photoWeight = currentSurface === 'satellite' ? 1.0 : currentSurface === 'rodales' ? 0.14 : currentSurface === 'cadastre' ? 0.85 : currentSurface === 'geology' ? 0.80 : 0.72;
     gl.uniform1f(gl.getUniformLocation(progTerrain, 'uIsPhotoMode'), photoWeight);
     gl.drawElements(gl.TRIANGLES, terrainIdx.length, gl.UNSIGNED_INT, 0);
 
@@ -1916,16 +1951,23 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
     }
 
     if (layers.grid66) {
-      for (const tw of PAYLOAD.towers_66kv) {
-        const [x, y, z] = latLonToWorld(tw.lat, tw.lon, exag, 0);
-        const mTw = M4.trs(x, y, z, PYLON_YAW, 0, 1, 1, 1);
-        drawPBR(ASSETS.pylonPad, mvp, mTw, [0.50, 0.43, 0.34, 1.0], sunDir, eye, sunElev01, 0.95, 0.0, 0.0);
-        drawPBR(ASSETS.pylonPiers, mvp, mTw, [0.58, 0.57, 0.54, 1.0], sunDir, eye, sunElev01, 0.88, 0.0, 0.0);
-        drawPBR(ASSETS.pylonSteel, mvp, mTw, [0.44, 0.47, 0.50, 1.0], sunDir, eye, sunElev01, 0.40, 0.75, 0.0);
-        drawPBR(ASSETS.pylonInsulators, mvp, mTw, [0.16, 0.12, 0.10, 1.0], sunDir, eye, sunElev01, 0.22, 0.12, 0.0);
-      }
+      const drawPylonList = (list, yaw) => {
+        for (const tw of list) {
+          const [x, y, z] = latLonToWorld(tw.lat, tw.lon, exag, 0);
+          const mTw = M4.trs(x, y, z, yaw, 0, 1, 1, 1);
+          drawPBR(ASSETS.pylonPad, mvp, mTw, [0.50, 0.43, 0.34, 1.0], sunDir, eye, sunElev01, 0.95, 0.0, 0.0);
+          drawPBR(ASSETS.pylonPiers, mvp, mTw, [0.58, 0.57, 0.54, 1.0], sunDir, eye, sunElev01, 0.88, 0.0, 0.0);
+          drawPBR(ASSETS.pylonSteel, mvp, mTw, [0.44, 0.47, 0.50, 1.0], sunDir, eye, sunElev01, 0.40, 0.75, 0.0);
+          drawPBR(ASSETS.pylonInsulators, mvp, mTw, [0.16, 0.12, 0.10, 1.0], sunDir, eye, sunElev01, 0.22, 0.12, 0.0);
+        }
+      };
+      drawPylonList(PAYLOAD.towers_66kv, LAT_YAW);
+      drawPylonList(EXT_TOWERS, EXT_YAW);
       if (wire66Mesh) {
         drawPBR(wire66Mesh, mvp, idMat, [0.58, 0.60, 0.62, 1.0], sunDir, eye, sunElev01, 0.26, 0.88, 0.0);
+      }
+      if (wireExt66Mesh) {
+        drawPBR(wireExt66Mesh, mvp, idMat, [0.58, 0.60, 0.62, 1.0], sunDir, eye, sunElev01, 0.26, 0.88, 0.0);
       }
       for (const pt of aviationBallPositions) {
         drawPBR(ASSETS.aviationBall, mvp, M4.trs(pt[0], pt[1], pt[2], 0, 0, 1, 1, 1), [0.92, 0.32, 0.08, 1.0], sunDir, eye, sunElev01, 0.4, 0.0, 0.12);
@@ -1933,7 +1975,7 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
     }
 
     if (layers.eco) {
-      // HER-01 1:1 Metric Chilean Casco de Fundo (Adobe + Corredor + Terracotta + Zinc Galpon)
+      // HER-01 1:1 Metric Chilean Casco de Fundo (SC 2.10 ha: Adobe + Corredor + Terracotta + Zinc Galpon)
       const [hx, hy, hz] = latLonToWorld(-35.443841, -72.333293, exag, 0);
       const mH = M4.trs(hx, hy, hz, 0.24, 0, 1, 1, 1);
       drawPBR(ASSETS.cascoPad, mvp, mH, [0.42, 0.36, 0.28, 1.0], sunDir, eye, sunElev01, 0.94, 0.0, 0.0);
@@ -1942,7 +1984,7 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
       drawPBR(ASSETS.cascoTerracotta, mvp, mH, [0.52, 0.25, 0.16, 1.0], sunDir, eye, sunElev01, 0.78, 0.0, 0.0);
       drawPBR(ASSETS.cascoZincRoof, mvp, mH, [0.44, 0.47, 0.50, 1.0], sunDir, eye, sunElev01, 0.52, 0.48, 0.0);
 
-      // 115 Instanced Bosque Maulino Native Crowns in 1 single WebGL2 draw call!
+      // 125 Instanced Bosque Maulino Native Crowns across Official Qb Watershed Canyons
       gl.useProgram(progInstForest);
       gl.bindVertexArray(vaoForest);
       gl.uniformMatrix4fv(gl.getUniformLocation(progInstForest, 'uMVP'), false, mvp);
@@ -1979,16 +2021,13 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
       gl.disable(gl.BLEND);
     }
 
-    if (layers.boundaries && currentSurface === 'cadastre') {
-      // Subtle corner survey beacons around estate blocks in Cadastre view
-      const drawPosts = (pts, col) => {
-        for (let i = 0; i < pts.length; i += 2) {
-          const [bx, by, bz] = latLonToWorld(pts[i][0], pts[i][1], exag, 0);
-          drawPBR(ASSETS.surveyPost, mvp, M4.trs(bx, by, bz, 0, 0, 1, 1, 1), col, sunDir, eye, sunElev01, 0.5, 0.0, 0.25);
-        }
-      };
-      drawPosts(PAYLOAD.polygons.south_block_wgs84, [0.16, 0.85, 0.96, 1.0]);
-      drawPosts(PAYLOAD.polygons.north_block_wgs84, [0.98, 0.76, 0.18, 1.0]);
+    if (layers.boundaries && (currentSurface === 'cadastre' || currentSurface === 'rodales')) {
+      // Subtle perimeter survey beacons along official ROL 443-6 vertices
+      const step = Math.max(1, Math.floor(OFFICIAL_RING.length / 26));
+      for (let i = 0; i < OFFICIAL_RING.length; i += step) {
+        const [bx, by, bz] = latLonToWorld(OFFICIAL_RING[i][0], OFFICIAL_RING[i][1], exag, 0);
+        drawPBR(ASSETS.surveyPost, mvp, M4.trs(bx, by, bz, 0, 0, 1, 1, 1), [0.98, 0.76, 0.18, 1.0], sunDir, eye, sunElev01, 0.5, 0.0, 0.25);
+      }
     }
 
     // PASS 5: Soft Shadows, Live Wind Streamlines, Wakes, Hydro/Runoff Pulses & Ribbons
@@ -2027,7 +2066,7 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
       }
     }
 
-    // 360 Animated Terrain-Hugging Wind Streamlines!
+    // 320 Animated Terrain-Hugging Wind Streamlines!
     if (layers.windFlow || currentSurface === 'wind') {
       updateAndUploadWindParticles(dt);
       gl.useProgram(progWindStream);
@@ -2044,22 +2083,18 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
     if (currentSurface === 'erosion' || layers.erosion) {
       drawFlowPulses(stormRunoffMesh, mvp, animTime, [0.92, 0.32, 0.18], [1.0, 0.84, 0.35], 9.0, 1.35, currentSurface === 'erosion' ? 0.32 : 0.12);
       const pulseA = 0.42 + 0.22 * Math.sin(animTime * 3.4);
-      drawRibbon(ribbons.ero03Inner, mvp, [0.96, 0.22, 0.34, 0.72], animTime, 0.0);
-      drawRibbon(ribbons.ero03Outer, mvp, [0.96, 0.22, 0.34, pulseA], animTime, 1.0);
-      drawRibbon(ribbons.ero02Ring, mvp, [0.98, 0.56, 0.16, 0.55], animTime, 0.0);
+      drawRibbon(ribbons.ero41Inner, mvp, [0.96, 0.22, 0.34, 0.72], animTime, 0.0);
+      drawRibbon(ribbons.ero41Outer, mvp, [0.96, 0.22, 0.34, pulseA], animTime, 1.0);
+      drawRibbon(ribbons.ero37Ring, mvp, [0.98, 0.56, 0.16, 0.55], animTime, 0.0);
     }
 
     if (layers.boundaries) {
-      drawRibbon(ribbons.south, mvp, [0.16, 0.85, 0.96, 0.42], animTime, 0.0);
-      drawRibbon(ribbons.north, mvp, [0.98, 0.76, 0.18, 0.42], animTime, 0.0);
+      drawRibbon(ribbons.officialRol, mvp, [0.98, 0.78, 0.20, 0.52], animTime, 0.0);
       drawRibbon(ribbons.uchile, mvp, [0.22, 0.85, 0.60, 0.34], animTime, 0.0);
     }
     if (layers.grid66) {
-      drawRibbon(ribbons.setback66, mvp, [0.96, 0.24, 0.28, 0.34], animTime, 1.0);
-      if (currentSurface === 'wind') {
-        drawRibbon(ribbons.pk12Block, mvp, [0.96, 0.22, 0.28, 0.62], animTime, 1.0);
-        drawRibbon(ribbons.pk11Clear, mvp, [0.16, 0.86, 0.54, 0.58], animTime, 0.0);
-      }
+      if (ribbons.setbackLat) drawRibbon(ribbons.setbackLat, mvp, [0.96, 0.24, 0.28, 0.30], animTime, 1.0);
+      if (ribbons.setbackExt) drawRibbon(ribbons.setbackExt, mvp, [0.96, 0.36, 0.38, 0.20], animTime, 1.0);
     }
     if (layers.geology || currentSurface === 'geology') {
       drawRibbon(ribbons.fault0, mvp, [0.88, 0.48, 0.98, 0.68], animTime, 2.0);
@@ -2067,8 +2102,8 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
     }
     if (currentSurface === 'hydrology') {
       const breathe = 0.36 + 0.10 * Math.sin(animTime * 1.5);
-      drawRibbon(ribbons.ecoAura01, mvp, [0.12, 0.86, 0.56, breathe], animTime, 0.0);
-      drawRibbon(ribbons.ecoAura02, mvp, [0.12, 0.86, 0.56, breathe], animTime, 0.0);
+      drawRibbon(ribbons.ecoAuraQb1, mvp, [0.12, 0.86, 0.56, breathe], animTime, 0.0);
+      drawRibbon(ribbons.ecoAuraQb2, mvp, [0.12, 0.86, 0.56, breathe], animTime, 0.0);
       drawRibbon(ribbons.fireRadius1500, mvp, [0.98, 0.75, 0.22, 0.44], animTime, 1.0);
     }
 
@@ -2286,7 +2321,7 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
   let demLoaded = false;
 
   function tryBoot() {
-    if (!demLoaded || !satReady || dataReady) return;
+    if (!demLoaded || !satReady || !rodalesReady || dataReady) return;
     uploadDemTexture(demImg);
     const c = document.createElement('canvas');
     c.width = N; c.height = N;
@@ -2374,6 +2409,11 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
 
   demImg.onload = () => { demLoaded = true; tryBoot(); };
   satImg.onload = () => { satReady = true; tryBoot(); };
+  if (rodalesUrl) {
+    rodalesImg.onload = () => { rodalesReady = true; tryBoot(); };
+    rodalesImg.onerror = () => { rodalesReady = true; tryBoot(); };
+    rodalesImg.src = rodalesUrl;
+  }
   demImg.src = demAoUrl;
   satImg.src = satUrl;
 

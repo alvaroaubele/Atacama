@@ -11,12 +11,12 @@
   <!-- 1. Private Family Portal Sign-In Gate -->
   <section id="authGate" class="gate-screen">
     <div class="gate-card">
-      <div class="gate-badge">Acceso Privado Familiar</div>
+      <div class="gate-badge">Acceso Privado Familiar · ROL SII 443-6</div>
       <h1>Fundo Pantanillos — Gemelo Digital 3D</h1>
-      <p>Recorrido 3D interactivo en alta definición del campo (~1,109 ha, Constitución): viento en vivo, línea 2×66 kV, geología, agua, incendios y Bosque Maulino nativo.</p>
+      <p>Recorrido 3D interactivo oficial de Fundo Pantanillos (<strong>1,008.46 ha</strong> · Sucesión Aníbal León E.): plano oficial de rodales CMPC, viento en vivo en la meseta SE (585 m), faja LAT, geología, agua y 124.78 ha de cuencas nativas.</p>
       <div class="gate-meta">
-        <div class="gate-stat"><strong>~1,109 ha</strong><span>Constitución, Maule</span></div>
-        <div class="gate-stat"><strong>6 Capas HD</strong><span>Viento y Agua en Vivo</span></div>
+        <div class="gate-stat"><strong>1,008.46 ha</strong><span>ROL 443-6 Oficial</span></div>
+        <div class="gate-stat"><strong>7 Capas HD</strong><span>Rodales + Viento 3D</span></div>
         <div class="gate-stat"><strong>Guía ES/EN</strong><span>Tour Interactivo</span></div>
       </div>
       <button id="googleSignInBtn" class="btn btn-google" type="button">
@@ -52,15 +52,15 @@
         <button id="toggleSidebarBtn" class="btn btn-sm" type="button">Capas</button>
         <div class="topbar-title">
           <h1 id="appTitle">Fundo Pantanillos — Gemelo Digital 3D</h1>
-          <p id="appSub">~1,109 ha · Constitución, Maule · Modelo HD en Tiempo Real</p>
+          <p id="appSub">1,008.46 ha · ROL SII 443-6 Oficial · Sucesión Aníbal León E.</p>
         </div>
       </div>
       <div class="topbar-right">
         <button data-cam="overview" class="cam-btn active" type="button">Vista General</button>
-        <button data-cam="north66" class="cam-btn" type="button">Línea 66 kV</button>
-        <button data-cam="z1wind" class="cam-btn" type="button">Filo Eólico Z1</button>
+        <button data-cam="sewind" class="cam-btn" type="button">Meseta SE 585m</button>
+        <button data-cam="lat66" class="cam-btn" type="button">Faja LAT y Ruta</button>
         <button data-cam="casco" class="cam-btn" type="button">Casco y Tranque</button>
-        <button data-cam="eco01" class="cam-btn" type="button">Bosque Nativo</button>
+        <button data-cam="eco01" class="cam-btn" type="button">Cuencas Qb</button>
         <button data-cam="topdown" class="cam-btn" type="button">Vista Aérea</button>
         <div class="divider-v"></div>
         <div class="lang-switch" aria-label="Language">
@@ -78,8 +78,8 @@
 
       <div id="loadingBadge" class="loading-overlay">
         <div class="loading-box">
-          <strong>Cargando Modelo 3D HD...</strong>
-          <span>256×256 DEM + Sombras Solares + Satélite 2048px + Viento en Vivo</span>
+          <strong>Cargando Modelo 3D Oficial (ROL 443-6)...</strong>
+          <span>DEM HD + Plano CMPC 1,008.46 ha + Satélite 2048px + Viento en Vivo</span>
         </div>
       </div>
 
@@ -100,7 +100,7 @@
           <div id="tourDots" class="tour-dots"></div>
           <button id="tourSkipBtn" class="tour-skip" type="button">Saltar</button>
         </div>
-        <h2 id="tourTitle">Bienvenidos a Fundo Pantanillos</h2>
+        <h2 id="tourTitle">Bienvenidos a Fundo Pantanillos (ROL 443-6)</h2>
         <p id="tourBody"></p>
         <div class="tour-actions">
           <button id="tourPrevBtn" class="btn btn-sm" type="button">← Anterior</button>
@@ -119,25 +119,26 @@
           <div id="sec1Title" class="sec-title">1. Mapa del Terreno (2048px HD)</div>
           <div id="surfaceBtns" class="surf-grid">
             <button data-surf="satellite" class="surf-btn active" type="button"><span>Satélite HD Real (2048px)</span><span class="dot" style="background:#34d399;"></span></button>
-            <button data-surf="cadastre" class="surf-btn" type="button"><span>Deslindes (~1,109 ha) y Caminos</span><span class="dot" style="background:#22d3ee;"></span></button>
-            <button data-surf="wind" class="surf-btn" type="button"><span>Viento en Vivo y Franja 66 kV</span><span class="dot" style="background:#fbbf24;"></span></button>
+            <button data-surf="rodales" class="surf-btn" type="button"><span>Plano Oficial CMPC / Rodales</span><span class="dot" style="background:#84cc16;"></span></button>
+            <button data-surf="cadastre" class="surf-btn" type="button"><span>Deslinde Oficial ROL 443-6</span><span class="dot" style="background:#22d3ee;"></span></button>
+            <button data-surf="wind" class="surf-btn" type="button"><span>Viento en Vivo y Meseta SE</span><span class="dot" style="background:#fbbf24;"></span></button>
             <button data-surf="geology" class="surf-btn" type="button"><span>Geología y Terrazas (Maicillo)</span><span class="dot" style="background:#c084fc;"></span></button>
-            <button data-surf="erosion" class="surf-btn" type="button"><span>Erosión y Cárcavas en Laderas</span><span class="dot" style="background:#f43f5e;"></span></button>
-            <button data-surf="hydrology" class="surf-btn" type="button"><span>Agua, Incendios y Bosque Nativo</span><span class="dot" style="background:#38bdf8;"></span></button>
+            <button data-surf="erosion" class="surf-btn" type="button"><span>Erosión y Cárcavas (41°)</span><span class="dot" style="background:#f43f5e;"></span></button>
+            <button data-surf="hydrology" class="surf-btn" type="button"><span>Cuencas Qb (125 ha) y Agua</span><span class="dot" style="background:#38bdf8;"></span></button>
           </div>
         </div>
 
         <div class="sec">
           <div id="sec2Title" class="sec-title">2. Elementos y Animaciones 3D</div>
           <div class="chk-list">
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#22d3ee;"></span><span data-i18n-toggle="boundaries">Deslindes del Campo (~1,109 ha)</span></span><input type="checkbox" data-layer="boundaries" checked class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#f1f5f9;"></span><span data-i18n-toggle="turbines">Aerogeneradores 140 m (Escala Real)</span></span><input type="checkbox" data-layer="turbines" checked class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#fbbf24;"></span><span data-i18n-toggle="windFlow">Animación de Viento y Estelas</span></span><input type="checkbox" data-layer="windFlow" checked class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#94a3b8;"></span><span data-i18n-toggle="grid66">Torres 2×66 kV y Resguardo 330 m</span></span><input type="checkbox" data-layer="grid66" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#fbbf24;"></span><span data-i18n-toggle="boundaries">Deslinde Oficial ROL 443-6 (1,008 ha)</span></span><input type="checkbox" data-layer="boundaries" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#f1f5f9;"></span><span data-i18n-toggle="turbines">7 Aerogeneradores 140 m (SE + Z1)</span></span><input type="checkbox" data-layer="turbines" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#f59e0b;"></span><span data-i18n-toggle="windFlow">Animación de Viento y Estelas</span></span><input type="checkbox" data-layer="windFlow" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#94a3b8;"></span><span data-i18n-toggle="grid66">Faja LAT Oficial y Torres Vecinas</span></span><input type="checkbox" data-layer="grid66" checked class="layer-chk" /></label>
             <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#e879f9;"></span><span data-i18n-toggle="geology">Fallas Geológicas 3D</span></span><input type="checkbox" data-layer="geology" class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#38bdf8;"></span><span data-i18n-toggle="erosion">Tranque POND-01, Escorrentía y ERO-03</span></span><input type="checkbox" data-layer="erosion" checked class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#34d399;"></span><span data-i18n-toggle="eco">Casco Histórico y Bosque Maulino</span></span><input type="checkbox" data-layer="eco" checked class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#fde047;"></span><span data-i18n-toggle="pins">12 Pines Verificados</span></span><input type="checkbox" data-layer="pins" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#38bdf8;"></span><span data-i18n-toggle="erosion">Tranque POND-01 y Escarpes 41°</span></span><input type="checkbox" data-layer="erosion" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#34d399;"></span><span data-i18n-toggle="eco">Casco (SC 2.1 ha) y Quebradas Qb</span></span><input type="checkbox" data-layer="eco" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#fde047;"></span><span data-i18n-toggle="pins">12 Pines Oficiales Verificados</span></span><input type="checkbox" data-layer="pins" checked class="layer-chk" /></label>
           </div>
         </div>
 
@@ -197,7 +198,7 @@
       <!-- Bottom-Right Live Telemetry HUD -->
       <div class="hud">
         <span>N ↑</span>
-        <span id="hudProbe" class="hud-probe">147–589 m</span>
+        <span id="hudProbe" class="hud-probe">271–587 m</span>
         <span id="hudMode">Satélite HD</span>
       </div>
     </div>
