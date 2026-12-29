@@ -10,6 +10,7 @@ import {
 } from './pbr_assets.js';
 import {
   getLayerLegendHTML,
+  PIN_TRANSLATIONS_ES,
   renderGlossaryHTML,
   TOUR_STEPS,
   UI_COPY,
@@ -1682,19 +1683,25 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
 
   function openInspector(p) {
     activePinId = p.id;
+    const c = UI_COPY[currentLang];
+    const esPin = currentLang === 'es' ? PIN_TRANSLATIONS_ES[p.id] : null;
     const [u, v] = latLonToUV(p.lat, p.lon);
     const elv = sampleElevM(u, v).toFixed(0);
     const wsp = sampleGrid(WIND_SPD, u, v).toFixed(1);
     document.getElementById('inspId').textContent = p.id;
     document.getElementById('inspTier').textContent = p.tier;
-    document.getElementById('inspName').textContent = p.name;
-    document.getElementById('inspMeta').textContent = `${p.lat.toFixed(6)}, ${p.lon.toFixed(6)} · ~${elv} m · ~${wsp} m/s`;
-    document.getElementById('inspSummary').textContent = p.summary;
-    document.getElementById('inspMaps').href = p.maps_url;
-    document.getElementById('inspCopy').onclick = function () {
+    document.getElementById('inspName').textContent = esPin ? esPin.name : p.name;
+    document.getElementById('inspMeta').textContent = `${p.lat.toFixed(6)}, ${p.lon.toFixed(6)} · ~${elv} ${c.elevUnit} · ~${wsp} m/s`;
+    document.getElementById('inspSummary').textContent = esPin ? esPin.summary : p.summary;
+    const mapsEl = document.getElementById('inspMaps');
+    mapsEl.href = p.maps_url;
+    mapsEl.textContent = c.inspMaps;
+    const copyEl = document.getElementById('inspCopy');
+    copyEl.textContent = c.inspCopy;
+    copyEl.onclick = function () {
       navigator.clipboard.writeText(`${p.lat.toFixed(6)}, ${p.lon.toFixed(6)}`);
-      this.textContent = currentLang === 'es' ? '¡Copiado!' : 'Copied!';
-      setTimeout(() => (this.textContent = currentLang === 'es' ? 'Copiar Coord.' : 'Copy Coords'), 1200);
+      this.textContent = UI_COPY[currentLang].inspCopied;
+      setTimeout(() => (this.textContent = UI_COPY[currentLang].inspCopy), 1200);
     };
     document.getElementById('inspector').classList.remove('hidden');
   }
@@ -2186,6 +2193,13 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
     setTxt('lblAutoOrbit', c.autoOrbit);
     setTxt('helpNote', c.helpNote);
     setTxt('glossaryTitle', c.glossaryTitle);
+    setTxt('familyModalTitle', c.familyModalTitle);
+    setTxt('familyModalDesc', c.familyModalDesc);
+    setTxt('addMemberBtn', c.familyAddBtn);
+    const fEmail = document.getElementById('newMemberEmail');
+    if (fEmail) fEmail.placeholder = c.familyEmailPh;
+    const fName = document.getElementById('newMemberName');
+    if (fName) fName.placeholder = c.familyNamePh;
     camBtns.forEach((b) => { if (c.cams[b.dataset.cam]) b.textContent = c.cams[b.dataset.cam]; });
     surfBtns.forEach((b) => { const sp = b.querySelector('span'); if (sp && c.surfs[b.dataset.surf]) sp.textContent = c.surfs[b.dataset.surf]; });
     document.querySelectorAll('[data-i18n-toggle]').forEach((el) => {
@@ -2197,6 +2211,10 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
     const glossBody = document.getElementById('glossaryBody');
     if (glossBody) glossBody.innerHTML = renderGlossaryHTML(currentLang);
     syncLegendAndHud();
+    if (activePinId) {
+      const activePin = PAYLOAD.pins.find((x) => x.id === activePinId);
+      if (activePin) openInspector(activePin);
+    }
     if (tourActive) renderTourCard();
   }
   document.querySelectorAll('.lang-btn').forEach((b) => b.addEventListener('click', () => applyLanguage(b.dataset.lang)));

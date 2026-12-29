@@ -51,6 +51,15 @@ export const UI_COPY = {
     },
     lights: { golden: "Atardecer", morning: "Mañana", midday: "Mediodía" },
     glossaryTitle: "¿Qué significa cada capa y símbolo?",
+    inspMaps: "Abrir en Google Maps ↗",
+    inspCopy: "Copiar Coord.",
+    inspCopied: "¡Copiado!",
+    elevUnit: "m s.n.m.",
+    familyModalTitle: "Lista de Acceso Familiar",
+    familyModalDesc: "Solo las cuentas de Google listadas aquí pueden abrir el modelo 3D y los datos del Fundo Pantanillos.",
+    familyAddBtn: "Agregar Familiar",
+    familyEmailPh: "familiar@gmail.com",
+    familyNamePh: "Nombre / relación (ej. Papá, Hermana)",
   },
   en: {
     appTitle: "Fundo Pantanillos — 3D Digital Twin",
@@ -102,6 +111,66 @@ export const UI_COPY = {
     },
     lights: { golden: "Golden Hour", morning: "Morning", midday: "Midday" },
     glossaryTitle: "What Everything Means (Family Guide)",
+    inspMaps: "Open Google Maps ↗",
+    inspCopy: "Copy Coords",
+    inspCopied: "Copied!",
+    elevUnit: "m ASL",
+    familyModalTitle: "Family Access Allowlist",
+    familyModalDesc: "Only Google accounts listed below can view the Fundo Pantanillos 3D model and estate data.",
+    familyAddBtn: "Add Family Member",
+    familyEmailPh: "family.member@gmail.com",
+    familyNamePh: "Optional name / relation (e.g. Dad, Sister)",
+  },
+};
+
+export const PIN_TRANSLATIONS_ES = {
+  "PIN-01": {
+    name: "Casco de Fundo Pantanillos (HER-01 / CAD-01 / WET-01) y Cruce Ruta L-30-M",
+    summary: "CONFIRMADO DENTRO del Bloque Sur (355 m s.n.m.). Conjunto patronal tradicional intacto de 6 estructuras alrededor del patio central, con camino recto de 250–290 m hacia el cruce de la Ruta L-30-M que une los bloques Sur (~646 ha) y Norte (~463 ha). Se ubica sobre la divisoria de aguas Maule/Purapel junto a la vega perenne occidental (pantanillo).",
+  },
+  "PIN-02": {
+    name: "Torre Metálica 2×66 kV Instalada WIND-TWR-N3 (Bloque Norte)",
+    summary: "CONFIRMADA DENTRO del Bloque Norte (~445 m s.n.m.). Nueva torre de alta tensión de 4 patas en celosía de acero sobre plataforma recién despejada de maicillo (~30×20 m), alineada en el eje exacto 140.1° SE de la Nueva Línea 2×66 kV Nueva Nirivilo–Constitución (DE 104–168/2025). Se ubica a 103.8 m al SE del escarpe empinado ERO-02 (39°), requiriendo drenaje pluvial inmediato.",
+  },
+  "PIN-03": {
+    name: "Plataforma y Fundaciones 2×66 kV WIND-TWR-N1 — Restricción en Cerro PK-12",
+    summary: "CONFIRMADA DENTRO del Bloque Norte. Nuevo ramal de acceso (~110 m) y plataforma de ~35×25 m con 4 excavaciones simétricas para fundaciones de torre. Queda a solo 255.6 m al SE de la cumbre PK-12 (su eje proyectado pasa a 41.5 m de PK-12, bloqueando la instalación de aerogeneradores en esa cumbre por resguardo de 330 m) y a 341.9 m al NE del bosque nativo ECO-01.",
+  },
+  "PIN-04": {
+    name: "Torre 2×66 kV de Doble Cruceta Instalada WIND-TWR-N4 (Corredor SE Norte)",
+    summary: "CONFIRMADA DENTRO del Bloque Norte (~420 m s.n.m.). Plataforma despejada (~30×25 m) con torre de celosía ya montada y doble cruceta proyectando sombra nítida hacia el SO, ubicada a 601 m al SE de TWR-N3, confirmando el avance del tendido eléctrico hacia la Ruta L-30-M y la S/E Nueva Nirivilo.",
+  },
+  "PIN-05": {
+    name: "Corredor Eólico N.º 1 del Campo — Filo Central Cerro Pantanillos (Z1: PK-05 a PK-08)",
+    summary: "CONFIRMADO DENTRO del Bloque Sur (PK-05 a 543 m s.n.m., prominencia 41.4 m, aceleración 1.116×, pendiente suave 1.3°; PK-08 a 538 m en vértice SE). Es el filo de mayor densidad energética dentro del predio estimado (~4×6.6 MW = 26.4 MW; est. 6.3–6.8+ m/s a 120–140 m), perpendicular al viento dominante SSE, a 951 m al ESE del centro de El Guanaco y 655 m al sur de ECO-02.",
+  },
+  "PIN-06": {
+    name: "Cumbre Eólica Norte N.º 4 — PK-11 (Libre de Restricción 66 kV)",
+    summary: "CONFIRMADA en el borde de cumbre del Bloque Norte (514 m s.n.m., prominencia 34.6 m, aceleración 1.097×). Completamente desacoplada de estelas (>4 km) respecto del Bloque Sur, cumple holgadamente el resguardo de 330 m frente a la línea 2×66 kV (464.5 m al NE del eje TWR-N1..N4) y el resguardo acústico de La Pitra (1,823 m al NE de HER-03).",
+  },
+  "PIN-07": {
+    name: "Centro de Referencia SEIA Parque Eólico El Guanaco / El Maucho (CAD-04)",
+    summary: "CONFIRMADO DENTRO del Bloque Sur (427 m s.n.m., a 1,245 m al sur del casco). Centroide publicado de la RCA 20240700182/2024 de Atlas Energía SpA (42×6.6 MW = 277.2 MW + 190 MW BESS). Las imágenes satelitales confirman plantaciones continuas de pino sin obras civiles eólicas construidas a la fecha: prioridad urgente revisar arriendos/servidumbres en CBR.",
+  },
+  "PIN-08": {
+    name: "Tranque Pantanillos — Embalse Perenne de Valle (POND-01)",
+    summary: "CONFIRMADO DENTRO del Bloque Norte (a 429 m al norte del casco y 45 m al norte de la Ruta L-30-M asfaltada). Embalse perenne de ~105×30–35 m (volumen estimado 3,000–5,000 m³ [HYP-FIELD]) con camino de acceso para camiones; punto estratégico N.º 1 para carga rápida de helicópteros y carros bomba contra incendios forestales, además de resguardo hídrico DGA PAS 156.",
+  },
+  "PIN-09": {
+    name: "Refugio Intacto de Bosque Maulino Nativo — Quebrada Norte L-30-M (ECO-01)",
+    summary: "CONFIRMADO DENTRO del Bloque Norte (más de 400 m × 100–220 m de dosel nativo multiestrato con copas de 8–15 m). Núcleo principal para conservación voluntaria (Zona B / DRC) y máxima prioridad de prospección botánica (hualo, peumo, ruil, queule, pitao). Requiere protección inmediata contra arrastre de sedimentos desde los movimientos de tierra de TWR-N1/N2 (324 m al NE).",
+  },
+  "PIN-10": {
+    name: "Corredor Ribereño Alto del Río Purapel entre Talas Activas (ECO-02)",
+    summary: "CONFIRMADO DENTRO del Bloque Sur (810 m al ENE de El Guanaco y 655 m al norte de PK-05). Angosta galería ribereña nativa de 30–60 m rodeada a solo 20–30 m por cosechas recientes de pino; punto sensible bajo Ley 20.283 Art. 17 y DGA PAS 156, y excelente banco de restauración ecológica en terreno (Zona A / PAS 148).",
+  },
+  "PIN-11": {
+    name: "Cárcava Activa en Tala Empinada — Borde Oeste en Revisión (ERO-03 / CAD-05)",
+    summary: "CONFIRMADO CON SALVEDAD en el límite oeste (133 m al oeste del polígono visual estimado, 181 m al NE de la discontinuidad de tala CAD-05). Cosecha reciente en ladera de 37.0° (LS=39.8) exponiendo una cárcava activa de ~90 m iniciada por huella de madereo sobre maicillo desnudo. Confirmar deslinde legal CBR antes de ejecutar diques de contención pre-invierno.",
+  },
+  "PIN-12": {
+    name: "Sector Rural La Pitra y Humedal Pitranto en Ruta L-30-M (HER-03)",
+    summary: "CONFIRMADO en el margen NO del Bloque Norte junto a la Ruta L-30-M asfaltada. Agrupa 4–5 viviendas y galpones rurales activos junto a un pequeño humedal de borde (~45×25 m). Receptor clave para modelación de ruido (DS 38/11), sombra intermitente y relacionamiento comunitario (1,315 m al SO de PK-12 y 1,823 m al SO de PK-11).",
   },
 };
 

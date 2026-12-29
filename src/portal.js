@@ -108,11 +108,11 @@ document.getElementById('googleSignInBtn').addEventListener('click', async () =>
       openBrowserWrap.classList.remove('hidden');
       showError(
         code === 'auth/unauthorized-domain'
-          ? 'Domain sign-in is still propagating (wait ~60s and reload) or open in a browser tab.'
-          : 'Sign-in popup was blocked or closed. Please allow popups or open in a new browser tab.'
+          ? 'El acceso del dominio aún se está propagando (espera ~60 s y recarga) o abre en una pestaña del navegador.'
+          : 'La ventana de inicio de sesión fue bloqueada o cerrada. Permite ventanas emergentes o abre el enlace en tu navegador.'
       );
     } else {
-      showError(err.message || 'Sign-in failed. Please try again.');
+      showError(err.message || 'No se pudo iniciar sesión. Intenta nuevamente.');
     }
   } finally {
     btn.disabled = false;
@@ -133,7 +133,7 @@ document.getElementById('pendingSignOutBtn').addEventListener('click', handleSig
 
 async function apiFetch(path, options = {}) {
   const user = auth.currentUser;
-  if (!user) throw new Error('Not signed in');
+  if (!user) throw new Error('Sesión no iniciada');
   currentIdToken = await user.getIdToken();
   const headers = { ...(options.headers || {}), Authorization: `Bearer ${currentIdToken}` };
   return fetch(path, { ...options, headers });
@@ -141,7 +141,7 @@ async function apiFetch(path, options = {}) {
 
 async function fetchProtectedBlobUrl(path) {
   const res = await apiFetch(path);
-  if (!res.ok) throw new Error(`Failed to load ${path} (${res.status})`);
+  if (!res.ok) throw new Error(`Error al cargar ${path} (${res.status})`);
   const blob = await res.blob();
   return URL.createObjectURL(blob);
 }
@@ -149,7 +149,7 @@ async function fetchProtectedBlobUrl(path) {
 function renderFamilyMembers(members) {
   familyList.innerHTML = '';
   if (!members.length) {
-    familyList.innerHTML = '<div style="font-size:12.5px; color:var(--muted);">No family members listed yet.</div>';
+    familyList.innerHTML = '<div style="font-size:12.5px; color:var(--muted);">Aún no hay familiares agregados.</div>';
     return;
   }
   for (const m of members) {
@@ -174,7 +174,7 @@ function renderFamilyMembers(members) {
       const rmBtn = document.createElement('button');
       rmBtn.type = 'button';
       rmBtn.className = 'btn btn-danger btn-sm';
-      rmBtn.textContent = 'Revoke';
+      rmBtn.textContent = 'Quitar';
       rmBtn.addEventListener('click', async () => {
         rmBtn.disabled = true;
         familyModalErr.classList.add('hidden');
@@ -182,7 +182,7 @@ function renderFamilyMembers(members) {
           const r = await apiFetch(`/api/family/${encodeURIComponent(m.email)}`, { method: 'DELETE' });
           if (!r.ok) {
             const j = await r.json().catch(() => ({}));
-            throw new Error(j.error || 'Could not remove member.');
+            throw new Error(j.error || 'No se pudo quitar al familiar.');
           }
         } catch (err) {
           familyModalErr.textContent = err.message;
@@ -224,7 +224,7 @@ document.getElementById('addFamilyForm').addEventListener('submit', async (e) =>
       }),
     });
     const j = await res.json().catch(() => ({}));
-    if (!res.ok) throw new Error(j.error || 'Could not add family member.');
+    if (!res.ok) throw new Error(j.error || 'No se pudo agregar al familiar.');
     emailInput.value = '';
     nameInput.value = '';
   } catch (err) {
