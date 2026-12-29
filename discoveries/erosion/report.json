@@ -1,0 +1,235 @@
+{
+  "domain": "erosion_hydrology_wildfire",
+  "executive_summary": "Fundo Pantanillos (~1,100 ha, Constitución, Región del Maule) sits squarely on a triple-junction watershed divide separating western/NW-draining valleys (65.0% of the operational envelope), eastern/southern Río Purapel headwaters (24.2%, draining past Estación Experimental U. de Chile & Santa Olga), and northern escarpments draining directly to the Río Maule (10.9%) [CALC-DEM]. Under an extreme Mediterranean precipitation regime—990.5 mm/yr mean, 1,502.3 mm in 2023, 84.5% concentrated in May–Sep, 17.8 erosive days >20 mm/yr, 7.2 days >40 mm/yr, and a 117.8 mm 24h peak storm [CALC-ERA5]—the estate's coastal granitic/metamorphic soils (CIREN Asociación Treguaco silty clay loam Inceptisols, Asociación Alto Colorado, and regional Serie Maule/Cauquenes/Constitución Alfisols over weathered maicillo saprolite [LIT-SEIA]) face severe gully (cárcava) hazard whenever canopy or litter is stripped. Sub-meter dual-sensor auditing (Google z18/z19 CLAHE vs Esri z18) across 10 targeted sites confirms: (1) active multi-epoch erosion activation on steep clearcuts at ERO-03 (37.0 deg, ~90 m active gully/rill channel + bare maicillo scar) and ERO-05 (35.8 deg, fresh ~5–6 ha clearcut with 6–8 downslope skidder corridors) [OBS-SAT]; (2) persistent bare road cutbank slumps at ERO-02 and ERO-04 [OBS-SAT]; (3) an existing perennial valley-floor reservoir (POND-01, ~105 m x 30–35 m, ~3,000–5,000 m3) just 45 m north of Ruta L-30-M plus perennial green pantanillo bog flats (WET-01, WET-02) requiring DGA PAS 156 hydraulic crossings but providing a Tier-1 firefighting water asset [OBS-SAT]; and (4) alarming post-2017 Pinus radiata fuel regrowth closing to within 5–15 m of Santa Olga homes (FIRE-01) and NW sawmill yards (FIRE-02) during the 4-month Dec–Mar drought (29.0 mm total) [OBS-SAT]+[CALC-ERA5]. Engineering modeling proves that an unattenuated 6.6 MW wind turbine crane pad + road segment (0.90 ha, CN=92) amplifies 117.8 mm storm runoff 3.41x (250 to 854 m3/pad) and generates ~155 Pa concentrated outfall shear stress on 20 deg maicillo slopes—38.7x the ~4 Pa critical shear stress of bare saprolite—directly triggering mandatory corrective action under Parque Eólico El Guanaco RCA 20240700182/2024. Co-designing wind access roads with 20–30 m shaded fuelbreaks, ~350 m3 pad sediment/detention basins, contour infiltration trenches, post check dams (diques de postes), broadcast harvest-slash retention, and an upgraded POND-01/FIRE-02 fire-pond network converts acute SEIA/wildfire liabilities into bankable estate resilience.",
+  "key_metrics": {
+    "annual_precip_mean_mm_yr": "990.5 mm/yr (2021–2025 ERA5; wet peak 1,502.3 mm in 2023; dry year 717.0 mm in 2021) [CALC-ERA5]",
+    "wet_season_concentration_pct": "84.5% of annual rainfall in May–Sep (June peak 275.7 mm); Dec–Mar summer drought totals only 29.0 mm (4.1–12.7 mm/mo) [CALC-ERA5]",
+    "erosive_storm_frequency": "17.8 days/yr >20 mm, 7.2 days/yr >40 mm, max 24h storm 117.8 mm (2021–2025) [CALC-ERA5]",
+    "modified_fournier_index_and_R": "MFI = 168.4; Renard-Freimund RUSLE R = 957.2 MJ·mm/ha/h/yr (mean) and 1,787.9 MJ·mm/ha/h/yr (2023 wet year) [CALC-ERA5]",
+    "slope_and_rusle_ls_distribution": "Mean slope 9.95 deg, p90 17.5 deg, 17.8% >15 deg, 1.4% >25 deg; mean RUSLE LS = 5.06, p90 LS = 11.05, ERO-01..05 LS = 37.73–47.54 (35.8–41.4 deg) [CALC-DEM]",
+    "watershed_partition_operational_envelope": "65.0% W/NW dendritic drainage (Constitución/coastal/lower Maule), 24.2% E/SE Río Purapel headwaters (755 km2 pluvial basin, 11 m3/s winter vs 0.5 m3/s summer), 10.9% N/NE escarpment directly to Río Maule; drainage density 1.58 km/km2 (49.94 km of channels >=15 ha) [CALC-DEM]+[LIT-SEIA]",
+    "ciren_soil_series_and_k_factor": "CIREN Asociación Treguaco (silty clay loam Inceptisol, dominant on Predio Pantanillos) & Asociación Alto Colorado (CIREN Pub. 178), flanked by Serie Maule/Cauquenes (granitic Alfisols on maicillo) & Serie Constitución/Pocillas (metamorphic); RUSLE K = 0.028 (intact topsoil) to 0.042 (exposed maicillo saprolite) t·ha·h/(ha·MJ·mm) [LIT-SEIA]",
+    "published_pantanillos_field_erosion_benchmarks": "Pino Sanhueza (2008) on Predio Pantanillos (1–3% slope, 912.5 mm/4 mo): burned slash T1 = 46.8 t/ha, contour residue rows T2 = 19.4 t/ha (-58.5%), broadcast scattered residues T3 = -9.1 t/ha (net trapping). Camus Orellana (2020) GeoWEPP Santa Olga (R2=0.944 vs Quebrada Pasitos gauge): pre-fire 19.2 t/ha/yr hillslope (285 t/ha/yr channel flux) vs post-2017 fire 280.0 t/ha/yr hillslope (14.6x jump; 612.7 t/ha/yr channel flux) [LIT-SEIA]",
+    "modelled_rusle_rates_p90_slope": "On steep p90 slopes (17.5 deg, LS=11.05): Native Bosque Maulino 1.5 t/ha/yr; Closed Pine 4.4 t/ha/yr; Clearcut + Broadcast Mulch 7.7 t/ha/yr; Clearcut + Contour Rows 24.9 t/ha/yr; Bare Clearcut / Post-Fire 199.9 t/ha/yr (373.4 t/ha/yr in 2023); Unmitigated Wind Pad/Cutbank 377.6 t/ha/yr (705.3 t/ha/yr in 2023); Bio-Engineered Mitigated Wind Pad 18.7 t/ha/yr (-95.1% reduction) [CALC-DEM]+[CALC-ERA5]",
+    "storm_117_8mm_windpad_carcava_metrics": "Per 0.90 ha 6.6 MW turbine site (0.65 ha pad + 0.25 ha road): SCS-CN runoff jumps 3.41x from 27.8 mm (250.3 m3, CN=60 forest) to 94.9 mm (854.1 m3, CN=92 pad), creating +603.7 m3 excess runoff; peak 1h flow jumps 3.86x (15.4 to 59.5 L/s); concentrated 0.6 m outfall on 20 deg maicillo generates tau = 154.8 Pa vs tau_c ~ 4.0 Pa (38.7x exceedance -> immediate headcut cárcava incision) [CALC-ERA5]+[CALC-DEM]",
+    "seia_el_guanaco_regulatory_benchmarks": "RCA 20240700182/2024 (Atlas Energía SpA, 42 x 6.6 MW = 277.2 MW): PAS 156 covers 32 hydraulic stream crossings (badenes, alcantarillas, MV/LAT protections designed by Baqua Ingeniería); Voluntary Commitment mandates annual operational erosion monitoring (rills/cárcavas) with corrective backfill, physical barriers & infiltration trenches; >=75% dust-suppression efficiency on unpaved roads [LIT-SEIA]",
+    "existing_firefighting_water_asset": "POND-01 perennial valley-floor tranque (~105 m x 30–35 m, ~0.28–0.32 ha, est. 3,000–5,000 m3) located 45 m north of paved Ruta L-30-M; secondary silted crescent pond basin at FIRE-02 (~95 m x 25 m) suitable for desilting/lining; resolves 2017 Santa Olga 15 km tanker-refill deficit [OBS-SAT]+[LIT-SEIA]"
+  },
+  "geospatial_findings": [
+    {
+      "id": "ERO-03",
+      "name": "Active Steep Clearcut Gully (Cárcava) & Bare Maicillo Scar — West Pantanillos",
+      "lat": -35.44319,
+      "lon": -72.351322,
+      "google_maps_url": "https://www.google.com/maps/@-35.443190,-72.351322,350m/data=!3m1!1e3",
+      "category": "active_erosion_gully",
+      "evidence_tier": "[OBS-SAT]+[CALC-DEM]",
+      "visual_or_calc_evidence": "Multi-epoch change between Esri z18 (intact dense pine canopy) and Google z18/z19 CLAHE reveals a fresh clearcut on a 37.0 deg WNW-facing canyon wall (elev 378 m, RUSLE LS=39.77). Exposes reddish-ochre soil, dark harvest slash, downslope skidder tracks, an incised ~90 m sinuous active rill/gully (cárcava) draining north into the quebrada, and a bright bare pale-ochre sheet-wash/slump scar ~50 m SE of crosshair.",
+      "dimensions_or_metric": "Slope 37.0 deg; RUSLE LS 39.77; active incised gully length ~90 m; bare SE maicillo scar ~45 x 35 m; modelled bare RUSLE loss 719.5 t/ha/yr [CALC-DEM]",
+      "strategic_implication": "Highest-priority active erosion emergency inside Fundo Pantanillos operational envelope. Immediate broadcast slash redistribution, wooden post check dams (diques de postes) across the 90 m gully, and ban on uphill/downhill skidding on slopes >25 deg are needed before winter May–Sep storms.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/erosion/ERO-03/inspection_board.png"
+    },
+    {
+      "id": "ERO-05",
+      "name": "Fresh ~5–6 ha Steep Clearcut with Downslope Skidder Rill Corridors — NW Flank",
+      "lat": -35.437876,
+      "lon": -72.358704,
+      "google_maps_url": "https://www.google.com/maps/@-35.437876,-72.358704,350m/data=!3m1!1e3",
+      "category": "active_clearcut_erosion_risk",
+      "evidence_tier": "[OBS-SAT]+[CALC-DEM]",
+      "visual_or_calc_evidence": "Multi-epoch comparison (Esri z16 fully forested vs Google z16/z18 newly harvested) shows a brand-new ~5–6 ha clearcut 50–250 m SW of the 35.8 deg crosshair (LS=37.73, elev 348 m). Google z16/z18 clearly resolves 6–8 linear parallel downslope extraction/skidder tracks running perpendicular to contours straight into the valley bottom.",
+      "dimensions_or_metric": "Slope 35.8 deg; RUSLE LS 37.73; fresh clearcut ~5–6 ha with 6–8 downslope skidder tracks (~120–180 m each)",
+      "strategic_implication": "Textbook precursor to winter rill-to-cárcava conversion under 17.8 erosive rain days/yr (>20 mm). Requires immediate water-bar (cortacorrientes) installation every 20–25 m along skidder tracks and contour slash packing before next May–Aug frontal storm season.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/erosion/ERO-05/inspection_board.png"
+    },
+    {
+      "id": "ERO-01",
+      "name": "Steepest Canyon Escarpment (41.4 deg) & Fresh NE Clearcut Switchbacks — South Cerro Pantanillos",
+      "lat": -35.465564,
+      "lon": -72.320938,
+      "google_maps_url": "https://www.google.com/maps/@-35.465564,-72.320938,350m/data=!3m1!1e3",
+      "category": "erosion_hotspot_slope",
+      "evidence_tier": "[OBS-SAT]+[CALC-DEM]",
+      "visual_or_calc_evidence": "Crosshair sits on a 41.4 deg WNW-facing canyon rim (elev 453 m, RUSLE LS=47.54, highest LS in estate) separating dark native quebrada gallery forest from contour-planted young Pinus radiata rows (Google z19 CLAHE). Google z16 vs Esri z16 exposes a newly clearcut steep ridge flank ~200–350 m NE (~-35.4638, -72.3185) scarred with dense pale switchback harvest roads draining into Purapel headwaters.",
+      "dimensions_or_metric": "Slope 41.4 deg; RUSLE LS 47.54; adjacent NE clearcut ~8–10 ha with >1.2 km of bare switchback harvest roads",
+      "strategic_implication": "Located immediately adjacent to the southern El Guanaco wind ridge corridor (PK-02/PK-08). Strict no-spoil-dumping and no-outfall buffer (>=100 m) must protect this 41.4 deg escarpment and its native riparian toe from turbine-road runoff.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/erosion/ERO-01/inspection_board.png"
+    },
+    {
+      "id": "ERO-02",
+      "name": "North Sector Bare Maicillo Road Cutbank Slump & Contour Slash Rows",
+      "lat": -35.430183,
+      "lon": -72.318192,
+      "google_maps_url": "https://www.google.com/maps/@-35.430183,-72.318192,350m/data=!3m1!1e3",
+      "category": "road_cutbank_erosion",
+      "evidence_tier": "[OBS-SAT]+[CALC-DEM]",
+      "visual_or_calc_evidence": "Located north of Ruta L-30-M on a 39.0 deg NNW slope (elev 455 m, LS=43.28). Both Google z18 and Esri z18 show a persistent bright white-ochre exposed maicillo road cutbank/landing pad slump ~80–120 m SE of crosshair (~-35.4310, -72.3175), alongside contour-aligned harvest slash rows (fajas de residuos) on the SW clearcut face.",
+      "dimensions_or_metric": "Slope 39.0 deg; RUSLE LS 43.28; bare exposed maicillo landing/cutbank slump ~45 x 25 m persistent across both satellite epochs",
+      "strategic_implication": "Demonstrates that unpaved forestry road cutbanks on Pantanillos granitic saprolite fail to self-revegetate even years after harvest, creating chronic sediment sources directly upslope of northern quebradas. Any future wind access road in the North Sector (PK-09..15) requires rock-armored ditches, rolling dips, and hydroseeded cutbanks.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/erosion/ERO-02/inspection_board.png"
+    },
+    {
+      "id": "ERO-04",
+      "name": "East Cerro Pantanillos Steep Escarpment, Bare Switchbacks & Sediment Fan",
+      "lat": -35.455916,
+      "lon": -72.304115,
+      "google_maps_url": "https://www.google.com/maps/@-35.455916,-72.304115,350m/data=!3m1!1e3",
+      "category": "road_cutbank_and_sediment_fan",
+      "evidence_tier": "[OBS-SAT]+[CALC-DEM]",
+      "visual_or_calc_evidence": "Eastern steep flank (36.5 deg, elev 500 m, LS=38.99) near the U. de Chile station boundary draining to Purapel/Santa Olga headwaters. Esri z18 captures post-2017 sparse replanted rows with wide bare maicillo inter-row soil; Google z18 shows pine canopy recovery on the hillslope, but bright bare switchback logging roads and a pale ~140 m long erosion/sediment fan scar ~250 m south (~-35.4582, -72.3032) remain completely unvegetated.",
+      "dimensions_or_metric": "Slope 36.5 deg; RUSLE LS 38.99; persistent bare switchback roads (~1.0 km) + ~140 x 35 m pale bare erosion/landing scar",
+      "strategic_implication": "Confirms that even when hillslope plantations close canopy after fire, legacy unstabilized logging roads act as permanent hydrological short-circuits delivering sediment directly to headwater quebradas (consistent with Camus Orellana 2020 showing channel sediment flux dominates post-fire yield).",
+      "image_path": "/home/antigravity/pantanillos/discoveries/erosion/ERO-04/inspection_board.png"
+    },
+    {
+      "id": "POND-01",
+      "name": "Existing Perennial Valley-Floor Reservoir (Tranque Pantanillos) off Ruta L-30-M",
+      "lat": -35.44,
+      "lon": -72.3328,
+      "google_maps_url": "https://www.google.com/maps/@-35.440000,-72.332800,300m/data=!3m1!1e3",
+      "category": "perennial_water_pond_and_wetland",
+      "evidence_tier": "[OBS-SAT]+[CALC-DEM]",
+      "visual_or_calc_evidence": "Google z18/z19 CLAHE and Esri z18 BOTH confirm an existing impounded valley-floor pond/tranque holding standing water across wet and dry epochs (sun-glint in Esri dry season; full dark-water pool with submerged woody debris in Google z19) just 45 m north of paved Ruta L-30-M, served by a 4–5 m unpaved truck loop from the highway.",
+      "dimensions_or_metric": "Water body ~105 m x 30–35 m (~0.28–0.32 ha surface area); estimated 3,000–5,000 m3 storage (pending bathymetric sounding [HYP-FIELD]); 45 m from paved Ruta L-30-M; 420 m N of Fundo Pin",
+      "strategic_implication": "Dual high-value asset & regulatory trigger: (1) Immediate Tier-1 helicopter dip-site (bambi bucket) and fire-tanker drafting hub solving Santa Olga's documented 15 km water-haul bottleneck during megafires; (2) Confirms perennial surface-water/wetland hydrology along Ruta L-30-M requiring DGA PAS 156 permitting and strict silt-fence isolation during wind/forestry works.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/erosion/POND-01/inspection_board.png"
+    },
+    {
+      "id": "WET-01",
+      "name": "Fundo Pantanillos Casa Patronal, Perennial Pantanillo Vega Bog & Watershed Divide",
+      "lat": -35.443841,
+      "lon": -72.333293,
+      "google_maps_url": "https://www.google.com/maps/@-35.443841,-72.333293,400m/data=!3m1!1e3",
+      "category": "wetland_vega_and_watershed_divide",
+      "evidence_tier": "[OBS-SAT]+[CALC-DEM]",
+      "visual_or_calc_evidence": "Fundo compound sits at 355 m elevation literally atop the regional Maule/Western-Drainage vs Río Purapel hydrologic divide [CALC-DEM]. Immediately west/NW of the buildings, Google z16 and Esri z16 show an emerald-green moist pantanillo vega meadow (~250 m wide) that stays vivid green even in Esri's summer dry epoch when surrounding slopes desiccate to tan—confirming shallow perennial seepage. Straight ~10–15 m dirt access road connects NE to Ruta L-30-M across a cleared SE pasture/field.",
+      "dimensions_or_metric": "Elevation 355 m; perennial green pantanillo vega pocket ~4–6 ha west of compound; ~420 m S of POND-01; existing ~10–15 m NE access road fuelbreak",
+      "strategic_implication": "Ideal central hub for estate wildfire command, water-pumping integration with POND-01, and zero-excavation wetland conservation buffer; avoid siting heavy wind-farm laydown yards or concrete batching plants on the hydric vega soils west of the compound.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/erosion/WET-01/inspection_board.png"
+    },
+    {
+      "id": "WET-02",
+      "name": "Western Trunk Confluence, Pantanillo Vega Meadows & PAS 156 Crossing Bottleneck",
+      "lat": -35.4408,
+      "lon": -72.3418,
+      "google_maps_url": "https://www.google.com/maps/@-35.440800,-72.341800,400m/data=!3m1!1e3",
+      "category": "pas156_stream_crossing_and_wetland",
+      "evidence_tier": "[OBS-SAT]+[CALC-DEM]",
+      "visual_or_calc_evidence": "Major dendritic confluence ~1.0 km WNW of Fundo Pin where POND-01 drainage meets the southern El Guanaco trunk quebrada. Both Google z16/z18 and Esri z16/z18 show emerald-green flat pantanillo vega pastures (~200–350 m SE and ~200 m NW) flanking a dense native riparian gallery canopy with post-fire gray snags (Google z19 CLAHE) and an existing steep dirt track dropping into the channel.",
+      "dimensions_or_metric": "Major trunk stream junction draining >150–250 ha of western Cerro Pantanillos; riparian native corridor width ~60–110 m; lush vega pockets ~3–4 ha",
+      "strategic_implication": "Critical DGA PAS 156 (Q100 hydraulic culvert/bridge) and CONAF PAS 148 (riparian native forest) regulatory chokepoint. Wind-farm access to western peaks (PK-01, PK-03) should route along upper ridge divides rather than crossing this saturated wetland confluence.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/erosion/WET-02/inspection_board.png"
+    },
+    {
+      "id": "FIRE-01",
+      "name": "Santa Olga Northern WUI — Post-2017 Pine Invasion Fuel Wall vs Missing North Cortafuego",
+      "lat": -35.4457,
+      "lon": -72.288,
+      "google_maps_url": "https://www.google.com/maps/@-35.445700,-72.288000,400m/data=!3m1!1e3",
+      "category": "wildfire_wui_fuel_hazard",
+      "evidence_tier": "[OBS-SAT]+[LIT-SEIA]",
+      "visual_or_calc_evidence": "Multi-epoch comparison (Esri z18 post-2017 sparse saplings vs Google z18/z19 CLAHE) shows explosive post-fire self-seeded Pinus radiata regeneration closing into an unbroken dark-green vertical fuel wall literally 5–15 m north of occupied Santa Olga/Los Aromos rooftops (~-35.4461, -72.2880) with zero maintained mineral-soil cortafuego on the north perimeter—contrasting sharply with the ~40–60 m cleared CONAF firebreak visible south of Ruta L-30-M (Google z16).",
+      "dimensions_or_metric": "Defensible-space gap <5–15 m on north residential edge vs 40–60 m cleared mineral-soil cortafuego south of Ruta L-30-M; 1.6 km E of Fundo Pantanillos/U. de Chile corridor",
+      "strategic_implication": "Extreme WUI conflagration recurrence risk during Dec–Mar drought (29.0 mm total rain; 4.2 high-wildfire-weather hrs/yr with 32.3 m/s peak gusts [CALC-ERA5]). Demonstrates how unmanaged post-2017 pine invasion rebuilds catastrophic crown-fire continuity within 7–9 years—an urgent warning for Fundo Pantanillos' own eastern boundary.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/erosion/FIRE-01/inspection_board.png"
+    },
+    {
+      "id": "FIRE-02",
+      "name": "NW Industrial Sawmill WUI Corridor, Silted Crescent Pond Basin & Orthogonal Firebreak Grid",
+      "lat": -35.424,
+      "lon": -72.346,
+      "google_maps_url": "https://www.google.com/maps/@-35.424000,-72.346000,400m/data=!3m1!1e3",
+      "category": "wildfire_wui_and_pond_rehab",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Positioned ~200 m SW of the major Ruta L-30-M timber/sawmill industrial complex (high-radiation lumber yards similar to Forestal Mallorca destroyed in Jan 2017). Google z18/z19 vs Esri z18 confirms rapid closure of young Pinus radiata surrounding a crescent-shaped pale-grey dry/silted sediment basin/tranque (~95 m x 25 m at -35.4246, -72.3464) bisected by straight 8–12 m orthogonal parcel tracks.",
+      "dimensions_or_metric": "Dry/silted crescent pond basin ~95 m x 25 m (~0.18–0.22 ha); orthogonal parcel firebreak tracks 8–12 m wide; 200 m SW of industrial sawmill yards",
+      "strategic_implication": "High-ROI wildfire defense & erosion upgrade opportunity: desilting/lining this existing ~95 x 25 m crescent basin creates a second ~2,500–3,500 m3 strategic fire pond on the NW estate flank, while widening the orthogonal 8–12 m tracks into 20–30 m shaded fuelbreaks isolates Fundo Pantanillos from industrial sawmill ignitions.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/erosion/FIRE-02/inspection_board.png"
+    }
+  ],
+  "opportunities": [
+    {
+      "title": "Dual-Use Wind-Road + 20–30 m Shaded Fuelbreak & Strategic Fire-Pond Network (POND-01 + FIRE-02)",
+      "value_driver": "Upgrading existing POND-01 (~3,000–5,000 m3, 45 m off Ruta L-30-M) with a dry hydrant, cleared helicopter dip-zone, and gravel drafting pad—plus desilting the existing ~95 x 25 m crescent basin at FIRE-02 (~2,500–3,500 m3)—creates 5,500–8,500 m3 of on-site firefighting water right along the highway, solving Santa Olga's 15 km water-haul bottleneck while co-funding wide 10–14 m wind access roads buffered by 15 m thinned/pruned shaded fuelbreaks (protecting both timber capital and USD 348M wind assets; lowering forestry/wind insurance premiums and boosting community social license).",
+      "feasibility": "HIGH — Both ponds and primary road corridors already exist on satellite imagery [OBS-SAT]; avoids greenfield dam permitting if maintained/rehabilitated within existing footprints (verify DGA water rights/embalse thresholds).",
+      "next_field_step": "Conduct bathymetric depth sounding & DGA water-right/embalse capacity check on POND-01 and FIRE-02 crescent basin; map CONAF/Bomberos helicopter approach clearances and dry-hydrant tie-ins."
+    },
+    {
+      "title": "Turnkey SEIA Erosion-Control & Annual Monitoring Package Aligned with El Guanaco RCA 20240700182/2024",
+      "value_driver": "Atlas Energía SpA is legally bound by RCA 20240700182/2024 to perform annual operational erosion monitoring (rills/cárcavas) and construct corrective barriers/infiltration trenches, plus manage 32 PAS 156 stream crossings. Integrating bio-engineered storm detention (~350 m3 sediment/infiltration basin + 300 m contour zanjas de infiltración + riprap level-spreaders per 0.90 ha turbine pad) cuts modelled wind-pad RUSLE erosion by 95.1% (377.6 -> 18.7 t/ha/yr on p90 slopes [CALC-DEM+ERA5]), preventing costly SMA enforcement sanctions, road washouts, and turbine outage delays.",
+      "feasibility": "HIGH — Standard civil/bio-engineering practices explicitly recognized in the El Guanaco RCA text ('relleno, barreras físicas o zanjas de infiltración').",
+      "next_field_step": "Negotiate easement/lease clauses with Atlas Energía SpA requiring pad-level runoff detention sized to the 117.8 mm 24h storm (604 m3 incremental volume/pad), rock-armored outfalls, and shared annual UAV photogrammetry erosion audits."
+    },
+    {
+      "title": "Zero-Burn Broadcast Harvest-Residue Retention & Post Check-Dam Bio-Engineering (Pino 2008 T3 Protocol)",
+      "value_driver": "Empirical U. de Chile trials on Predio Pantanillos (Pino Sanhueza 2008) proved broadcast scattered harvest residues (T3) converted +46.8 t/ha burned-slash soil loss into -9.1 t/ha net sediment trapping—eliminating burning-induced hydrophobicity and cutting modelled steep-slope RUSLE erosion by 96.1% (199.9 -> 7.7 t/ha/yr on p90 slopes). Pairing broadcast slash with low-cost pine-post check dams (diques de postes) and contour infiltration trenches at ERO-03 and ERO-05 preserves soil depth, site index (timber growth), and FSC/CERTFOR certification compliance.",
+      "feasibility": "HIGH — Uses on-site logging slash and thinnings at minimal incremental CAPEX (~USD 300–600/ha vs >USD 4,000/ha for post-gully civil rehabilitation).",
+      "next_field_step": "Mandate zero-burn broadcast residue spreading and cable/contour-only harvesting on slopes >25 deg in all forestry contractor agreements; immediately install 10–15 wooden post check dams along the 90 m ERO-03 gully and water bars across ERO-05 skidder tracks before May rains."
+    },
+    {
+      "title": "Native Riparian Corridor Buffer Restoration (Bosque Maulino Hydrologic & Fire-Retardant Shields)",
+      "value_driver": "Intact native Bosque Maulino (hualo/riparian gallery forest) cuts modelled hillslope erosion to 0.7–1.5 t/ha/yr (99%+ reduction vs bare clearcut) while acting as higher-moisture, lower-flammability green firebreaks along incised quebradas (WET-01, WET-02, ERO-01). Synergizes directly with Ley 20.283 native-forest subsidies, El Guanaco PAS 148/149 reforestation offsets, and U. de Chile Estación Experimental Pantanillos restoration expertise.",
+      "feasibility": "MEDIUM-HIGH — Existing native gallery remnants already persist in wet quebrada bottoms [OBS-SAT], enabling cost-effective assisted natural regeneration via exotic pine wilding removal.",
+      "next_field_step": "Establish >=30 m (perennial) and >=15 m (intermittent) native riparian exclusion buffers along the 49.9 km stream network; contract U. de Chile Pantanillos forestry team to co-design pine-wilding eradication + hualo/canelo enrichment."
+    }
+  ],
+  "risks_and_constraints": [
+    {
+      "title": "Catastrophic Cárcava Incision Triggered by 117.8 mm Storm on Wind-Turbine Crane Pads & Road Cutbanks",
+      "severity": "HIGH",
+      "regulatory_or_physical_trigger": "Compacting 0.90 ha per 6.6 MW turbine site (CN=92 vs CN=60 forest) amplifies 117.8 mm 24h storm runoff 3.41x (250 -> 854 m3/pad) and peak 1h flow 3.86x (15.4 -> 59.5 L/s), generating ~155 Pa concentrated shear stress on 20 deg granitic maicillo outfalls—38.7x bare critical shear stress (~4 Pa) [CALC-ERA5]+[CALC-DEM]. Triggers mandatory remediation & SMA oversight under El Guanaco RCA 20240700182/2024 annual erosion monitoring commitment.",
+      "mitigation": "Prohibit point-discharge culverts onto slopes >15 deg; construct ~350 m3 vegetated sediment/detention basins + riprap energy dissipators + contour infiltration trenches (zanjas de infiltración) at every pad outfall; hydroseed and coconut-coir-mat all cutbanks/fill slopes immediately post-grading."
+    },
+    {
+      "title": "Active Clearcut Gully Formation & Downslope Skidding on >35 deg Maicillo Slopes (ERO-03, ERO-05)",
+      "severity": "HIGH",
+      "regulatory_or_physical_trigger": "Visual audit [OBS-SAT] confirms an active ~90 m gully + bare maicillo scar on a 37.0 deg fresh clearcut (ERO-03) and 6–8 downslope skidder tracks across a fresh ~5–6 ha clearcut on a 35.8 deg slope (ERO-05). Under 17.8 days/yr >20 mm and 7.2 days/yr >40 mm [CALC-ERA5], bare steep clearcuts lose 200–720+ t/ha/yr and risk rapid headcut retreat into adjacent roads/quebradas.",
+      "mitigation": "Emergency pre-winter stabilization (before May): install wooden post check dams (diques de postes) + brush fascines in ERO-03 gully, cut diagonal water bars every 20 m on ERO-05 skidder tracks, spread harvest residues broadcast (no burning), and ban conventional ground-skidder clearcutting on slopes >25 deg."
+    },
+    {
+      "title": "Megafire Recurrence Driven by Unmanaged Post-2017 Pinus radiata Invasion Along WUI Boundaries (FIRE-01, FIRE-02)",
+      "severity": "HIGH",
+      "regulatory_or_physical_trigger": "Four-month Dec–Mar drought (29.0 mm total rain), 32.3 m/s max 10 m wind gusts [CALC-ERA5], and hyper-dense post-2017 pine regrowth closing within 5–15 m of Santa Olga homes (FIRE-01) and NW sawmill yards (FIRE-02) [OBS-SAT]. If re-burned, Camus Orellana (2020) proves hillslope erosion spikes 14.6x (19.2 -> 280.0 t/ha/yr) and native Bosque Maulino loses vegetative resprouting capacity (Promis, U. de Chile 2023 [LIT-SEIA]).",
+      "mitigation": "Construct and annually maintain 20–30 m mineral-soil + shaded perimeter fuelbreaks along Ruta L-30-M, eastern Santa Olga/U. de Chile interface, and NW sawmill boundary; mechanically thin/remove invasive pine wildings inside native quebradas; operationalize POND-01 and rehabilitated FIRE-02 pond for rapid CONAF/Bomberos suppression."
+    },
+    {
+      "title": "DGA PAS 156 Hydraulic Crossing Permitting & Hydric Wetland (Pantanillo) Constraints (POND-01, WET-01, WET-02)",
+      "severity": "MEDIUM",
+      "regulatory_or_physical_trigger": "High drainage density (1.58 km/km2; 49.9 km of streams >=15 ha [CALC-DEM]) and perennial valley-floor wetlands/ponds (POND-01, WET-01, WET-02 [OBS-SAT]). Precedent: Parque Eólico El Guanaco required 32 separate PAS 156 hydraulic crossing designs (badenes, alcantarillas, cable protections) plus CONAF PAS 148 native riparian permits [LIT-SEIA]. Unpermitted fill or culvert undersizing risks DGA fines and winter road failure.",
+      "mitigation": "Route primary wind/forestry haul corridors along dry interfluve ridges to minimize channel crossings; size all unavoidable crossings to Q100 peak flow + 30% debris/sediment bulking factor; enforce >=30 m zero-machinery buffers around WET-01/WET-02 vegas and POND-01."
+    },
+    {
+      "title": "Methodological Risk: Uncalibrated RUSLE Underprediction of Gully & Channel Sediment Yield",
+      "severity": "MEDIUM",
+      "regulatory_or_physical_trigger": "Pino Sanhueza (2008) on Predio Pantanillos demonstrated raw uncalibrated RUSLE underpredicted measured erosion-pin soil loss by >1 order of magnitude on gentle forest plots, and Camus Orellana (2020) showed channel erosion in Santa Olga generates 2x–14x more sediment than sheet/rill hillslope erosion alone [LIT-SEIA]. Relying solely on textbook RUSLE misses concentrated gully (cárcava) and road-cutbank failure.",
+      "mitigation": "Pair RUSLE hazard mapping with process-based WEPP/critical-shear-stress checks on all concentrated road/pad outfalls and annual high-resolution RTK-UAV DEM-of-Difference (DoD) volumetric change detection to satisfy El Guanaco RCA monitoring rigorously."
+    }
+  ],
+  "data_gaps_for_fieldwork": [
+    "Soil pit (calicata) & laboratory geotechnical/pedological verification across Fundo Pantanillos ridges vs valleys to confirm exact boundaries between CIREN Asociación Treguaco (Inceptisol), Asociación Alto Colorado, and granitic maicillo Alfisols (Serie Maule/Cauquenes), measuring site-specific organic matter, texture, saturated hydraulic conductivity (Ks), and critical shear stress (tau_c) [HYP-FIELD].",
+    "High-resolution UAV LiDAR / photogrammetry survey (<=10 cm GSD) of ERO-01..ERO-05 (especially ERO-03 90 m gully and ERO-05 skidder tracks) to establish baseline 3D gully volumes, headcut depths, and sub-meter DEM-of-Difference monitoring benchmarks [HYP-FIELD].",
+    "Bathymetric sounding, spillway structural inspection, seasonal summer water-level gauging, and DGA water-right/embalse regulatory audit of POND-01 (~105 x 35 m) and the silted crescent basin at FIRE-02 (~95 x 25 m) to confirm usable firefighting storage volumes [HYP-FIELD].",
+    "Wetland & perennial spring delineation (flora indicadores + piezometer/auger hydric soil checks) across WET-01 and WET-02 pantanillo vegas to establish exact DGA PAS 156 and CONAF PAS 148 exclusion boundaries before wind-road layout finalization [HYP-FIELD].",
+    "Sub-hourly pluviograph / IDF storm-intensity verification (e.g., DGA Constitución / Nirivilo / U. de Chile Pantanillos gauge records) to refine the assumed 28 mm/h peak 1h storm intensity used in the 117.8 mm 24h wind-pad hydraulic sizing [HYP-FIELD].",
+    "Joint field fuel-load & defensible-space audit with CONAF Maule, U. de Chile Estación Experimental Pantanillos, and Atlas Energía SpA along the eastern Santa Olga (FIRE-01) and NW sawmill (FIRE-02) perimeters [HYP-FIELD]."
+  ],
+  "sources": [
+    "Pino Sanhueza, S. C. (2008). Estimación de Pérdidas de Suelo en Tres Situaciones de Manejo de Residuos Post-Cosecha, Usando el Modelo RUSLE, en el Predio Pantanillos, VII Región. Tesis Ing. Forestal (Prof. Guía G. Mancilla), Universidad de Chile — https://repositorio.uchile.cl/handle/2250/105007",
+    "Camus Orellana, J. P. (2020). Evaluación de la erosión desencadenada por el incendio 2017 en la subcuenca de Santa Olga, secano interior de la región del Maule (GeoWEPP calibrated vs Quebrada Pasitos Santa Olga). Tesis (Prof. Guía M. Galleguillos), Universidad de Chile — https://repositorio.uchile.cl/handle/2250/189211",
+    "Marambio Henríquez, C. A. (2010). Estrés hidráulico crítico para la remoción de partículas en suelos bajo distintas coberturas forestales, en el predio Pantanillos, VII Región. Tesis (Mancilla, Fuentes, Kremer), Universidad de Chile / INFOR — https://bibliotecadigital.infor.cl/entities/publication/92dabbfa-b876-43e8-96c0-7c85fdede453",
+    "Saldías Peñafiel, M. G. (2017). Programa de Investigación en Restauración de Bosque Maulino. Caso de Estudio Predio Pantanillos, Región del Maule, Chile (CIREN Asociación Treguaco & Alto Colorado soil tables, watershed & flora baseline). Tesis Magíster, Universidad de Chile — https://mascn.forestaluchile.cl/wp-content/uploads/2017/01/Mar%C3%ADa-Gabriela-Sald%C3%ADas.pdf",
+    "SEIA / O2B Ficha Integrada — Parque Eólico El Guanaco (RCA 20240700182/2024, Atlas Energía SpA: 7 PAS including PAS 156, 26 Voluntary Commitments including annual erosion monitoring & corrective barriers/infiltration trenches) — https://plataforma.o2b.cl/BD/Pro_1713231551_2161891759.html",
+    "Baqua Ingeniería (2022–2023). Permiso Ambiental Sectorial 156 Parque Eólico El Guanaco (32 stream-crossing hydraulic works: badenes, alcantarillas, MV/LAT protections) — https://baqua.cl/proyectos/permiso-ambiental-sectorial-156-parque-eolico-el-guanaco/",
+    "CIREN / SitRural (2024). Comuna de Constitución — Recursos Naturales (climate, SERNAGEOMIN geology, CIREN 2014 soils, CONAF 2012–2017 wildfire stats: 281 fires, 81,501.7 ha burned) — https://www.sitrural.cl/wp-content/uploads/2024/04/Constitucion_rec_nat.pdf",
+    "CIREN (2012). Estudio Agrológico Región del Maule, Publicación CIREN N° 178 (Asociación Treguaco, Asociación Alto Colorado, Serie Maule) & UFRO CHI2 Río Cauquenes/Secano Costero Soil Synthesis — https://chi2.ufro.cl/Cauquenes/",
+    "Bonilla, C. A., Reyes, J. L., & Magri, A. (2010). Water erosion prediction using the Revised Universal Soil Loss Equation (RUSLE) in a GIS framework, Central Chile. Chilean Journal of Agricultural Research 70(1):159–169 — https://biblioteca.inia.cl/handle/20.500.14001/41763",
+    "CIPER Chile (2017). La grave crisis de agua en los pueblos arrasados por el fuego (Santa Olga 15 km fire-tanker water haul deficit during 2017 Las Máquinas megafire) — https://www.ciperchile.cl/2017/01/31/la-grave-crisis-de-agua-en-los-pueblos-arrasados-por-el-fuego/",
+    "Universidad de Chile, Facultad de Ciencias Forestales (2023). El complejo trabajo de reforestación de la Estación Experimental Pantanillos tras los megaincendios (Prof. Álvaro Promis & Prof. Roberto Garfias) — https://forestal.uchile.cl/noticias/210767/el-complejo-trabajo-de-reforestacion-en-pantanillos",
+    "Río Purapel Hydrography & Sediment Stabilization Studies (Wikipedia / U. de Talca C. Sangüesa & A. Ibáñez via CORMA/La Tercera 2021) — https://es.wikipedia.org/wiki/R%C3%ADo_Purapel ; https://www.corma.cl/blog/estudio-revela-inesperado-impacto-de-plantaciones-forestales-en-cuenca-de-rio-purapel-en-maule/"
+  ],
+  "supporting_artifacts": {
+    "watershed_and_erosion_map": "/home/antigravity/pantanillos/discoveries/erosion/watershed_rusle_fire_map.png",
+    "quantitative_model_metrics": "/home/antigravity/pantanillos/discoveries/erosion/hydro_rusle_metrics.json",
+    "quantitative_model_script": "/home/antigravity/pantanillos/discoveries/erosion/hydro_rusle_calc.py"
+  }
+}

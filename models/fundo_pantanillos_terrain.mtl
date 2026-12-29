@@ -1,0 +1,5 @@
+newmtl terrain_sat
+Ka 0.25 0.25 0.25
+Kd 1.0 1.0 1.0
+Ks 0.05 0.05 0.05
+map_Kd fundo_pantanillos_satellite.jpg

@@ -1,77 +1,59 @@
-# Recursive Prompt Architecture Evolution (`v0` -> `v1` -> `v2` -> `v3 SOTA`)
+# Recursive Prompt Architecture Evolution — Fundo Pantanillos (`v0` -> `v1` -> `v2` -> `v3 SOTA`)
 
-This document records the structured, multi-pass recursive prompt-engineering audit performed to elevate the raw `/swarm` Atacama geoglyph discovery prompt into a state-of-the-art (SOTA), reproducible multi-agent remote-sensing architecture calibrated for **Gemini 4 (`gemini-4-neon` high / `gemini-4-hydrogen` leaves)** inside **Google Antigravity**.
-
----
-
-## Pass 0 — Raw Prompt Failure-Mode Audit (`v0`)
-
-### Original Prompt
-> `/swarm Help me discover undocumented geoglyphs in the Atacama Desert (northern Chile / southern Peru / southwest Bolivia) ... Use Google Maps / Google Earth satellite imagery ... Prioritize speed and surface a small number (3-6) of the best candidates quickly.`
-
-### Seven Structural Failure Modes Identified
-1. **Hallucinated-Coordinate Trap (No Grounded Imagery Contract):** Without a deterministic tile-fetching + pixel-to-coordinate tool contract, LLM agents default to reciting coordinates from pretraining memory (known sites, approximate town centers, or fabricated decimals) rather than inspecting live sub-meter imagery.
-2. **Unbounded Search Space (>105,000 km²):** "Atacama plateau and surrounding pampas" covers an immense hyper-arid basin where >92% of flat salt flats, sand sheets, and alluvial plains contain zero geoglyphs. Unconstrained scanning burns turns and context.
-3. **Missing Archaeomorphological Priors:** Real Andean geoglyphs (Briones 2006; Núñez 1976; Clarkson & Briones) exhibit strong spatial predictability: >90% lie on **10°–35° dark desert-varnish hillslopes** overlooking prehistoric inter-zonal caravan corridors (*senderos troperos*), trail bifurcations, passes (*abras/portezuelos*), and quebrada amphitheaters.
-4. **No Formal False-Positive Exclusion Taxonomy:** In northern Chile and southern Peru, modern anthropic scars routinely mimic geoglyphs at low zoom: mining exploration trenches (*calicatas*), 4×4/Dakar tire tracks, abandoned *oficina salitrera* foundations, seismic survey grids, borrow pits, and natural yardangs/rills.
-5. **Unverifiable Novelty Claims:** Relying on vague model recall of "UNESCO lists or known inventories" fails to filter out lesser-known published complexes (Chiza, Tiliviche, Chug-Chug, Cerro Mono, Calate, Alto Barranco, Pampa de Siguas, Sajama core).
-6. **Single-Sensor / Single-Zoom Fragility:** JPEG compression artifacts, steep-angle shadows, or ephemeral surface moisture on a single tile source easily trigger false positives.
-7. **Confirmation Bias (Coupled Scout + Judge):** Having the same worker both propose and score candidates inflates confidence scores and lets weak natural landforms pass into the final report.
+This document records the 4-pass recursive prompt-engineering transformation adapting our SOTA remote-sensing swarm methodology from a **broad 105,000 km² single-domain discovery sweep (Atacama)** into a **hyper-focused 1,100 ha multi-disciplinary estate intelligence & technical due-diligence swarm** for **Fundo Pantanillos** (Constitución, Región del Maule, Chile; reference pin `-35.443841, -72.333293`).
 
 ---
 
-## Pass 1 — Multi-Agent Topology & Gemini-4 Prompt Calibration (`v1`)
+## Pass 0 — Raw Request Failure-Mode Audit (`v0`)
 
-### Architectural Upgrades
-- **Swarm Topology (Fan-Out + Independent Adversarial Gate):**
-  - **Coordinator (`gemini-4-neon-high`):** Owns corridor decomposition, exclusion catalog integrity, cross-sector deduplication, and final synthesis.
-  - **4 Regional Scout Workers (Parallel, `workspace: inherit` with disjoint output directories):**
-    - `scout-tarapaca`: Northern Tarapacá & Quebrada Interfluves (Tana, Camiña, Aroma, Suca upper benches, Huatacondo).
-    - `scout-loa`: Río Loa Canyon, Salar de Llamara, Toco & Coastal Cordillera caravan passes (Antofagasta).
-    - `scout-peru`: Southern Peru hyper-arid valley flanks (Sama, Locumba, Osmore/Moquegua, Clemesí, Tambo).
-    - `scout-altiplano`: Arica hinterland (Vítor, mid-Camarones, Codpa approaches) & SW Bolivia peripheral slopes outside the 25 km Sajama core.
-  - **Independent Red-Team Verifier (`verifier`, fresh context, no scout conversation history):** Receives ONLY candidate coordinates + scout hypotheses, re-fetches dual-sensor z16/z18/z19 imagery, runs quantitative exclusion & literature checks, and applies a strict 100-point rubric with hard rejection gates.
-- **Gemini-4 Prompt Engineering Rules Applied:**
-  - **Long static context first, dynamic sector task last** (enables 4,096+ token implicit prompt caching across sibling workers).
-  - **Single non-contradictory rule set** (no duplicate ban lists; clear positive morphometric cues + explicit negative scope).
-  - **Typed JSON output schema** for every worker handoff so findings are machine-auditable and merge cleanly without prose drift.
+### Raw Objective
+> *"Repeat the Atacama swarm on Fundo Pantanillos (~1,100 ha west of Estación Experimental Dr. Justo Pastor León, extending north of the road). Look online for exact dimensions/coordinates; study every viable topic (geology, minerals, erosion, wind/eolic development with hilltop towers, archaeology, ecology); recursively improve the prompt to SOTA."*
 
----
-
-## Pass 2 — Remote-Sensing & Domain Hardening (`v2`)
-
-### Empirical Gate-1 Calibration (Cerro Unitas Positive Control)
-Before scanning undocumented terrain, we empirically fetched `z=17` Google Satellite and Esri World Imagery mosaics over the Atacama Giant (`-19.9491, -69.6339`). Findings locked directly into the prompt:
-- **Optimal Multi-Scale Resolution Ladder:**
-  - `z=17` (~1.1 m/px, 5×5 mosaic = ~1.4 km × 1.4 km): Corridor reconnaissance & CV contact-sheet pre-screening.
-  - `z=18` (~0.55 m/px): Motif morphology, symmetry, and technique verification (extractive vs. additive vs. mixed).
-  - `z=19` (~0.28 m/px + LAB-CLAHE enhancement): Micro-detail verification (piled stone berms vs. bulldozer spoil heaps, tire-track double-ruts vs. hand-scraped edges).
-  - `z=16` (~2.2 m/px): Wide macro-context audit to detect adjacent mines, gravel roads, drill pads, or *oficinas salitreras*.
-- **Dual-Sensor Persistence Mandate:** Every candidate MUST be independently visible in **both Google Satellite AND Esri World Imagery** (different capture dates & solar azimuths). Single-sensor features are automatically rejected.
-- **100-Point Archaeological Plausibility & Novelty Rubric:**
-  - Morphology & Deliberate Geometry (0–25 pts)
-  - Technique Consistency: Extractive / Additive / Mixed (0–20 pts)
-  - Archaeomorphological Terrain & Caravan Context (0–15 pts)
-  - Modern-Artifact Exclusion Margin (0–20 pts — hard zero/reject if modern tracks, mining cuts, or foundations explain the feature)
-  - Dual-Sensor Multi-Zoom Persistence (0–10 pts)
-  - Documented-Site Novelty & Literature Clearance (0–10 pts — hard reject if inside `known_geoglyphs.json` buffer or found in CMN/literature search)
-  - **Admission Threshold:** `>= 75 / 100` for Tier-1 Strong Candidate; `65–74` for Tier-2 Plausible/Needs Field Check; `< 65` REJECTED.
+### Six Structural Failure Modes When Naively Porting a Desert-Discovery Prompt to a 1,100 ha Coastal-Range Forestry Estate
+1. **Scale Inversion Error (Wide-Search vs. Deep-Stack):** At 105,000 km², the bottleneck is *spatial recall*. At **1,100 ha (~11 km²)**, every single hectare can be inspected at `0.25–0.50 m/px`; the real bottleneck is **cross-disciplinary quantitative depth** (DEM slopes, 5-year hourly wind roses, RUSLE erosion factors, SEIA regulatory constraints, and geotechnical bedrock/saprolite limits).
+2. **Cadastre & Boundary Hallucination Trap:** Private rural Chilean *fundos* rarely publish full CBR (*Conservador de Bienes Raíces*) polygon shapefiles on the open web. An unconstrained agent either invents fake parcel vertices or conflates the **~380–410 ha Estación Experimental Dr. Justo Pastor León** (donated 1978 to Universidad de Chile) with the remaining **~1,100 ha León family Fundo Pantanillos** (straddling Ruta L-30-M to the north and Cerro Pantanillos to the south).
+3. **Unquantified "Hand-Wavy" Domain Claims:** Without live numerical telemetry (AWS Terrarium DEM + ERA5 100 m hourly wind/precipitation archive), agents write generic textbook prose ("Constitución has good wind and granitic erosion") instead of site-calibrated elevation peaks, Weibull `k/c` parameters, wind power density (`W/m²`), RUSLE topographic LS hotspots, and exact coordinates of visible ridge towers and active gullies (*cárcavas*).
+4. **Siloed Discipline Blindness (Missing Cross-Domain Conflicts):** On a 1,100 ha forestry + wind-development estate, the highest-value insights live at **domain intersections**:
+   - *Wind × Geology/Erosion:* Ridge-top turbine pads and 15 m-wide crane access roads cut into deeply weathered coastal granite (*maicillo/grus*) can trigger catastrophic gully erosion (*cárcavas*) and foundation settlement if sited on high-LS slopes without drainage engineering.
+   - *Wind × Ecology/SEIA:* Native *Bosque Maulino* remnants (*Nothofagus glauca* / hualo, *N. alessandrii* / ruil, *Lapageria rosea* / copihue) and raptor nesting corridors (*Buteo ventralis*) directly govern PAS 148/149 permits and DIA vs. EIA pathways (as proven by the July 2026 *Viento Pacífico Verde* EIA and the approved *Parque Eólico El Guanaco / El Maucho* RCA `20240700182/2024` centered at `-35.4550, -72.3344`).
+   - *Forestry × Wildfire × Wind:* Post-2017 *Las Máquinas / Santa Olga* megafire pine regeneration creates severe fuel continuity across ridge corridors unless managed via strategic fuelbreaks integrated with wind-farm road networks.
+5. **Single-Date Optical Blindness in Forested Terrain:** Unlike hyper-arid desert rock, temperate coastal forestry estates change rapidly via timber harvesting, post-fire regrowth, and road construction. Multi-epoch comparison between **Google Satellite** and **Esri World Imagery** reveals recent clearcuts, new met-mast pads, and active erosion progression!
+6. **Uncorrelated Verification Bias:** Without an independent red-team auditor checking specialist claims against raw `z18`/`z19` crops, DEM arrays, and public SEIA/academic sources, optimistic engineering or mineral claims slip through unchallenged.
 
 ---
 
-## Pass 3 — SOTA Production Architecture (`v3` — Current System)
+## Pass 1 — Multi-Disciplinary Swarm Topology & Gemini-4 Calibration (`v1`)
 
-Instead of a standalone text prompt that relies on fragile manual browser clicking, `v3` fuses the SOTA `/swarm` prompt with deterministic repository tooling:
+### Architecture Shift: Geographic Sharding → Functional Domain Sharding + Shared Quantitative Baseline
+Instead of splitting the 1,100 ha estate into 4 geographic quadrants (which would fragment watersheds, wind corridors, and geological units), we pre-compute a **shared deterministic quantitative baseline** (`terrain_metrics.json`, `wind_climate_report.json`, calibrated DEM/slope/TWI maps) and fan out **5 domain-specialist workers** in parallel (`workspace: inherit`, strictly disjoint folders under `discoveries/<domain>/`):
 
-| Layer | File | Role |
+| Worker | Discipline Owned | Core Empirical Inputs |
 | :--- | :--- | :--- |
-| **Executable Master Prompt** | `prompts/sota_swarm_prompt.md` | Copy-paste production `/swarm` prompt with shared briefing header, worker schemas, and verification gates |
-| **Always-On Agent Rules** | `AGENTS.md` | Ultra-lean repo invariants loaded automatically in every Antigravity session |
-| **Reusable Skill** | `.agents/skills/atacama-geoglyph-scout/SKILL.md` | Progressive-disclosure workflow for scouting, inspecting, and red-team auditing geoglyphs |
-| **Exclusion & Corridor Data** | `data/known_geoglyphs.json`, `data/target_corridors.json` | Spatial buffers for 20 major documented complexes + 34 archaeomorphological waypoints |
-| **Deterministic Imagery Harness** | `scripts/tile_engine.py`, `scripts/scanner.py`, `scripts/verify_candidate.py` | Calibrated Google+Esri fetcher, CV anomaly contact-sheet generator, 6-panel verification board builder |
+| `spec-cadastre` | Boundaries, Cadastre & Land-Use Geometry | Online U. de Chile/SEIA/CBR clues + `z14`–`z17` Google/Esri multi-epoch mapping + DEM watershed divides |
+| `spec-wind` | Eolic Resource, Ridge Towers & Turbine Siting | 5-yr ERA5 100 m wind rose/Weibull + DEM ridge speed-up + `z19` hilltop met-mast/pad visual scan + `El Guanaco / El Maucho` RCA `20240700182/2024` |
+| `spec-geology` | Geology, Mineralogy & Geotechnics | Coastal Batholith (*Batolito Costero*) / *grus-maicillo* literature (`Invest. Geogr. 2000`) + `z18/z19` outcrop/quarry/borrow-pit audit + industrial mineral & foundation assessment |
+| `spec-erosion` | Erosion, Hydrology, Soils & Wildfire Hazard | DEM RUSLE LS + TWI + ERA5 storm rainfall + `z18/z19` visual gully (*cárcava*), clearcut, *pantanillo* wetland & post-2017 firebreak audit |
+| `spec-heritage-eco` | Archaeology, Heritage & Biodiversity / SEIA | `z18/z19` historic structure/heritage scan + native *Bosque Maulino* canyon refugia mapping + SEIA PAS 148/149/156/CMN & avifauna/carbon-credit audit |
+| `verifier-pantanillos` | Independent Red-Team & Cross-Domain Synthesizer | Fresh-context audit of all 5 reports, visual spot-checks of reported lat/lons, confidence grading (`VERIFIED` / `INFERRED` / `NEEDS_FIELD_CHECK`), and Cross-Domain Conflict/Synergy Matrix |
 
-### Why This Reaches SOTA
-1. **Zero Hallucinated Coordinates:** Every coordinate is derived mathematically from an inspected pixel (`pixel_to_latlon`) on a saved satellite image.
-2. **CV + Multimodal VLM Synergy:** OpenCV DoG/Hough/blob pre-screening surfaces high-contrast hillslope anomalies across tens of km² in seconds, while Gemini-4 vision evaluates archaeological morphology at human-expert fidelity.
-3. **Adversarial Ground-Truth Hygiene:** Decoupled red-team verification across two satellite providers, three zoom levels, spatial exclusion buffers, and bilingual (`ES`/`EN`) literature search eliminates the confirmation bias that plagues single-agent remote-sensing prompts.
+---
+
+## Pass 2 — Empirical Grounding & Epistemic Calibration (`v2`)
+
+### Hard Epistemic Tiering (Anti-Hallucination Contract)
+Every factual claim across all 5 domains MUST carry an explicit evidence tier:
+- **`[OBS-SAT]`** — Directly observed and coordinate-pinned on fetched `z18`/`z19` Google Satellite and/or Esri World Imagery tiles (`view_file` verified).
+- **`[CALC-DEM]` / `[CALC-ERA5]`** — Mathematically computed from live AWS Terrarium elevation rasters or 5-year (2021–2025) Open-Meteo ERA5 hourly reanalysis arrays.
+- **`[LIT-SEIA]`** — Sourced from verified public records (SEIA RCA `20240700182/2024`, Universidad de Chile theses, *Investigaciones Geográficas*, SERNAGEOMIN, Reforestemos).
+- **`[HYP-FIELD]`** — Scientifically grounded hypothesis requiring on-site measurement (e.g., CBR title deeds/SII shapefile for exact legal fence line, borehole SPT for turbine foundations, mast-calibrated wind shear, or ground pedestrian survey for *ruil* / *piedras tacitas*).
+
+### Boundary Honesty Rule
+Because private Chilean rural CBR polygons are behind paywalled notary/SII registries, `spec-cadastre` MUST explicitly distinguish:
+1. **Verified Legal/Historical Anchors** (1,500 ha historic León family estate minus 380–410 ha 1978 donation to U. de Chile = ~1,100 ha remaining; Ruta L-30-M corridor; Santa Olga / La Pitra / San Ramón / Cerro Pantanillos / Río Purapel).
+2. **High-Confidence Visual Operational Footprint** (delineated from clearcut harvest blocks, perimeter firebreaks, ridge boundaries, and contrast with the U. de Chile restoration block to the east and San Ramón parcels to the NW — clearly labeled as an *estimated operational polygon pending CBR/SII ROL verification*).
+
+---
+
+## Pass 3 — SOTA Executable Estate-Intelligence System (`v3`)
+
+Fuses the production `/swarm` master prompt (`prompts/sota_swarm_prompt.md`) with three deterministic Python scientific modules (`scripts/terrain_dem.py`, `scripts/wind_climate.py`, `scripts/imagery_inspector.py`), `AGENTS.md`, and a reusable Antigravity skill (`.agents/skills/pantanillos-site-intelligence/SKILL.md`), transforming a 1,100 ha forestry estate into a **quantitative, investment- and engineering-grade digital twin** in one autonomous swarm run.

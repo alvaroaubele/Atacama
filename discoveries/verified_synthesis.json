@@ -1,0 +1,413 @@
+{
+  "audit_metadata": {
+    "audit_date_utc": "2026-12-29",
+    "auditor_agent": "verifier-pantanillos",
+    "estate_name": "Fundo Pantanillos (Constitución, Región del Maule, Chile)",
+    "anchor_pin_wgs84": {
+      "lat": -35.443841,
+      "lon": -72.333293,
+      "elev_m": 355.0,
+      "google_maps_url": "https://www.google.com/maps/@-35.443841,-72.333293,400m/data=!3m1!1e3"
+    },
+    "reports_audited": [
+      "discoveries/cadastre/report.json",
+      "discoveries/wind/report.json",
+      "discoveries/geology/report.json",
+      "discoveries/erosion/report.json",
+      "discoveries/heritage_eco/report.json",
+      "data/terrain_metrics.json",
+      "data/wind_climate_report.json"
+    ],
+    "audit_summary": "Independent adversarial audit of all 5 specialist reports, 2 shared quantitative baselines, 16 dual-sensor z18/z19 inspection boards, and 3 diagnostic synthesis maps. All ERA5 wind/climate, SCS-CN 117.8 mm storm runoff (3.41x amplification, +603.7 m3/pad), and polygon shoelace calculations verified mathematically within <0.3%. Major red-team audit catches: (1) TRIPLE CROSS-DOMAIN MISATTRIBUTION on the newly constructed 140.1 deg SE 2x66 kV lattice tower corridor (TWR-N1..N4, all 4 inside the North Block): spec-cadastre misidentified TWR-N1 as a forestry logging landing (CAD-03, DOWNGRADED), spec-geology misidentified TWR-N3 as a forestry borrow/landing cut (GEO-05, CONFIRMED_WITH_CAVEAT), and spec-erosion falsely claimed TWR-N3 was a 'persistent multi-epoch road cutbank slump' across both Google and Esri epochs when it is absent in Esri z18 (ERO-02, DOWNGRADED); (2) CADASTRAL × WIND SCOPE RECONCILIATION: only 2 of spec-wind's 6 ranked wind zones (Z1 PK-05/PK-08 and Z4 PK-12/PK-11) sit inside or straddling spec-cadastre's estimated 1,108.9 ha operational envelope (~40-66 MW realistic on-estate utility envelope vs ~130-165 MW across the 6,468 ha DEM study bbox), while Z2, Z3, Z5, Z6 and all 3 pre-graded pads (PAD-S1, PAD-S2, PAD-N3) sit 418-1,547 m outside; (3) OFF-ESTATE ASSET BOUNDARY CHECKS: FIRE-02 (1,174 m W), ERO-05 (1,016 m W), ERO-04 (inside U. de Chile station), HER-02 Cascada Las Raíces (399 m NW), and ERO-03 (133 m W on the contested CAD-05 border) sit outside the estimated operational polygon and require CBR/SII title verification or neighbor partnerships prior to capital deployment.",
+    "visual_spot_checks": [
+      {
+        "id": "WIND-TWR-N3",
+        "domain": "wind",
+        "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/TOWER-LINE-SE2/inspection_board.png",
+        "verdict": "CONFIRMED",
+        "auditor_note": "Unmistakable 4-leg pyramidal steel lattice HV pylon erected in the center of a freshly graded ~30x20 m pale earth pad with new ~50 m spur in Google z19 CLAHE; completely absent in Esri z18 (older clearcut slope). Collinear within 0.6 m of the exact 140.1 deg SE TWR-N1..TWR-N4 axis and located squarely INSIDE spec-cadastre's North Block."
+      },
+      {
+        "id": "WIND-TWR-N4",
+        "domain": "wind",
+        "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/TWR-N4-SE4PAD/inspection_board.png",
+        "verdict": "CONFIRMED",
+        "auditor_note": "Crystal-clear erected steel lattice HV pylon with two distinct cross-arms casting a sharp SW shadow across the forestry track on a brand-new ~30x25 m cleared pad in Google z19 CLAHE; completely absent in Esri z18 (intact pine rows). Located 601.0 m SE of TWR-N3 along 140.2 deg SE, INSIDE the eastern flank of spec-cadastre's North Block."
+      },
+      {
+        "id": "WIND-TWR-N1",
+        "domain": "wind",
+        "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PAD-N1-PK12SE/inspection_board.png",
+        "verdict": "CONFIRMED",
+        "auditor_note": "Brand-new ~110 m spur and ~35x25 m cleared pad with four symmetric square concrete/excavated tower footing pits in a 2x2 grid cleanly resolved in Google z19 CLAHE; completely absent in Esri z18 (continuous canopy). Sits 255.6 m SE of PK-12 summit inside the North Block."
+      },
+      {
+        "id": "WIND-TWR-N2",
+        "domain": "wind",
+        "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PAD-N2-PK12S/inspection_board.png",
+        "verdict": "CONFIRMED",
+        "auditor_note": "Brand-new ~250 m spur and ~30x30 m polygonal cleared pad with four square tower footing excavations clearly visible in Google z19 CLAHE; absent in Esri z18. Collinear within 0.2 m of the 140.1 deg SE line, 261.1 m SE of TWR-N1 and 357.6 m ENE of ECO-01 centroid."
+      },
+      {
+        "id": "WIND-PAD-S1",
+        "domain": "wind",
+        "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PAD-S1-CIRCLE/inspection_board.png",
+        "verdict": "CONFIRMED_WITH_CAVEAT",
+        "auditor_note": "Visual claim confirmed: persistent ~45 m circular cleared earth pad at the end of a straight ~120 m spur in both Google z19 CLAHE and Esri z18, with no guyed met-mast shadow resolved. CRITICAL CADASTRAL CAVEAT: located 1,084 m WEST outside spec-cadastre's estimated 1,108.9 ha envelope (west of the CAD-05 -72.3525 harvest boundary); cannot be assumed available for zero-clearing León met-mast deployment without CBR title proof."
+      },
+      {
+        "id": "WIND-PAD-S2",
+        "domain": "wind",
+        "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PAD-S2-RECT/inspection_board.png",
+        "verdict": "CONFIRMED_WITH_CAVEAT",
+        "auditor_note": "Visual claim confirmed: crisp ~35x35 m rectangular pad persistent in Esri z18, with Google z19 CLAHE capturing active timber harvesting featuring two yellow tracked heavy machines and one red pickup directly on the pad. CRITICAL CADASTRAL CAVEAT: lies 797 m WEST outside spec-cadastre's estimated envelope; likely belongs to neighboring industrial forestry operator."
+      },
+      {
+        "id": "CAD-03",
+        "domain": "cadastre",
+        "image_path": "/home/antigravity/pantanillos/discoveries/cadastre/CAD-03_north_l30m_massif/inspection_board.png",
+        "verdict": "DOWNGRADED",
+        "auditor_note": "CROSS-DOMAIN MISATTRIBUTION CORRECTED: The bright freshly excavated bare-soil spur and pad in the SE corner of CAD-03 Google z18 Raw (called a '~90 m x 30 m commercial logging landing / cancha de acopio' by spec-cadastre) is visually identical to and only 49.3 m from WIND-TWR-N1 (-35.42525, -72.32275) — the brand-new 4-leg concrete footing pad for the 2x66 kV transmission line. Active clearcutting DOES occur 350-500 m NE/SE in z16 Context, so North Block forestry activity remains valid, but CAD-03's primary earthwork feature is reclassified from forestry landing to HV transmission construction."
+      },
+      {
+        "id": "GEO-05",
+        "domain": "geology",
+        "image_path": "/home/antigravity/pantanillos/discoveries/geology/boards/GEO-05_north_ridge_outcrop/inspection_board.png",
+        "verdict": "CONFIRMED_WITH_CAVEAT",
+        "auditor_note": "The 39.0 deg NW-facing structural scarp separating the northern ridge from native broadleaf quebrada and the bright ~35x25 m cream-buff maicillo excavation SE of the crosshair ARE visually confirmed and remain a prime field exposure for saprolite/kaolin inspection. CAVEAT/CORRECTION: the crescentic SE excavation (~-35.4307, -72.3173, only 10.6 m from WIND-TWR-N3) is NOT a forestry borrow/landing cut — it is the newly graded 66 kV steel lattice tower pad WIND-TWR-N3, completely absent in Esri z18 Raw."
+      },
+      {
+        "id": "ERO-02",
+        "domain": "erosion_hydrology_wildfire",
+        "image_path": "/home/antigravity/pantanillos/discoveries/erosion/ERO-02/inspection_board.png",
+        "verdict": "DOWNGRADED",
+        "auditor_note": "FACTUAL ERROR CORRECTED: Identical coordinate/board to GEO-05 (-35.430183, -72.318192). spec-erosion claimed the bright white-ochre ~45x25 m pad SE of the crosshair was a 'road cutbank/landing pad slump persistent across both satellite epochs'. Visual inspection of ERO-02 Esri z18 Raw proves that bright pad is COMPLETELY ABSENT in Esri and is actually the newly excavated WIND-TWR-N3 66 kV tower pad (-35.43065, -72.31720). The 39.0 deg scarp and older contour-slash clearcut SW of the crosshair remain valid, and the new tower pad poses an acute NEW winter runoff hazard requiring transmission-concessionaire drainage stabilization."
+      },
+      {
+        "id": "ERO-03",
+        "domain": "erosion_hydrology_wildfire",
+        "image_path": "/home/antigravity/pantanillos/discoveries/erosion/ERO-03/inspection_board.png",
+        "verdict": "CONFIRMED_WITH_CAVEAT",
+        "auditor_note": "Fresh clearcut on a 37.0 deg steep WNW slope between Esri z18 (forested) and Google z18/z19 is confirmed, including a ~90 m sinuous pale stripped linear channel draining north into the quebrada and a ~45x35 m pale maicillo scar SE. TWO CAVEATS: (1) part of the SE pale bare patch already existed in Esri z18 (expanded in Google) and the ~90 m linear channel in Google z19 CLAHE shows diagonal skidder tracks feeding into it (skidder-initiated gully/extraction channel pending field depth measurement); (2) ERO-03 lies 133 m WEST outside spec-cadastre's estimated envelope (180.6 m NE of CAD-05), sitting directly on the contested western ownership line."
+      },
+      {
+        "id": "POND-01",
+        "domain": "erosion_hydrology_wildfire",
+        "image_path": "/home/antigravity/pantanillos/discoveries/erosion/POND-01/inspection_board.png",
+        "verdict": "CONFIRMED",
+        "auditor_note": "Unmistakable ~105 m x 30-35 m perennial valley-floor tranque 45 m north of paved Ruta L-30-M with existing truck loop access: full dark water pool with submerged woody debris in Google z18/z19 CLAHE and bright specular water glint in Esri z18. Located squarely INSIDE spec-cadastre's North Block (429.4 m N of HQ). Estimated 3,000-5,000 m3 storage is appropriately flagged [HYP-FIELD] pending bathymetry."
+      },
+      {
+        "id": "HER-01",
+        "domain": "heritage_eco",
+        "image_path": "/home/antigravity/pantanillos/discoveries/heritage_eco/HER-01_fundo_core/inspection_board.png",
+        "verdict": "CONFIRMED",
+        "auditor_note": "Crystal-clear 6-structure traditional casco de fundo complex around a ~45 m circular courtyard (L-shaped west casa patronal, north hipped house + pavilion, SE elongated pitched-roof barn, blue-roofed metal shed, and northern outbuilding ~70 m N) persistent across both Google z19 CLAHE and Esri z18, linked by a straight ~250-290 m graded spur NE to the aligned Ruta L-30-M X-crossing. Confirmed INSIDE South Block."
+      },
+      {
+        "id": "ECO-01",
+        "domain": "heritage_eco",
+        "image_path": "/home/antigravity/pantanillos/discoveries/heritage_eco/ECO-01_quebrada_north_L30M/inspection_board.png",
+        "verdict": "CONFIRMED_WITH_CAVEAT",
+        "auditor_note": "Unmistakable multi-layered broadleaf canopy (billowy irregular 8-15 m crowns, persistent across Google z19 CLAHE and Esri z18) occupying the steep shaded ravine INSIDE spec-cadastre's North Block, clearly distinct from uniform conifer plantation rows on the upper NW slope. TWO CAVEATS: (1) Google z16 Context clearly shows the newly cut 66 kV tower spur/pad WIND-TWR-N2 encroaching on the NE/E frame edge (centerline 324.2 m perpendicular NE of ECO-01 centroid; broadleaf canopy edge ~150-220 m from tower earthworks); (2) optical imagery confirms broadleaf structure only — endangered species (ruil/queule/pitao/hualo) remain [HYP-FIELD] pending botanical census."
+      },
+      {
+        "id": "ECO-02",
+        "domain": "heritage_eco",
+        "image_path": "/home/antigravity/pantanillos/discoveries/heritage_eco/ECO-02_purapel_headwaters/inspection_board.png",
+        "verdict": "CONFIRMED",
+        "auditor_note": "Verified ~30-60 m wide sinuous dark-green riparian gallery hugging the incised upper Río Purapel creek INSIDE the South Block (810.0 m ENE of El Guanaco center, 654.6 m N of PK-05), actively crowded within ~20-30 m by clearcut slopes and extraction tracks in Google z18/z19."
+      },
+      {
+        "id": "HER-03",
+        "domain": "heritage_eco",
+        "image_path": "/home/antigravity/pantanillos/discoveries/heritage_eco/HER-03_la_pitra_corridor/inspection_board.png",
+        "verdict": "CONFIRMED",
+        "auditor_note": "Confirmed 4-5 active rural dwellings/barns directly fronting Ruta L-30-M plus a persistent ~45x25 m dark wetland/pond pocket on the east highway verge, right on the NW margin of the North Block (1,314.8 m SW of PK-12, comfortably clearing 500-800 m acoustic setbacks for northern Z4 ridges but requiring shadow-flicker/DS 38 checks)."
+      },
+      {
+        "id": "FIRE-02",
+        "domain": "erosion_hydrology_wildfire",
+        "image_path": "/home/antigravity/pantanillos/discoveries/erosion/FIRE-02/inspection_board.png",
+        "verdict": "CONFIRMED_WITH_CAVEAT",
+        "auditor_note": "Visually confirmed: ~95x25 m pale-grey silted crescent pond basin and 8-12 m orthogonal parcel tracks surrounded by rapid post-2017 Pinus radiata canopy closure ~200 m SW of industrial sawmill yards. CRITICAL CADASTRAL CAVEAT: lies 1,174 m WEST outside spec-cadastre's estimated North Block boundary — desilting/lining requires third-party/neighbor/sawmill or municipal CONAF partnership rather than unilateral estate earthworks."
+      }
+    ]
+  },
+  "estate_executive_profile": {
+    "location": "Comuna de Constitución, Región del Maule, Chile (straddling paved Ruta L-30-M, ~20 km E of Constitución coast/port, 1.6-3.5 km W of Santa Olga & contiguous west of U. de Chile Estación Experimental Dr. Justo Pastor León)",
+    "verified_dimensions": {
+      "historic_leon_family_estate_ha": 1500.0,
+      "uchile_1978_donation_excluded_ha": 392.0,
+      "arithmetically_implied_fundo_ha": 1108.0,
+      "estimated_operational_envelope_ha": 1108.9,
+      "south_block_ha": 645.7,
+      "north_block_ha": 463.2,
+      "outer_perimeter_km": 13.26,
+      "cadastral_legal_status": "OPERATIONAL_ESTIMATE_ONLY — public SII Rol de Avalúo and CBR Constitución deeds unavailable online; RTK-GNSS + CBR retrieval is Priority #1 [HYP-FIELD]"
+    },
+    "elevation_and_terrain": {
+      "elevation_range_m_asl": "278.0 to 590.0 m (mean 417.7 m, P90 525.0 m; HQ pin 355.0 m, El Guanaco center 427.0 m, U. de Chile station 287.0 m) [CALC-DEM]",
+      "geomorphic_etchplains": "Three-tier Miocene-Pliocene stepped etchplain: 31.1% Superficie Coipué (300-375 m), 36.7% Superficie La Meseta (375-475 m), 30.9% Superficie Agua Buena (>=475 m), 1.3% gorge <300 m [CALC-DEM]+[LIT-SEIA]",
+      "slope_and_drainage": "Mean slope 9.95 deg, P90 17.5 deg, 17.8% >15 deg, 1.4% >25 deg; triple watershed divide (65.0% W coastal/lower Maule, 24.2% E/SE Río Purapel headwaters, 10.9% N/NE Río Maule escarpment); drainage density 1.58 km/km2 [CALC-DEM]"
+    },
+    "wind_and_climate": {
+      "era5_2021_2025_wind": "100 m mean 5.41 m/s (P90 9.30 m/s, Weibull k=2.042, c=6.112 m/s, WPD 178 W/m2); high forested vertical shear alpha=0.261 (100->140 m boosts speed +9.2%, cubic power +30.1%); max 10 m gust 32.3 m/s [CALC-ERA5]",
+      "bimodal_corridor_and_seasonality": "87.25% of wind energy concentrated on a single N-S/SSE corridor (SSE 41.17% @ 7.36 m/s + S/SSW/SE 22.06% + N/NNW/NNE 24.02%; cross-axis E/W only 3.61%); winter-peaking wind (June 5.90 m/s, +29.7% cubic power over annual mean) complements Maule solar/hydro [CALC-ERA5]",
+      "reconciled_on_estate_wind_capacity": "~40-66 MW (~6-10 x 6.6 MW WTGs) strictly inside spec-cadastre's estimated 1,108.9 ha polygon (anchored on Z1 PK-05/PK-08 and Z4 PK-11/PK-12; est. ridge 120 m 6.2-6.8 m/s, Net CF ~24-26.5% @ 120 m or ~31-36% @ 140 m IEC Class III); expands up to ~130-165 MW only if CBR deeds include external ridges Z2/Z3/Z5/Z6 [CALC-DEM]+[HYP-FIELD]",
+      "solar_and_rainfall": "Solar GHI 1,930.5 kWh/m2/yr (~2,050 kWh/kWp 1-axis tracker); rainfall 990.5 mm/yr (1,502.3 mm in 2023), 84.5% in May-Sep (June 275.7 mm), 4-month Dec-Mar drought (29.0 mm total), 17.8 erosive days >20 mm/yr, 7.2 extreme days >40 mm/yr, 117.8 mm max 24h storm [CALC-ERA5]"
+    },
+    "geology_and_seismicity": {
+      "lithology_and_soils": "Paleozoic contact between Carboniferous-Permian Batolito Costero del Sur granitoids and Complejo Metamórfico Serie Oriental metapelites/hornfels; deeply weathered pale buff granitic saprolite (maicillo/grus, 76-93% sand, friability 4-5, slakes on immersion) with subsurface spheroidal corestones (Ollier Zone 4); CIREN Asociaciones Treguaco & Alto Colorado [LIT-SEIA]+[OBS-SAT]",
+      "seismic_and_aggregate_constraints": "NCh 433/2369 Zona Sísmica 3 (A0 = 0.40g; 2010 Mw 8.8 Maule earthquake hit 0.63g EW / 0.54g NS PGA at Constitución); zero active hard-rock quarries observed across estate; surface maicillo is UNSUITABLE for structural WTG concrete (must purchase permitted Rio Maule crushed rock) but rippable for sub-SEIA (<100,000 m3 / <5 ha) stabilized sub-base [LIT-SEIA]+[OBS-SAT]"
+    },
+    "land_use_and_infrastructure": {
+      "optical_land_use_pct_in_1109ha": "69.4% (~770 ha) closed-canopy Pinus radiata plantation, 16.8% (~186 ha) active clearcut/haul roads/HQ clearing, 10.0% (~111 ha) native Bosque Maulino & riparian quebradas, 3.8% (~42 ha) young replanted conifer/matorral [OBS-SAT]",
+      "key_on_estate_infrastructure": "Intact 6-structure historic casco de fundo (HER-01) with aligned perpendicular Ruta L-30-M X-crossing (-35.4419, -72.3314); perennial valley reservoir POND-01 (~105x35 m, 45 m N of L-30-M); brand-new 1,384 m 2x66 kV steel lattice transmission line (TWR-N1..N4) actively under construction across the North Block [OBS-SAT]"
+    },
+    "seia_and_regulatory_status": {
+      "el_guanaco_el_maucho_rca": "Parque Eólico El Guanaco / El Maucho (Atlas Energía SpA, RCA 20240700182/2024): 42 x 6.6 MW = 277.2 MW + 190 MW BESS + 29 km 220 kV LAT to S/E Nueva Nirivilo (USD 348M); published reference centroid (-35.4550, -72.3344) sits INSIDE South Block 1.24 km S of HQ; satellite z19 confirms pre-construction (0 WTGs built); bound by 7 PAS (138/140/142/148/149/156/160 — 32 PAS 156 crossings) and 26 voluntary commitments [LIT-SEIA]+[OBS-SAT]",
+      "tightening_2026_precedents": "(1) Parque Eólico Viento Pacífico Verde (Constitución-Chanco) escalated to full EIA on 29 Jul 2026 (Diario Oficial CVE 2843704, Art. 11 lit. b Ley 19.300) for coastal bird collision; (2) S/E Nueva Nirivilo 220/66 kV (NUP 1080) RCA rejection/appeal creates 220 kV grid-schedule risk while 2x66 kV Nueva Nirivilo-Constitución is physically under construction across the North Block; (3) Ley 21.600 SBAP Art. 51 bars double-counting mandatory PAS 148/Art. 38 offsets as voluntary biodiversity credits (D.S. 23/2025 withdrawn from Contraloría 17 Mar 2026 for revision) [LIT-SEIA]"
+    }
+  },
+  "cross_domain_conflicts": [
+    {
+      "id": "CONF-01",
+      "title": "Cadastral Envelope vs. Wind Siting Over-Claim: 4 of 6 Ranked Wind Zones & All 3 Pre-Graded Pads Lie Outside the Estimated 1,109 ha Estate",
+      "domains": ["cadastre", "wind"],
+      "severity": "CRITICAL",
+      "exact_spatial_evidence": "Point-in-polygon audit against spec-cadastre's 1,108.9 ha (recalc 1,111.4 ha) operational envelope shows ONLY Zone Z1 (PK-05 inside South Block; PK-08 3 m from SE vertex) and Zone Z4 (PK-12 inside North Block; PK-11 57 m outside N edge) belong to the estimated estate (~40-66 MW / 6-10 WTGs). By contrast, Z2 (PK-02 1,066 m E, PK-04 1,246 m E), Z3 (PK-01 997 m W, PK-03 1,191 m W), Z5 (PK-10 508 m E, PK-09 886 m E, PK-14 418 m NE), Z6 (PK-06 1,043 m S), and ALL three pre-graded met-mast pads — PAD-S1 (1,084 m W), PAD-S2 (797 m W, both west of CAD-05's sharp -72.3525 harvest boundary), and PAD-N3 (1,547 m N) — sit outside the operational envelope inside neighboring properties.",
+      "engineering_or_legal_resolution": "Do NOT market a 130-165 MW estate capacity or mobilize met-masts onto PAD-S1/S2/N3 until official CBR de Constitución Dominio Vigente, archived 1978 U. de Chile donation subdivision plan, SII rural Roles (mapas.sii.cl), and El Guanaco RCA 20240700182/2024 predios/WTG KMZ are overlaid in QGIS. Use Z1 (PK-05/PK-08) and Z4 (PK-11/PK-12) as the base-case ~40-66 MW on-estate wind envelope; treat Z2/Z3/Z5 as contingent upside if CBR deeds extend past visual harvest edges."
+    },
+    {
+      "id": "CONF-02",
+      "title": "New 2x66 kV Steel Lattice Line (TWR-N1..N4) Inside North Block Triggers Triple Specialist Misattribution, PK-12 Turbine Fall-Zone Sterilization, Electrical Easement Audit & ECO-01 Edge Encroachment",
+      "domains": ["wind", "cadastre", "geology", "erosion_hydrology_wildfire", "heritage_eco"],
+      "severity": "CRITICAL",
+      "exact_spatial_evidence": "All four newly built 66 kV tower pads/pylons (TWR-N1 -35.42525,-72.32275 to TWR-N4 -35.43480,-72.31295; 1,384.2 m along exact 140.1 deg SE azimuth with 0.2-0.6 m lateral collinearity) lie squarely INSIDE spec-cadastre's 463.2 ha North Block. Exact audit overlaps: (a) TWR-N1 is 49.3 m from CAD-03's misattributed 'logging landing' and 255.6 m SE of PK-12 — projecting the 140.1 deg centerline 252.5 m NW passes just 41.5 m from PK-12 summit (sterilizing PK-12 under the 300-330 m / 1.5x tip-height HV fall-zone setback, whereas PK-11 lies 464.5 m perpendicular NE and stays clear!); (b) TWR-N3 is 10.6 m from GEO-05/ERO-02's misattributed 'borrow cut / persistent slump' and 103.8 m SE of the 39.0 deg ERO-02 scarp crest, creating an acute new winter gullying risk; (c) TWR-N1 and TWR-N2 lie 341.9 m NE and 357.6 m ENE of ECO-01's centroid (324.2 m perpendicular centerline distance, placing earthworks within ~150-220 m of the eastern broadleaf canopy edge of Fundo Pantanillos's Tier-1 Bosque Maulino refuge).",
+      "engineering_or_legal_resolution": "Immediate legal & engineering intervention: (1) Audit CBR Hipotecas/Gravámenes and DFL 4/2006 electrical easement (servidumbre eléctrica) decrees (DE 104-168/2025, Nueva Línea 2x66 kV Nueva Nirivilo-Constitución) to verify whether the León family received statutory easement compensation and force the concessionaire to install lined storm drainage and check dams at TWR-N1/N2 (protecting ECO-01) and TWR-N3 (protecting the 39 deg ERO-02 scarp); (2) Micro-site North Block Zone Z4 turbines strictly onto PK-11 (464.5 m NE of centerline) or >=330 m W/NW of confirmed NW tower continuation; (3) Leverage the same 66 kV corridor for a short-interconnection (<1.5 km) PMGD/hybrid tap-off."
+    },
+    {
+      "id": "CONF-03",
+      "title": "El Guanaco / El Maucho (RCA 20240700182/2024) Direct South-Block Overlap, Wake Interference & S/E Nueva Nirivilo 220 kV Grid Bottleneck",
+      "domains": ["wind", "cadastre", "heritage_eco"],
+      "severity": "HIGH",
+      "exact_spatial_evidence": "Published SEIA/GEM reference center of Atlas Energía SpA's approved 277.2 MW wind + 190 MW BESS project (-35.4550, -72.3344, 427 m ASL) sits squarely INSIDE spec-cadastre's South Block, only 1,244.9 m S of Fundo HQ (HER-01), 950.6 m WNW of Rank #1 wind crest PK-05, and 810.0 m WSW of riparian corridor ECO-02. Uncoordinated turbines within <8D-10D (1,360-1,700 m) along the dominant SSE/N wind axis suffer 8-15% inter-farm wake loss, while CEN 2024-2026 filings show S/E Nueva Nirivilo 220/66 kV (NUP 1080) suffered an RCA rejection/Comité de Ministros appeal creating major 220 kV energization schedule risk.",
+      "engineering_or_legal_resolution": "Pull CBR Constitución Certificado de Hipotecas, Gravámenes y Prohibiciones + SEIA RCA 20240700182/2024 WTG/road KMZ within 15 days to confirm whether Atlas Energía SpA / Portafolio Alpaca already holds options/easements on Fundo Pantanillos. Negotiate unified co-development, shared 33/220 kV S/E El Guanaco interconnection, or milestone-linked lease payments (USD 4k-7k/MW/yr) insulated from S/E Nueva Nirivilo 220 kV delays, while advancing a parallel near-term 66 kV PMGD/hybrid option in the North Block."
+    },
+    {
+      "id": "CONF-04",
+      "title": "High-Shear Coastal Ridge Wind Civil Works vs. Deep Friable Maicillo, Corestones, 0.63g Subduction Seismicity & 38.7x Storm Cárcava Shear Stress",
+      "domains": ["wind", "geology", "erosion_hydrology_wildfire"],
+      "severity": "HIGH",
+      "exact_spatial_evidence": "Rank #1 and #4 on-estate wind corridors (Z1 PK-05/PK-08 at 538-543 m; Z4 PK-11/PK-12 at 500-514 m) sit atop weathered granitic maicillo saprolite (friability 4-5, slakes on immersion) underlain by metric-scale spheroidal granite corestones (Ollier Zone 4) in NCh 433 Zona Sísmica 3 (A0 = 0.40g; 2010 Mw 8.8 Maule PGA = 0.63g EW at Constitución). Compacting 0.90 ha per 6.6 MW WTG pad/road (CN=92 vs CN=60 forest) amplifies 117.8 mm 24h storm runoff 3.41x (250.3 -> 854.1 m3/pad; +603.7 m3 excess) and drives 154.8 Pa outfall shear stress on 20 deg slopes — 38.7x bare maicillo critical shear stress (~4 Pa) — directly upslope of steep flanks like ERO-01 (41.4 deg, 549.7 m SSW of PK-08) and ECO-02 (654.6 m N of PK-05). Surface maicillo also fails NCh 163 structural concrete standards (~850-1,050 m3 concrete aggregates/WTG must be imported from permitted Rio Maule quarries).",
+      "engineering_or_legal_resolution": "Mandate per-WTG geotechnical investigation before FID: 30 m Vs30 (MASW/ReMi) + Nakamura HVSR + 2D ERT + 3-4 SPT/core boreholes (15-25 m) to classify DS 61 Tipo C/D soils and detect corestones (budgeting over-excavation/engineered replacement or micropiles). Restrict on-site maicillo strictly to cement/lime-stabilized sub-base kept below DS 40 Art. 3 i.5.1 SEIA quarry thresholds (<10,000 m3/mo, <100,000 m3 total, <5 ha). Pair every WTG pad with a ~350 m3 vegetated detention/sediment basin, riprap level-spreader, and 300 m contour infiltration trenches (reducing modelled p90 RUSLE erosion by 95.1%, from 377.6 to 18.7 t/ha/yr) and restrict heavy earthworks strictly to the Dec-Mar dry window (29.0 mm total rain)."
+    },
+    {
+      "id": "CONF-05",
+      "title": "Tightening 2026 SEIA Bird-Collision EIA Precedent, Monumento Natural No-Go Ravines & Acoustic/Shadow Receptors vs. Ridge Wind Siting",
+      "domains": ["wind", "heritage_eco", "erosion_hydrology_wildfire"],
+      "severity": "HIGH",
+      "exact_spatial_evidence": "Three acute regulatory constraints converge on on-estate wind corridors: (1) Parque Eólico Viento Pacífico Verde (Constitución-Chanco) was escalated to full EIA on 29 Jul 2026 (Diario Oficial CVE 2843704, Art. 11 lit. b Ley 19.300) for coastal bird collision; (2) El Guanaco RCA 20240700182/2024 imposed Buteo ventralis nesting construction halts (WTGs 33-34), 5-year Lapageria rosea monitoring, 32 DGA PAS 156 stream crossings, CONAF PAS 148 native forest permits, and permanent CMN Ley 17.288 archaeological monitoring — while on-estate native ravines ECO-01 (North Block), ECO-02 (654.6 m N of PK-05), and ECO-03 (509.6 m NE of PK-08) have unverified presence of Monumento Natural ruil/queule/pitao (DS 13/1995, effective zero-cut bar); (3) active rural human receptors HER-01 (1,785 m NW of PK-05) and HER-03 La Pitra (1,314.8 m SW of PK-12) sit along Ruta L-30-M (clearing 500-800 m acoustic buffers for top ridges, but requiring DS 38/11 noise and shadow-flicker curtailment verification).",
+      "engineering_or_legal_resolution": "Launch a 4-season (12-month) ornithological/raptor/bat radar baseline and spring-summer botanical census across ECO-01/ECO-02/ECO-03 BEFORE freezing turbine layout. Enforce zero-touch exclusion of all shaded broadleaf ravines and >=30 m riparian buffers around WET-01/WET-02/POND-01; pre-spec AI optical/radar bird curtailment (IdentiFlight/DTBird) and automatic shadow-flicker shutdown to preserve DIA eligibility and avoid 2-3 year EIA delays."
+    },
+    {
+      "id": "CONF-06",
+      "title": "Off-Estate Cadastral Exposure of Erosion Hotspots (ERO-03, ERO-04, ERO-05), Firefighting Pond FIRE-02 & Ecotourism Gateway HER-02",
+      "domains": ["cadastre", "erosion_hydrology_wildfire", "heritage_eco", "geology"],
+      "severity": "MEDIUM",
+      "exact_spatial_evidence": "Spatial overlay against spec-cadastre's operational polygon proves several specialist action targets sit outside or on the perimeter of the estimated León estate: ERO-03 (133 m W, on the contested CAD-05 harvest border), ERO-05 (1,016 m W, neighboring timberland), ERO-04 & GEO-03 (inside U. de Chile's 392 ha station), FIRE-01 (2,304 m E at Santa Olga), FIRE-02 silted crescent pond (1,174 m W near NW sawmills), and HER-02 Cascada Las Raíces (399 m NW). Only POND-01 (429.4 m N of HQ), WET-01, WET-02, ECO-01, ECO-02, HER-01, and TWR-N1..N4 are firmly inside the estimated 1,108.9 ha envelope.",
+      "engineering_or_legal_resolution": "Sequence capital spending by verified ownership: execute immediate on-estate upgrades at POND-01, HER-01, ECO-01, ECO-02, and WET-01/02 first; verify CBR western border before spending estate funds on ERO-03 gully check dams; pursue FIRE-02 pond desilting and HER-02 Cascada Las Raíces trail integration strictly via multi-party agreements (CONAF Maule, neighboring sawmill/forestry operators, and San Ramón community)."
+    }
+  ],
+  "cross_domain_synergies": [
+    {
+      "id": "SYN-01",
+      "title": "Integrated Dual-Use Wind Haul Roads + 20-30 m Shaded Fuelbreaks + On-Estate POND-01 (and Partner FIRE-02) Wildfire Defense Network",
+      "domains": ["wind", "erosion_hydrology_wildfire", "heritage_eco", "cadastre"],
+      "estimated_value_or_impact": "Upgrading on-estate POND-01 (3,000-5,000 m3, 45 m off paved Ruta L-30-M) with a dry hydrant, gravel drafting pad, and helicopter bambi-bucket clearance — plus co-funding neighbor/CONAF desilting of FIRE-02 (2,500-3,500 m3) — delivers 5,500-8,500 m3 of highway-accessible firefighting water (eliminating Santa Olga's documented 15 km water-haul failure). Co-designing 10-14 m wind access spines with 15 m thinned/Quillaja-buffered shaded fuelbreaks protects ~770 ha of timber capital, USD 348M wind assets, and the 20-30 yr Bosque Maulino seed-recovery cycle while cutting modelled fire-driven erosion spikes (14.6x jump, 19.2 -> 280 t/ha/yr) and lowering forestry/wind insurance premiums.",
+      "execution_path": "Conduct POND-01 bathymetry & DGA embalse check in Days 0-30; write shared fuelbreak/hydrant maintenance clauses into Atlas Energía SpA / wind-developer easements and execute a joint wildfire-defense MOU with CONAF Maule, U. de Chile Pantanillos, and NW sawmill neighbors."
+    },
+    {
+      "id": "SYN-02",
+      "title": "SBAP Ley 21.600 Dual-Zone Spatial Ring-Fencing: Zone A (Mandatory PAS 148/SEIA Offset Bank) vs. Zone B (Voluntary DRC Biodiversity/Carbon Credits & U. de Chile Alliance)",
+      "domains": ["heritage_eco", "wind", "erosion_hydrology_wildfire", "cadastre"],
+      "estimated_value_or_impact": "Complies strictly with Ley 21.600 Art. 51's no-double-counting prohibition while monetizing ~17.8% steep/non-windable ravine terrain twice: (a) Zone A (~80-120 ha of pine-invaded/clearcut-crowded margins like ECO-02 and ECO-05) serves as turnkey on-site CONAF PAS 148 / SBAP Art. 38 offsets leased to El Guanaco or Pantanillos wind developers (saving developers years of off-site land search); (b) Zone B (~150-200 ha of intact Bosque Maulino refugia centered on ECO-01 and contiguous U. de Chile border corridors) placed under Derecho Real de Conservación (Ley 20.930) / OMEC (Art. 50) for high-integrity ARR carbon + biodiversity credits and Quillaja saponaria apiculture/saponin buffers, creating a unified ~1,500 ha 'León Heritage Coastal Bosque Maulino Corridor' with U. de Chile's 392 ha station and Vivero Los Pantanillos (80,000+ native-tree track record).",
+      "execution_path": "Commission a 1:5,000 CONAF Carta de Ocupación de Tierras (drone orthomosaic + botanical ground plots) to legally separate Zone A and Zone B into distinct GIS polygons and accounting ledgers; sign an MOU with U. de Chile FCFCN & Fundación Reforestemos for local hualo/quillay seedlings and exotic pine wilding eradication."
+    },
+    {
+      "id": "SYN-03",
+      "title": "Staged Dual-Grid Monetization: Near-Term 66 kV Hybrid (Wind + Solar PV + BESS) + Utility 220 kV Co-Development/Lease with El Guanaco",
+      "domains": ["wind", "cadastre", "heritage_eco"],
+      "estimated_value_or_impact": "De-risks the S/E Nueva Nirivilo 220 kV schedule bottleneck by combining two complementary revenue engines: (1) Utility land lease / co-development on South Block Z1 (PK-05/PK-08) & validated boundaries sharing Atlas Energía SpA's 33/220 kV S/E El Guanaco and 29 km 220 kV LAT (eliminating USD 25-40M standalone transmission CAPEX; ~USD 200k-450k/yr for 40-66 MW on-estate at USD 4k-7k/MW/yr, scaling to USD 600k+/yr if CBR deeds include Z2/Z3/Z5); (2) Fast-track 9 MW PMGD or 20-40 MW mid-scale Wind (Z4 PK-11) + Solar PV (1,930.5 kWh/m2/yr on cleared lower slopes near HER-01) + 4h LFP BESS tapping the brand-new 2x66 kV corridor (TWR-N1..N4) directly inside the North Block, pairing winter-peaking wind (June +29.7% power) with summer solar to capture peak Maule marginal prices.",
+      "execution_path": "Verify TWR-N1..N4 voltage/owner and request a CEN 66 kV injection screening alongside CBR audit of any existing Atlas Energía SpA exclusivity clauses; deploy 130-148 m hub-height IEC Class III turbines (leveraging alpha=0.261 shear for +30.1% power uplift vs 100 m)."
+    },
+    {
+      "id": "SYN-04",
+      "title": "Piggyback Geochemical & Material-Balance Optimization During Mandatory WTG Geotechnical Campaigns",
+      "domains": ["geology", "wind", "erosion_hydrology_wildfire"],
+      "estimated_value_or_impact": "Piggybacking 25-40 regolith/saprolite assays (pXRF + accredited ICP-MS total & ammonium-sulfate leachable ionic REE + XRD kaolin clay mineralogy) onto mandatory WTG geotechnical boreholes and fresh roadcuts (TWR-N3/GEO-05, GEO-03) costs <USD 15k-25k while testing high-asymmetry SERNAGEOMIN IR-24-119 (2024) critical-mineral option value [HYP-FIELD — zero proven grades]. Simultaneously, balancing sub-SEIA (<100,000 m3, <5 ha) on-site cement/lime-stabilized maicillo fill cuts WTG road/pad earthworks CAPEX by ~25-40% (~USD 150k-350k per 10-12 WTGs) while enforcing zero-burn Pino (2008) T3 broadcast harvest-residue spreading cuts steep clearcut erosion by 96.1% (199.9 -> 7.7 t/ha/yr) at minimal incremental cost (USD 300-600/ha).",
+      "execution_path": "Include geochemical saprolite sampling, CBR/Proctor/cement-stabilization lab tests, and SERNAGEOMIN Catastro Minero Online defensive concession screening in the Phase-1 WTG geotechnical RFP; mandate broadcast slash retention and ban ground-skidding >25 deg in all forestry harvest contracts."
+    },
+    {
+      "id": "SYN-05",
+      "title": "Casco de Fundo (HER-01) Heritage-to-Operations Hub Anchored on Paved Ruta L-30-M X-Crossing",
+      "domains": ["heritage_eco", "cadastre", "wind", "erosion_hydrology_wildfire"],
+      "estimated_value_or_impact": "Repurposes the intact 6-structure León estate compound (HER-01, 250-290 m off paved Ruta L-30-M with unified North-South X-crossing) into a multi-function estate command, wind O&M visitor/education center (directly satisfying El Guanaco-style SEIA community renewable-education commitments), wildfire command post (429 m S of POND-01), and boutique Bosque Maulino heritage hub honoring Aníbal León Bustos and linking to U. de Chile's experimental station.",
+      "execution_path": "Perform a structural/architectural heritage audit of HER-01's 6 buildings, verify MOP Vialidad heavy-vehicle access permit at the Ruta L-30-M X-crossing (-35.4419, -72.3314), and protect the adjacent western hydric pantanillo vega (WET-01) from laydown/batch-plant encroachment."
+    }
+  ],
+  "master_verified_pins": [
+    {
+      "id": "PIN-01",
+      "domain": "cadastre / heritage_eco / erosion",
+      "name": "Fundo Pantanillos Casco de Fundo (HER-01 / CAD-01 / WET-01) & Ruta L-30-M X-Crossing",
+      "lat": -35.443841,
+      "lon": -72.333293,
+      "google_maps_url": "https://www.google.com/maps/@-35.443841,-72.333293,400m/data=!3m1!1e3",
+      "evidence_tier": "[OBS-SAT] + [CALC-DEM]",
+      "verified_summary": "CONFIRMED INSIDE South Block (355 m ASL). Intact 6-structure traditional courtyard compound with straight 250-290 m graded spine to aligned Ruta L-30-M X-crossing unifying South (646 ha) and North (463 ha) blocks; sits atop Maule/Purapel watershed divide beside perennial western pantanillo vega.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/heritage_eco/HER-01_fundo_core/inspection_board.png"
+    },
+    {
+      "id": "PIN-02",
+      "domain": "wind / erosion / geology",
+      "name": "Erected 2x66 kV Steel Lattice Pylon WIND-TWR-N3 (Reclassified GEO-05 / ERO-02 Pad)",
+      "lat": -35.43065,
+      "lon": -72.3172,
+      "google_maps_url": "https://www.google.com/maps/@-35.430650,-72.317200,200m/data=!3m1!1e3",
+      "evidence_tier": "[OBS-SAT] + [LIT-SEIA]",
+      "verified_summary": "CONFIRMED INSIDE North Block (~445 m ASL). Brand-new 4-leg steel lattice HV pylon on fresh ~30x20 m maicillo pad (absent in Esri z18), collinear on exact 140.1 deg SE axis (DE 104-168/2025 2x66 kV Nueva Nirivilo-Constitución). Corrects GEO-05/ERO-02 misattribution; sits 103.8 m SE of 39.0 deg ERO-02 scarp needing immediate storm drainage.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/TOWER-LINE-SE2/inspection_board.png"
+    },
+    {
+      "id": "PIN-03",
+      "domain": "wind / cadastre",
+      "name": "2x66 kV 4-Leg Footing Pad WIND-TWR-N1 (Reclassified CAD-03 Landing) — PK-12 Setback Pinch",
+      "lat": -35.42525,
+      "lon": -72.32275,
+      "google_maps_url": "https://www.google.com/maps/@-35.425250,-72.322750,200m/data=!3m1!1e3",
+      "evidence_tier": "[OBS-SAT]",
+      "verified_summary": "CONFIRMED INSIDE North Block. Brand-new ~110 m spur & ~35x25 m pad with 4 symmetric square tower footing pits (absent in Esri z18), correcting CAD-03's logging-landing misattribution. Lies 255.6 m SE of PK-12 (extrapolated centerline passes 41.5 m from PK-12 summit, constraining Z4 western turbine siting) and 341.9 m NE of ECO-01.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PAD-N1-PK12SE/inspection_board.png"
+    },
+    {
+      "id": "PIN-04",
+      "domain": "wind",
+      "name": "Erected Double-Cross-Arm HV Pylon WIND-TWR-N4 (SE North Block Corridor)",
+      "lat": -35.4348,
+      "lon": -72.31295,
+      "google_maps_url": "https://www.google.com/maps/@-35.434800,-72.312950,200m/data=!3m1!1e3",
+      "evidence_tier": "[OBS-SAT]",
+      "verified_summary": "CONFIRMED INSIDE North Block (~420 m ASL). Fresh ~30x25 m pad with erected lattice pylon and distinct double cross-arms casting sharp SW shadow (absent in Esri z18), 601.0 m SE of TWR-N3 confirming conductor-stringing readiness heading SE toward Ruta L-30-M & S/E Nueva Nirivilo.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/TWR-N4-SE4PAD/inspection_board.png"
+    },
+    {
+      "id": "PIN-05",
+      "domain": "wind / cadastre",
+      "name": "Rank #1 On-Estate Wind Corridor — Cerro Pantanillos Central Spine (Z1: PK-05 to PK-08)",
+      "lat": -35.458293,
+      "lon": -72.324715,
+      "google_maps_url": "https://www.google.com/maps/@-35.458293,-72.324715,500m/data=!3m1!1e3",
+      "evidence_tier": "[CALC-DEM] + [CALC-ERA5] + [OBS-SAT]",
+      "verified_summary": "CONFIRMED INSIDE South Block (PK-05 543 m, TPI 41.4 m, speedup 1.116x, slope 1.3 deg; PK-08 538 m at SE vertex). Highest energy-density ridge inside the estimated estate (~4x6.6 MW = 26.4 MW; est. 6.26-6.84 m/s @ 120 m), orthogonal to SSE wind axis, 950.6 m ESE of El Guanaco center and 654.6 m S of ECO-02.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PK-08/inspection_board.png"
+    },
+    {
+      "id": "PIN-06",
+      "domain": "wind / cadastre",
+      "name": "Rank #4 On-Estate Northern Wind Crest — PK-11 (Clear of 66 kV Line Setback)",
+      "lat": -35.42235,
+      "lon": -72.31905,
+      "google_maps_url": "https://www.google.com/maps/@-35.422350,-72.319050,500m/data=!3m1!1e3",
+      "evidence_tier": "[CALC-DEM] + [CALC-ERA5]",
+      "verified_summary": "CONFIRMED on North Block crest margin (514 m ASL, TPI 34.6 m, speedup 1.097x, 57 m N of estimated polygon edge). Fully wake-decoupled (>4 km / >23D) from South Block, comfortably clears 330 m HV fall-zone setback (464.5 m perpendicular NE of TWR-N1..N4 centerline) and La Pitra acoustic buffer (1,823 m NE of HER-03).",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PK-11/inspection_board.png"
+    },
+    {
+      "id": "PIN-07",
+      "domain": "wind / cadastre / heritage_eco",
+      "name": "Parque Eólico El Guanaco / El Maucho SEIA Reference Center (CAD-04)",
+      "lat": -35.455,
+      "lon": -72.3344,
+      "google_maps_url": "https://www.google.com/maps/@-35.455000,-72.334400,500m/data=!3m1!1e3",
+      "evidence_tier": "[LIT-SEIA] + [OBS-SAT]",
+      "verified_summary": "CONFIRMED INSIDE South Block (427 m ASL, 1,244.9 m S of HQ). Published centroid of Atlas Energía SpA's RCA 20240700182/2024 (42x6.6 MW = 277.2 MW + 190 MW BESS); dual-sensor z19 confirms uninterrupted pine plantations with 0 wind civil works built to date — urgent CBR lease/easement audit priority.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/cadastre/CAD-04_south_cerro_pantanillos/inspection_board.png"
+    },
+    {
+      "id": "PIN-08",
+      "domain": "erosion_hydrology_wildfire / cadastre",
+      "name": "Tranque Pantanillos Perennial Valley Reservoir (POND-01)",
+      "lat": -35.44,
+      "lon": -72.3328,
+      "google_maps_url": "https://www.google.com/maps/@-35.440000,-72.332800,300m/data=!3m1!1e3",
+      "evidence_tier": "[OBS-SAT]",
+      "verified_summary": "CONFIRMED INSIDE North Block (429.4 m N of HQ, 45 m N of paved Ruta L-30-M). Perennial ~105x30-35 m standing-water reservoir (est. 3,000-5,000 m3 [HYP-FIELD]) with existing truck loop; Tier-1 on-estate wildfire drafting/helicopter dip-site and DGA PAS 156 protection anchor.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/erosion/POND-01/inspection_board.png"
+    },
+    {
+      "id": "PIN-09",
+      "domain": "heritage_eco / wind",
+      "name": "Tier-1 Intact Bosque Maulino Ravine Refuge — North of L-30-M (ECO-01)",
+      "lat": -35.427875,
+      "lon": -72.324715,
+      "google_maps_url": "https://www.google.com/maps/@-35.427875,-72.324715,400m/data=!3m1!1e3",
+      "evidence_tier": "[OBS-SAT]",
+      "verified_summary": "CONFIRMED INSIDE North Block (>400 m x 100-220 m persistent multi-layered broadleaf canopy, 8-15 m crowns). Anchor for Zone B voluntary DRC/OMEC conservation and top botanical survey priority for ruil/queule/pitao/hualo; requires immediate erosion/buffer defense against adjacent TWR-N1/N2 earthworks (324 m perpendicular NE).",
+      "image_path": "/home/antigravity/pantanillos/discoveries/heritage_eco/ECO-01_quebrada_north_L30M/inspection_board.png"
+    },
+    {
+      "id": "PIN-10",
+      "domain": "heritage_eco / erosion",
+      "name": "Upper Río Purapel Riparian Corridor Amid Active Clearcuts (ECO-02)",
+      "lat": -35.4525,
+      "lon": -72.326,
+      "google_maps_url": "https://www.google.com/maps/@-35.452500,-72.326000,400m/data=!3m1!1e3",
+      "evidence_tier": "[OBS-SAT]",
+      "verified_summary": "CONFIRMED INSIDE South Block (810 m ENE of El Guanaco center, 655 m N of PK-05). Narrow 30-60 m native riparian gallery crowded within 20-30 m by active pine clearcuts; Ley 20.283 Art. 17 & DGA PAS 156 chokepoint and prime Zone A on-site PAS 148 restoration bank.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/heritage_eco/ECO-02_purapel_headwaters/inspection_board.png"
+    },
+    {
+      "id": "PIN-11",
+      "domain": "erosion_hydrology_wildfire / cadastre",
+      "name": "Active Steep Clearcut Gully / Extraction Channel on Contested Western Border (ERO-03 / CAD-05)",
+      "lat": -35.44319,
+      "lon": -72.351322,
+      "google_maps_url": "https://www.google.com/maps/@-35.443190,-72.351322,350m/data=!3m1!1e3",
+      "evidence_tier": "[OBS-SAT] + [CALC-DEM]",
+      "verified_summary": "CONFIRMED_WITH_CAVEAT on contested western border (133 m W of estimated polygon edge, 180.6 m NE of CAD-05 clearcut discontinuity). Fresh clearcut on 37.0 deg slope (LS=39.77) exposing ~90 m active skidder-initiated gully/rill channel + bare maicillo scar; confirm CBR boundary before emergency pre-winter check-dam remediation.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/erosion/ERO-03/inspection_board.png"
+    },
+    {
+      "id": "PIN-12",
+      "domain": "heritage_eco / cadastre",
+      "name": "La Pitra Active Rural Receptor & Ruta L-30-M Pitranto Wetland Pocket (HER-03)",
+      "lat": -35.431862,
+      "lon": -72.335443,
+      "google_maps_url": "https://www.google.com/maps/@-35.431862,-72.335443,400m/data=!3m1!1e3",
+      "evidence_tier": "[OBS-SAT]",
+      "verified_summary": "CONFIRMED on NW margin of North Block along paved Ruta L-30-M. 4-5 active traditional rural dwellings/barns + ~45x25 m east-verge wetland pocket; key DS 38/11 noise, shadow-flicker, and medio humano engagement receptor (1,315 m SW of PK-12, 1,823 m SW of PK-11).",
+      "image_path": "/home/antigravity/pantanillos/discoveries/heritage_eco/HER-03_la_pitra_corridor/inspection_board.png"
+    }
+  ],
+  "prioritized_action_roadmap": {
+    "immediate_0_30d": [
+      "1. CADASTRAL & LEGAL TITLE UNLOCK (HIGHEST ROI GATE): Pull SII rural Roles (mapas.sii.cl, Comuna 07102), CBR de Constitución Copia de Dominio Vigente, Certificado de Hipotecas/Gravámenes/Prohibiciones (auditing any Atlas Energía SpA / Portafolio Alpaca wind leases/options AND electrical easements for TWR-N1..N4 under DE 104-168/2025), archived 1978 U. de Chile donation subdivision plan, SERNAGEOMIN Catastro Minero Online mining-concession overlap check, and SEIA RCA 20240700182/2024 WTG/road KMZ. Overlay in QGIS to resolve exact ownership of Z1-Z6, PAD-S1/S2/N3, ERO-03, FIRE-02, and HER-02.",
+      "2. EMERGENCY 66 kV LINE & PRE-WINTER EROSION AUDIT: Inspect TWR-N1..N4 inside the North Block with legal counsel and a civil engineer; formally notify the 2x66 kV concessionaire to install lined storm drains/sediment traps at TWR-N1/N2 (protecting ECO-01 150-220 m downslope) and TWR-N3 (protecting the 39 deg ERO-02 scarp) before May winter rains. Verify ownership of ERO-03 and ban uphill/downhill ground skidding (>25 deg) + slash burning across all active estate timber contracts (mandating Pino 2008 T3 broadcast slash).",
+      "3. EXISTING MET-MAST & POND-01 FIELD INVENTORY: Log exact GPS coordinates, sensor heights, MEASNET calibration records, and raw 10-min time series of any existing León family wind/met towers; run bathymetric depth sounding, spillway check, and DGA embalse/water-rights audit on POND-01 (-35.4400, -72.3328) for dry-hydrant/helicopter dip-site readiness.",
+      "4. U. DE CHILE & REFORESTEMOS OPENING TABLE: Hold an executive alignment meeting with U. de Chile FCFCN (Estación Experimental Dr. Justo Pastor León) and Fundación Reforestemos to align eastern boundary firebreaks, native seedling supply from Vivero Los Pantanillos, and biological baseline data sharing (Saldías 2017 / post-2017 plots)."
+    ],
+    "near_term_30_90d": [
+      "1. COMMISSION RTK-GNSS PERIMETER SURVEY & 1:5,000 DRONE LiDAR + CONAF COT: Monument official CBR deslindes (including MOP Ruta L-30-M faja fiscal and U. de Chile CAD-02 border), generate <=10 cm GSD DEM-of-Difference baselines on steep flanks, and produce a CONAF-standard Carta de Ocupación de Tierras legally ring-fencing Zone A (Mandatory PAS 148/SEIA offset bank: ECO-02/ECO-05 margins) vs Zone B (Voluntary DRC/OMEC conservation: ECO-01 & contiguous native canyons).",
+      "2. LAUNCH 4-SEASON BIODIVERSITY, BOTANICAL & ARCHAEOLOGICAL BASELINES: Initiate 12-month coastal avifauna/raptor/bat radar+acoustic monitoring (proactively addressing the July 2026 Viento Pacífico Verde EIA collision trigger and El Guanaco Buteo ventralis nesting windows), spring-summer botanical census in ECO-01/02/03 for Monumento Natural ruil/queule/pitao and Lapageria rosea, and 100% pedestrian Ley 17.288 archaeological survey across candidate pads and creek outcrops (plus architectural heritage audit of HER-01).",
+      "3. DUAL-TRACK GRID & COMMERCIAL NEGOTIATION: (a) Engage Atlas Energía SpA / Portafolio Alpaca with verified CBR + Z1/Z4 GIS overlay to structure co-development, shared 33/220 kV S/E El Guanaco interconnection, or milestone-linked wind leases; (b) Commission a CEN 66 kV open-access & injection study on the new 2x66 kV Nueva Nirivilo-Constitución line (TWR-N1..N4) for a fast-track 9 MW PMGD or 20-40 MW Wind (PK-11) + Solar PV + 4h BESS hybrid.",
+      "4. UPGRADE POND-01 & PERIMETER FUELBREAKS BEFORE NEXT FIRE SEASON: Install dry hydrant, drafting pad, and helicopter clearance at POND-01; scrape 20-30 m perimeter fuelbreaks along Ruta L-30-M and CAD-02; initiate multi-party agreement with CONAF/NW sawmills to desilt off-estate crescent basin FIRE-02."
+    ],
+    "medium_term_3_12m": [
+      "1. BANKABLE WIND & INTEGRATED GEOTECHNICAL + GEOCHEMICAL CAMPAIGN: Complete 12-month IEC 61400-12-1 met-mast + roving vertical LiDAR cross-validation across Z1 (PK-05/PK-08) and Z4 (PK-11) with CFD micro-siting for 130-148 m hub-height IEC Class III turbines. Execute per-pad 30 m Vs30 (MASW/ReMi), HVSR, 2D ERT, and 15-25 m boreholes to characterize maicillo/corestones under NCh 433/2369 Zona 3 (0.63g benchmark), piggybacking 25-40 ICP-MS/XRD saprolite assays (<USD 25k) to screen kaolin/ionic REE [HYP-FIELD] and Proctor/CBR cement-stabilization trials for sub-SEIA (<100,000 m3, <5 ha) fill.",
+      "2. ENGINEERED STORMWATER & SEIA FILING PACKAGING: Lock civil wind-road and pad designs with ~350 m3 vegetated detention basins, riprap level-spreaders, 300 m contour infiltration trenches per pad (cutting modelled pad erosion by 95.1%), Q100+30% PAS 156 stream crossings, AI bird-curtailment + automatic shadow-flicker controls (protecting HER-01/HER-03), and Dec-Mar dry-season earthworks scheduling for DIA filing (or El Guanaco modification/co-development).",
+      "3. EXECUTE ZONE B CONSERVATION MONETIZATION & CASCO HERITAGE REHABILITATION: Register a Ley 20.930 Derecho Real de Conservación (DRC) over ring-fenced Zone B (ECO-01 native corridor) once MMA re-submits SBAP Art. 38/51 regulations, launch Verra ARR/biodiversity credit origination and 30-60 ha Quillaja saponaria apiculture/fuelbreak strips with U. de Chile/Reforestemos, and rehabilitate HER-01 casco de fundo as the estate's renewable O&M, wildfire-command, and rural-heritage hub (with negotiated easement linkage to HER-02 Cascada Las Raíces)."
+    ]
+  }
+}

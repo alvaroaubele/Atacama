@@ -1,0 +1,317 @@
+{
+  "evidence_tier": "[CALC-DEM]",
+  "source": "AWS Terrarium Elevation Tiles (z=13)",
+  "resolution_m_per_px": 15.57,
+  "study_bbox": {
+    "lat_min": -35.478,
+    "lat_max": -35.402,
+    "lon_min": -72.372,
+    "lon_max": -72.286
+  },
+  "anchor_elevations_m": {
+    "fundo_pantanillos_pin": 355.0,
+    "estacion_justo_pastor_leon_pin": 287.0,
+    "parque_eolico_el_guanaco_center": 427.0
+  },
+  "estate_envelope_stats": {
+    "elev_min_m": 278.0,
+    "elev_max_m": 590.0,
+    "elev_mean_m": 417.7,
+    "elev_p90_m": 525.0,
+    "slope_mean_deg": 9.95,
+    "slope_p90_deg": 17.5,
+    "pct_area_slope_gt_15deg": 17.8,
+    "pct_area_slope_gt_25deg": 1.4,
+    "rusle_ls_mean": 5.06,
+    "rusle_ls_p90": 11.05
+  },
+  "top_ridge_peaks": [
+    {
+      "lat": -35.450323,
+      "lon": -72.361279,
+      "elev_m": 570.0,
+      "tpi_450m_m": 31.7,
+      "slope_deg": 2.2,
+      "aspect_deg": 275.5,
+      "est_ridge_speedup": 1.089,
+      "sector": "South of Ruta L-30-M (Cerro Pantanillos)",
+      "google_maps_url": "https://www.google.com/maps/@-35.450323,-72.361279,400m/data=!3m1!1e3",
+      "id": "PK-01"
+    },
+    {
+      "lat": -35.465004,
+      "lon": -72.307205,
+      "elev_m": 585.0,
+      "tpi_450m_m": 20.2,
+      "slope_deg": 0.9,
+      "aspect_deg": 276.7,
+      "est_ridge_speedup": 1.057,
+      "sector": "South of Ruta L-30-M (Cerro Pantanillos)",
+      "google_maps_url": "https://www.google.com/maps/@-35.465004,-72.307205,400m/data=!3m1!1e3",
+      "id": "PK-02"
+    },
+    {
+      "lat": -35.46053,
+      "lon": -72.359734,
+      "elev_m": 590.0,
+      "tpi_450m_m": 15.3,
+      "slope_deg": 1.2,
+      "aspect_deg": 25.6,
+      "est_ridge_speedup": 1.043,
+      "sector": "South of Ruta L-30-M (Cerro Pantanillos)",
+      "google_maps_url": "https://www.google.com/maps/@-35.460530,-72.359734,400m/data=!3m1!1e3",
+      "id": "PK-03"
+    },
+    {
+      "lat": -35.46095,
+      "lon": -72.303257,
+      "elev_m": 582.0,
+      "tpi_450m_m": 20.3,
+      "slope_deg": 0.6,
+      "aspect_deg": 111.1,
+      "est_ridge_speedup": 1.057,
+      "sector": "South of Ruta L-30-M (Cerro Pantanillos)",
+      "google_maps_url": "https://www.google.com/maps/@-35.460950,-72.303257,400m/data=!3m1!1e3",
+      "id": "PK-04"
+    },
+    {
+      "lat": -35.458293,
+      "lon": -72.324715,
+      "elev_m": 543.0,
+      "tpi_450m_m": 41.4,
+      "slope_deg": 1.3,
+      "aspect_deg": 104.7,
+      "est_ridge_speedup": 1.116,
+      "sector": "South of Ruta L-30-M (Cerro Pantanillos)",
+      "google_maps_url": "https://www.google.com/maps/@-35.458293,-72.324715,400m/data=!3m1!1e3",
+      "id": "PK-05"
+    },
+    {
+      "lat": -35.471575,
+      "lon": -72.339821,
+      "elev_m": 556.0,
+      "tpi_450m_m": 26.6,
+      "slope_deg": 1.5,
+      "aspect_deg": 335.9,
+      "est_ridge_speedup": 1.074,
+      "sector": "South of Ruta L-30-M (Cerro Pantanillos)",
+      "google_maps_url": "https://www.google.com/maps/@-35.471575,-72.339821,400m/data=!3m1!1e3",
+      "id": "PK-06"
+    },
+    {
+      "lat": -35.471715,
+      "lon": -72.339821,
+      "elev_m": 556.0,
+      "tpi_450m_m": 25.8,
+      "slope_deg": 1.5,
+      "aspect_deg": 144.9,
+      "est_ridge_speedup": 1.072,
+      "sector": "South of Ruta L-30-M (Cerro Pantanillos)",
+      "google_maps_url": "https://www.google.com/maps/@-35.471715,-72.339821,400m/data=!3m1!1e3",
+      "id": "PK-07"
+    },
+    {
+      "lat": -35.461229,
+      "lon": -72.31802,
+      "elev_m": 538.0,
+      "tpi_450m_m": 33.3,
+      "slope_deg": 0.3,
+      "aspect_deg": 144.0,
+      "est_ridge_speedup": 1.093,
+      "sector": "South of Ruta L-30-M (Cerro Pantanillos)",
+      "google_maps_url": "https://www.google.com/maps/@-35.461229,-72.318020,400m/data=!3m1!1e3",
+      "id": "PK-08"
+    },
+    {
+      "lat": -35.426686,
+      "lon": -72.303085,
+      "elev_m": 544.0,
+      "tpi_450m_m": 23.9,
+      "slope_deg": 0.9,
+      "aspect_deg": 41.3,
+      "est_ridge_speedup": 1.067,
+      "sector": "North of Ruta L-30-M",
+      "google_maps_url": "https://www.google.com/maps/@-35.426686,-72.303085,400m/data=!3m1!1e3",
+      "id": "PK-09"
+    },
+    {
+      "lat": -35.426966,
+      "lon": -72.307377,
+      "elev_m": 543.0,
+      "tpi_450m_m": 24.5,
+      "slope_deg": 1.6,
+      "aspect_deg": 46.5,
+      "est_ridge_speedup": 1.069,
+      "sector": "North of Ruta L-30-M",
+      "google_maps_url": "https://www.google.com/maps/@-35.426966,-72.307377,400m/data=!3m1!1e3",
+      "id": "PK-10"
+    },
+    {
+      "lat": -35.42235,
+      "lon": -72.31905,
+      "elev_m": 514.0,
+      "tpi_450m_m": 34.6,
+      "slope_deg": 2.7,
+      "aspect_deg": 241.1,
+      "est_ridge_speedup": 1.097,
+      "sector": "North of Ruta L-30-M",
+      "google_maps_url": "https://www.google.com/maps/@-35.422350,-72.319050,400m/data=!3m1!1e3",
+      "id": "PK-11"
+    },
+    {
+      "lat": -35.423749,
+      "lon": -72.324886,
+      "elev_m": 500.0,
+      "tpi_450m_m": 33.4,
+      "slope_deg": 0.7,
+      "aspect_deg": 260.8,
+      "est_ridge_speedup": 1.094,
+      "sector": "North of Ruta L-30-M",
+      "google_maps_url": "https://www.google.com/maps/@-35.423749,-72.324886,400m/data=!3m1!1e3",
+      "id": "PK-12"
+    },
+    {
+      "lat": -35.415495,
+      "lon": -72.310123,
+      "elev_m": 518.0,
+      "tpi_450m_m": 19.6,
+      "slope_deg": 0.6,
+      "aspect_deg": 339.3,
+      "est_ridge_speedup": 1.055,
+      "sector": "North of Ruta L-30-M",
+      "google_maps_url": "https://www.google.com/maps/@-35.415495,-72.310123,400m/data=!3m1!1e3",
+      "id": "PK-13"
+    },
+    {
+      "lat": -35.420531,
+      "lon": -72.313557,
+      "elev_m": 509.0,
+      "tpi_450m_m": 19.2,
+      "slope_deg": 0.8,
+      "aspect_deg": 144.9,
+      "est_ridge_speedup": 1.054,
+      "sector": "North of Ruta L-30-M",
+      "google_maps_url": "https://www.google.com/maps/@-35.420531,-72.313557,400m/data=!3m1!1e3",
+      "id": "PK-14"
+    },
+    {
+      "lat": -35.410459,
+      "lon": -72.318707,
+      "elev_m": 500.0,
+      "tpi_450m_m": 15.1,
+      "slope_deg": 0.3,
+      "aspect_deg": 222.5,
+      "est_ridge_speedup": 1.042,
+      "sector": "North of Ruta L-30-M",
+      "google_maps_url": "https://www.google.com/maps/@-35.410459,-72.318707,400m/data=!3m1!1e3",
+      "id": "PK-15"
+    }
+  ],
+  "top_erosion_hotspots": [
+    {
+      "lat": -35.465564,
+      "lon": -72.320938,
+      "elev_m": 453.0,
+      "slope_deg": 41.4,
+      "rusle_ls": 47.54,
+      "aspect_deg": 297.7,
+      "google_maps_url": "https://www.google.com/maps/@-35.465564,-72.320938,350m/data=!3m1!1e3",
+      "id": "ERO-01"
+    },
+    {
+      "lat": -35.430183,
+      "lon": -72.318192,
+      "elev_m": 455.0,
+      "slope_deg": 39.0,
+      "rusle_ls": 43.28,
+      "aspect_deg": 331.7,
+      "google_maps_url": "https://www.google.com/maps/@-35.430183,-72.318192,350m/data=!3m1!1e3",
+      "id": "ERO-02"
+    },
+    {
+      "lat": -35.44319,
+      "lon": -72.351322,
+      "elev_m": 378.0,
+      "slope_deg": 37.0,
+      "rusle_ls": 39.77,
+      "aspect_deg": 287.7,
+      "google_maps_url": "https://www.google.com/maps/@-35.443190,-72.351322,350m/data=!3m1!1e3",
+      "id": "ERO-03"
+    },
+    {
+      "lat": -35.455916,
+      "lon": -72.304115,
+      "elev_m": 500.0,
+      "slope_deg": 36.5,
+      "rusle_ls": 38.99,
+      "aspect_deg": 24.5,
+      "google_maps_url": "https://www.google.com/maps/@-35.455916,-72.304115,350m/data=!3m1!1e3",
+      "id": "ERO-04"
+    },
+    {
+      "lat": -35.437876,
+      "lon": -72.358704,
+      "elev_m": 348.0,
+      "slope_deg": 35.8,
+      "rusle_ls": 37.73,
+      "aspect_deg": 9.9,
+      "google_maps_url": "https://www.google.com/maps/@-35.437876,-72.358704,350m/data=!3m1!1e3",
+      "id": "ERO-05"
+    },
+    {
+      "lat": -35.458992,
+      "lon": -72.319221,
+      "elev_m": 457.0,
+      "slope_deg": 35.7,
+      "rusle_ls": 37.51,
+      "aspect_deg": 53.2,
+      "google_maps_url": "https://www.google.com/maps/@-35.458992,-72.319221,350m/data=!3m1!1e3",
+      "id": "ERO-06"
+    },
+    {
+      "lat": -35.459691,
+      "lon": -72.350292,
+      "elev_m": 482.0,
+      "slope_deg": 34.8,
+      "rusle_ls": 36.0,
+      "aspect_deg": 316.3,
+      "google_maps_url": "https://www.google.com/maps/@-35.459691,-72.350292,350m/data=!3m1!1e3",
+      "id": "ERO-07"
+    },
+    {
+      "lat": -35.456335,
+      "lon": -72.311325,
+      "elev_m": 456.0,
+      "slope_deg": 33.6,
+      "rusle_ls": 34.05,
+      "aspect_deg": 347.3,
+      "google_maps_url": "https://www.google.com/maps/@-35.456335,-72.311325,350m/data=!3m1!1e3",
+      "id": "ERO-08"
+    },
+    {
+      "lat": -35.45228,
+      "lon": -72.35527,
+      "elev_m": 468.0,
+      "slope_deg": 32.0,
+      "rusle_ls": 31.38,
+      "aspect_deg": 80.6,
+      "google_maps_url": "https://www.google.com/maps/@-35.452280,-72.355270,350m/data=!3m1!1e3",
+      "id": "ERO-09"
+    },
+    {
+      "lat": -35.463187,
+      "lon": -72.326088,
+      "elev_m": 433.0,
+      "slope_deg": 31.2,
+      "rusle_ls": 29.97,
+      "aspect_deg": 289.1,
+      "google_maps_url": "https://www.google.com/maps/@-35.463187,-72.326088,350m/data=!3m1!1e3",
+      "id": "ERO-10"
+    }
+  ],
+  "maps": {
+    "elevation_ridges": "/home/antigravity/pantanillos/discoveries/baseline/dem_elevation_ridges.png",
+    "slope_erosion": "/home/antigravity/pantanillos/discoveries/baseline/slope_erosion_risk.png",
+    "hydrology_twi": "/home/antigravity/pantanillos/discoveries/baseline/hydrology_twi_basins.png"
+  }
+}

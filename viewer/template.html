@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fundo Pantanillos (~1,109 ha) — Interactive 3D Multi-Layer Digital Twin</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; }
+    #glCanvas { display: block; width: 100%; height: 100%; cursor: grab; touch-action: none; }
+    #glCanvas:active { cursor: grabbing; }
+    .pin-dot {
+      position: absolute;
+      transform: translate(-50%, -100%);
+      pointer-events: auto;
+      cursor: pointer;
+      transition: transform 0.12s ease;
+    }
+    .pin-dot:hover { transform: translate(-50%, -108%) scale(1.07); z-index: 40 !important; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased select-none">
+  <div class="relative w-full h-screen overflow-hidden flex flex-col">
+    <!-- Top Compact Header Bar -->
+    <header class="z-30 bg-[var(--card)] border-b border-[var(--border)] px-3 py-2 flex flex-wrap items-center justify-between gap-2 shrink-0">
+      <div class="flex items-center gap-2 min-w-0">
+        <button id="toggleSidebarBtn" class="px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-xs font-semibold hover:opacity-80 cursor-pointer">Layers</button>
+        <div class="min-w-0">
+          <h1 class="text-sm sm:text-base font-bold truncate leading-tight">Fundo Pantanillos — 3D Multi-Layer Terrain Model</h1>
+          <p class="text-xs text-[var(--muted-foreground)] truncate">~1,109 ha · Constitución, Maule · AWS Terrarium DEM (34–590 m) + Google Satellite + SEREMI GIS</p>
+        </div>
+      </div>
+      <!-- Camera Presets -->
+      <div class="flex items-center gap-1.5 overflow-x-auto whitespace-nowrap text-xs">
+        <button data-cam="overview" class="cam-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--primary)] text-[var(--primary-foreground)] font-medium cursor-pointer">Overview</button>
+        <button data-cam="north66" class="cam-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:opacity-85 cursor-pointer">North 66kV</button>
+        <button data-cam="z1wind" class="cam-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:opacity-85 cursor-pointer">Z1 Wind Spine</button>
+        <button data-cam="casco" class="cam-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:opacity-85 cursor-pointer">Casco &amp; POND-01</button>
+        <button data-cam="eco01" class="cam-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:opacity-85 cursor-pointer">Bosque ECO-01</button>
+        <button data-cam="topdown" class="cam-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:opacity-85 cursor-pointer">Top-Down</button>
+      </div>
+    </header>
+
+    <!-- Main 3D Stage -->
+    <div class="relative flex-1 min-h-0 w-full overflow-hidden">
+      <canvas id="glCanvas"></canvas>
+      <!-- Projected 3D Floating Pins Container -->
+      <div id="pinsLayer" class="absolute inset-0 pointer-events-none overflow-hidden z-10"></div>
+
+      <!-- Left Control Drawer (Surface Modes + 3D Object Layer Toggles) -->
+      <aside id="sidebar" class="z-20 absolute top-3 left-3 bottom-3 w-72 max-w-[85vw] bg-[var(--card)] text-[var(--foreground)] border border-[var(--border)] rounded-xl p-3.5 overflow-y-auto space-y-4 shadow-2xl transition-transform duration-200">
+        <!-- Surface Draped Map Mode -->
+        <div class="space-y-2">
+          <div class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">1. Draped Terrain Layer</div>
+          <div id="surfaceBtns" class="grid grid-cols-1 gap-1.5 text-xs">
+            <button data-surf="satellite" class="surf-btn text-left px-2.5 py-1.5 rounded-lg border border-[var(--border)] font-medium cursor-pointer flex items-center justify-between">
+              <span>Satellite Orthophoto</span><span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+            </button>
+            <button data-surf="cadastre" class="surf-btn text-left px-2.5 py-1.5 rounded-lg border border-[var(--border)] font-medium cursor-pointer flex items-center justify-between">
+              <span>Cadastre (~1,109 ha) &amp; Roads</span><span class="w-2.5 h-2.5 rounded-full bg-cyan-400"></span>
+            </button>
+            <button data-surf="wind" class="surf-btn text-left px-2.5 py-1.5 rounded-lg border border-[var(--border)] font-medium cursor-pointer flex items-center justify-between">
+              <span>Wind Energy &amp; 66kV Setback</span><span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+            </button>
+            <button data-surf="geology" class="surf-btn text-left px-2.5 py-1.5 rounded-lg border border-[var(--border)] font-medium cursor-pointer flex items-center justify-between">
+              <span>Geology &amp; 3-Tier Etchplains</span><span class="w-2.5 h-2.5 rounded-full bg-purple-400"></span>
+            </button>
+            <button data-surf="erosion" class="surf-btn text-left px-2.5 py-1.5 rounded-lg border border-[var(--border)] font-medium cursor-pointer flex items-center justify-between">
+              <span>Erosion &amp; RUSLE Slope Risk</span><span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span>
+            </button>
+            <button data-surf="hydrology" class="surf-btn text-left px-2.5 py-1.5 rounded-lg border border-[var(--border)] font-medium cursor-pointer flex items-center justify-between">
+              <span>Hydrology, Wetlands &amp; Eco</span><span class="w-2.5 h-2.5 rounded-full bg-sky-400"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 3D Geometry Overlays -->
+        <div class="space-y-2 pt-2 border-t border-[var(--border)]">
+          <div class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">2. 3D Object Overlays</div>
+          <div class="space-y-1.5 text-xs">
+            <label class="flex items-center justify-between gap-2 cursor-pointer">
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-sm bg-cyan-400 inline-block"></span>Estate Boundaries (1,109 ha)</span>
+              <input type="checkbox" data-layer="boundaries" checked class="layer-chk accent-[var(--primary)]" />
+            </label>
+            <label class="flex items-center justify-between gap-2 cursor-pointer">
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-sm bg-slate-100 border border-slate-400 inline-block"></span>Wind Turbines (140m, Live)</span>
+              <input type="checkbox" data-layer="turbines" checked class="layer-chk accent-[var(--primary)]" />
+            </label>
+            <label class="flex items-center justify-between gap-2 cursor-pointer">
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-sm bg-orange-500 inline-block"></span>2×66 kV Pylons &amp; 330m Fence</span>
+              <input type="checkbox" data-layer="grid66" checked class="layer-chk accent-[var(--primary)]" />
+            </label>
+            <label class="flex items-center justify-between gap-2 cursor-pointer">
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-sm bg-fuchsia-400 inline-block"></span>Geology Fault Lineaments</span>
+              <input type="checkbox" data-layer="geology" class="layer-chk accent-[var(--primary)]" />
+            </label>
+            <label class="flex items-center justify-between gap-2 cursor-pointer">
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-sm bg-rose-500 inline-block"></span>Erosion Beacons &amp; POND-01</span>
+              <input type="checkbox" data-layer="erosion" checked class="layer-chk accent-[var(--primary)]" />
+            </label>
+            <label class="flex items-center justify-between gap-2 cursor-pointer">
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-sm bg-emerald-400 inline-block"></span>Casco &amp; Bosque Maulino</span>
+              <input type="checkbox" data-layer="eco" checked class="layer-chk accent-[var(--primary)]" />
+            </label>
+            <label class="flex items-center justify-between gap-2 cursor-pointer">
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-sm bg-yellow-300 inline-block"></span>12 Floating Verified Pins</span>
+              <input type="checkbox" data-layer="pins" checked class="layer-chk accent-[var(--primary)]" />
+            </label>
+          </div>
+        </div>
+
+        <!-- Terrain Controls -->
+        <div class="space-y-2.5 pt-2 border-t border-[var(--border)] text-xs">
+          <div class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">3. 3D Terrain Controls</div>
+          <label class="block space-y-1">
+            <div class="flex justify-between">
+              <span class="text-[var(--muted-foreground)]">Vertical Exaggeration</span>
+              <span id="exagReadout" class="font-mono font-semibold">2.2×</span>
+            </div>
+            <input id="exagSlider" type="range" min="1.0" max="3.5" step="0.1" value="2.2" class="w-full accent-[var(--primary)]" />
+          </label>
+          <label class="flex items-center justify-between cursor-pointer">
+            <span class="text-[var(--muted-foreground)]">Gentle Auto-Orbit</span>
+            <input id="autoOrbitChk" type="checkbox" class="accent-[var(--primary)]" />
+          </label>
+          <div id="layerLegend" class="bg-[var(--background)] border border-[var(--border)] rounded-lg p-2.5 text-xs text-[var(--muted-foreground)] leading-relaxed"></div>
+        </div>
+
+        <div class="pt-2 border-t border-[var(--border)] text-xs text-[var(--muted-foreground)]">
+          Drag to orbit 360° · Shift+Drag / Right-Drag to pan · Scroll to zoom · Click any pin to fly &amp; inspect.
+        </div>
+      </aside>
+
+      <!-- Right Pin Inspector Card (Hidden until pin clicked) -->
+      <aside id="inspector" class="hidden z-20 absolute top-3 right-3 w-80 max-w-[88vw] bg-[var(--card)] text-[var(--foreground)] border border-[var(--border)] rounded-xl p-4 shadow-2xl space-y-2.5">
+        <div class="flex items-start justify-between gap-2">
+          <div class="space-y-0.5 min-w-0">
+            <div class="flex items-center gap-1.5">
+              <span id="inspId" class="text-xs font-mono font-bold px-2 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)]"></span>
+              <span id="inspTier" class="text-xs font-mono text-[var(--muted-foreground)]"></span>
+            </div>
+            <h2 id="inspName" class="text-sm font-bold leading-snug"></h2>
+          </div>
+          <button id="closeInspector" class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-xs hover:opacity-80 cursor-pointer">✕</button>
+        </div>
+        <div id="inspMeta" class="text-xs font-mono text-[var(--muted-foreground)]"></div>
+        <p id="inspSummary" class="text-xs leading-relaxed"></p>
+        <div class="flex items-center gap-2 pt-1">
+          <a id="inspMaps" href="#" target="_blank" rel="noopener" class="flex-1 text-center px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold hover:opacity-90">Open Google Maps ↗</a>
+          <button id="inspCopy" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-xs hover:opacity-85 cursor-pointer">Copy Coords</button>
+        </div>
+      </aside>
+
+      <!-- Bottom-Right Compact HUD -->
+      <div class="z-10 absolute bottom-3 right-3 bg-[var(--card)] border border-[var(--border)] rounded-lg px-3 py-1.5 text-xs font-mono text-[var(--muted-foreground)] flex items-center gap-3 pointer-events-none shadow-lg">
+        <span>N ↑</span>
+        <span id="hudElev">Elev: 34–590 m ASL</span>
+        <span id="hudMode">Layer: Cadastre</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  // If opened standalone outside a themed host iframe, apply a clean dark slate palette automatically
+  (function ensureStandaloneTheme() {
+    const cs = getComputedStyle(document.documentElement);
+    if (!cs.getPropertyValue("--card").trim()) {
+      const s = document.documentElement.style;
+      s.setProperty("--background", "#0f172a");
+      s.setProperty("--card", "#1e293b");
+      s.setProperty("--foreground", "#f1f5f9");
+      s.setProperty("--muted-foreground", "#94a3b8");
+      s.setProperty("--border", "#334155");
+      s.setProperty("--primary", "#38bdf8");
+      s.setProperty("--primary-foreground", "#0f172a");
+    }
+  })();
+  const PAYLOAD = __PAYLOAD_JSON__;
+
+  // =========================================================================
+  // 1. Decode Quantized AWS Terrarium DEM (96x96 uint16) & Compute Derivatives
+  // =========================================================================
+  const N = PAYLOAD.grid_n;
+  const W_KM = PAYLOAD.width_m / 1000.0;
+  const D_KM = PAYLOAD.depth_m / 1000.0;
+  const DEM_MIN = PAYLOAD.dem_min_m;
+  const DEM_MAX = PAYLOAD.dem_max_m;
+  const BBOX = PAYLOAD.bbox;
+
+  function decodeDem(b64) {
+    const bin = atob(b64);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    const u16 = new Uint16Array(bytes.buffer);
+    const out = new Float32Array(u16.length);
+    const span = DEM_MAX - DEM_MIN;
+    for (let i = 0; i < u16.length; i++) out[i] = DEM_MIN + (u16[i] / 65535.0) * span;
+    return out;
+  }
+  const DEM = decodeDem(PAYLOAD.dem_u16_b64);
+
+  // Compute slope (degrees) and local concavity (hydrology/TWI proxy) on the 96x96 grid
+  const SLOPE_DEG = new Float32Array(N * N);
+  const CONCAVITY = new Float32Array(N * N);
+  const dxM = PAYLOAD.width_m / (N - 1);
+  const dzM = PAYLOAD.depth_m / (N - 1);
+  for (let r = 0; r < N; r++) {
+    for (let c = 0; c < N; c++) {
+      const r0 = Math.max(0, r - 1), r1 = Math.min(N - 1, r + 1);
+      const c0 = Math.max(0, c - 1), c1 = Math.min(N - 1, c + 1);
+      const gx = (DEM[r * N + c1] - DEM[r * N + c0]) / ((c1 - c0) * dxM);
+      const gz = (DEM[r1 * N + c] - DEM[r0 * N + c]) / ((r1 - r0) * dzM);
+      SLOPE_DEG[r * N + c] = Math.atan(Math.hypot(gx, gz)) * 180 / Math.PI;
+      // 3-cell neighborhood mean minus center => positive in valleys/pantanillos
+      let sum = 0, cnt = 0;
+      for (let dr = -2; dr <= 2; dr++) {
+        for (let dc = -2; dc <= 2; dc++) {
+          const rr = r + dr, cc = c + dc;
+          if (rr >= 0 && rr < N && cc >= 0 && cc < N) { sum += DEM[rr * N + cc]; cnt++; }
+        }
+      }
+      CONCAVITY[r * N + c] = (sum / cnt) - DEM[r * N + c];
+    }
+  }
+
+  function latLonToUV(lat, lon) {
+    const u = (lon - BBOX.lon_min) / (BBOX.lon_max - BBOX.lon_min);
+    const v = (BBOX.lat_max - lat) / (BBOX.lat_max - BBOX.lat_min);
+    return [u, v];
+  }
+  function latLonToXZ(lat, lon) {
+    const [u, v] = latLonToUV(lat, lon);
+    return [(u - 0.5) * W_KM, (v - 0.5) * D_KM];
+  }
+  function sampleElevM(u, v) {
+    const fc = Math.max(0, Math.min(N - 1.001, u * (N - 1)));
+    const fr = Math.max(0, Math.min(N - 1.001, v * (N - 1)));
+    const c0 = Math.floor(fc), r0 = Math.floor(fr);
+    const tx = fc - c0, ty = fr - r0;
+    const h00 = DEM[r0 * N + c0], h10 = DEM[r0 * N + c0 + 1];
+    const h01 = DEM[(r0 + 1) * N + c0], h11 = DEM[(r0 + 1) * N + c0 + 1];
+    return (h00 * (1 - tx) + h10 * tx) * (1 - ty) + (h01 * (1 - tx) + h11 * tx) * ty;
+  }
+  function elevToWorldY(elevM, exag) {
+    return ((elevM - DEM_MIN) / 1000.0) * exag;
+  }
+  function latLonToWorld(lat, lon, exag, yOffsetKm = 0) {
+    const [u, v] = latLonToUV(lat, lon);
+    const x = (u - 0.5) * W_KM;
+    const z = (v - 0.5) * D_KM;
+    const y = elevToWorldY(sampleElevM(u, v), exag) + yOffsetKm;
+    return [x, y, z];
+  }
+
+  // =========================================================================
+  // 2. Canvas2D Multi-Layer 1024x1024 Draped Texture Compositor
+  // =========================================================================
+  const TEX_SZ = 1024;
+  const texCanvas = document.createElement("canvas");
+  texCanvas.width = TEX_SZ;
+  texCanvas.height = TEX_SZ;
+  const tctx = texCanvas.getContext("2d");
+
+  const satImg = new Image();
+  let satReady = false;
+
+  const LEGENDS = {
+    satellite: "<strong>Google Satellite Orthophoto:</strong> True-color high-res satellite draped onto live AWS Terrarium 3D DEM (34–590 m ASL).",
+    cadastre: "<strong>Cadastre &amp; Land-Use:</strong> Cyan = South Block (~646 ha) · Gold = North Block (~463 ha) · Green = U. de Chile Station (392 ha) · White = SEREMI Ruta L-30-M.",
+    wind: "<strong>Wind &amp; 66 kV Grid:</strong> Thermal ridge elevation + SSE→N dominant wind axis (87.3% energy) + Red = 330 m 66 kV fall-zone exclusion corridor.",
+    geology: "<strong>Geology &amp; Etchplains:</strong> Slate &lt;300m Gorge · Teal 300–375m Coipué · Ochre 375–475m La Meseta · Red ≥475m Agua Buena + conjugate faults.",
+    erosion: "<strong>Erosion &amp; RUSLE Slope Risk:</strong> Dark = gentle ridges · Bright Orange/Yellow = &gt;20°–38° high-RUSLE <em>maicillo</em> gully-erosion scarps (117.8 mm storm risk).",
+    hydrology: "<strong>Hydrology &amp; Bosque Maulino:</strong> Cyan = moist quebrada floors &amp; <em>pantanillos</em> wetlands + official SEREMI rivers + Emerald = native forest refugia."
+  };
+
+  function drawPolyOnTex(pts, fill, stroke, lineW = 3, dashed = false) {
+    tctx.save();
+    tctx.beginPath();
+    pts.forEach(([lat, lon], i) => {
+      const [u, v] = latLonToUV(lat, lon);
+      if (i === 0) tctx.moveTo(u * TEX_SZ, v * TEX_SZ);
+      else tctx.lineTo(u * TEX_SZ, v * TEX_SZ);
+    });
+    tctx.closePath();
+    if (fill) { tctx.fillStyle = fill; tctx.fill(); }
+    if (stroke) {
+      tctx.strokeStyle = stroke;
+      tctx.lineWidth = lineW;
+      if (dashed) tctx.setLineDash([10, 6]);
+      tctx.stroke();
+    }
+    tctx.restore();
+  }
+
+  function drawLinesOnTex(lines, stroke, lineW = 2.5, dashed = false) {
+    tctx.save();
+    tctx.strokeStyle = stroke;
+    tctx.lineWidth = lineW;
+    if (dashed) tctx.setLineDash([12, 7]);
+    for (const seg of lines) {
+      tctx.beginPath();
+      seg.forEach(([lat, lon], i) => {
+        const [u, v] = latLonToUV(lat, lon);
+        if (i === 0) tctx.moveTo(u * TEX_SZ, v * TEX_SZ);
+        else tctx.lineTo(u * TEX_SZ, v * TEX_SZ);
+      });
+      tctx.stroke();
+    }
+    tctx.restore();
+  }
+
+  function rasterizeGridToTex(colorFn) {
+    const tmp = document.createElement("canvas");
+    tmp.width = N; tmp.height = N;
+    const c2 = tmp.getContext("2d");
+    const im = c2.createImageData(N, N);
+    for (let i = 0; i < N * N; i++) {
+      const [r, g, b, a] = colorFn(i);
+      im.data[i * 4] = r; im.data[i * 4 + 1] = g; im.data[i * 4 + 2] = b; im.data[i * 4 + 3] = a;
+    }
+    c2.putImageData(im, 0, 0);
+    tctx.imageSmoothingEnabled = true;
+    tctx.drawImage(tmp, 0, 0, TEX_SZ, TEX_SZ);
+  }
+
+  function turboColor(t) {
+    t = Math.max(0, Math.min(1, t));
+    const r = Math.round(255 * Math.min(1, Math.max(0, 1.5 - Math.abs(4 * t - 3))));
+    const g = Math.round(255 * Math.min(1, Math.max(0, 1.5 - Math.abs(4 * t - 2))));
+    const b = Math.round(255 * Math.min(1, Math.max(0, 1.5 - Math.abs(4 * t - 1))));
+    return [r, g, b, 255];
+  }
+
+  function infernoColor(t) {
+    t = Math.max(0, Math.min(1, t));
+    const r = Math.round(255 * Math.pow(t, 0.55));
+    const g = Math.round(255 * Math.pow(Math.max(0, (t - 0.25) / 0.75), 1.35));
+    const b = Math.round(255 * (t < 0.45 ? t * 1.15 : Math.max(0, (1 - t) * 0.6)));
+    return [r, g, b, 255];
+  }
+
+  function buildSurfaceTexture(mode) {
+    tctx.clearRect(0, 0, TEX_SZ, TEX_SZ);
+    if (satReady) {
+      tctx.drawImage(satImg, 0, 0, TEX_SZ, TEX_SZ);
+    } else {
+      tctx.fillStyle = "#1b2820";
+      tctx.fillRect(0, 0, TEX_SZ, TEX_SZ);
+    }
+
+    if (mode === "satellite") {
+      drawLinesOnTex(PAYLOAD.seremi_roads, "rgba(255,255,255,0.45)", 2.2);
+    } else if (mode === "cadastre") {
+      tctx.fillStyle = "rgba(8,14,20,0.22)";
+      tctx.fillRect(0, 0, TEX_SZ, TEX_SZ);
+      drawPolyOnTex(PAYLOAD.polygons.south_block_wgs84, "rgba(34,211,238,0.24)", "#22d3ee", 5);
+      drawPolyOnTex(PAYLOAD.polygons.north_block_wgs84, "rgba(251,191,36,0.24)", "#fbbf24", 5);
+      drawPolyOnTex(PAYLOAD.polygons.excluded_uchile_station_wgs84, "rgba(52,211,153,0.24)", "#34d399", 4, true);
+      drawLinesOnTex(PAYLOAD.seremi_roads, "rgba(255,255,255,0.92)", 3.5);
+    } else if (mode === "wind") {
+      tctx.save();
+      tctx.globalAlpha = 0.76;
+      rasterizeGridToTex(i => turboColor((DEM[i] - 240) / (DEM_MAX - 240)));
+      tctx.restore();
+      drawPolyOnTex(PAYLOAD.polygons.south_block_wgs84, null, "rgba(255,255,255,0.85)", 3.5);
+      drawPolyOnTex(PAYLOAD.polygons.north_block_wgs84, null, "rgba(255,255,255,0.85)", 3.5);
+      drawPolyOnTex(PAYLOAD.setback_66kv_poly, "rgba(239,68,68,0.45)", "#ef4444", 4, true);
+      // Draw SSE->NNW wind energy vector arrows across texture
+      tctx.save();
+      tctx.strokeStyle = "rgba(255,255,255,0.65)";
+      tctx.lineWidth = 3;
+      for (let gx = 160; gx <= 880; gx += 180) {
+        for (let gy = 180; gy <= 880; gy += 180) {
+          const dx = -16, dy = -44; // SSE -> NNW flow
+          tctx.beginPath(); tctx.moveTo(gx, gy); tctx.lineTo(gx + dx, gy + dy); tctx.stroke();
+          tctx.beginPath(); tctx.moveTo(gx + dx, gy + dy); tctx.lineTo(gx + dx + 8, gy + dy + 11); tctx.moveTo(gx + dx, gy + dy); tctx.lineTo(gx + dx - 7, gy + dy + 13); tctx.stroke();
+        }
+      }
+      tctx.restore();
+    } else if (mode === "geology") {
+      tctx.save();
+      tctx.globalAlpha = 0.82;
+      rasterizeGridToTex(i => {
+        const e = DEM[i];
+        if (e < 300) return [56, 86, 128, 255];      // Gorge <300m
+        if (e < 375) return [45, 148, 122, 255];     // Coipue 300-375m
+        if (e < 475) return [208, 162, 62, 255];     // La Meseta 375-475m
+        return [196, 78, 52, 255];                   // Agua Buena >=475m
+      });
+      tctx.restore();
+      drawLinesOnTex(PAYLOAD.faults.map(f => f.pts), "#f0abfc", 5, true);
+      drawPolyOnTex(PAYLOAD.polygons.south_block_wgs84, null, "rgba(255,255,255,0.7)", 2.5);
+      drawPolyOnTex(PAYLOAD.polygons.north_block_wgs84, null, "rgba(255,255,255,0.7)", 2.5);
+    } else if (mode === "erosion") {
+      tctx.save();
+      tctx.globalAlpha = 0.82;
+      rasterizeGridToTex(i => infernoColor(SLOPE_DEG[i] / 30.0));
+      tctx.restore();
+      drawLinesOnTex(PAYLOAD.seremi_roads, "rgba(255,255,255,0.75)", 2.5);
+      drawPolyOnTex(PAYLOAD.polygons.south_block_wgs84, null, "#22d3ee", 3);
+      drawPolyOnTex(PAYLOAD.polygons.north_block_wgs84, null, "#fbbf24", 3);
+    } else if (mode === "hydrology") {
+      tctx.save();
+      tctx.globalAlpha = 0.78;
+      rasterizeGridToTex(i => {
+        const c = Math.max(0, Math.min(1, (CONCAVITY[i] + 2.0) / 14.0));
+        return [Math.round(14 + c * 60), Math.round(35 + c * 195), Math.round(52 + c * 203), 255];
+      });
+      tctx.restore();
+      drawLinesOnTex(PAYLOAD.seremi_hydro, "#38bdf8", 4.0);
+      drawLinesOnTex(PAYLOAD.seremi_roads, "rgba(255,255,255,0.55)", 2.2);
+      // Highlight Bosque Maulino sanctuaries ECO-01 & ECO-02
+      [[-35.427875, -72.324715, 36], [-35.4525, -72.326, 28]].forEach(([lat, lon, rad]) => {
+        const [u, v] = latLonToUV(lat, lon);
+        tctx.beginPath();
+        tctx.arc(u * TEX_SZ, v * TEX_SZ, rad, 0, Math.PI * 2);
+        tctx.fillStyle = "rgba(16,185,129,0.55)";
+        tctx.fill();
+        tctx.strokeStyle = "#34d399";
+        tctx.lineWidth = 3.5;
+        tctx.stroke();
+      });
+    }
+    uploadTerrainTexture();
+    document.getElementById("layerLegend").innerHTML = LEGENDS[mode];
+    document.getElementById("hudMode").textContent = "Layer: " + mode.charAt(0).toUpperCase() + mode.slice(1);
+  }
+
+  // =========================================================================
+  // 3. Pure Native WebGL 3D Engine (Zero External CDN Libraries)
+  // =========================================================================
+  const canvas = document.getElementById("glCanvas");
+  const gl = canvas.getContext("webgl", { antialias: true, preserveDrawingBuffer: true });
+
+  function compileShader(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
+    return s;
+  }
+  function createProgram(vs, fs) {
+    const p = gl.createProgram();
+    gl.attachShader(p, compileShader(gl.VERTEX_SHADER, vs));
+    gl.attachShader(p, compileShader(gl.FRAGMENT_SHADER, fs));
+    gl.linkProgram(p);
+    if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
+    return p;
+  }
+
+  // Terrain shader (textured + directional sunlight + gentle sky fog)
+  const progTerrain = createProgram(`
+    attribute vec3 aPos;
+    attribute vec3 aNorm;
+    attribute vec2 aUV;
+    uniform mat4 uMVP;
+    varying vec2 vUV;
+    varying vec3 vNorm;
+    varying vec3 vPos;
+    void main() {
+      vUV = aUV;
+      vNorm = aNorm;
+      vPos = aPos;
+      gl_Position = uMVP * vec4(aPos, 1.0);
+    }
+  `, `
+    precision mediump float;
+    uniform sampler2D uTex;
+    uniform vec3 uSunDir;
+    uniform vec3 uCamPos;
+    uniform vec3 uFogCol;
+    varying vec2 vUV;
+    varying vec3 vNorm;
+    varying vec3 vPos;
+    void main() {
+      vec3 base = texture2D(uTex, vUV).rgb;
+      vec3 n = normalize(vNorm);
+      float diff = max(dot(n, normalize(uSunDir)), 0.0);
+      float hemi = 0.42 + 0.14 * n.y;
+      vec3 lit = base * (hemi + 0.68 * diff);
+      float dist = length(uCamPos - vPos);
+      float fog = clamp((dist - 12.0) / 18.0, 0.0, 0.48);
+      gl_FragColor = vec4(mix(lit, uFogCol, fog), 1.0);
+    }
+  `);
+
+  // Colored 3D overlay geometry shader (ribbons, turbines, pylons, fences, buildings)
+  const progColor = createProgram(`
+    attribute vec3 aPos;
+    attribute vec3 aNorm;
+    uniform mat4 uMVP;
+    uniform mat4 uModel;
+    varying vec3 vNorm;
+    void main() {
+      vNorm = mat3(uModel) * aNorm;
+      gl_Position = uMVP * uModel * vec4(aPos, 1.0);
+    }
+  `, `
+    precision mediump float;
+    uniform vec4 uColor;
+    uniform vec3 uSunDir;
+    uniform float uUnlit;
+    varying vec3 vNorm;
+    void main() {
+      vec3 n = normalize(vNorm);
+      float light = mix(0.45 + 0.55 * abs(dot(n, normalize(uSunDir))), 1.0, uUnlit);
+      gl_FragColor = vec4(uColor.rgb * light, uColor.a);
+    }
+  `);
+
+  // Minimal 4x4 Matrix Math
+  const M4 = {
+    identity: () => new Float32Array([1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1]),
+    mul(a, b) {
+      const o = new Float32Array(16);
+      for (let i = 0; i < 4; i++) {
+        for (let j = 0; j < 4; j++) {
+          o[j * 4 + i] = a[i]*b[j*4] + a[4+i]*b[j*4+1] + a[8+i]*b[j*4+2] + a[12+i]*b[j*4+3];
+        }
+      }
+      return o;
+    },
+    perspective(fovRad, aspect, near, far) {
+      const f = 1.0 / Math.tan(fovRad / 2), nf = 1 / (near - far);
+      return new Float32Array([f/aspect,0,0,0, 0,f,0,0, 0,0,(far+near)*nf,-1, 0,0,2*far*near*nf,0]);
+    },
+    lookAt(eye, ctr, up) {
+      let zx = eye[0]-ctr[0], zy = eye[1]-ctr[1], zz = eye[2]-ctr[2];
+      let l = Math.hypot(zx, zy, zz) || 1; zx/=l; zy/=l; zz/=l;
+      let xx = up[1]*zz - up[2]*zy, xy = up[2]*zx - up[0]*zz, xz = up[0]*zy - up[1]*zx;
+      l = Math.hypot(xx, xy, xz) || 1; xx/=l; xy/=l; xz/=l;
+      let yx = zy*xz - zz*xy, yy = zz*xx - zx*xz, yz = zx*xy - zy*xx;
+      return new Float32Array([
+        xx, yx, zx, 0,
+        xy, yy, zy, 0,
+        xz, yz, zz, 0,
+        -(xx*eye[0]+xy*eye[1]+xz*eye[2]),
+        -(yx*eye[0]+yy*eye[1]+yz*eye[2]),
+        -(zx*eye[0]+zy*eye[1]+zz*eye[2]),
+        1
+      ]);
+    },
+    trs(tx, ty, tz, rotY, rotZ, sx, sy, sz) {
+      const cy = Math.cos(rotY), syr = Math.sin(rotY);
+      const cz = Math.cos(rotZ), szr = Math.sin(rotZ);
+      // T * Ry * Rz * S
+      return new Float32Array([
+        cy*cz*sx, szr*sx, -syr*cz*sx, 0,
+        -cy*szr*sy, cz*sy, syr*szr*sy, 0,
+        syr*sz, 0, cy*sz, 0,
+        tx, ty, tz, 1
+      ]);
+    }
+  };
+
+  // Terrain Mesh Buffers (96x96 = 9,216 vertices -> fits natively in Uint16!)
+  const terrainPos = new Float32Array(N * N * 3);
+  const terrainNorm = new Float32Array(N * N * 3);
+  const terrainUV = new Float32Array(N * N * 2);
+  const terrainIdx = new Uint16Array((N - 1) * (N - 1) * 6);
+
+  for (let r = 0; r < N; r++) {
+    for (let c = 0; c < N; c++) {
+      const idx = r * N + c;
+      terrainUV[idx * 2] = c / (N - 1);
+      terrainUV[idx * 2 + 1] = r / (N - 1);
+    }
+  }
+  let ptr = 0;
+  for (let r = 0; r < N - 1; r++) {
+    for (let c = 0; c < N - 1; c++) {
+      const i0 = r * N + c, i1 = i0 + 1, i2 = i0 + N, i3 = i2 + 1;
+      terrainIdx[ptr++] = i0; terrainIdx[ptr++] = i2; terrainIdx[ptr++] = i1;
+      terrainIdx[ptr++] = i1; terrainIdx[ptr++] = i2; terrainIdx[ptr++] = i3;
+    }
+  }
+
+  const bufTPos = gl.createBuffer();
+  const bufTNorm = gl.createBuffer();
+  const bufTUV = gl.createBuffer();
+  const bufTIdx = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, bufTUV); gl.bufferData(gl.ARRAY_BUFFER, terrainUV, gl.STATIC_DRAW);
+  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, bufTIdx); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, terrainIdx, gl.STATIC_DRAW);
+
+  const terrainTex = gl.createTexture();
+  function uploadTerrainTexture() {
+    gl.bindTexture(gl.TEXTURE_2D, terrainTex);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, texCanvas);
+  }
+
+  let exag = 2.2;
+  function rebuildTerrainGeometry() {
+    for (let r = 0; r < N; r++) {
+      const z = (r / (N - 1) - 0.5) * D_KM;
+      for (let c = 0; c < N; c++) {
+        const x = (c / (N - 1) - 0.5) * W_KM;
+        const y = elevToWorldY(DEM[r * N + c], exag);
+        const idx = (r * N + c) * 3;
+        terrainPos[idx] = x; terrainPos[idx + 1] = y; terrainPos[idx + 2] = z;
+      }
+    }
+    const dx = W_KM / (N - 1), dz = D_KM / (N - 1);
+    for (let r = 0; r < N; r++) {
+      for (let c = 0; c < N; c++) {
+        const c0 = Math.max(0, c - 1), c1 = Math.min(N - 1, c + 1);
+        const r0 = Math.max(0, r - 1), r1 = Math.min(N - 1, r + 1);
+        const hL = terrainPos[(r * N + c0) * 3 + 1], hR = terrainPos[(r * N + c1) * 3 + 1];
+        const hU = terrainPos[(r0 * N + c) * 3 + 1], hD = terrainPos[(r1 * N + c) * 3 + 1];
+        let nx = -(hR - hL) / ((c1 - c0) * dx);
+        let nz = -(hD - hU) / ((r1 - r0) * dz);
+        let ny = 1.0;
+        const len = Math.hypot(nx, ny, nz) || 1;
+        const idx = (r * N + c) * 3;
+        terrainNorm[idx] = nx / len; terrainNorm[idx + 1] = ny / len; terrainNorm[idx + 2] = nz / len;
+      }
+    }
+    gl.bindBuffer(gl.ARRAY_BUFFER, bufTPos); gl.bufferData(gl.ARRAY_BUFFER, terrainPos, gl.DYNAMIC_DRAW);
+    gl.bindBuffer(gl.ARRAY_BUFFER, bufTNorm); gl.bufferData(gl.ARRAY_BUFFER, terrainNorm, gl.DYNAMIC_DRAW);
+  }
+
+  // Primitive 3D Unit Box (for towers, blades, buildings, water prisms, beacons)
+  function makeUnitBox() {
+    const p = [
+      // front, back, left, right, top, bottom
+      -0.5,0,0.5, 0.5,0,0.5, 0.5,1,0.5,  -0.5,0,0.5, 0.5,1,0.5, -0.5,1,0.5,
+       0.5,0,-0.5,-0.5,0,-0.5,-0.5,1,-0.5, 0.5,0,-0.5,-0.5,1,-0.5, 0.5,1,-0.5,
+      -0.5,0,-0.5,-0.5,0,0.5,-0.5,1,0.5,  -0.5,0,-0.5,-0.5,1,0.5,-0.5,1,-0.5,
+       0.5,0,0.5, 0.5,0,-0.5, 0.5,1,-0.5,  0.5,0,0.5, 0.5,1,-0.5, 0.5,1,0.5,
+      -0.5,1,0.5, 0.5,1,0.5, 0.5,1,-0.5,  -0.5,1,0.5, 0.5,1,-0.5,-0.5,1,-0.5,
+      -0.5,0,-0.5,0.5,0,-0.5,0.5,0,0.5,   -0.5,0,-0.5,0.5,0,0.5,-0.5,0,0.5
+    ];
+    const n = [
+      0,0,1,0,0,1,0,0,1, 0,0,1,0,0,1,0,0,1,
+      0,0,-1,0,0,-1,0,0,-1, 0,0,-1,0,0,-1,0,0,-1,
+      -1,0,0,-1,0,0,-1,0,0, -1,0,0,-1,0,0,-1,0,0,
+      1,0,0,1,0,0,1,0,0, 1,0,0,1,0,0,1,0,0,
+      0,1,0,0,1,0,0,1,0, 0,1,0,0,1,0,0,1,0,
+      0,-1,0,0,-1,0,0,-1,0, 0,-1,0,0,-1,0,0,-1,0
+    ];
+    const bP = gl.createBuffer(), bN = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, bP); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(p), gl.STATIC_DRAW);
+    gl.bindBuffer(gl.ARRAY_BUFFER, bN); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(n), gl.STATIC_DRAW);
+    return { bP, bN, count: 36 };
+  }
+  const unitBox = makeUnitBox();
+
+  // Dynamic Ribbon Wall Mesh Builder (hugs DEM along any polygon/polyline)
+  function buildRibbonMesh(pts, heightKm, closed = false) {
+    const dense = [];
+    const total = closed ? pts.length : pts.length - 1;
+    for (let i = 0; i < total; i++) {
+      const a = pts[i], b = pts[(i + 1) % pts.length];
+      const steps = 6;
+      for (let s = 0; s < steps; s++) {
+        const t = s / steps;
+        dense.push([a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]);
+      }
+    }
+    if (!closed) dense.push(pts[pts.length - 1]);
+    else dense.push(dense[0]);
+
+    const pos = [], norm = [];
+    for (let i = 0; i < dense.length - 1; i++) {
+      const p0 = latLonToWorld(dense[i][0], dense[i][1], exag, 0.008);
+      const p1 = latLonToWorld(dense[i + 1][0], dense[i + 1][1], exag, 0.008);
+      const t0 = [p0[0], p0[1] + heightKm, p0[2]];
+      const t1 = [p1[0], p1[1] + heightKm, p1[2]];
+      pos.push(...p0, ...p1, ...t1, ...p0, ...t1, ...t0);
+      for (let k = 0; k < 6; k++) norm.push(0, 1, 0);
+    }
+    const bP = gl.createBuffer(), bN = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, bP); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(pos), gl.STATIC_DRAW);
+    gl.bindBuffer(gl.ARRAY_BUFFER, bN); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(norm), gl.STATIC_DRAW);
+    return { bP, bN, count: pos.length / 3 };
+  }
+
+  function buildCatenaryLine(towers) {
+    const pos = [], norm = [];
+    for (let i = 0; i < towers.length - 1; i++) {
+      const a = latLonToWorld(towers[i].lat, towers[i].lon, exag, 0.13);
+      const b = latLonToWorld(towers[i + 1].lat, towers[i + 1].lon, exag, 0.13);
+      const segs = 12;
+      for (let s = 0; s < segs; s++) {
+        const t0 = s / segs, t1 = (s + 1) / segs;
+        const sag0 = -0.025 * 4 * t0 * (1 - t0), sag1 = -0.025 * 4 * t1 * (1 - t1);
+        const p0 = [a[0]+(b[0]-a[0])*t0, a[1]+(b[1]-a[1])*t0+sag0, a[2]+(b[2]-a[2])*t0];
+        const p1 = [a[0]+(b[0]-a[0])*t1, a[1]+(b[1]-a[1])*t1+sag1, a[2]+(b[2]-a[2])*t1];
+        // Thin vertical ribbon wire for guaranteed thickness across all WebGL drivers
+        pos.push(p0[0],p0[1],p0[2], p1[0],p1[1],p1[2], p1[0],p1[1]+0.014,p1[2],
+                 p0[0],p0[1],p0[2], p1[0],p1[1]+0.014,p1[2], p0[0],p0[1]+0.014,p0[2]);
+        for (let k = 0; k < 6; k++) norm.push(0, 1, 0);
+      }
+    }
+    const bP = gl.createBuffer(), bN = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, bP); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(pos), gl.STATIC_DRAW);
+    gl.bindBuffer(gl.ARRAY_BUFFER, bN); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(norm), gl.STATIC_DRAW);
+    return { bP, bN, count: pos.length / 3 };
+  }
+
+  let ribbons = {};
+  function rebuildOverlayRibbons() {
+    Object.values(ribbons).forEach(r => { if (r && r.bP) { gl.deleteBuffer(r.bP); gl.deleteBuffer(r.bN); } });
+    ribbons = {
+      south: buildRibbonMesh(PAYLOAD.polygons.south_block_wgs84, 0.085, true),
+      north: buildRibbonMesh(PAYLOAD.polygons.north_block_wgs84, 0.085, true),
+      uchile: buildRibbonMesh(PAYLOAD.polygons.excluded_uchile_station_wgs84, 0.065, true),
+      setback66: buildRibbonMesh(PAYLOAD.setback_66kv_poly, 0.14, true),
+      wire66: buildCatenaryLine(PAYLOAD.towers_66kv),
+      fault0: buildRibbonMesh(PAYLOAD.faults[0].pts, 0.11, false),
+      fault1: buildRibbonMesh(PAYLOAD.faults[1].pts, 0.11, false),
+    };
+  }
+
+  function drawMesh(mesh, mvp, model, color, unlit = 0.0) {
+    gl.useProgram(progColor);
+    const locP = gl.getAttribLocation(progColor, "aPos");
+    const locN = gl.getAttribLocation(progColor, "aNorm");
+    gl.bindBuffer(gl.ARRAY_BUFFER, mesh.bP);
+    gl.enableVertexAttribArray(locP); gl.vertexAttribPointer(locP, 3, gl.FLOAT, false, 0, 0);
+    gl.bindBuffer(gl.ARRAY_BUFFER, mesh.bN);
+    gl.enableVertexAttribArray(locN); gl.vertexAttribPointer(locN, 3, gl.FLOAT, false, 0, 0);
+    gl.uniformMatrix4fv(gl.getUniformLocation(progColor, "uMVP"), false, mvp);
+    gl.uniformMatrix4fv(gl.getUniformLocation(progColor, "uModel"), false, model);
+    gl.uniform4fv(gl.getUniformLocation(progColor, "uColor"), color);
+    gl.uniform3fv(gl.getUniformLocation(progColor, "uSunDir"), [0.6, 0.85, -0.45]);
+    gl.uniform1f(gl.getUniformLocation(progColor, "uUnlit"), unlit);
+    gl.drawArrays(gl.TRIANGLES, 0, mesh.count);
+  }
+
+  // =========================================================================
+  // 4. Camera State, Presets & Smooth Orbit/Pan/Zoom
+  // =========================================================================
+  const CAM_PRESETS = {
+    overview: { yaw: 0.58, pitch: 0.62, dist: 9.2, tx: -0.25, ty: 0.45, tz: 0.15 },
+    north66:  { yaw: -0.65, pitch: 0.55, dist: 4.1, tx: 0.55, ty: 0.82, tz: -1.35 },
+    z1wind:   { yaw: 0.42, pitch: 0.48, dist: 3.9, tx: 0.45, ty: 0.95, tz: 1.95 },
+    casco:    { yaw: 0.85, pitch: 0.52, dist: 3.2, tx: -0.42, ty: 0.62, tz: 0.42 },
+    eco01:    { yaw: -0.35, pitch: 0.58, dist: 3.0, tx: 0.25, ty: 0.72, tz: -1.15 },
+    topdown:  { yaw: 0.0, pitch: 1.48, dist: 9.8, tx: -0.15, ty: 0.4, tz: 0.0 }
+  };
+  let cam = { ...CAM_PRESETS.overview };
+  let camTarget = null;
+  const layers = { boundaries: true, turbines: true, grid66: true, geology: false, erosion: true, eco: true, pins: true };
+
+  // Pointer Orbit / Pan / Zoom
+  let dragging = false, panMode = false, lastX = 0, lastY = 0;
+  canvas.addEventListener("pointerdown", e => {
+    dragging = true; panMode = (e.button === 2 || e.shiftKey);
+    lastX = e.clientX; lastY = e.clientY; camTarget = null;
+    canvas.setPointerCapture(e.pointerId);
+  });
+  canvas.addEventListener("pointermove", e => {
+    if (!dragging) return;
+    const dx = e.clientX - lastX, dy = e.clientY - lastY;
+    lastX = e.clientX; lastY = e.clientY;
+    if (panMode) {
+      const s = cam.dist * 0.0018;
+      cam.tx -= (Math.cos(cam.yaw) * dx - Math.sin(cam.yaw) * dy) * s;
+      cam.tz -= (Math.sin(cam.yaw) * dx + Math.cos(cam.yaw) * dy) * s;
+    } else {
+      cam.yaw -= dx * 0.006;
+      cam.pitch = Math.max(0.18, Math.min(1.52, cam.pitch + dy * 0.006));
+    }
+  });
+  canvas.addEventListener("pointerup", () => dragging = false);
+  canvas.addEventListener("contextmenu", e => e.preventDefault());
+  canvas.addEventListener("wheel", e => {
+    e.preventDefault(); camTarget = null;
+    cam.dist = Math.max(1.8, Math.min(16.0, cam.dist * (1 + e.deltaY * 0.001)));
+  }, { passive: false });
+
+  // =========================================================================
+  // 5. Floating 3D-Projected Interactive Pins
+  // =========================================================================
+  const pinsLayer = document.getElementById("pinsLayer");
+  const pinColor = d => d.includes("wind") ? "#f97316" : d.includes("erosion") ? "#f43f5e" : d.includes("heritage") || d.includes("eco") ? "#10b981" : "#22d3ee";
+  const pinEls = PAYLOAD.pins.map(p => {
+    const el = document.createElement("button");
+    el.className = "pin-dot flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-semibold shadow-lg border border-white/30 text-white whitespace-nowrap";
+    el.style.background = "rgba(15,23,42,0.88)";
+    el.innerHTML = `<span class="w-2 h-2 rounded-full inline-block" style="background:${pinColor(p.domain)}"></span><span>${p.id}</span>`;
+    el.addEventListener("click", e => {
+      e.stopPropagation();
+      openInspector(p);
+      const [wx, wy, wz] = latLonToWorld(p.lat, p.lon, exag, 0.05);
+      camTarget = { yaw: cam.yaw, pitch: 0.56, dist: 3.1, tx: wx, ty: wy, tz: wz };
+    });
+    pinsLayer.appendChild(el);
+    return { p, el };
+  });
+
+  function openInspector(p) {
+    const [u, v] = latLonToUV(p.lat, p.lon);
+    const elv = sampleElevM(u, v).toFixed(0);
+    document.getElementById("inspId").textContent = p.id;
+    document.getElementById("inspTier").textContent = p.tier;
+    document.getElementById("inspName").textContent = p.name;
+    document.getElementById("inspMeta").textContent = `${p.lat.toFixed(6)}, ${p.lon.toFixed(6)} · ~${elv} m ASL`;
+    document.getElementById("inspSummary").textContent = p.summary;
+    document.getElementById("inspMaps").href = p.maps_url;
+    document.getElementById("inspCopy").onclick = function() {
+      navigator.clipboard.writeText(`${p.lat.toFixed(6)}, ${p.lon.toFixed(6)}`);
+      this.textContent = "Copied!"; setTimeout(() => this.textContent = "Copy Coords", 1200);
+    };
+    document.getElementById("inspector").classList.remove("hidden");
+  }
+  document.getElementById("closeInspector").addEventListener("click", () => {
+    document.getElementById("inspector").classList.add("hidden");
+  });
+
+  function projectToScreen(wx, wy, wz, mvp, w, h) {
+    const cx = mvp[0]*wx + mvp[4]*wy + mvp[8]*wz + mvp[12];
+    const cy = mvp[1]*wx + mvp[5]*wy + mvp[9]*wz + mvp[13];
+    const cz = mvp[2]*wx + mvp[6]*wy + mvp[10]*wz + mvp[14];
+    const cw = mvp[3]*wx + mvp[7]*wy + mvp[11]*wz + mvp[15];
+    if (cw <= 0.05) return null;
+    const ndcX = cx / cw, ndcY = cy / cw, ndcZ = cz / cw;
+    if (ndcX < -1.05 || ndcX > 1.05 || ndcY < -1.05 || ndcY > 1.05 || ndcZ > 1.0) return null;
+    return [(ndcX * 0.5 + 0.5) * w, (1.0 - (ndcY * 0.5 + 0.5)) * h, ndcZ];
+  }
+
+  // =========================================================================
+  // 6. Main 60-FPS Render Loop
+  // =========================================================================
+  let animTime = 0;
+  function resizeCanvas() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = canvas.clientWidth, h = canvas.clientHeight;
+    if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) {
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      gl.viewport(0, 0, canvas.width, canvas.height);
+    }
+  }
+
+  function renderFrame(ts) {
+    animTime = ts * 0.001;
+    resizeCanvas();
+
+    if (camTarget) {
+      let done = true;
+      for (const k of ["yaw","pitch","dist","tx","ty","tz"]) {
+        const diff = camTarget[k] - cam[k];
+        if (Math.abs(diff) > 0.004) { cam[k] += diff * 0.1; done = false; }
+        else cam[k] = camTarget[k];
+      }
+      if (done) camTarget = null;
+    } else if (document.getElementById("autoOrbitChk").checked && !dragging) {
+      cam.yaw += 0.0022;
+    }
+
+    const eye = [
+      cam.tx + cam.dist * Math.cos(cam.pitch) * Math.sin(cam.yaw),
+      cam.ty + cam.dist * Math.sin(cam.pitch),
+      cam.tz + cam.dist * Math.cos(cam.pitch) * Math.cos(cam.yaw)
+    ];
+    const aspect = canvas.width / Math.max(1, canvas.height);
+    const proj = M4.perspective(46 * Math.PI / 180, aspect, 0.08, 60.0);
+    const view = M4.lookAt(eye, [cam.tx, cam.ty, cam.tz], [0, 1, 0]);
+    const mvp = M4.mul(proj, view);
+
+    const isLight = document.documentElement.classList.contains("light");
+    const bgCol = isLight ? [0.89, 0.93, 0.96] : [0.06, 0.09, 0.13];
+    gl.clearColor(bgCol[0], bgCol[1], bgCol[2], 1.0);
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    gl.enable(gl.DEPTH_TEST);
+    gl.disable(gl.BLEND);
+
+    // Draw 3D Terrain Mesh
+    gl.useProgram(progTerrain);
+    const lp = gl.getAttribLocation(progTerrain, "aPos");
+    const ln = gl.getAttribLocation(progTerrain, "aNorm");
+    const lu = gl.getAttribLocation(progTerrain, "aUV");
+    gl.bindBuffer(gl.ARRAY_BUFFER, bufTPos); gl.enableVertexAttribArray(lp); gl.vertexAttribPointer(lp, 3, gl.FLOAT, false, 0, 0);
+    gl.bindBuffer(gl.ARRAY_BUFFER, bufTNorm); gl.enableVertexAttribArray(ln); gl.vertexAttribPointer(ln, 3, gl.FLOAT, false, 0, 0);
+    gl.bindBuffer(gl.ARRAY_BUFFER, bufTUV); gl.enableVertexAttribArray(lu); gl.vertexAttribPointer(lu, 2, gl.FLOAT, false, 0, 0);
+    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, bufTIdx);
+    gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, terrainTex);
+    gl.uniform1i(gl.getUniformLocation(progTerrain, "uTex"), 0);
+    gl.uniformMatrix4fv(gl.getUniformLocation(progTerrain, "uMVP"), false, mvp);
+    gl.uniform3fv(gl.getUniformLocation(progTerrain, "uSunDir"), [0.58, 0.82, -0.45]);
+    gl.uniform3fv(gl.getUniformLocation(progTerrain, "uCamPos"), eye);
+    gl.uniform3fv(gl.getUniformLocation(progTerrain, "uFogCol"), bgCol);
+    gl.drawElements(gl.TRIANGLES, terrainIdx.length, gl.UNSIGNED_SHORT, 0);
+
+    // Draw Solid 3D Objects (Turbines, 66kV Pylons, Casco Buildings, Erosion Beacon, POND-01)
+    const idMat = M4.identity();
+    if (layers.turbines) {
+      // Face SSE dominant wind (yaw ~ -0.35 rad)
+      for (let i = 0; i < PAYLOAD.turbines_on_estate.length; i++) {
+        const wtg = PAYLOAD.turbines_on_estate[i];
+        const [x, y, z] = latLonToWorld(wtg.lat, wtg.lon, exag, 0);
+        // 140m tower (exaggerated slightly for 7km scene clarity: 0.34 km visual height)
+        const hT = 0.34;
+        drawMesh(unitBox, mvp, M4.trs(x, y, z, 0, 0, 0.026, hT, 0.026), [0.95, 0.97, 1.0, 1.0]);
+        drawMesh(unitBox, mvp, M4.trs(x, y + hT - 0.015, z, -0.38, 0, 0.045, 0.032, 0.085), [0.90, 0.95, 1.0, 1.0]);
+        // 3 Animated Spinning Rotor Blades
+        for (let b = 0; b < 3; b++) {
+          const ang = animTime * 1.9 + i * 0.7 + b * (Math.PI * 2 / 3);
+          drawMesh(unitBox, mvp, M4.trs(x + Math.sin(-0.38)*0.04, y + hT, z + Math.cos(-0.38)*0.04, -0.38, ang, 0.014, 0.19, 0.008), [1.0, 1.0, 1.0, 1.0], 0.3);
+        }
+      }
+    }
+
+    if (layers.grid66) {
+      for (const tw of PAYLOAD.towers_66kv) {
+        const [x, y, z] = latLonToWorld(tw.lat, tw.lon, exag, 0);
+        drawMesh(unitBox, mvp, M4.trs(x, y, z, 0.78, 0, 0.032, 0.16, 0.032), [0.98, 0.48, 0.12, 1.0]);
+        // Double cross-arms
+        drawMesh(unitBox, mvp, M4.trs(x, y + 0.12, z, 0.78, 0, 0.11, 0.014, 0.014), [1.0, 0.62, 0.18, 1.0], 0.4);
+        drawMesh(unitBox, mvp, M4.trs(x, y + 0.15, z, 0.78, 0, 0.09, 0.014, 0.014), [1.0, 0.62, 0.18, 1.0], 0.4);
+      }
+      drawMesh(ribbons.wire66, mvp, idMat, [1.0, 0.65, 0.15, 1.0], 0.8);
+    }
+
+    if (layers.erosion) {
+      // POND-01 glowing blue water prism
+      const [px, py, pz] = latLonToWorld(-35.4400, -72.3328, exag, 0.006);
+      drawMesh(unitBox, mvp, M4.trs(px, py, pz, 0.4, 0, 0.12, 0.03, 0.05), [0.15, 0.72, 1.0, 1.0], 0.55);
+      // ERO-03 red active carcava warning spire
+      const [ex, ey, ez] = latLonToWorld(-35.44319, -72.351322, exag, 0);
+      const pulse = 0.22 + 0.04 * Math.sin(animTime * 4.0);
+      drawMesh(unitBox, mvp, M4.trs(ex, ey, ez, 0, 0, 0.04, pulse, 0.04), [0.96, 0.22, 0.34, 1.0], 0.65);
+    }
+
+    if (layers.eco) {
+      // HER-01 Casco de Fundo warm heritage building cluster
+      const [hx, hy, hz] = latLonToWorld(-35.443841, -72.333293, exag, 0);
+      drawMesh(unitBox, mvp, M4.trs(hx, hy, hz, 0.2, 0, 0.09, 0.045, 0.07), [0.96, 0.76, 0.32, 1.0], 0.3);
+      // ECO-01 & ECO-02 emerald Bosque Maulino sanctuary beacons
+      for (const [el, lo] of [[-35.427875, -72.324715], [-35.4525, -72.326]]) {
+        const [bx, by, bz] = latLonToWorld(el, lo, exag, 0);
+        drawMesh(unitBox, mvp, M4.trs(bx, by, bz, 0.5, 0, 0.16, 0.055, 0.16), [0.08, 0.80, 0.52, 1.0], 0.45);
+      }
+    }
+
+    // Translucent 3D Ribbons (Boundaries, 330m 66kV Setback Fence, Fault Planes)
+    gl.enable(gl.BLEND);
+    gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+    gl.depthMask(false);
+    if (layers.boundaries) {
+      drawMesh(ribbons.south, mvp, idMat, [0.13, 0.83, 0.93, 0.58], 0.85);
+      drawMesh(ribbons.north, mvp, idMat, [0.98, 0.75, 0.14, 0.58], 0.85);
+      drawMesh(ribbons.uchile, mvp, idMat, [0.20, 0.83, 0.60, 0.48], 0.85);
+    }
+    if (layers.grid66) {
+      drawMesh(ribbons.setback66, mvp, idMat, [0.94, 0.27, 0.27, 0.36], 0.9);
+    }
+    if (layers.geology) {
+      drawMesh(ribbons.fault0, mvp, idMat, [0.90, 0.45, 0.98, 0.68], 0.9);
+      drawMesh(ribbons.fault1, mvp, idMat, [0.90, 0.45, 0.98, 0.68], 0.9);
+    }
+    gl.depthMask(true);
+    gl.disable(gl.BLEND);
+
+    // Project 12 Floating Pins to Screen Space
+    const cw = canvas.clientWidth, ch = canvas.clientHeight;
+    for (const { p, el } of pinEls) {
+      if (!layers.pins) { el.style.display = "none"; continue; }
+      const [wx, wy, wz] = latLonToWorld(p.lat, p.lon, exag, 0.12);
+      const scr = projectToScreen(wx, wy, wz, mvp, cw, ch);
+      if (!scr) { el.style.display = "none"; continue; }
+      el.style.display = "flex";
+      el.style.left = scr[0].toFixed(1) + "px";
+      el.style.top = scr[1].toFixed(1) + "px";
+      el.style.zIndex = String(Math.round((1 - scr[2]) * 20));
+    }
+
+    requestAnimationFrame(renderFrame);
+  }
+
+  // =========================================================================
+  // 7. Wire UI Controls & Boot
+  // =========================================================================
+  const surfBtns = document.querySelectorAll(".surf-btn");
+  function selectSurface(mode) {
+    surfBtns.forEach(b => {
+      const active = b.dataset.surf === mode;
+      b.classList.toggle("bg-[var(--primary)]", active);
+      b.classList.toggle("text-[var(--primary-foreground)]", active);
+      b.classList.toggle("bg-[var(--background)]", !active);
+    });
+    buildSurfaceTexture(mode);
+  }
+  surfBtns.forEach(b => b.addEventListener("click", () => selectSurface(b.dataset.surf)));
+
+  document.querySelectorAll(".layer-chk").forEach(chk => {
+    chk.addEventListener("change", () => { layers[chk.dataset.layer] = chk.checked; });
+  });
+
+  document.getElementById("exagSlider").addEventListener("input", e => {
+    exag = parseFloat(e.target.value);
+    document.getElementById("exagReadout").textContent = exag.toFixed(1) + "×";
+    rebuildTerrainGeometry();
+    rebuildOverlayRibbons();
+  });
+
+  const camBtns = document.querySelectorAll(".cam-btn");
+  camBtns.forEach(b => b.addEventListener("click", () => {
+    camBtns.forEach(x => {
+      const a = x === b;
+      x.classList.toggle("bg-[var(--primary)]", a);
+      x.classList.toggle("text-[var(--primary-foreground)]", a);
+      x.classList.toggle("bg-[var(--background)]", !a);
+    });
+    camTarget = { ...CAM_PRESETS[b.dataset.cam] };
+  }));
+
+  const sidebar = document.getElementById("sidebar");
+  let sideOpen = window.innerWidth >= 768;
+  function syncSidebar() {
+    sidebar.style.transform = sideOpen ? "translateX(0)" : "translateX(-115%)";
+  }
+  syncSidebar();
+  document.getElementById("toggleSidebarBtn").addEventListener("click", () => { sideOpen = !sideOpen; syncSidebar(); });
+
+  // Boot DEM + Overlays + Real Satellite Texture
+  rebuildTerrainGeometry();
+  rebuildOverlayRibbons();
+  satImg.onload = () => { satReady = true; selectSurface("cadastre"); };
+  satImg.src = PAYLOAD.sat_jpeg_uri;
+  selectSurface("cadastre");
+  requestAnimationFrame(renderFrame);
+  </script>
+</body>
+</html>

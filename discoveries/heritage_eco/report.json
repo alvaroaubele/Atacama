@@ -1,0 +1,241 @@
+{
+  "domain": "heritage_eco",
+  "executive_summary": "Fundo Pantanillos (~1,100 ha; core pin -35.443841, -72.333293, Constitución, Región del Maule) sits inside Chile's Mediterranean Biodiversity Hotspot at the ecological and historical nexus of coastal Bosque Maulino refugia, the historic León family forestry legacy (adjacent to Universidad de Chile's 392 ha Estación Experimental Dr. Justo Pastor León, donated in 1978, and Fundación Reforestemos' 80,000+ native-tree post-2017 restoration hub), and an actively tightening SEIA permitting frontier for coastal wind energy. Sub-meter dual-sensor optical auditing (Google z18/z19 CLAHE + Esri z18 across 8 boards) confirms: (1) an intact traditional multi-structure casco de fundo / casa patronal compound at -35.443841, -72.333293 with direct Ruta L-30-M access and an adjacent riparian woodland + valley pond; (2) surviving multi-layered native broadleaf Bosque Maulino refugia in steep shaded quebradas north of Ruta L-30-M (ECO-01) and narrow Ley 20.283 Art. 17 riparian ribbons along upper Río Purapel headwaters (ECO-02, ECO-03) that are actively hemmed in by industrial Pinus radiata clearcuts and exotic regeneration; (3) high-value cultural/ecotourism gateways at Cascada Las Raíces (HER-02, exposing granitic canyon boulders beside perennial water — prime geomorphic micro-habitat for pre-Columbian piedras tacitas) and La Pitra (HER-03, active residential receptors along Ruta L-30-M); and (4) why z19 inspection is essential, as ECO-05 demonstrates dense young pine rows mimicking native cover at z14. On SEIA strategy, El Guanaco RCA 20240700182/2024 (42 × 6.6 MW, 7 PAS permits including PAS 148/149/156, 26 voluntary commitments including Buteo ventralis nesting buffers at turbines 33–34, 5-year Lapageria rosea monitoring, and permanent CMN Ley 17.288 archaeological monitoring) and the July 29, 2026 Diario Oficial full-EIA escalation of Parque Eólico Viento Pacífico Verde (Art. 11 lit. b Ley 19.300 for bird collision) prove that proactive micro-siting, avifauna radar/AI curtailment, and zero-touch Monumento Natural (ruil/queule/pitao) ravine exclusion are decisive for DIA vs EIA bankability. Crucially, under Ley 21.600 (SBAP Art. 38 & Art. 51) and Derecho Real de Conservación (Ley 20.930), mandatory SEIA/PAS 148 offsets cannot be double-counted as voluntary biodiversity credits; therefore, Fundo Pantanillos should legally ring-fence its native ravines into Zone A (Mandatory PAS 148 / SEIA Offset Bank for wind development) and Zone B (Voluntary DRC/OMEC Conservation, Carbon-Biodiversity Credit & Ecotourism Corridor partnered with U. de Chile's Vivero Los Pantanillos and Fundación Reforestemos).",
+  "key_metrics": {
+    "estate_heritage_baseline": {
+      "historic_leon_family_estate_ha": "~1,500 ha historical footprint ('cerros de Constitución') operated by Aníbal León Bustos (1892–1975, agronomist & Minister of Agriculture 1955–1956, son of Justo Pastor León Verdugo) [LIT-SEIA]",
+      "uchile_donated_station_ha": "392 ha Estación Experimental Dr. Justo Pastor León (Pantanillos, 1.6 km W of Santa Olga) + 92.5 ha Predio Las Brisas (Nirivilo), donated in 1978 by Sucesión Familia Dr. Justo Pastor León [LIT-SEIA]",
+      "remaining_fundo_pantanillos_ha": "~1,100 ha operational forestry & wind-development estate west of U. de Chile station and straddling Ruta L-30-M [LIT-SEIA] / [HYP-FIELD pending CBR title overlay]",
+      "2017_megafire_regional_impact": "518,174 ha burned nationwide (54.1% in Maule); >400 ha burned on adjacent U. de Chile Pantanillos station; native Maule trees require 20–30 years post-fire to resume seed production (Prof. Álvaro Promis, U. de Chile, 2023) [LIT-SEIA]",
+      "adjacent_reforestemos_hub_trees": "80,000+ native trees planted since 2017 (>44,000 Quillaja saponaria for local honey/saponin + 36,000 Bosque Maulino trees led by Nothofagus glauca with peumo, radal, maqui, litre, arrayán) + mechanical/chemical Pinus radiata & Eucalyptus control [LIT-SEIA]"
+    },
+    "endangered_bosque_maulino_regulatory_matrix": {
+      "nothofagus_alessandrii_ruil": "En Peligro (EN, RCE DS 151/2007; IUCN EN/CR pressure); Monumento Natural (DS 13/1995 MINAGRI); Plan RECOGE Ruil (DS 42/2018 MMA); strict cutting prohibition requiring CONAF PAS 129/150 exceptionality — absolute no-go micro-siting buffer required; nearest confirmed patches in Reserva Nacional Los Ruiles (Empedrado) & Constitución coastal AAVCs [LIT-SEIA] / [HYP-FIELD presence inside estate unverified]",
+      "gomortega_keule_queule": "En Peligro (EN, RCE); Monumento Natural (DS 13/1995 MINAGRI); Plan RECOGE Queule (DS 19/2023 MMA); PAS 129/150 strict protection; endemic coastal Maule–Biobío ravine species [LIT-SEIA] / [HYP-FIELD]",
+      "pitavia_punctata_pitao": "En Peligro (EN, RCE); Monumento Natural (DS 13/1995 MINAGRI); PAS 129/150 strict protection; confirmed regenerating via stump sprouting in nearby Constitución AAVC coastal Bosque Maulino plots (ARAUCO 2022) [LIT-SEIA] / [HYP-FIELD]",
+      "nothofagus_glauca_hualo": "Casi Amenazada (NT, RCE DS 42/2011 MMA; IUCN Vulnerable); dominant canopy tree of coastal Bosque Maulino and primary restoration species (36,000-tree program) on adjacent U. de Chile Pantanillos station; native forest intervention triggers CONAF PAS 148 (Ley 20.283) [LIT-SEIA]",
+      "lapageria_rosea_copihue": "Protected nationally since 1971 (DS 129/1971 MINAGRI prohibiting extraction/cutting without SAG authorization; DS 121/1984 regulated nurseries/copihueras); explicitly mandated for GPS demarcation, signage, dust-suppression wetting, and 5-year seasonal monitoring in El Guanaco RCA 20240700182/2024 [LIT-SEIA]",
+      "buteo_ventralis_aguilucho_cola_rojiza": "Rara / Vulnerable coastal-forest raptor; explicitly triggered pre-construction reproductive surveys, construction suspension during nesting, and construction-noise monitoring (30-day SMA/SAG reporting) at Aerogeneradores 33 & 34 in El Guanaco RCA 20240700182/2024 [LIT-SEIA]",
+      "leopardus_guigna_guina": "Vulnerable / Casi Amenazada (RCE DS 42/2011 MMA); documented in fragmented forestry landscapes of Constitución and Empedrado (Sánchez 2022, U. de Chile MASCN) and Maule Pantanillos biodiversity thesis (Saldías 2017, U. de Chile MASCN), relying on dense native quebrada corridors [LIT-SEIA]",
+      "coastal_migratory_avifauna_eia_trigger": "Parque Eólico Viento Pacífico Verde (Constitución–Chanco) escalated to full EIA (Diario Oficial Núm. 44.511, 29 Jul 2026, CVE 2843704, SEA Maule Carta N° 2026070032) under Art. 11 lit. b Ley 19.300 & Art. 6 lit. b RSEIA specifically for significant terrestrial vertebrate fauna impacts from bird collision [LIT-SEIA]"
+    },
+    "seia_benchmark_el_guanaco_rca_20240700182": {
+      "project_scope": "42 × 6.6 MW = 277.2 MW wind + BESS + 29 km 220 kV LAT (USD 348M, Atlas Energía SpA, Constitución–Empedrado–San Javier); DIA approved in 1 yr 10 mos [LIT-SEIA]",
+      "pas_permits_required": "7 PAS permits: PAS 138 (wastewater), PAS 140 (non-hazardous waste), PAS 142 (hazmat), PAS 148 (native forest clearing), PAS 149 (APF plantation clearing), PAS 156 (watercourse modification), PAS 160 (rural IFC construction) [LIT-SEIA]",
+      "voluntary_commitments_count": "26 voluntary commitments + 33 normative requirements including permanent CMN Ley 17.288 archaeological monitoring, 5-year avifauna carcass monitoring, LAT flight diverters, automatic shadow-flicker turbine shutdown, Buteo ventralis nest-suspension protocol (WTGs 33–34), and 5-year Lapageria rosea tracking [LIT-SEIA]"
+    },
+    "sbap_monetization_framework_2026": {
+      "sbap_art_38_offset_standard": "Ley 21.600 Art. 38 requires ecological equivalence (composition–structure–function) achieving at least net-zero biodiversity loss (preferably net gain) backed by long-term legal permanence (e.g., Derecho Real de Conservación, Ley 20.930); D.S. 23/2025 offset reg withdrawn from Contraloría 17 Mar 2026 for revision while SBAP is already operational [LIT-SEIA]",
+      "no_double_counting_rule": "Draft Art. 51 Certification Regulation (Art. 5 lit. b & Art. 42) strictly bars mandatory SEIA offsets (Art. 38 / PAS 148) from being certified as voluntary biodiversity credits — necessitating strict spatial ring-fencing between Zone A (SEIA/PAS 148 offsets) and Zone B (voluntary credits/DRC/OMEC Art. 50) [LIT-SEIA]"
+    },
+    "optical_audit_coverage": {
+      "boards_generated_and_inspected": "8 dual-sensor 6-panel boards (Google z16/z18/z19 CLAHE at 0.243 m/px + Esri z16/z18) covering 100% of core estate, north/south quebradas, ecotourism/hamlet gateways, and U. de Chile border [OBS-SAT]",
+      "estate_elevation_range_m": "278.0–590.0 m ASL (mean 417.7 m; p90 525.0 m; 17.8% area >15 deg slope) [CALC-DEM]"
+    }
+  },
+  "geospatial_findings": [
+    {
+      "id": "HER-01",
+      "name": "Fundo Pantanillos Casco de Fundo & Historic Casa Patronal Complex",
+      "lat": -35.443841,
+      "lon": -72.333293,
+      "google_maps_url": "https://www.google.com/maps/@-35.443841,-72.333293,400m/data=!3m1!1e3",
+      "category": "rural_heritage_and_estate_infrastructure",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Dual-sensor z18/z19 imagery confirms a persistent, intact multi-structure traditional Chilean rural estate complex arranged around a ~45 m circular courtyard with mature shade trees: (a) west L-shaped pitched-roof casa patronal (~28 m combined wings, terracotta/aged corrugated roof with west veranda); (b) north square hipped-roof house (~12 x 12 m) plus adjacent ~9 x 9 m pavilion with pale annex; (c) southeast elongated pitched-roof barn/bodega (~28 x 7 m) plus ~10 x 8 m blue-roofed metal shed; and (d) northern outbuilding (~10 x 6 m) ~70 m N. Connected via a straight ~250 m access driveway NE to paved Ruta L-30-M. An intact riparian woodland wraps ~150 m west of the compound and a small water pond (tranque) sits ~300 m N across Ruta L-30-M (visible in Esri z16). Elevation 355.0 m ASL [CALC-DEM].",
+      "dimensions_or_metric": "Courtyard ~45 m diameter; 6 persistent structures (~28 m L-wing farmhouse, 28 x 7 m barn, 12 x 12 m house); 250 m paved highway setback; elev 355.0 m ASL",
+      "strategic_implication": "High-value historical and operational anchor for Fundo Pantanillos (potential León-era vernacular adobe/timber rural architecture requiring architectural/heritage inventory before demolition or repurposing). Ideal site for an estate operations headquarters, wind-farm O&M visitor/education hub (fulfilling El Guanaco-style renewable-energy education workshops), or boutique agri-ecotourism lodge linked to U. de Chile's experimental station. Active human receptor requiring D.S. 38/2011 noise & shadow-flicker siting setbacks.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/heritage_eco/HER-01_fundo_core/inspection_board.png"
+    },
+    {
+      "id": "ECO-01",
+      "name": "Northern Deep Shaded Quebrada — Tier-1 Intact Bosque Maulino Refuge (North of Ruta L-30-M)",
+      "lat": -35.427875,
+      "lon": -72.324715,
+      "google_maps_url": "https://www.google.com/maps/@-35.427875,-72.324715,400m/data=!3m1!1e3",
+      "category": "native_forest_refugium",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Google z18/z19 CLAHE and Esri z18 show unmistakable multi-layered broadleaf canopy texture (large irregular, rounded, billowy crowns 8–15 m diameter with varied green hues) occupying the steep, shaded south-facing ravine and valley floor directly S/SE and NE of the crosshair, contrasting sharply with uniform small-crowned (3–5 m) dense coniferous Pinus radiata rows on the upper NW slope and clearcut blocks to the SE. Unharvested and persistent across both Google and Esri epochs.",
+      "dimensions_or_metric": "Continuous broadleaf ravine corridor >400 m long x 100–220 m wide (~6–12 ha core visible in z16); crowns 8–15 m diameter",
+      "strategic_implication": "Highest-priority field-survey target inside Fundo Pantanillos for surviving Bosque Maulino de preservación (Nothofagus glauca, Cryptocarya alba, potential Monumento Natural Nothofagus alessandrii / Pitavia punctata / Gomortega keule, Lapageria rosea understory, and Buteo ventralis / Leopardus guigna habitat). Must be designated a strict no-turbine / no-road exclusion zone and prioritized for Zone B voluntary DRC conservation or Zone A CONAF PAS 148 enrichment.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/heritage_eco/ECO-01_quebrada_north_L30M/inspection_board.png"
+    },
+    {
+      "id": "ECO-02",
+      "name": "Upper Río Purapel Headwater Riparian Corridor Amid Industrial Clearcuts (South of Ruta L-30-M)",
+      "lat": -35.452500,
+      "lon": -72.326000,
+      "google_maps_url": "https://www.google.com/maps/@-35.452500,-72.326000,400m/data=!3m1!1e3",
+      "category": "riparian_corridor_and_seia_constraint",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Google z18/z19 CLAHE vs Esri z18 reveals a sharp land-use interface ~800 m NE of the El Guanaco centroid (-35.4550, -72.3344): steep west/south slopes have been actively clearcut (exposed bare soil and linear harvest/skidder tracks approaching within ~20–30 m of the drainage in Google z18), while a continuous sinuous 30–60 m wide dark-green broadleaf riparian gallery survives strictly along the incised upper Río Purapel creek bottom immediately east of the crosshair.",
+      "dimensions_or_metric": "Surviving native riparian ribbon ~30–60 m wide x >600 m visible reach; clearcut edge encroaching within 20–30 m of thalweg",
+      "strategic_implication": "Acute regulatory and ecological bottleneck: protected under Ley 20.283 Art. 17 (quebrada/watercourse protection) and triggers DGA PAS 156 + CONAF PAS 148 if crossed by wind-turbine haul roads or collector trenches. Prime candidate for immediate exotic-pine buffer pullback, sediment-trap check dams, and native riparian widening (hualo/peumo/arrayán) as on-site PAS 148 compensation or ecological corridor for Leopardus guigna.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/heritage_eco/ECO-02_purapel_headwaters/inspection_board.png"
+    },
+    {
+      "id": "ECO-03",
+      "name": "Cerro Pantanillos SE Ravine Broadleaf Refugium & Active Pine Harvest Front",
+      "lat": -35.458500,
+      "lon": -72.313500,
+      "google_maps_url": "https://www.google.com/maps/@-35.458500,-72.313500,400m/data=!3m1!1e3",
+      "category": "native_forest_refugium",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Google z18/z19 CLAHE resolves distinct broad, rounded native broadleaf crowns (8–12 m wide) lining the shaded southern ravine floor immediately south of the winding dirt forestry track, starkly juxtaposed against dense spiky coniferous pine canopy north of the road. Multi-epoch comparison (Esri z16 vs Google z16) documents a major fresh clearcut opening across the southern ridge (~200 m S of crosshair) and rapid pine canopy closure on adjacent slopes.",
+      "dimensions_or_metric": "Broadleaf ravine band ~50–120 m wide along lower shaded flank; fresh clearcut front ~200 m S between Esri and Google epochs",
+      "strategic_implication": "Demonstrates active habitat squeeze on southern Cerro Pantanillos refugia (situated directly between ridge peaks PK-05/PK-08/PK-04 at 538–582 m ASL). High likelihood of Lapageria rosea and potential Buteo ventralis perching/nesting trees along mature ravine edges; requires pre-construction raptor survey (mirroring El Guanaco WTGs 33–34) and aggressive Pinus radiata wildling removal to preserve ecological viability.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/heritage_eco/ECO-03_purapel_ravine_SE/inspection_board.png"
+    },
+    {
+      "id": "HER-02",
+      "name": "Cascada Las Raíces Native Broadleaf Canyon & Granitic Outcrop Corridor",
+      "lat": -35.420951,
+      "lon": -72.332096,
+      "google_maps_url": "https://www.google.com/maps/@-35.420951,-72.332096,400m/data=!3m1!1e3",
+      "category": "ecotourism_and_archaeological_microhabitat",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Google z18/z19 CLAHE and Esri z18 confirm a steep, incised forested canyon with heterogeneous mature broadleaf crowns and exposed pale reddish-tan granitic rock outcrops/boulders along the perennial stream bed, approached by a visible footpath from the SW. Located ~250 m east of paved Ruta L-30-M, a sawmill clearing, and the southern edge of San Ramón settlement (visible in z16 Context).",
+      "dimensions_or_metric": "Rocky native-forested canyon ~150–250 m wide; ~250 m E of paved Ruta L-30-M & San Ramón",
+      "strategic_implication": "Dual heritage and ecotourism asset on Fundo Pantanillos' NW gateway: (1) anchors low-impact community ecotourism & interpretive Bosque Maulino trails (connecting San Ramón, Cascada Las Raíces, and Fundo Pantanillos' northern quebradas); (2) exposed granitic outcrops beside perennial flowing water represent the highest-probability geomorphic micro-habitat in the study area for undocumented pre-Columbian piedras tacitas (bedrock grinding mortars documented across Maule granitic drainages), warranting priority pedestrian archaeological survey under Ley 17.288 prior to any trail or civil works.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/heritage_eco/HER-02_cascada_las_raices/inspection_board.png"
+    },
+    {
+      "id": "HER-03",
+      "name": "La Pitra Rural Settlement, Historic Vernacular Farmsteads & Highway Pitranto Wetland Pocket",
+      "lat": -35.431862,
+      "lon": -72.335443,
+      "google_maps_url": "https://www.google.com/maps/@-35.431862,-72.335443,400m/data=!3m1!1e3",
+      "category": "rural_heritage_and_human_receptor",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Google z18/z19 CLAHE and Esri z18 confirm active traditional rural farmsteads directly west of paved Ruta L-30-M (~18 x 10 m and ~16 x 8 m pitched-roof dwellings/barns around a dirt courtyard) plus a smaller dwelling east of the road. Immediately SE of the crosshair along the east verge of Ruta L-30-M, a dark persistent wetland/pond pocket bordered by dense evergreen riparian trees (toponym 'La Pitra' = Myrceugenia exsucca swamp forest indicator) abuts a ~300 x 250 m cleared hillside.",
+      "dimensions_or_metric": "4–5 active rural structures directly fronting Ruta L-30-M; adjacent wetland/pond pocket ~45 x 25 m on E road verge",
+      "strategic_implication": "Critical SEIA medio humano and physical-siting receptor immediately bordering Fundo Pantanillos' NW corridor: triggers strict D.S. 38/2011 nocturnal acoustic limits, mandatory automatic shadow-flicker curtailment (as in El Guanaco RCA 20240700182/2024), dust suppression, and early community engagement (matching El Guanaco's San Ramón citizen workshops). Wetland pocket also flags local pitranto/pantanillo groundwater discharge requiring DGA/wetland delineation.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/heritage_eco/HER-03_la_pitra_corridor/inspection_board.png"
+    },
+    {
+      "id": "ECO-04",
+      "name": "Estación Experimental Dr. Justo Pastor León (U. de Chile) & Reforestemos 80,000-Tree Restoration Hub",
+      "lat": -35.445688,
+      "lon": -72.294167,
+      "google_maps_url": "https://www.google.com/maps/@-35.445688,-72.294167,400m/data=!3m1!1e3",
+      "category": "institutional_heritage_and_restoration_anchor",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Google z16/z18 and Esri z16/z18 confirm the U. de Chile experimental station complex immediately south of Ruta L-30-M (elev 287.0 m ASL [CALC-DEM]), including classroom/research buildings, parallel shade-house rows of Vivero Los Pantanillos (~180 m WSW of entrance gate in z16), and post-2017 megafire ecological recovery cohorts visible as greener sapling regeneration in Google vs drier/earlier Esri imagery. Dense native gully cover persists NW of the highway junction.",
+      "dimensions_or_metric": "392 ha contiguous institutional reserve donated in 1978 by León family; 80,000+ native trees planted by Reforestemos (>44k quillay + 36k Bosque Maulino) [LIT-SEIA]; ~3.5 km E of Fundo Pantanillos core pin",
+      "strategic_implication": "Unmatched institutional and supply-chain synergy directly bordering Fundo Pantanillos' eastern boundary: offers turnkey local native-seedling supply (Vivero Los Pantanillos), academic baseline credibility (U. de Chile FCFCN — including Saldías 2017 & Sánchez 2022 theses), shared wildfire-prevention planning (protecting 20–30 yr native seed-bearing recovery windows), and a compelling narrative linking the 1978 León family conservation gift to modern corporate ESG/biodiversity-credit investment.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/heritage_eco/ECO-04_uchile_station_border/inspection_board.png"
+    },
+    {
+      "id": "ECO-05",
+      "name": "Western Valley Margin — False-Positive Pine Plantation Control vs Adjacent Northern Pantanillo Woodland",
+      "lat": -35.444500,
+      "lon": -72.338500,
+      "google_maps_url": "https://www.google.com/maps/@-35.444500,-72.338500,400m/data=!3m1!1e3",
+      "category": "ground_truth_canopy_calibration",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Sub-meter Google z19 CLAHE (0.243 m/px) directly at the crosshair resolves dark-green z14 cover into uniform parallel rows of young Pinus radiata plantation and post-harvest scrub (especially SW of the curving forestry track), with only a narrow bright-green riparian shrub margin along the road bend. By contrast, ~350–450 m NNW in z16 Context sits a true ~250 m wide heterogeneous broadleaf woodland bordering a seasonally moist valley meadow (green in Google, tan in summer Esri).",
+      "dimensions_or_metric": "Crosshair plantation block ~300 m across (false-positive native cover at z14); true broadleaf woodland ~250 m wide located 350–450 m NNW",
+      "strategic_implication": "Critical methodological calibration for PAS 148/149 permitting and carbon accounting: medium-resolution satellite classifications over-estimate Bosque Maulino extent in Maule by conflating unthinned Pinus radiata regeneration with native forest. Conversely, the verified young-pine/clearcut blocks adjacent to the wet meadow represent low-conflict candidate sites for mechanical pine eradication and active hualo/quillay ecological restoration (Zone A PAS 148 reforestation or Zone B ARR carbon projects).",
+      "image_path": "/home/antigravity/pantanillos/discoveries/heritage_eco/ECO-05_western_quebrada_refuge/inspection_board.png"
+    }
+  ],
+  "opportunities": [
+    {
+      "title": "Dual-Zone Spatial Ring-Fencing: Zone A (Mandatory PAS 148 / SBAP Art. 38 Offset Bank) vs Zone B (Voluntary DRC Biodiversity & ARR Carbon Credits)",
+      "value_driver": "Resolves the strict Ley 21.600 Art. 51 no-double-counting rule while monetizing non-windable steep quebradas (>15–25 deg slope, 17.8% of estate) twice: (a) leasing or dedicating ~80–150 ha of degraded/pine-invaded ravines (e.g., ECO-02/ECO-05 margins) as turnkey on-site CONAF PAS 148 / SBAP Art. 38 ecological-equivalence offsets for El Guanaco / El Maucho or Pantanillos wind expansions (saving developers years of off-site land acquisition); and (b) placing ~150–250 ha of intact northern/southern Bosque Maulino canyons (ECO-01, ECO-03, Cascada Las Raíces fringe) under a Derecho Real de Conservación (Ley 20.930) / OMEC (Art. 50 SBAP) to issue high-integrity voluntary ARR carbon + biodiversity credits (Verra VM0047 / Nature+ / corporate ESG sponsorship).",
+      "feasibility": "HIGH — Legal instruments (Ley 20.283, Ley 20.930 DRC, Ley 21.600 SBAP) are enacted; adjacent U. de Chile + Reforestemos 80,000-tree hub validates technical restoration survival and provides local nursery infrastructure.",
+      "next_field_step": "Commission a 1:5,000 CONAF-standard forest type & vegetation cover map (Carta de Ocupación de Tierras) integrating drone multispectral/RGB orthomosaics with ground plots to legally delineate Bosque Nativo de Preservación vs Bosque Nativo vs APF plantations and draw hard cadastral boundaries between Zone A and Zone B."
+    },
+    {
+      "title": "Strategic Alliance with Universidad de Chile (Estación Experimental Dr. Justo Pastor León) & Fundación Reforestemos",
+      "value_driver": "De-risks SEIA permitting, accelerates native restoration, and creates a flagship 'León Heritage Coastal Bosque Maulino Corridor' (~1,500 ha combined landscape footprint uniting the 1978 392 ha U. de Chile station with ~1,100 ha Fundo Pantanillos). Unlocks native seedlings from Vivero Los Pantanillos (hualo, quillay, peumo, radal, maqui, arrayán), joint post-fire Pinus radiata invasion control, academic biodiversity monitoring (leveraging FCFCN research on Leopardus guigna and Bosque Maulino), and shared firebreak/fire-pond resilience protecting the 20–30 year native seed-bearing recovery cycle.",
+      "feasibility": "HIGH — Direct physical contiguity along Ruta L-30-M and shared historical León family provenance (Justo Pastor León Verdugo & Aníbal León Bustos).",
+      "next_field_step": "Initiate a formal MOU meeting with U. de Chile FCFCN (Estación Experimental Pantanillos directorate) and Fundación Reforestemos to scope seedling supply agreements, joint biological baseline access (including Saldías 2017 & post-2017 monitoring datasets), and co-branded restoration/carbon pilots."
+    },
+    {
+      "title": "Agroforestry, Apiculture & Saponin Co-Revenue (Quillaja saponaria Buffer Strips)",
+      "value_driver": "Replicates Reforestemos' proven >44,000-tree Quillaja saponaria program next door on degraded or clearcut marginal slopes and fuelbreak transition zones inside Fundo Pantanillos, generating commercial honey/apiculture leases with Santa Olga / San Ramón beekeepers plus sustainable biomass/saponin revenue while acting as lower-flammability native vegetative fuelbreaks compared to resinous Pinus radiata.",
+      "feasibility": "HIGH — Ecologically proven at scale 3.5 km east on identical granitic soils and climate; directly supports SEIA community benefit commitments (mirroring El Guanaco's Apoyo al Emprendimiento Local Productivo).",
+      "next_field_step": "Map 30–60 ha of clearcut/degraded lower slopes near HER-01 and Ruta L-30-M with low wind-siting conflict and obtain seedling/pruning yield economics from U. de Chile FCFCN."
+    },
+    {
+      "title": "Casco de Fundo Heritage Rehabilitation & Cascada Las Raíces Ecotourism / Renewable-Education Hub",
+      "value_driver": "Repurposes the intact historic farmstead at HER-01 (-35.443841, -72.333293, 250 m off paved Ruta L-30-M) into a dual-purpose estate O&M center, rural heritage showcase (honoring Aníbal León Bustos' 1930s–1950s Maule agricultural/forestry legacy), and interpretive trailhead linking intact Bosque Maulino quebradas (ECO-01) with the Cascada Las Raíces canyon gateway (HER-02) — simultaneously satisfying SEIA renewable-energy education and local tourism commitments.",
+      "feasibility": "MEDIUM-HIGH — Existing 6-structure compound and paved highway access minimize capex; requires structural/heritage assessment and trail/easement verification toward Cascada Las Raíces.",
+      "next_field_step": "Conduct an on-site architectural/structural heritage audit of the 6 buildings at HER-01 (assessing adobe/timber age, roof integrity, and historical artifacts) and verify legal trail access to Cascada Las Raíces."
+    }
+  ],
+  "risks_and_constraints": [
+    {
+      "title": "Coastal Migratory Avifauna & Raptor Collision Escalating SEIA Permitting from DIA to Full EIA",
+      "severity": "HIGH",
+      "regulatory_or_physical_trigger": "Art. 11 lit. b) Ley 19.300 & Art. 6 lit. b) RSEIA — directly demonstrated by Parque Eólico Viento Pacífico Verde (Constitución–Chanco), forced into full EIA via Diario Oficial Núm. 44.511 (29 Jul 2026, CVE 2843704, SEA Maule Carta N° 2026070032) due to significant bird collision impacts, plus SAG Guía de Evaluación de Proyectos Eólicos cumulative/synergistic impact rules alongside El Guanaco (42 WTGs).",
+      "mitigation": "Execute a full 4-season (12-month) ornithological & bat radar/acoustic baseline BEFORE SEIA filing; pre-design AI optical/radar bird-detection automatic curtailment (e.g., IdentiFlight/DTBird), LAT flight diverters, and non-conflict ridge siting away from coastal-valley flyways to credibly defend DIA eligibility or expedite EIA approval."
+    },
+    {
+      "title": "Monumento Natural Flora (Ruil, Queule, Pitao) & Bosque Nativo de Preservación No-Go Triggers",
+      "severity": "HIGH",
+      "regulatory_or_physical_trigger": "DS 13/1995 MINAGRI (Monumento Natural status for Nothofagus alessandrii, Gomortega keule, Pitavia punctata), Plan RECOGE Ruil (DS 42/2018) & Plan RECOGE Queule (DS 19/2023), Ley 20.283 Art. 19 (CONAF PAS 129/150/152). Discovering even a single ruil, queule, or pitao individual inside a turbine pad, crane corridor, or LAT right-of-way effectively blocks cutting (exceptionality rarely granted for private wind projects without national-interest justification and triggers full EIA).",
+      "mitigation": "Impose immediate micro-siting exclusion of all deep shaded broadleaf quebradas (ECO-01, ECO-02, ECO-03 and northern valley woodland), restricting turbine pads and haul roads to degraded/pine-planted ridgetops; conduct exhaustive spring–summer botanical census of every ravine crossing before freezing engineering layout."
+    },
+    {
+      "title": "Buteo ventralis (Aguilucho de Cola Rojiza) Nesting Suspension & Lapageria rosea Protection Zones",
+      "severity": "HIGH",
+      "regulatory_or_physical_trigger": "El Guanaco RCA 20240700182/2024 explicitly mandated pre-construction Buteo ventralis reproductive monitoring and total construction suspension at Aerogeneradores 33 & 34 during breeding season, construction noise monitoring (SMA/SAG reporting), plus GPS demarcation, daily road-wetting dust control, and 5-year seasonal monitoring for Lapageria rosea (DS 129/1971 MINAGRI).",
+      "mitigation": "Run targeted spring raptor nest searches across tall emergent hualo/pine edges along Cerro Pantanillos (ECO-03) and northern quebradas (ECO-01) during pre-feasibility; maintain >=300–500 m construction buffers around active nests and schedule civil earthworks outside austral spring–summer breeding windows (Sep–Feb); pre-map copihueras for avoidance."
+    },
+    {
+      "title": "Pre-Columbian Archaeology (Piedras Tacitas / Archaic–Alfarero Sites) & Ley 17.288 CMN Construction Stoppages",
+      "severity": "MEDIUM",
+      "regulatory_or_physical_trigger": "Ley N° 17.288 de Monumentos Nacionales; coastal Maule hosts documented Archaic (6000 BCE–500 CE) and Alfarero/Pitrén occupations (Quivolgo shell middens/caves, Constitución piedras tacitas in granitic outcrops). El Guanaco RCA 20240700182/2024 requires permanent archaeological monitoring during all earthworks, monthly CMN/SMA reports, and immediate work halts + rescue permits (PAS 132) upon chance finds.",
+      "mitigation": "Complete a 100% pedestrian archaeological survey (transects <=25–50 m) across all proposed turbine pads, road widenings, quarry/borrow pits, and especially granitic boulder outcrops along perennial creeks (such as Cascada Las Raíces HER-02 and upper Río Purapel crossings) prior to final layout freeze; budget permanent CMN-accredited monitors during earthworks."
+    },
+    {
+      "title": "Recurrent Megafire Threat to Native Seed Legacy & Carbon/Offset Permanence",
+      "severity": "HIGH",
+      "regulatory_or_physical_trigger": "2017 Las Máquinas megafire burned >400 ha on adjacent U. de Chile Pantanillos station; Prof. Álvaro Promis (U. de Chile, 2023) warns that recurrent fires within 5–10 years permanently collapse Bosque Maulino natural regeneration because native trees need 20–30 years to produce seeds — threatening both PAS 148 compliance (75% survival requirement) and voluntary carbon/DRC permanence.",
+      "mitigation": "Integrate wind-farm access roads with wide mineral-soil perimeter firebreaks, strategically placed fire-water ponds (upgrading existing valley ponds like the tranque N of HER-01), aggressive Pinus radiata wildling removal inside native ravines (ECO-01/ECO-02/ECO-03), and lower-flammability Quillaja/native buffer strips."
+    },
+    {
+      "title": "Regulatory Double-Counting & Unfinalized SBAP Offset Regulations (March 2026 Contraloría Withdrawal)",
+      "severity": "MEDIUM",
+      "regulatory_or_physical_trigger": "D.S. 23/2025 (SBAP Art. 38 Biodiversity Offset Reg) and the Art. 51 Certification Reg were withdrawn from Contraloría on 17 Mar 2026 for revision, while draft Art. 5 lit. b & Art. 42 prohibit certifying mandatory SEIA/PAS 148 compensations as voluntary biodiversity credits.",
+      "mitigation": "Establish strict legal and spatial separation (separate GIS polygons, accounting ledgers, and DRC deeds) between Zone A mandatory SEIA/PAS 148 areas and Zone B voluntary conservation/carbon areas, and track re-submission of SBAP Art. 38/51 regulations with specialized Chilean environmental counsel before locking long-term credit off-take contracts."
+    },
+    {
+      "title": "Human Receptor Noise & Shadow-Flicker Constraints at La Pitra (HER-03), San Ramón & Casco de Fundo (HER-01)",
+      "severity": "MEDIUM",
+      "regulatory_or_physical_trigger": "D.S. 38/2011 MMA environmental noise limits and SEIA shadow-flicker curtailment rules (explicitly enforced in El Guanaco RCA 20240700182/2024) near visually confirmed active residences along Ruta L-30-M (La Pitra HER-03, Casco HER-01, San Ramón near HER-02).",
+      "mitigation": "Enforce >=500–800 m acoustic setbacks from HER-01, HER-03, and San Ramón dwellings, incorporate automatic shadow-flicker turbine-shutdown controllers in turbine procurement specs, and open early transparent community tables with San Ramón and Santa Olga residents."
+    }
+  ],
+  "data_gaps_for_fieldwork": [
+    "Botanical Presence/Absence Census in Shaded Ravines (ECO-01, ECO-02, ECO-03, HER-02, and NNW valley woodland of ECO-05): verify whether critically endangered Monumento Natural species (Nothofagus alessandrii / ruil, Gomortega keule / queule, Pitavia punctata / pitao) or protected Lapageria rosea populations occur inside Fundo Pantanillos [HYP-FIELD].",
+    "Four-Season (12-Month) Ornithological, Raptor-Nesting & Bat Acoustic/Radar Campaign: quantify coastal migratory flyways (addressing the July 2026 Viento Pacífico Verde EIA trigger) and screen mature ravine/ridge edges for active Buteo ventralis nests [HYP-FIELD].",
+    "Camera-Trap Wildlife Corridor Survey: verify Leopardus guigna (güiña) and threatened mammal movement through the ECO-01 / ECO-02 / U. de Chile station native ravine network [HYP-FIELD].",
+    "Systematic Pedestrian Archaeological Survey (Ley 17.288): inspect granitic outcrops along perennial creeks (especially Cascada Las Raíces HER-02 and upper Río Purapel) for pre-Columbian piedras tacitas and survey all proposed ridgetop turbine pads/access roads for Archaic/Alfarero lithic or ceramic scatters [HYP-FIELD].",
+    "Architectural & Historical Heritage Inventory of HER-01 (Casco de Fundo) and Rural Structures: determine construction dates, adobe/timber heritage value, and archival links to Justo Pastor León Verdugo and Aníbal León Bustos [HYP-FIELD].",
+    "Official CBR / SII Cadastral Overlay vs U. de Chile Station & Cascada Las Raíces: confirm exact legal parcel boundaries separating the ~1,100 ha Fundo Pantanillos from the 392 ha U. de Chile station, La Pitra parcels, and Cascada Las Raíces access [HYP-FIELD].",
+    "CONAF Carta de Ocupación de Tierras (COT) & Wetland Delineation: legally distinguish Bosque Nativo de Preservación (PAS 152), Bosque Nativo (PAS 148), APF plantations (PAS 149), and pitranto/pantanillo wetlands along Ruta L-30-M (HER-03) and the valley meadow (ECO-05) [HYP-FIELD]."
+  ],
+  "sources": [
+    "https://plataforma.o2b.cl/BD/Pro_1713231551_2161891759.html — Parque Eólico El Guanaco (Atlas Energía SpA, RCA 20240700182/2024): 7 PAS permits (138/140/142/148/149/156/160), 26 voluntary commitments (Buteo ventralis WTGs 33–34, Lapageria rosea, CMN archaeological monitoring, shadow flicker)",
+    "https://www.diariooficial.interior.gob.cl/publicaciones/2026/07/29/44511/01/2843704.pdf — Diario Oficial Núm. 44.511 (29 Jul 2026, CVE 2843704, SEA Maule Carta N° 2026070032): EIA Parque Eólico Viento Pacífico Verde (Constitución–Chanco) under Art. 11 lit. b Ley 19.300 for bird collision",
+    "https://forestal.uchile.cl/facultad/estaciones-esperimentales/estacion-experimental-pantanillos-region-del-maule — Universidad de Chile FCFCN: Estación Experimental Pantanillos (392 ha) & Predio Las Brisas (92.5 ha), 1978 donation by Sucesión Familia Dr. Justo Pastor León",
+    "https://reforestemos.org/landings/centro-experimental-justo-pastor-leon-pantanillos/ — Fundación Reforestemos: Centro Experimental Justo Pastor León Pantanillos (>400 ha burned in 2017; >44,000 quillayes + 36,000 Bosque Maulino native trees led by hualo; exotic pine/eucalyptus control)",
+    "https://forestal.uchile.cl/noticias/210767/el-complejo-trabajo-de-reforestacion-en-pantanillos — Universidad de Chile FCFCN (Nov 2023, Prof. Álvaro Promis): Post-2017 Pantanillos reforestation & 20–30 year native seed-production vulnerability to recurrent fires",
+    "https://es.wikipedia.org/wiki/An%C3%ADbal_Le%C3%B3n_Bustos — Aníbal León Bustos (1892–1975, citing Valencia Avaria 1986 & de Ramón Folch 2003): son of Justo Pastor León Verdugo, operator of Fundo Pantanillos, promoter of Constitución forestry & Purapel infrastructure, Minister of Agriculture 1955–1956",
+    "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1125247&idParte=0&idVersion=2018-11-14 — D.S. N° 42/2018 MMA: Plan RECOGE Ruil (Nothofagus alessandrii, En Peligro DS 151/2007, Monumento Natural DS 13/1995 MINAGRI)",
+    "https://www.bcn.cl/leychile/navegar?idNorma=1196981 — D.S. N° 19/2023 MMA: Plan RECOGE Queule (Gomortega keule, En Peligro, Monumento Natural DS 13/1995 MINAGRI)",
+    "https://www.conaf.cl/tramites/sistema-de-evaluacion-de-impacto-ambiental/ — CONAF SEIA Permit Matrix: PAS 129 (Queule/Pitao/Ruil), PAS 148 (Bosque Nativo), PAS 149 (APF plantations), PAS 150 (Art. 19 Ley 20.283), PAS 152 (Bosque Nativo de Preservación)",
+    "https://www.sag.gob.cl/noticias/sag-intensifica-fiscalizacion-al-comercio-y-transporte-de-flores-de-copihues — SAG Legal Framework for Lapageria rosea (D.S. 129/1971 & D.S. 121/1984 MINAGRI)",
+    "https://www.sag.gob.cl/sites/default/files/guia_proyectos_eolicos.pdf — SAG Guía para la Evaluación del Impacto Ambiental de Proyectos Eólicos y Líneas de Transmisión en Aves Silvestres y Murciélagos",
+    "https://arauco.com/chile/wp-content/uploads/sites/14/2023/05/Fichas-AAVC-Zona-Constituci%C3%B3n-Dic-2022.pdf — ARAUCO Fichas AAVC Zona Constitución (Dec 2022): Bosque Maulino Costero (Nothofagus glauca, Nothofagus alessandrii, Pitavia punctata regeneration & Vivero Quivolgo ruil propagation)",
+    "https://mascn.forestaluchile.cl/wp-content/uploads/2017/01/Mar%C3%ADa-Gabriela-Sald%C3%ADas.pdf — Saldías Peñafiel, M. G. (2017, U. de Chile MASCN): Aportes del Predio Pantanillos al bosque maulino comunal y regional & threatened fauna (Leopardus guigna)",
+    "https://mascn.forestaluchile.cl/wp-content/uploads/2022/09/MARLON-SANCHEZ.pdf — Sánchez, M. (2022, U. de Chile MASCN): Leopardus guigna & Lycalopex culpaeus in forestry landscapes of Constitución and Empedrado",
+    "https://derechorealdeconservacion.cl/compensaciones-de-biodiversidad/ — UB Conservación / Centro de Derecho de Conservación (2026): Ley 21.600 SBAP Art. 38 biodiversity offsets, March 17, 2026 Contraloría withdrawal of D.S. 23/2025, Art. 51 no-double-counting rule, and Ley 20.930 Derecho Real de Conservación permanence",
+    "https://scha.cl/wp-content/uploads/2025/03/libro6_piedras-tacitas.pdf — Sociedad Chilena de Arqueología (2025): Actualizaciones en el estudio de piedras tacitas (including Constitución & Región del Maule bedrock mortars)",
+    "https://www.museodetalca.gob.cl/sites/www.museodetalca.gob.cl/files/2021-08/Antiguos%20habitantes%20del%20Maule-%20Una%20mirada%20a%20la%20prehistoria%20de%20la%20regio%CC%81n%20a%20trave%CC%81s%20de%20los%20objetos%20del%20Museo%20O%E2%80%99Higginiano%20y%20de%20Bellas%20Artes%20de%20Talca.pdf — Museo O'Higginiano y de Bellas Artes de Talca (2021): Archaic & Alfarero coastal Maule prehistory",
+    "https://www.goremaule.cl/goremauleVII/wp-content/uploads/2023/09/Portafolio-del-Patrimonio-Cultural-del-Maule..pdf — GORE Maule / Centro de Patrimonio UC (2021): Portafolio del Patrimonio Cultural y Natural del Maule (Río Maule, Constitución, Reserva Nacional Los Ruiles, Piedra de los Platos)"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "evidence_tier": "[CALC-DEM]+[CALC-ERA5]+[LIT-SEIA]",
+  "watershed_partition_operational_envelope_pct": {
+    "north_ne_estero_pantanillos_rio_maule_pct": 10.9,
+    "south_se_rio_purapel_headwaters_pct": 24.2,
+    "west_coastal_quebradas_pct": 65.0,
+    "envelope_area_km2": 31.62,
+    "perennial_intermittent_channel_km_ge15ha": 49.94,
+    "drainage_density_km_per_km2": 1.58
+  },
+  "climate_erosivity_era5_2021_2025": {
+    "annual_precip_mean_mm": 990.5,
+    "annual_precip_2023_wet_mm": 1502.3,
+    "dec_mar_dry_season_total_mm": 29.0,
+    "may_sep_wet_season_pct": 84.5,
+    "modified_fournier_index_mfi": 168.4,
+    "rusle_R_mean_MJ_mm_ha_h_yr": 957.2,
+    "rusle_R_2023_wet_MJ_mm_ha_h_yr": 1787.9,
+    "erosive_days_gt20mm_yr": 17.8,
+    "extreme_days_gt40mm_yr": 7.2,
+    "max_24h_storm_mm": 117.8
+  },
+  "rusle_scenarios": {
+    "native_bosque_maulino": {
+      "label": "Intact Native Bosque Maulino (hualo/riparian)",
+      "C": 0.005,
+      "K": 0.028,
+      "P": 1.0,
+      "mean_slope_t_ha_yr": 0.68,
+      "p90_slope_t_ha_yr": 1.48,
+      "ero03_37deg_t_ha_yr": 5.3,
+      "ero01_41deg_t_ha_yr": 6.4,
+      "wet_2023_p90_t_ha_yr": 2.8
+    },
+    "mature_pine_closed_canopy": {
+      "label": "Closed-Canopy Pinus radiata",
+      "C": 0.015,
+      "K": 0.028,
+      "P": 1.0,
+      "mean_slope_t_ha_yr": 2.04,
+      "p90_slope_t_ha_yr": 4.44,
+      "ero03_37deg_t_ha_yr": 16.0,
+      "ero01_41deg_t_ha_yr": 19.1,
+      "wet_2023_p90_t_ha_yr": 8.3
+    },
+    "clearcut_broadcast_mulch": {
+      "label": "Clearcut + Broadcast Harvest Residue Mulch (Pino 2008 T3)",
+      "C": 0.04,
+      "K": 0.028,
+      "P": 0.65,
+      "mean_slope_t_ha_yr": 3.53,
+      "p90_slope_t_ha_yr": 7.7,
+      "ero03_37deg_t_ha_yr": 27.7,
+      "ero01_41deg_t_ha_yr": 33.1,
+      "wet_2023_p90_t_ha_yr": 14.4
+    },
+    "clearcut_contour_rows": {
+      "label": "Clearcut + Contour Residue Rows (Pino 2008 T2)",
+      "C": 0.12,
+      "K": 0.028,
+      "P": 0.7,
+      "mean_slope_t_ha_yr": 11.4,
+      "p90_slope_t_ha_yr": 24.88,
+      "ero03_37deg_t_ha_yr": 89.5,
+      "ero01_41deg_t_ha_yr": 107.0,
+      "wet_2023_p90_t_ha_yr": 46.5
+    },
+    "bare_clearcut_or_postfire": {
+      "label": "Bare Clearcut / Post-Fire Burned Slash (Pino 2008 T1 / Camus 2020)",
+      "C": 0.45,
+      "K": 0.042,
+      "P": 1.0,
+      "mean_slope_t_ha_yr": 91.6,
+      "p90_slope_t_ha_yr": 199.89,
+      "ero03_37deg_t_ha_yr": 719.5,
+      "ero01_41deg_t_ha_yr": 860.0,
+      "wet_2023_p90_t_ha_yr": 373.4
+    },
+    "wind_pad_cutbank_unmitigated": {
+      "label": "Unmitigated Wind Crane Pad / Road Cutbank on Bare Maicillo",
+      "C": 0.85,
+      "K": 0.042,
+      "P": 1.0,
+      "mean_slope_t_ha_yr": 173.02,
+      "p90_slope_t_ha_yr": 377.57,
+      "ero03_37deg_t_ha_yr": 1359.0,
+      "ero01_41deg_t_ha_yr": 1624.5,
+      "wet_2023_p90_t_ha_yr": 705.3
+    },
+    "wind_pad_mitigated_bioeng": {
+      "label": "Mitigated Wind Pad (Hydroseed + Contour Trenches + Check Dams)",
+      "C": 0.12,
+      "K": 0.042,
+      "P": 0.35,
+      "mean_slope_t_ha_yr": 8.55,
+      "p90_slope_t_ha_yr": 18.66,
+      "ero03_37deg_t_ha_yr": 67.1,
+      "ero01_41deg_t_ha_yr": 80.3,
+      "wet_2023_p90_t_ha_yr": 34.8
+    }
+  },
+  "storm_117_8mm_windpad_carcava_engineering": {
+    "design_storm_24h_mm": 117.8,
+    "assumed_peak_1h_intensity_mm_h": 28.0,
+    "disturbed_unit_area_ha": 0.9,
+    "runoff_depth_forest_CN60_mm": 27.8,
+    "runoff_depth_clearcut_CN79_mm": 63.3,
+    "runoff_depth_windpad_CN92_mm": 94.9,
+    "runoff_volume_ratio_pad_vs_forest": 3.41,
+    "runoff_vol_per_pad_forest_m3": 250.3,
+    "runoff_vol_per_pad_windpad_m3": 854.1,
+    "incremental_excess_vol_per_pad_m3": 603.7,
+    "peak_discharge_forest_L_s": 15.4,
+    "peak_discharge_windpad_L_s": 59.5,
+    "peak_discharge_ratio": 3.86,
+    "concentrated_outfall_depth_20deg_m": 0.046,
+    "concentrated_outfall_shear_stress_Pa": 154.8,
+    "critical_shear_stress_bare_maicillo_Pa": 4.0,
+    "shear_stress_exceedance_factor": 38.7
+  },
+  "top_dem_wetland_pockets": []
+}

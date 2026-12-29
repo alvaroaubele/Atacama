@@ -1,0 +1,306 @@
+{
+  "domain": "wind",
+  "executive_summary": "Fundo Pantanillos (~1,100 ha straddling Ruta L-30-M in Constitución, Maule) occupies a prime coastal-range wind corridor directly overlapping/adjacent to Atlas Energía SpA's approved Parque Eólico El Guanaco / El Maucho (RCA 20240700182/2024: 42×6.6 MW = 277.2 MW + 190 MW BESS + 29 km 220 kV LAT to S/E Nueva Nirivilo) [LIT-SEIA]. Five-year ERA5 hourly reanalysis (2021–2025) proves an extraordinarily concentrated bimodal wind corridor: SSE (41.17% energy, 7.36 m/s) + S/SSW/SE (22.06%) + N/NNW/NNE (24.02%) capture 87.25% of annual wind energy along a single ~160°/340° axis, while cross-axis E/W sectors represent just 3.61% [CALC-ERA5]. Consequently, Fundo Pantanillos's E–W and WSW–ENE ridge spines (500–590 m ASL, crest slopes 0.3°–2.7°, TPI speed-up 1.043–1.116×) are geometrically ideal for 5D–7D crosswind spacing with minimal wake loss, while the ~3.8–4.4 km valley gap (>22D for D=170 m rotors) across Ruta L-30-M cleanly decouples South (Cerro Pantanillos) and North ridge rows [CALC-DEM][CALC-ERA5]. Crucially, sub-meter z19 Google vs Esri multi-epoch visual inspection across all 15 DEM summits and 12 additional knolls/pads yielded a high-impact infrastructure discovery: a brand-new 4-leg steel lattice high-voltage transmission line under active construction (4 sequential pads/pylons TWR-N1..TWR-N4 spaced 261–601 m along an exact 140.1° SE azimuth across the northern ridge, absent in older Esri imagery and featuring two fully erected lattice pylons with cross-arms in newer Google z19 imagery) — matching the 36.3 km Nueva Línea 2×66 kV Nueva Nirivilo–Constitución (Decretos Exentos 104–168/2025) [OBS-SAT][LIT-SEIA]. Conversely, no slender guyed meteorological anemometer masts were conclusively resolved in current Google/Esri epochs on PK-01..PK-15, indicating either post-capture installation (2024–2026), compact LiDAR/SODAR trailers, or sub-pixel canopy masking that requires field GPS confirmation [OBS-SAT][HYP-FIELD]. Combining winter-peaking wind (June 5.90 m/s, +29.7% cubic power over annual mean when Maule hydro/solar dip) with strong solar GHI (1,930.5 kWh/m²/yr) and BESS unlocks a bankable hybrid or land-lease/co-development monetization strategy [CALC-ERA5].",
+  "key_metrics": {
+    "era5_100m_mean_wind_speed_ms": "5.41 m/s [CALC-ERA5]",
+    "era5_100m_p90_wind_speed_ms": "9.30 m/s [CALC-ERA5]",
+    "era5_max_10m_gust_ms": "32.3 m/s (IEC Class II/III turbulence check required) [CALC-ERA5]",
+    "wind_shear_exponent_alpha": "0.261 (high forested coastal-range roughness; strongly rewards 120–140 m hub heights) [CALC-ERA5]",
+    "unadjusted_120m_mean_wind_speed_ms": "5.67 m/s (ERA5 grid elev 345 m) [CALC-ERA5]",
+    "ridge_120m_mean_wind_speed_range_ms": "5.99–6.84 m/s across top 6 ridge corridors (6.69 m/s reference at 1.18× coastal ridge downscaling) [CALC-ERA5][CALC-DEM]",
+    "weibull_100m_parameters": "k = 2.042, c = 6.112 m/s [CALC-ERA5]",
+    "wind_power_density_wm2": "178.0 W/m² (unadjusted 100 m) to 337.3–361 W/m² (ridge-adjusted 120 m, IEC Wind Class III/II border) [CALC-ERA5][CALC-DEM]",
+    "bimodal_energy_corridor_pct": "87.25% combined N–S/SSE energy (SSE alone 41.17% @ 7.36 m/s; N 13.79% @ 6.56 m/s; S 13.28% @ 5.60 m/s; cross-axis E/W only 3.61%) [CALC-ERA5]",
+    "winter_peak_advantage": "June mean 5.90 m/s (+9.1% speed, +29.7% cubic wind power vs 5.41 m/s annual mean); Winter Jun–Aug avg 5.72 m/s vs Summer Dec–Feb 5.35 m/s [CALC-ERA5]",
+    "estimated_6_6mw_net_cf_and_aep": "17.1% net CF (9.91 GWh/yr/WTG) unadjusted 120 m; 24.1%–26.5% net CF (13.9–15.3 GWh/yr/WTG) on top speed-up ridges (25.3% / 14.63 GWh/yr baseline @ 1.18×) [CALC-ERA5][CALC-DEM]",
+    "estate_wind_capacity_envelope_mw": "~130–165 MW theoretical envelope across 6 ridge corridors (~20–25 × 6.6 MW WTG, subject to legal boundary/CBR verification and El Guanaco overlap) [CALC-DEM][HYP-FIELD]",
+    "solar_ghi_hybrid_resource": "1,930.5 kWh/m²/yr (~1,700–1,800 kWh/kWp fixed-tilt or ~2,050–2,150 kWh/kWp 1-axis tracker PV yield) [CALC-ERA5]",
+    "detected_active_hv_tower_corridor": "4 collinear 4-leg lattice tower pads/pylons (TWR-N1..TWR-N4) spanning 1,384.2 m on exact 140.1° SE azimuth across North sector [OBS-SAT]",
+    "el_guanaco_el_maucho_benchmark": "RCA 20240700182/2024 (Atlas Energía SpA): 42 × 6.6 MW = 277.2 MW wind + 190 MW BESS + USD 348M CAPEX + 29 km 220 kV LAT to S/E Nueva Nirivilo [LIT-SEIA]",
+    "satellite_audit_coverage": "27 dual-sensor z18/z19 inspection boards (all 15 DEM peaks PK-01..PK-15 + 12 pads/knolls) + 4 z16 ridge sweep mosaics; 0 slender guyed met-masts conclusively resolved in archive epochs [OBS-SAT]"
+  },
+  "geospatial_findings": [
+    {
+      "id": "WIND-TWR-N3",
+      "name": "Erected 4-Leg Steel Lattice HV Pylon (Northern Ridge Corridor)",
+      "lat": -35.43065,
+      "lon": -72.3172,
+      "google_maps_url": "https://www.google.com/maps/@-35.430650,-72.317200,200m/data=!3m1!1e3",
+      "category": "transmission_tower_erected",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Multi-epoch change detection: absent in Esri World Imagery (older epoch, bare clearcut slope); Google z19 CLAHE reveals a freshly graded ~30×20 m earth pad, new ~50 m access spur, and a fully erected 4-leg pyramidal steel lattice transmission tower casting a crisp SE shadow. Collinear at 140.1° SE with TWR-N1, TWR-N2, and TWR-N4.",
+      "dimensions_or_metric": "Pad ~30×20 m; ~30–40 m lattice pylon; 522.1 m SE of TWR-N2 and 601.0 m NW of TWR-N4; elev ~445 m",
+      "strategic_implication": "Confirms active construction of high-voltage transmission spine (consistent with 36.3 km Nueva Línea 2×66 kV Nueva Nirivilo–Constitución, Decretos Exentos 104–168/2025) crossing the northern estate. Creates both a 300–330 m turbine fall-zone exclusion buffer and ultra-short (<1.5 km) interconnection opportunity for a PMGD/mid-scale hybrid project.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/TOWER-LINE-SE2/inspection_board.png"
+    },
+    {
+      "id": "WIND-TWR-N4",
+      "name": "Erected Steel Lattice HV Pylon with Double Cross-Arms (SE Northern Ridge)",
+      "lat": -35.4348,
+      "lon": -72.31295,
+      "google_maps_url": "https://www.google.com/maps/@-35.434800,-72.312950,200m/data=!3m1!1e3",
+      "category": "transmission_tower_erected",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Absent in Esri z18 (forested roadside); Google z19 CLAHE cleanly resolves a fresh ~30×25 m cleared pad adjacent to the forestry road and an erected steel lattice pylon with two distinct cross-arms casting a sharp ~25 m SW shadow across the road on the exact 140.1°–140.2° SE corridor line.",
+      "dimensions_or_metric": "Pad ~30×25 m; ~25–35 m shadow length with visible double cross-arms; 601.0 m SE of TWR-N3; elev ~420 m",
+      "strategic_implication": "Verifies conductor-stringing readiness of the northern transmission corridor heading SE toward Ruta L-30-M crossing and S/E Nueva Nirivilo; requires exact legal easement (servidumbre eléctrica) audit against Fundo Pantanillos deeds.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/TWR-N4-SE4PAD/inspection_board.png"
+    },
+    {
+      "id": "WIND-TWR-N1",
+      "name": "4-Leg Concrete Tower Footing Pad NW-1 (SE Shoulder of PK-12)",
+      "lat": -35.42525,
+      "lon": -72.32275,
+      "google_maps_url": "https://www.google.com/maps/@-35.425250,-72.322750,200m/data=!3m1!1e3",
+      "category": "transmission_tower_foundation",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Absent in Esri z18 (intact forest); Google z19 CLAHE shows a newly cut ~110 m access spur terminating in a ~35×25 m cleared hilltop pad with four symmetric square concrete/excavated footing pits arranged in a 2×2 grid (~3–4 m spacing).",
+      "dimensions_or_metric": "Pad ~35×25 m; 4-leg footing array; 255 m SE of PK-12 summit (500 m); 261.1 m NW of TWR-N2",
+      "strategic_implication": "Directly encroaches within 255 m of DEM peak PK-12 — inside the standard 1.5× tip-height (~300–330 m) safety setback for 6.6 MW turbines. Any turbine on PK-12 must be micro-sited >=100–150 m W/NW of the DEM crest to clear the transmission right-of-way.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PAD-N1-PK12SE/inspection_board.png"
+    },
+    {
+      "id": "WIND-TWR-N2",
+      "name": "4-Leg Concrete Tower Footing Pad NW-2 (South of PK-12)",
+      "lat": -35.42705,
+      "lon": -72.3209,
+      "google_maps_url": "https://www.google.com/maps/@-35.427050,-72.320900,200m/data=!3m1!1e3",
+      "category": "transmission_tower_foundation",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Absent in Esri z18 (dense forest); Google z19 CLAHE reveals a newly built ~250 m spur road ending at a ~30×30 m polygonal cleared pad with four symmetric square tower footing excavations (~6–8 m across).",
+      "dimensions_or_metric": "Pad ~30×30 m; 4-leg footing array; 261.1 m SE of TWR-N1 on 140.1° SE bearing; elev ~470 m",
+      "strategic_implication": "Confirms continuous 1,384 m HV corridor crossing the western flank of the northern ridge massif; defines the eastern/southern safety boundary for northern wind Zone Z4 (PK-12/PK-11).",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PAD-N2-PK12S/inspection_board.png"
+    },
+    {
+      "id": "WIND-Z1-PK05-PK08",
+      "name": "Rank #1 Wind Siting Corridor — Cerro Pantanillos Central Spine (PK-05 to PK-08)",
+      "lat": -35.458293,
+      "lon": -72.324715,
+      "google_maps_url": "https://www.google.com/maps/@-35.458293,-72.324715,500m/data=!3m1!1e3",
+      "category": "wind_corridor_rank_1",
+      "evidence_tier": "[CALC-DEM]",
+      "visual_or_calc_evidence": "Highest topographic prominence and speed-up in the entire estate (PK-05: 543 m, TPI 41.4 m, speedup 1.116×, slope 1.3°; PK-08: 538 m, TPI 33.3 m, speedup 1.093×, slope 0.3°). Google/Esri z18/z19 boards confirm an existing graded E–W ridge haul road along PK-08 with freshly harvested clearcut on the southern slope, minimizing earthworks and tree-clearing friction.",
+      "dimensions_or_metric": "Elev 538–543 m; avg TPI 37.3 m; crest slope 0.3°–1.3°; WNW–ESE axis (~110°) orthogonal to SSE wind; est. 120 m wind 6.26–6.84 m/s, WPD 277–361 W/m², Net CF 21.9%–26.5%; ~4×6.6 MW (26.4 MW, ~61.4 GWh/yr @ meso)",
+      "strategic_implication": "Top energy-density and lowest-earthworks corridor in Fundo Pantanillos (only ~1.9 km S of Ruta L-30-M and ~0.95 km SE of El Guanaco center). Primary zone for commercial lease negotiation or co-development with Atlas Energía SpA; verify exact El Guanaco WTG layout overlap.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PK-08/inspection_board.png"
+    },
+    {
+      "id": "WIND-Z2-PK02-PK04",
+      "name": "Rank #2 Wind Siting Corridor — Southeastern High Plateau (PK-02 to PK-04)",
+      "lat": -35.465004,
+      "lon": -72.307205,
+      "google_maps_url": "https://www.google.com/maps/@-35.465004,-72.307205,500m/data=!3m1!1e3",
+      "category": "wind_corridor_rank_2",
+      "evidence_tier": "[CALC-DEM]",
+      "visual_or_calc_evidence": "High, exceptionally flat hilltop crests (PK-02: 585 m, slope 0.9°, TPI 20.2 m; PK-04: 582 m, slope 0.6°, TPI 20.3 m) served by a well-established 4-way ridge forestry road junction visible on both Google and Esri z18/z19.",
+      "dimensions_or_metric": "Elev 582–585 m; crest slope 0.6°–0.9° (<1° ideal for crane hardstands); speedup 1.057×; est. 120 m wind 5.99–6.55 m/s, WPD 242–316 W/m², Net CF 19.7%–24.1%; ~4×6.6 MW (26.4 MW)",
+      "strategic_implication": "Minimal cut-and-fill civil CAPEX and direct exposure to incoming SSE coastal jet before terrain wake attenuation; located near eastern property margin bordering U. de Chile station/neighboring forestry tracts (CBR title boundary verification mandatory).",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PK-02/inspection_board.png"
+    },
+    {
+      "id": "WIND-Z3-PK01-PK03",
+      "name": "Rank #3 Wind Siting Corridor — Western High Massif & Pre-Graded Pads (PK-01 to PK-03)",
+      "lat": -35.46053,
+      "lon": -72.359734,
+      "google_maps_url": "https://www.google.com/maps/@-35.460530,-72.359734,500m/data=!3m1!1e3",
+      "category": "wind_corridor_rank_3",
+      "evidence_tier": "[CALC-DEM]",
+      "visual_or_calc_evidence": "Highest elevation in study envelope (PK-03: 590 m, slope 1.2°; PK-01: 570 m, TPI 31.7 m, speedup 1.089×, slope 2.2°). Visual z18/z19 inspection confirms a major ~15 m wide graded N–S spine haul road, a ~25 m summit clearing at PK-03, and multiple pre-graded hilltop pads immediately north (PAD-S1, PAD-S2, PAD-SW).",
+      "dimensions_or_metric": "Elev 570–590 m; avg TPI 23.5 m; crest slope 1.2°–2.2°; est. 120 m wind 6.04–6.60 m/s, WPD 249–324 W/m², Net CF 20.1%–24.6%; ~5×6.6 MW (33.0 MW) if staggered on E–W spurs",
+      "strategic_implication": "Because the main PK-01–PK-03 spine runs N–S (1,140 m = 6.7D parallel to the bimodal SSE/N wind axis), inline placement would incur moderate wake losses (~6–9%); turbines must be spaced >=8D–10D (1,360–1,700 m) N–S or staggered onto lateral W/E spurs to preserve net AEP. Heavy haul access is already superior.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PK-03/inspection_board.png"
+    },
+    {
+      "id": "WIND-Z4-PK11-PK12",
+      "name": "Rank #4 Wind Siting Corridor — North-West Ridge Spine (PK-12 to PK-11, North of Ruta L-30-M)",
+      "lat": -35.42235,
+      "lon": -72.31905,
+      "google_maps_url": "https://www.google.com/maps/@-35.422350,-72.319050,500m/data=!3m1!1e3",
+      "category": "wind_corridor_rank_4",
+      "evidence_tier": "[CALC-DEM]",
+      "visual_or_calc_evidence": "Strongest northern topographic speed-up (PK-11: 514 m, TPI 34.6 m, speedup 1.097×, slope 2.7°; PK-12: 500 m, TPI 33.4 m, speedup 1.094×, slope 0.7°) aligned WSW–ENE (~72°), nearly perpendicular to the 157.5°/337.5° SSE–NNW wind axis. Existing ridge forestry tracks confirmed in Google/Esri z18/z19.",
+      "dimensions_or_metric": "Elev 500–514 m; avg TPI 34.0 m; speedup 1.095×; WSW–ENE spacing 550 m between PK-12 and PK-11; est. 120 m wind 6.21–6.79 m/s, WPD 270–352 W/m², Net CF 21.5%–26.1%; ~4×6.6 MW (26.4 MW)",
+      "strategic_implication": "Best wind-resource zone north of Ruta L-30-M and fully wake-decoupled (>4.0 km = 23.5D downwind) from Cerro Pantanillos southern rows. Must enforce >=330 m setback from newly detected TWR-N1/TWR-N2 transmission line immediately SE of PK-12, and keep residential acoustic/shadow-flicker setbacks (>=500–800 m) from settlements along Ruta L-30-M to the west.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PK-11/inspection_board.png"
+    },
+    {
+      "id": "WIND-Z5-PK09-PK10",
+      "name": "Rank #5 Wind Siting Corridor — North-East High Ridge (PK-10 to PK-09 & PK-14, North of Ruta L-30-M)",
+      "lat": -35.426686,
+      "lon": -72.303085,
+      "google_maps_url": "https://www.google.com/maps/@-35.426686,-72.303085,500m/data=!3m1!1e3",
+      "category": "wind_corridor_rank_5",
+      "evidence_tier": "[CALC-DEM]",
+      "visual_or_calc_evidence": "Highest crests north of Ruta L-30-M (PK-09: 544 m, slope 0.9°; PK-10: 543 m, slope 1.6°; PK-14: 509 m, slope 0.8°) forming a pure E–W ridge line (PK-10 to PK-09 bearing 85°, 390 m apart) clear of the newly built HV transmission corridor (~1.1–1.5 km to the SW).",
+      "dimensions_or_metric": "Elev 509–544 m; avg TPI 22.5 m; crest slope 0.8°–1.6°; est. 120 m wind 6.03–6.59 m/s, WPD 247–322 W/m², Net CF 20.0%–24.5%; ~4×6.6 MW (26.4 MW)",
+      "strategic_implication": "Clean E–W exposure with zero HV line setback conflict and >1.5 km buffer from Ruta L-30-M residences; ideal secondary northern expansion zone or standalone mid-scale wind cluster if title extends NE.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PK-09/inspection_board.png"
+    },
+    {
+      "id": "WIND-Z6-PK06",
+      "name": "Rank #6 Wind Siting Corridor — Far-South Main Haul Ridge (PK-06/PK-07)",
+      "lat": -35.471575,
+      "lon": -72.339821,
+      "google_maps_url": "https://www.google.com/maps/@-35.471575,-72.339821,500m/data=!3m1!1e3",
+      "category": "wind_corridor_rank_6",
+      "evidence_tier": "[CALC-DEM]",
+      "visual_or_calc_evidence": "Exposed 556 m WNW–ESE ridge crest (TPI 26.6 m, speedup 1.074×, slope 1.5°) directly astride a wide (~15 m) primary graded forestry trunk highway visible in Google/Esri z18/z19.",
+      "dimensions_or_metric": "Elev 556 m; TPI 26.6 m; slope 1.5°; speedup 1.074×; est. 120 m wind 6.09–6.65 m/s; ~3–4×6.6 MW (20–26 MW)",
+      "strategic_implication": "First-row wind interception for the dominant SSE coastal jet with turnkey blade-transport road geometry, though likely outside Fundo Pantanillos's southern legal title boundary (deep inside El Guanaco / Empedrado border sector; verify CBR deed).",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PK-06/inspection_board.png"
+    },
+    {
+      "id": "WIND-PAD-S1",
+      "name": "Pre-Graded Circular Hilltop Staging Pad North of PK-03 (45 m Diameter)",
+      "lat": -35.4572,
+      "lon": -72.35995,
+      "google_maps_url": "https://www.google.com/maps/@-35.457200,-72.359950,250m/data=!3m1!1e3",
+      "category": "cleared_hilltop_pad",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Persistent in both Google z19 CLAHE and Esri z18: a ~45 m diameter flat circular earth/gravel pad at the terminus of a straight ~120 m spur off the main PK-01–PK-03 haul road; no guyed mast shadow visible in archive epochs.",
+      "dimensions_or_metric": "~45 m diameter (~1,590 m²); elev ~570 m; 370 m N of PK-03 (590 m)",
+      "strategic_implication": "Ready-made zero-clearing platform suitable for immediate 120 m bankable meteorological mast or ZX/Leosphere vertical-profiling LiDAR deployment without triggering CONAF PAS 148/149 tree-cutting delays.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PAD-S1-CIRCLE/inspection_board.png"
+    },
+    {
+      "id": "WIND-PAD-S2",
+      "name": "Active Rectangular Hilltop Harvest/Crane Pad NE of PK-03 (35×35 m)",
+      "lat": -35.4567,
+      "lon": -72.3568,
+      "google_maps_url": "https://www.google.com/maps/@-35.456700,-72.356800,250m/data=!3m1!1e3",
+      "category": "cleared_hilltop_pad",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Persistent crisp 35×35 m rectangular graded pad in Esri z18; Google z19 CLAHE captures active forestry harvesting operations with two yellow heavy tracked machines and a red pickup parked directly on the pad.",
+      "dimensions_or_metric": "~35×35 m (~1,225 m²); elev ~555 m; 290 m E of PAD-S1",
+      "strategic_implication": "Confirms active commercial timber-harvest access and load-bearing heavy-equipment road geometry on the SW massif; reusable for laydown/geotechnical borehole staging.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PAD-S2-RECT/inspection_board.png"
+    },
+    {
+      "id": "WIND-PAD-N3",
+      "name": "Persistent Circular Ridge Turnaround Pad NW of PK-15 (40×35 m)",
+      "lat": -35.40845,
+      "lon": -72.3211,
+      "google_maps_url": "https://www.google.com/maps/@-35.408450,-72.321100,250m/data=!3m1!1e3",
+      "category": "cleared_hilltop_pad",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Visible on both Google z19 CLAHE and Esri z18: a flat ~40×35 m circular cleared earth platform tucked inside a graded ridge hairpin bend 310 m NW of PK-15 (500 m); no tower shadow resolved.",
+      "dimensions_or_metric": "~40×35 m (~1,100 m²); elev ~490 m; northern ridge sector",
+      "strategic_implication": "Pre-cleared northern-sector staging/met-mast or helipad platform suitable for northern wind validation campaign if within title boundaries.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/PAD-N3-PK15NW/inspection_board.png"
+    },
+    {
+      "id": "WIND-EL-GUANACO-CTR",
+      "name": "Parque Eólico El Guanaco / El Maucho SEIA Project Reference Center",
+      "lat": -35.455,
+      "lon": -72.3344,
+      "google_maps_url": "https://www.google.com/maps/@-35.455000,-72.334400,500m/data=!3m1!1e3",
+      "category": "adjacent_seia_project",
+      "evidence_tier": "[LIT-SEIA]",
+      "visual_or_calc_evidence": "Located 1.24 km S of Fundo Pantanillos house pin (-35.443841, -72.333293) at 427 m ASL inside continuous Pinus radiata plantations traversed by contour forestry tracks (Google/Esri z18/z19 show zero wind-turbine construction yet — confirming pre-construction status as of archive capture).",
+      "dimensions_or_metric": "42×6.6 MW (277.2 MW) + 190 MW BESS + 33/220 kV S/E El Guanaco + 29 km 220 kV LAT to S/E Nueva Nirivilo; RCA 20240700182/2024",
+      "strategic_implication": "Directly abuts/overlaps southern Cerro Pantanillos ridges (Z1/Z2/Z3). Confirms commercial wind viability and sets the exact SEIA regulatory precedent (7 PAS permits + 26 voluntary commitments), while highlighting urgent need to clarify whether León family land is already under option/lease to Atlas Energía SpA or represents an adjacent competing/expandable parcel.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/inspections/EL-GUANACO-CTR/inspection_board.png"
+    },
+    {
+      "id": "WIND-MICROSITING-MAP",
+      "name": "Fundo Pantanillos Integrated Wind Micro-Siting & Infrastructure Map",
+      "lat": -35.443841,
+      "lon": -72.333293,
+      "google_maps_url": "https://www.google.com/maps/@-35.443841,-72.333293,3000m/data=!3m1!1e3",
+      "category": "diagnostic_synthesis_map",
+      "evidence_tier": "[CALC-DEM]",
+      "visual_or_calc_evidence": "Calibrated DEM hillshade overlay integrating all 6 ranked turbine-corridor ridge zones (Z1–Z6), the bimodal SSE/N wind-energy axis (87.25% total energy), the newly detected 1,384 m active 140.1° SE lattice tower line (TWR-N1..TWR-N4), and pre-graded hilltop pads (PAD-S1, PAD-S2, PAD-N3).",
+      "dimensions_or_metric": "Study envelope 7.7 km E–W × 8.4 km N–S; elevations 278–590 m ASL",
+      "strategic_implication": "Provides spatial blueprint for field GPS overlay of existing León family met-masts, CBR legal title polygons, and El Guanaco WTG layout.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/wind/wind_micrositing_map.png"
+    }
+  ],
+  "opportunities": [
+    {
+      "title": "Co-Development, Shared Substation/LAT, or Premium Land-Lease Structuring with Parque Eólico El Guanaco / El Maucho (Atlas Energía SpA)",
+      "value_driver": "Shared 33/220 kV S/E El Guanaco and 29 km 220 kV LAT to S/E Nueva Nirivilo eliminates USD 25–40M standalone transmission CAPEX for a northern/central extension (Z1, Z4, Z5); typical Chilean coastal wind land leases yield USD 4,000–7,000/MW/yr (or 1.5%–2.5% gross revenue royalty), equating to USD 200k–600k+/yr for 50–90 MW sited on Fundo Pantanillos without developer CAPEX exposure.",
+      "feasibility": "HIGH (subject to verifying existing exclusivity/option agreements with Atlas Energía SpA and legal CBR boundaries)",
+      "next_field_step": "Obtain El Guanaco RCA 20240700182/2024 KMZ/shapefile (all 42 WTG coordinates + S/E El Guanaco + LAT route) from SEIA and overlay against Fundo Pantanillos CBR deeds and existing León met-mast GPS coordinates."
+    },
+    {
+      "title": "Fast-Track Hybrid Wind + Solar PV + BESS (PMGD 9 MW or Mid-Scale 20–50 MW) Tapping the Newly Constructed Northern 66 kV Corridor",
+      "value_driver": "Active construction of the 140.1° SE lattice line (TWR-N1..TWR-N4, consistent with 36.3 km 2×66 kV Nueva Nirivilo–Constitución) traverses Fundo Pantanillos's northern ridge directly. Pairing winter-peaking wind (June 5.90 m/s, +29.7% power when Maule hydro/solar dip and marginal costs spike) with 1,930.5 kWh/m²/yr solar PV (~2,050 kWh/kWp tracker) on cleared lower slopes near Fundo Pin (-35.4475, -72.3285) plus 4-hour LFP BESS captures high nocturnal/winter SEN prices while avoiding midday solar duck-curve curtailment.",
+      "feasibility": "HIGH for 9 MW PMGD / 20–40 MW 66 kV tap-off (pending CGE Transmisión / Coordinador Eléctrico open-access capacity check at 66 kV)",
+      "next_field_step": "Verify exact voltage, owner (CGE Transmisión / Mataquito Transmisora / Nirivilo Transmisora), and easement terms of TWR-N1..TWR-N4; commission a Coordinador Eléctrico Nacional (CEN) short-circuit and injection-capacity screening at S/E Constitución 66 kV and the new 2×66 kV line."
+    },
+    {
+      "title": "High-Hub-Height (130–148 m) Low-Wind-Class Turbine Optimization (IEC Class III / S, D = 163–175 m)",
+      "value_driver": "Observed ERA5 vertical wind shear alpha = 0.261 over forested coastal-range terrain is exceptionally steep (vs 0.14 open flatland). Increasing hub height from 100 m to 140 m boosts mean wind speed by +9.2% and cubic wind power by +30.2%, pushing ridge-top Net CF from ~25% (generic 120 m curve) toward ~31%–36% with modern large-rotor IEC Class III machines (e.g., Vestas V162-6.2/6.4, Nordex N163/6.X, Goldwind GWH171) while lifting the rotor cleanly above forest-canopy turbulence.",
+      "feasibility": "HIGH (standard OEM technology deployed in southern/central Chile)",
+      "next_field_step": "Analyze 12–24 months of multi-height (60/80/100/120 m) site met-mast + LiDAR data to confirm shear alpha, turbulence intensity (TI at 15 m/s), and inflow inclination angles (<±8° IEC limit) on Z1 (PK-05/PK-08) and Z4 (PK-11/PK-12)."
+    },
+    {
+      "title": "Zero-Clearing Met-Mast / LiDAR Deployment on Existing Pre-Graded Hilltop Pads (PAD-S1, PAD-N3, PK-08)",
+      "value_driver": "Utilizing already-cleared, road-connected 35–45 m pads cuts campaign mobilization cost and bypasses CONAF forest-clearing permits while immediately validating wind speed-up differences between South (Cerro Pantanillos) and North (PK-11/PK-12) ridge blocks.",
+      "feasibility": "HIGH (immediate execution)",
+      "next_field_step": "Inspect PAD-S1 (-35.45720, -72.35995) and PK-08 (-35.46123, -72.31802) in the field, log any existing León family masts/sensors, and run a 6-month roving LiDAR cross-check between South and North ridges."
+    }
+  ],
+  "risks_and_constraints": [
+    {
+      "title": "Transmission Bottleneck & Schedule Dependency on S/E Nueva Nirivilo 220/66 kV (NUP 1080) and 220 kV Backbone",
+      "severity": "HIGH",
+      "regulatory_or_physical_trigger": "CEN filings (2024–2026) document that S/E Nueva Nirivilo 220/66 kV (DE 418/2017, NUP 1080) suffered an RCA rejection and Comité de Ministros appeal, forcing suspension/exclusion of linked 66 kV expansion works; meanwhile competing projects (El Guanaco/El Maucho 277.2 MW + PE Cumbres del Maule 2×220 kV) target the exact same hub. Although 2×220 kV Mataquito–Nueva Nirivilo–Hualqui concessions advanced in Oct–Nov 2026 (Decretos Exentos 255/259) and 2×66 kV Nueva Nirivilo–Constitución is visibly under construction, full 220 kV energization timing remains the #1 bankability gate.",
+      "mitigation": "Phase development: monetize near-term 66 kV injection (PMGD/mid-scale hybrid + BESS) or structure milestone-linked land-lease/option payments tied to S/E Nueva Nirivilo energization rather than taking standalone 220 kV curtailment risk."
+    },
+    {
+      "title": "ERA5 Downscaling Uncertainty, Forest-Canopy Turbulence & Complex-Terrain Inflow Angles (Bankability Gap)",
+      "severity": "HIGH",
+      "regulatory_or_physical_trigger": "ERA5 (~9–11 km grid) smooths coastal-range topography (raw 100 m mean 5.41 m/s -> 17.1% net CF is non-bankable without verified ridge speed-up of 1.15–1.22×). Steep forested ridge flanks (17.8% of estate >15° slope, max gusts 32.3 m/s) can elevate ambient turbulence intensity (TI) above IEC Class B/A thresholds and create upflow angles >8°, triggering OEM structural derating or shorter fatigue life.",
+      "mitigation": "Mandate IEC 61400-12-1 bankable measurement campaign (minimum 12–24 months from calibrated >=100 m lattice met-masts + sonic/3D anemometers + CFD/WAsP-CFD micro-siting model) prior to Final Investment Decision (FID); verify whether existing León towers already meet MEASNET/IEC bankability standards."
+    },
+    {
+      "title": "300–330 m Turbine Safety Setback Along Newly Built Northern HV Lattice Tower Corridor (TWR-N1..TWR-N4)",
+      "severity": "HIGH",
+      "regulatory_or_physical_trigger": "Active 140.1° SE transmission line passes just 255 m SE of PK-12 summit (-35.42525, -72.32275). Chilean electrical safety norms (SEC/NSEG) and OEM/insurer ice-throw/blade-throw rules prohibit turbine siting within 1.5× tip height (~300–330 m) of energized HV lines.",
+      "mitigation": "Map the exact surveyed centerline and franja de servidumbre of TWR-N1..TWR-N4; offset northern Z4 turbines W/NW of PK-12 and prioritize Z5 (PK-09/PK-10) which lies >1.1 km NE of the line."
+    },
+    {
+      "title": "Strict SEIA Environmental & Community Constraints Precedent (El Guanaco RCA 20240700182/2024)",
+      "severity": "MEDIUM",
+      "regulatory_or_physical_trigger": "El Guanaco had to cut 6 turbines (48 -> 42 WTGs) during its 22-month DIA, obtain 7 PAS permits (PAS 138/140/142/148/149/156/160), and accept 26 voluntary commitments: Buteo ventralis (aguilucho cola rojiza) nesting construction halt (WTGs 33–34), Lapageria rosea (copihue) GPS demarcation, DS 38/11 noise monitoring, automatic shadow-flicker curtailment, annual erosion/cárcava monitoring, and CMN archaeological supervision. Regional coastal avifauna recently pushed nearby projects (e.g. Viento Pacífico Verde) into full EIAs.",
+      "mitigation": "Keep all turbine pads, crane hardstands, and haul roads strictly on existing clearcut/Pinus radiata ridge crests (<3° slope), avoid native Bosque Maulino quebradas completely, install automated shadow-flicker/bat-bird radar curtailment, and run 4-season avifauna radar/point-count baselines early."
+    },
+    {
+      "title": "Winter Storm Erosion (117.8 mm/24h) on Granitic Maicillo Crane Pads & Steep Haul Roads",
+      "severity": "MEDIUM",
+      "regulatory_or_physical_trigger": "ERA5 records 990.5 mm/yr rain (up to 1,502 mm in 2023), 7.2 extreme storm days >40 mm/yr, and 117.8 mm/24h storm peaks concentrated in May–August. Widening forestry tracks to 6–8 m wind-blade haul roads (turning radius >=50 m, max grade 10–12%) on weathered granitic maicillo risks cutbank slumps and cárcava gullying.",
+      "mitigation": "Design crowned gravel roads with lined stormwater ditches, energy-dissipating rock check dams, and sediment basins; execute heavy earthworks strictly during the dry Dec–Mar window (4–13 mm/mo rainfall)."
+    },
+    {
+      "title": "Wake Interference & Potential Legal Overlap with Parque Eólico El Guanaco / El Maucho",
+      "severity": "MEDIUM",
+      "regulatory_or_physical_trigger": "El Guanaco center (-35.4550, -72.3344) is only 1.24 km S of Fundo Pin and <1.0 km NW of Z1 (PK-05). Uncoordinated turbine placement within <8D–10D (1,360–1,700 m) along the dominant SSE/N axis causes 8%–15% inter-farm wake losses and potential civil/SEIA disputes.",
+      "mitigation": "Acquire exact El Guanaco WTG layout coordinates, audit existing land agreements, and coordinate micro-siting (or consolidate into a unified/phased development envelope)."
+    }
+  ],
+  "data_gaps_for_fieldwork": [
+    "Exact GPS coordinates, hub/sensor heights (e.g., 60/80/100/120 m), installation dates, MEASNET calibration certificates, and 10-minute raw time-series (.rwd/.csv) from the León family's existing hilltop meteorological/wind towers (not resolved in older Google/Esri optical epochs).",
+    "Official CBR (Conservador de Bienes Raíces) / SII ROL polygons for Fundo Pantanillos (both south and north of Ruta L-30-M) to determine exactly which of PK-01..PK-15 fall inside León family title vs U. de Chile or neighboring forestry companies.",
+    "Exact SEIA RCA 20240700182/2024 KMZ/shapefile for Parque Eólico El Guanaco / El Maucho (all 42 WTG coordinates, 190 MW BESS yard, S/E El Guanaco, and 29 km 220 kV LAT) plus legal review of any existing lease/option contracts with Atlas Energía SpA.",
+    "Field identification and legal easement (servidumbre) records for the newly constructed 140.1° SE lattice tower line (TWR-N1..TWR-N4) crossing the northern ridge: confirm exact voltage (66 kV vs 220 kV), line owner, and tap-off feasibility.",
+    "Site-specific geotechnical borehole/plate-load tests on ridge-top maicillo saprolite at Z1 (PK-05/PK-08) and Z4 (PK-11/PK-12) to size gravity vs rock-anchored foundations and crane pad bearing capacity (>=250 kPa).",
+    "High-resolution (<=5 m) drone LiDAR DEM and swept-path road survey from Ruta L-30-M to top ridges for 80–85 m wind-turbine blade transport (max grade <=10–12%, horizontal curve radius >=50 m)."
+  ],
+  "sources": [
+    "https://plataforma.o2b.cl/BD/Pro_1713231551_2161891759.html (SEIA Ficha Integrada — Parque Eólico El Guanaco, RCA 20240700182/2024, Atlas Energía SpA, 42×6.6 MW = 277.2 MW, USD 348M, 7 PAS & 26 voluntary commitments)",
+    "https://www.bnamericas.com/es/perfil-proyecto/parque-eolico-el-guanaco-portafolio-alpaca (Parque Eólico El Maucho / ex El Guanaco — Portafolio Alpaca, 190 MW BESS & S/E Elevadora El Guanaco)",
+    "https://baqua.cl/proyectos/linea-base-hidrologica-parque-eolico-el-guanaco/ (Parque Eólico El Guanaco DIA hydrological baseline: 29 km 220 kV LAT & >38 stream groups)",
+    "https://www.gem.wiki/El_Guanaco_wind_farm (Global Energy Monitor Wind Power Tracker — El Guanaco pre-construction status, Constitución–Empedrado–San Javier)",
+    "https://cartas.coordinador.cl/download_saved_file/66e18646356357453808d956 (Coordinador Eléctrico Nacional, Sept 2024 — S/E Nueva Nirivilo 220/66 kV NUP 1080 RCA rejection & Comité de Ministros status, linked 66 kV San Javier–Constitución expansion works)",
+    "https://cartas.coordinador.cl/download_anexos/677e7fac3563577cff92235b/0 (Coordinador Eléctrico Nacional — Maule 154/66 kV network status & Mataquito/Nirivilo Transmisora projects)",
+    "https://www.bcn.cl/leychile/Navegar?idNorma=1214392 (Ministerio de Energía, Decreto Exento 133, June 2025 — Nueva Línea 2×66 kV Nueva Nirivilo–Constitución, 36.3 km, San Javier & Constitución)",
+    "https://www.bcn.cl/leychile/Navegar?idNorma=1229923 (Ministerio de Energía, Decreto Exento 259, Nov 2026 — Nueva Línea 2×220 kV Mataquito–Nueva Nirivilo–Nueva Cauquenes–Dichato–Hualqui definitive concession)",
+    "https://www.bcn.cl/leychile/Navegar?idNorma=1215559 (Ministerio de Energía, Res. Exenta 33101, Aug 2025 — LAT 2×220 kV PE Cumbres del Maule–S/E Nueva Nirivilo)",
+    "https://mapache.ai/energia/subestacion/constitucion-1160 (S/E Constitución 66 kV zonal substation, CGE Transmisión S.A., 10 distribution feeders)",
+    "https://mapache.ai/energia/subestacion/planta-constitucion-13 (S/E Planta Constitución 66 kV, Celulosa Arauco y Constitución S.A.)",
+    "/home/antigravity/pantanillos/data/terrain_metrics.json (Pre-computed AWS Terrarium DEM z13, 15.57 m/px, PK-01..PK-15 metrics)",
+    "/home/antigravity/pantanillos/data/wind_climate_report.json (Pre-computed 2021–2025 Open-Meteo ERA5 43,824-hour wind, Weibull, shear, rainfall & GHI dataset)"
+  ]
+}

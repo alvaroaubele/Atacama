@@ -1,0 +1,212 @@
+{
+  "domain": "geology",
+  "executive_summary": "Fundo Pantanillos (~1,100 ha, 278-590 m a.s.l., mean 417.7 m [CALC-DEM]) sits squarely along the Paleozoic lithologic contact between the Carboniferous-Permian Coastal Batholith (Batolito Costero del Sur: granites, granodiorites, tonalites, gneisses) and the Paleozoic Complejo Metamorfico de la Cordillera de la Costa (Serie Oriental metapelites, slates, and andalusite-chiastolite contact hornfels; Serie Occidental schists) [LIT-SEIA: Araya-Vergara 2000; Gana & Herve 1983; CIREN 2012]. Quantitative DEM hypsometry confirms a textbook three-tier Miocene-Pliocene stepped etchplain (Rumpfflache): 31.1% Superficie Coipue (300-375 m), 36.7% Superficie La Meseta (375-475 m), and 30.9% Superficie Agua Buena (>=475 m), dissected by WNW-ESE (20.8% of steep slope strikes), NNW-SSE (19.6%), and NNE-ENE (33.6% combined) structural lineaments [CALC-DEM]. Dual-sensor z18/z19 visual auditing of 8 targets (GEO-01..GEO-08) across Google Satellite and Esri World Imagery confirms NO active hard-rock granite quarry inside the estate: deep, pale buff-to-cream weathered granitic saprolite (maicillo/grus, friability 4-5) blankets slopes even up to 34-41 deg [OBS-SAT]. Geotechnically, Fundo Pantanillos lies in Chile's maximum seismic hazard belt (NCh 433 / NCh 2369 Zona Sismica 3, A0 = 0.40g; 2010 Mw 8.8 Maule earthquake recorded 0.63g EW / 0.54g NS PGA at Constitucion [LIT-SEIA]). While surface maicillo enables low-cost bulldozer rippability and local sub-base borrow pits (saving earthworks CAPEX if kept below DS 40 Art. 3 i.5.1 SEIA limits of 10,000 m3/mo, 100,000 m3 total, and 5 ha), weathered maicillo is UNSUITABLE for structural wind-turbine concrete aggregate, and subsurface spheroidal granite corestones (Ollier Zone 4) create severe differential-settlement and seismic-amplification risks requiring site-specific Vs30 (MASW/ReMi) and borehole testing at every WTG pad [LIT-SEIA; HYP-FIELD]. Economically, regional non-metallic mining (Migrin Mina Las Piedras industrial quartz in Empedrado; Faro Carranza silica in Constitucion; Cauquenes supergene kaolin belt) and SERNAGEOMIN's 2024 critical-minerals framework for ionic-adsorption clay REE in weathered Batolito Costero granitoids warrant low-cost geochemical screening during turbine geotechnical trenching, strictly framed as unverified field hypotheses [HYP-FIELD] with zero fabricated grades.",
+  "key_metrics": {
+    "estate_elevation_range_m": "278.0 - 590.0 m (mean 417.7 m, P90 525.0 m) [CALC-DEM]",
+    "etchplain_level_coipue_300_375m_pct": "31.1% of core envelope (Superficie Coipue lowered etchplain) [CALC-DEM; LIT-SEIA]",
+    "etchplain_level_la_meseta_375_475m_pct": "36.7% of core envelope (Superficie La Meseta intermediate step) [CALC-DEM; LIT-SEIA]",
+    "etchplain_level_agua_buena_ge475m_pct": "30.9% of core envelope (Superficie Agua Buena culminating residual surface) [CALC-DEM; LIT-SEIA]",
+    "deep_valley_gorge_lt300m_pct": "1.3% of core envelope (NE Rio Maule gorge margin & deep valleys) [CALC-DEM]",
+    "steep_slopes_gt15deg_pct": "17.8% of estate envelope (>20 deg: 7.6%; >25 deg: 1.4%; >30 deg: 0.5%) [CALC-DEM]",
+    "dominant_structural_strikes_deg": "WNW-ESE N90-120E (20.8%), NNW-SSE N135-165E (19.6%), NNE-ENE N00-30E (17.4%) & N45-75E (16.2%) [CALC-DEM]",
+    "ciren_soil_parent_material": "Asociacion Alto Colorado (granitic maicillo) & Asociacion Treguaco (coastal granitic/metamorphic hills) [LIT-SEIA]",
+    "grus_granulometry_regional": "76-93% sand, 6-15% silt, 1-14% clay (up to 55% silt-clay in kaolinized gullies); friability 4-5 (slakes on water immersion) [LIT-SEIA: Araya-Vergara 2000]",
+    "seismic_zone_and_design_a0": "NCh 433 / DS 61 & NCh 2369 Zona Sismica 3; effective acceleration A0 = 0.40g [LIT-SEIA]",
+    "maule_2010_mw8_8_pga_constitucion": "0.63g (EW) and 0.54g (NS) recorded at RENADIC Constitucion station (epicenter 36.289S, 73.239W) [LIT-SEIA]",
+    "expected_ds61_soil_class_wtg_ridges": "Suelo Tipo C (Vs30 350-500 m/s) or D (180-350 m/s) on deep maicillo; Tipo B (500-900 m/s) only over shallow rock/hornfels [HYP-FIELD]",
+    "estimated_maicillo_shear_strength": "phi' ~ 32-38 deg dense/unsaturated, c' ~ 5-25 kPa (sharp loss on saturation; requires lab triaxial/direct shear) [HYP-FIELD; LIT-SEIA]",
+    "wtg_6_6mw_aggregate_demand_per_unit": "~850-1,050 m3 structural concrete aggregates + ~1,500-2,500 m3 road/crane-pad granular fill (~2,350-3,550 m3/WTG) [HYP-FIELD]",
+    "seia_quarry_threshold_ds40_i51": ">=10,000 m3/month OR >=100,000 m3 total life-of-project OR >=5.0 ha surface area [LIT-SEIA]",
+    "el_guanaco_rca_aggregate_regime": "RCA 20240700182/2024 mandates third-party municipally permitted aggregate suppliers (no on-site SEIA quarry permitted) [LIT-SEIA]",
+    "visual_audit_active_hard_rock_quarries": "0 active commercial hard-rock quarries observed across 8 dual-sensor z18/z19 audit boards [OBS-SAT]"
+  },
+  "geospatial_findings": [
+    {
+      "id": "GEO-01",
+      "name": "NE Rio Maule Canyon Rim Scarp & Saprolite Clearings",
+      "lat": -35.418293,
+      "lon": -72.291241,
+      "google_maps_url": "https://www.google.com/maps/@-35.418293,-72.291241,400m/data=!3m1!1e3",
+      "category": "Canyon Scarp / Bedrock Exposure Screen",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Dual-sensor Google z18/z19 CLAHE and Esri z18 imagery confirm a steep 33.8 deg canyon rim (337 m a.s.l. [CALC-DEM]) overlooking the Rio Maule gorge, blanketed by dense post-fire shrubland with 40-70 m pale pinkish-tan saprolite/regolith clearings and narrow pale forestry switchback cuts; no massive bare vertical granite monoliths protrude above canopy at this elevation.",
+      "dimensions_or_metric": "Elevation 337.0 m, slope 33.8 deg; exposed pale regolith clearings ~40-70 m wide",
+      "strategic_implication": "Confirms deep weathering persists onto the upper Rio Maule gorge rim; any hard-rock quarry prospecting must test lower elevations (<250-280 m) or steep incised tributary bedrock ribs where saprolite has been stripped.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/geology/boards/GEO-01_maule_scarp/inspection_board.png"
+    },
+    {
+      "id": "GEO-02",
+      "name": "La Pitra North Stripped Maicillo Pad & Active Rilling",
+      "lat": -35.428978,
+      "lon": -72.33418,
+      "google_maps_url": "https://www.google.com/maps/@-35.428978,-72.334180,400m/data=!3m1!1e3",
+      "category": "Maicillo Saprolite Exposure / Borrow-Pit Analog",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Google z18/z19 CLAHE and Esri z18 both show a persistent ~100 m x 85 m (~0.85 ha) high-albedo pale buff-ochre stripped pad immediately west of paved Ruta L-30-M adjacent to rural structures/heavy vehicles, with fine dendritic rill incision diagnostic of unconsolidated sandy-silty granitic grus (friability 4-5) rather than competent rock; a second ~250 m pale stripped hilltop lies 200 m SE across L-30-M.",
+      "dimensions_or_metric": "~100 m x 85 m (~0.85 ha) bare maicillo exposure; elev 392.0 m, slope 14.5 deg",
+      "strategic_implication": "Demonstrates immediate highway-side rippability of maicillo for fill/staging, while proving that stripped maicillo pads rapidly rill and require engineered drainage/gravel capping before heavy crane or laydown use.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/geology/boards/GEO-02_north_borrow_pit/inspection_board.png"
+    },
+    {
+      "id": "GEO-03",
+      "name": "Ruta L-30-M Engineered Maicillo Roadcut Batters",
+      "lat": -35.446046,
+      "lon": -72.3101,
+      "google_maps_url": "https://www.google.com/maps/@-35.446046,-72.310100,400m/data=!3m1!1e3",
+      "category": "Highway Roadcut / Geotechnical Analog",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Both Google z19 CLAHE and Esri z18 clearly resolve bright cream-buff cut slopes (8-12 m wide) flanking both sides of paved Ruta L-30-M along the Superficie Coipue corridor (325 m a.s.l.), displaying closely spaced vertical rain-wash flutes/rills every 2-4 m along the northern cut batter.",
+      "dimensions_or_metric": "Continuous ~8-12 m wide rilled roadcut batters along L-30-M; elev 325.0 m, slope 5.2 deg",
+      "strategic_implication": "Directly validates high erodibility and slaking behavior of exposed coastal maicillo roadcuts; provides an immediate road-accessible geological cross-section for field logging, clay/REE reconnaissance sampling, and cut-slope angle calibration for WTG access roads.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/geology/boards/GEO-03_l30m_roadcut_grus/inspection_board.png"
+    },
+    {
+      "id": "GEO-04",
+      "name": "Cerro Pantanillos Steepest Flank (ERO-01) — Forested Saprolite/Colluvium",
+      "lat": -35.465564,
+      "lon": -72.320938,
+      "google_maps_url": "https://www.google.com/maps/@-35.465564,-72.320938,400m/data=!3m1!1e3",
+      "category": "Steep Flank / Rock-Outcrop Negative Screen",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Even at the single steepest DEM erosion hotspot in the baseline dataset (ERO-01, 41.4 deg slope in terrain_metrics.json; 453 m a.s.l.), Google z18/z19 and Esri z18 confirm continuous dense native broadleaf canopy stabilizing the NE-SW incised ravine, flanked by pine plantations and harvested clearcuts with pale maicillo ridge tracks (~200 m SW); no bare granitic dome outcrop is visible.",
+      "dimensions_or_metric": "Elevation 453.0 m, baseline DEM slope 41.4 deg (RUSLE LS 47.54)",
+      "strategic_implication": "High landslide/colluvial-slump hazard if native vegetation is disturbed or undercut by crane roads; confirms deep regolith/colluvium cover across Cerro Pantanillos flanks and rules out easy surface hard-rock quarrying here.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/geology/boards/GEO-04_cerro_pantanillos_scarp/inspection_board.png"
+    },
+    {
+      "id": "GEO-05",
+      "name": "North Massif Scarp (ERO-02) & Hillside Maicillo Borrow/Landing Cut",
+      "lat": -35.430183,
+      "lon": -72.318192,
+      "google_maps_url": "https://www.google.com/maps/@-35.430183,-72.318192,400m/data=!3m1!1e3",
+      "category": "Borrow-Pit / Saprolite Excavation & Structural Scarp",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Dual-sensor Google z18/z19 and Esri z18 show a sharp 39.0 deg (baseline ERO-02) NW-facing structural scarp separating the upper Northern Massif ridge (PK-10/11/12, 500-544 m) from a dark native-forested quebrada, with a prominent ~35 m x 25 m bright cream-white crescentic hillside excavation/borrow-landing cut ~85 m SE of the pin (~-35.4307, -72.3173) at the terminus of a pale forestry spur road.",
+      "dimensions_or_metric": "Scarp elev 455.0 m, baseline slope 39.0 deg; adjacent bright maicillo excavation ~35 m x 25 m",
+      "strategic_implication": "High-value field inspection point: the fresh hillside excavation exposes subsurface saprolite directly below the 500-544 m northern wind-ridge block, allowing rapid visual verification of maicillo depth, kaolinization/clay content, and rippability for northern-sector WTG sub-base.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/geology/boards/GEO-05_north_ridge_outcrop/inspection_board.png"
+    },
+    {
+      "id": "GEO-06",
+      "name": "La Pitra Ruta L-30-M Structural Hinge & Roadcut Curve",
+      "lat": -35.438192,
+      "lon": -72.335447,
+      "google_maps_url": "https://www.google.com/maps/@-35.438192,-72.335447,400m/data=!3m1!1e3",
+      "category": "Structural Lineament Intersection / Roadcut",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Located where the NW-SE San Ramon valley lineament intersects the NE-SW Fundo Pantanillos fault valley, Google z18/z19 CLAHE and Esri z18 show Ruta L-30-M executing a tight S-curve with a ~60 m bright pale-buff maicillo cut bank on the inner bend and dense saprolite forestry tracks climbing eastward.",
+      "dimensions_or_metric": "Elevation 371.0 m, slope 11.5 deg; ~60 m exposed highway cut bank at major lineament junction",
+      "strategic_implication": "Marks a key tectonic/hydrogeological hinge (fractured bedrock zone beneath saprolite = elevated groundwater seepage potential); turbine foundations and heavy substation pads should maintain setbacks from this fault-intersection axis.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/geology/boards/GEO-06_lineament_valley_roadcut/inspection_board.png"
+    },
+    {
+      "id": "GEO-07",
+      "name": "NE Rio Maule Gorge Wall Steep Switchback & Exposed Regolith Slopes",
+      "lat": -35.405702,
+      "lon": -72.297764,
+      "google_maps_url": "https://www.google.com/maps/@-35.405702,-72.297764,400m/data=!3m1!1e3",
+      "category": "Canyon Wall / Quarry Feasibility Screen",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "At the steepest NE Rio Maule gorge wall pixel (38.6 deg, 261 m a.s.l. [CALC-DEM]), Google z18/z19 and Esri z18 reveal a smooth bulldozed semicircular forestry road cut through pale cream-buff saprolite with extensive bare pinkish-tan sparsely vegetated regolith/fractured-rock hillslopes 200-350 m NE plunging toward the Rio Maule.",
+      "dimensions_or_metric": "Elevation 261.0 m, slope 38.6 deg; bare canyon-wall regolith/rock exposures extending >300 m NE",
+      "strategic_implication": "Best natural exposure window on the study perimeter for field-checking bedrock lithology (Coastal Batholith granodiorite vs Serie Oriental metasediments/hornfels) and evaluating whether shallow fresh rock exists at depth along the gorge flank; however, 38.6 deg slope + Rio Maule watershed proximity create high environmental/erosion constraints for quarrying.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/geology/boards/GEO-07_maule_cliff_bedrock/inspection_board.png"
+    },
+    {
+      "id": "GEO-08",
+      "name": "La Pitra NE-SW Lineament Valley Clearing & Colluvial Corridor",
+      "lat": -35.4357,
+      "lon": -72.3333,
+      "google_maps_url": "https://www.google.com/maps/@-35.435700,-72.333300,400m/data=!3m1!1e3",
+      "category": "Structural Fault/Lineament Valley",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Google z18/z19 and Esri z18 confirm a persistent ~160 m x 45 m NE-SW (N35-45E) elongated bare pale clearing/colluvial floor (~85 m east of the pin at -35.4357, -72.3324) aligned directly along the primary DEM structural valley separating the northern and southern massifs, parallel to Araya-Vergara (2000)'s N45E block-bounding lineament set.",
+      "dimensions_or_metric": "~160 m x 45 m linear clearing along >6 km NE-SW DEM valley; elev 375.0 m, slope 9.3 deg",
+      "strategic_implication": "Structural lineaments in weathered batholiths concentrate deep saprolite troughs, kaolinization, and seasonal shallow groundwater (pantanillos); avoid heavy structural loads in valley axes and prioritize lineament roadcuts for structural/geochemical mapping.",
+      "image_path": "/home/antigravity/pantanillos/discoveries/geology/boards/GEO-08_lapitra_excavation_scar/inspection_board.png"
+    }
+  ],
+  "opportunities": [
+    {
+      "title": "On-Site Maicillo Sub-Base & Engineered Fill Optimization for Wind Roads/Pads (Sub-SEIA Threshold)",
+      "value_driver": "Utilizing easily rippable on-site maicillo from cut-and-fill ridge excavations and small controlled borrow pits (e.g., analog GEO-05/GEO-02) for non-structural embankments and cement/lime-stabilized crane-pad sub-bases can cut earthworks & haulage CAPEX by ~25-40% (~USD 150k-350k per 10-12 WTGs vs hauling 100% off-site fill), while reserving purchased Rio Maule washed gravel/crushed rock strictly for structural concrete and wearing courses.",
+      "feasibility": "HIGH (if total estate borrow volume is kept <100,000 m3, <10,000 m3/month, and <5 ha per DS 40 Art. 3 i.5.1 with Municipal extraction permit + CONAF PAS 148/149 + SAG PAS 160, or integrated into a wind-park DIA).",
+      "next_field_step": "Excavate 6-8 test pits (3-4 m) along ridge road alignments & GEO-05/GEO-03 cuts; run Proctor compaction, CBR (soaked/unsoaked), gradation, Atterberg limits, and 3-5% cement/lime stabilization trials."
+    },
+    {
+      "title": "Low-Cost Geochemical Screening for Ionic-Adsorption Clay REE & Industrial Kaolin (Opportunistic Upside)",
+      "value_driver": "SERNAGEOMIN IR-24-119 (2024) identifies weathered Carboniferous-Permian Batolito Costero del Sur granitoids (Maule-Biobio) as prospective for ionic-adsorption clay REE (analogous to Penco/Biobio) and supergene kaolin (Cauquenes belt); piggybacking geochemical sampling onto mandatory WTG geotechnical boreholes costs <USD 15k-25k while testing high-asymmetry mineral option value [HYP-FIELD — zero proven grades on site].",
+      "feasibility": "MEDIUM-LOW (strictly early-stage exploration hypothesis; commercial viability depends on exchangeable TREE grades, low U/Th, low Fe2O3 for kaolin, and social/environmental license in a sensitive forestry/wind corridor).",
+      "next_field_step": "Collect 25-40 weathered regolith/saprolite samples from B/C horizons in roadcuts (GEO-03, GEO-05, GEO-07) and WTG geotechnical cores; run pXRF screening + accredited ICP-MS total REE & ammonium-sulfate (pH 4) ionic-leach tests plus XRD clay mineralogy."
+    },
+    {
+      "title": "Contact-Aureole Industrial Quartz / Pegmatite Float Reconnaissance (Empedrado-Migrin Analog)",
+      "value_driver": "Neighboring Empedrado hosts Migrin S.A.'s active high-purity industrial quartz mine (Mina Las Piedras, Fundo Galumavida, 200 ha) and Constitucion hosts Minera Faro Carranza silica; mapping the intrusive contact between the Coastal Batholith and Serie Oriental metasediments on Fundo Pantanillos could identify localized quartz veins or feldspar pegmatites [HYP-FIELD].",
+      "feasibility": "LOW-MEDIUM (no quartz-vein quarries detected on z18/z19 satellite imagery; requires surface geological mapping and SERNAGEOMIN Portal GeoMin mining-concession overlap check).",
+      "next_field_step": "Check SERNAGEOMIN Catastro Minero Online for any existing third-party exploration/exploitation concessions (pedimentos/mensuras) overlapping Fundo Pantanillos, and conduct a 3-day field geological traverse along the batholith-metamorphic contact."
+    },
+    {
+      "title": "Targeted Hard-Rock Hornfels / Corestone Quarry Screening for Structural Concrete Aggregates",
+      "value_driver": "If a future multi-stage wind buildout (>25-40 WTGs) demands >30,000-40,000 m3 of structural concrete aggregates, locating shallow unweathered granodiorite or resistant andalusite-chiastolite hornfels (rocas corneas) on lower incised flanks could reduce concrete aggregate haulage costs vs commercial Rio Maule quarries.",
+      "feasibility": "LOW-MEDIUM (deep Miocene saprolite overburden observed across GEO-01..GEO-08 makes stripping ratios unfavorable for small <15 WTG phases, and >100,000 m3 / >5 ha triggers full SEIA + SERNAGEOMIN DS 132 & Ley 20.551 closure plan).",
+      "next_field_step": "Compare delivered cost per m3 from existing authorized Constitucion / Rio Maule / San Javier aggregate plants against ERT/seismic-refraction depth-to-bedrock profiling along lower gorge flanks (GEO-07/GEO-01)."
+    }
+  ],
+  "risks_and_constraints": [
+    {
+      "title": "Extreme Subduction Seismic Hazard & Saprolite Site Amplification (NCh 433 / NCh 2369 Zona 3)",
+      "severity": "HIGH",
+      "regulatory_or_physical_trigger": "Constitucion lies in Zona Sismica 3 (A0 = 0.40g) directly above the Maule megathrust asperity where the 2010 Mw 8.8 earthquake produced 0.63g EW / 0.54g NS PGA; thick low-Vs30 maicillo (>15 m) or topographic ridge amplification on PK-01..PK-15 can push sites into DS 61 Suelo Tipo D and drive overturning/rocking loads on 6.6 MW turbines.",
+      "mitigation": "Execute mandatory 30 m Vs30 geophysical profiles (MASW/ReMi) plus HVSR (Nakamura) fundamental-period surveys at every WTG pad; perform site-specific probabilistic/deterministic seismic hazard & topographic amplification checks per NCh 2369:2023 and IEC 61400-1."
+    },
+    {
+      "title": "Differential Settlement Over Spheroidal Granite Corestones (Ollier Zone 4 Heterogeneity)",
+      "severity": "HIGH",
+      "regulatory_or_physical_trigger": "Araya-Vergara (2000) documents metric-scale fresh granodiorite corestones suspended inside highly friable grus (friability 4-5, slakes on immersion). A 20-24 m WTG gravity mat bearing partly on a rigid boulder and partly on compressible maicillo faces severe differential tilt and fatigue failure.",
+      "mitigation": "Drill at least 1 central + 2-3 perimeter SPT/core boreholes (15-25 m depth) and 2D ERT tomography per WTG pad to map depth to competent rock and isolated corestones; budget for over-excavation/engineered structural fill replacement or rock-socketed micropiles/piles on heterogeneous pads."
+    },
+    {
+      "title": "Unsuitability of Surface Maicillo for Structural Concrete Aggregates & SEIA Art. 3 i.5.1 Quarry Permitting Risk",
+      "severity": "HIGH",
+      "regulatory_or_physical_trigger": "Weathered feldspar/kaolinite/mica in maicillo fails NCh 163 structural concrete durability/abrasion standards; opening an unpermitted borrow pit exceeding 10,000 m3/month, 100,000 m3 lifetime, or 5 ha (DS 40 Art. 3 i.5.1) or violating El Guanaco RCA 20240700182's third-party aggregate traceability commitment risks SMA enforcement/fines.",
+      "mitigation": "Source structural concrete aggregates exclusively from municipally permitted commercial Rio Maule/regional plants with full chain-of-custody documentation; restrict on-site maicillo use to engineered sub-base/cut-fill balanced below SEIA thresholds (with Consulta de Pertinencia + municipal permit + PAS 148/149/160)."
+    },
+    {
+      "title": "Cut-Slope Slaking, Gullying & Shallow Landslides on Steep Weathered Flanks (>20-35 deg)",
+      "severity": "HIGH",
+      "regulatory_or_physical_trigger": "17.8% of the estate exceeds 15 deg slope (7.6% >20 deg, peaks up to 41.4 deg at GEO-04/ERO-01). Visual audit of GEO-02 and GEO-03 proves stripped maicillo loses apparent cohesion upon winter saturation and rapidly incises into rills/carcavas, risking crane-road collapse and non-compliance with SEIA erosion-monitoring obligations.",
+      "mitigation": "Limit crane-road cuts to <=1H:1V-1.5H:1V benched batters with geotextile/geocell/shotcrete armoring on cuts >4 m, install lined crown/toe drains with energy dissipators before May-August winter rains, and avoid undercutting native-forested steep quebradas (GEO-04, GEO-05)."
+    },
+    {
+      "title": "Third-Party Mining Concessions (Superposicion de Concesiones Mineras) Over Wind-Development Pads",
+      "severity": "MEDIUM",
+      "regulatory_or_physical_trigger": "Under Chile's Mining Code (Codigo de Mineria), subsurface metallic/industrial mineral concessions (e.g., quartz, kaolin, REE, gold) are legally separable from surface land ownership and can create surface-easement (servidumbre minera) conflicts with wind turbines or BESS infrastructure.",
+      "mitigation": "Conduct an immediate SERNAGEOMIN Catastro Minero Online / Boletin Oficial de Mineria audit over the Fundo Pantanillos polygon; if strategic mineral upside or defensive protection is desired, evaluate filing defensive exploration concessions (pedimentos) aligned with the wind developer."
+    }
+  ],
+  "data_gaps_for_fieldwork": [
+    "Exact lithologic contact boundary across Fundo Pantanillos (Batolito Costero granodiorite/tonalite vs Serie Oriental metapelites/hornfels vs Serie Occidental schists) at 1:10,000 scale via field mapping and SERNAGEOMIN Portal GeoMin vector overlay.",
+    "Depth to unweathered competent bedrock (saprolite thickness) and presence/distribution of subsurface spheroidal corestones (Ollier Zone 4) at each candidate WTG ridge summit (PK-01..PK-15) via 2D ERT, seismic refraction, and 20-30 m geotechnical core/SPT drilling.",
+    "Site-specific Vs30 shear-wave velocity profiles (MASW/ReMi to 30 m) and Nakamura HVSR fundamental site periods required for formal NCh 433 / DS 61 & NCh 2369:2023 seismic soil classification.",
+    "Laboratory geotechnical testing of undisturbed and remolded Pantanillos maicillo (triaxial CU/CD shear strength under saturated vs unsaturated conditions, oedometer compressibility, Proctor, CBR, dispersion/pinhole erodibility, and cement/lime stabilization dosage).",
+    "SERNAGEOMIN Catastro Minero Online verification of any active or historical third-party mining concessions (concesiones de exploracion/explotacion) overlapping Fundo Pantanillos.",
+    "Geochemical reconnaissance assays (XRD clay mineralogy, XRF major oxides including Fe2O3/Al2O3 for kaolin, and ICP-MS total + ammonium-sulfate leachable ionic REE) from roadcut/borehole saprolite horizons to resolve [HYP-FIELD] industrial-mineral and REE hypotheses.",
+    "Commercial delivered-cost quotes and municipal/SEIA permit status of nearest authorized structural concrete aggregate plants (Constitucion, Rio Maule valley, Empedrado, San Javier)."
+  ],
+  "sources": [
+    "Araya-Vergara, J. F. (2000). Desarrollo de superficies de aplanamiento disectadas sobre coast range en la Region del Maule, Chile Central. Investigaciones Geograficas, Universidad de Chile, 34: 77-104. https://investigacionesgeograficas.uchile.cl/index.php/IG/article/download/27733/29404/93321",
+    "Gajardo, A., Aguila, B., Arredondo, C., Cadiz, N., Carrasco, R., Diaz, A., Ortega, R., & Pinana, S. (2024). Potencial geologico de minerales criticos y/o estrategicos en Chile. SERNAGEOMIN Informe Registrado IR-24-119 (108 p.). https://www.minmineria.gob.cl/estrategiademineralescriticos/doctos_descarga/Estudio-Potencial.pdf",
+    "SERNAGEOMIN / CIREN. Geologia de yacimientos de arcillas plasticas para ceramica en las Regiones VI y VII, Chile (Sector Cauquenes & Pichilemu). https://bibliotecadigital.ciren.cl/bitstreams/6266b134-e8f7-40ef-99b3-1cd1f87bed36/download",
+    "CIREN (2012). Estudio Agrologico Region del Maule, Publicacion CIREN N 178 (Asociaciones Alto Colorado & Treguaco), cited in Saldias Penafiel, M. G. (2017), Programa de Investigacion en Restauracion de Bosque Maulino: Caso de Estudio Predio Pantanillos, Universidad de Chile. https://mascn.forestaluchile.cl/wp-content/uploads/2017/01/Mar%C3%ADa-Gabriela-Sald%C3%ADas.pdf",
+    "Garcia-Sansegundo, J., Rubio-Ordonez, A., & Heredia, N. La estructura de la Serie Oriental en la zona del rio Maule, Constitucion (Chile) [citing Gana & Herve, 1983]. https://digibuo.uniovi.es/dspace/handle/10651/51123",
+    "Crisostomo Toledo, E. Metalogenesis asociada al magmatismo Carbonifero del centro sur de Chile (Universidad de Concepcion — Batolito Costero pegmatites, kaolin & REE). https://www.researchgate.net/publication/323243636_Metalogenesis_asociada_al_magmatismo_Carbonifero_del_centro_sur_de_Chile",
+    "Migrin S.A. & Ilustre Municipalidad de Empedrado — Mina Las Piedras (high-purity industrial quartz, Sector El Litre, Fundo Galumavida, Empedrado, Region del Maule). https://www.migrin.cl/nosotros ; https://empedrado.cl/turismo/",
+    "Asociacion Minera del Maule (2025). Principales faenas mineras Metalicas y No metalicas de la Region del Maule (Migrin Las Piedras, Minera Faro Carranza Constitucion, SCM Paicavi). https://www.asomineramaule.cl/post/principales-faenas-mineras-met%C3%A1licas-y-no-met%C3%A1licas-de-la-regi%C3%B3n-del-maule",
+    "SEA / O2B Ficha Integrada — Parque Eolico El Guanaco (RCA 20240700182/2024, Atlas Energia SpA; 7 PAS, 26 voluntary commitments including Registros de origen de aridos & Monitoreo anual de procesos erosivos). https://plataforma.o2b.cl/BD/Pro_1713231551_2161891759.html",
+    "MINVU / INN Chile — NCh 433 Of.1996 Mod.2009 + DS 61/2011 (Seismic Design & Vs30 Soil Classification) and NCh 2369:2023 (Industrial Seismic Design, Zona Sismica 3). https://ingenieria-civil.github.io/chile/normas/00-NCh-433-Of-1996-Mod-2009-DS-61-2011-refundido.pdf",
+    "MINVU (2025). Manual Edificaciones en Laderas de Dunas y Maicillos; and UCSC Geomechanical & Mineralogical Characterization of Coastal Maicillo (kaolinite, vermiculite, mica, friction angle). https://www.minvu.gob.cl/wp-content/uploads/2025/12/Manual-Edificaciones-en-Dunas-y-Maicillos-2025.pdf ; https://tesis.ucsc.cl/items/242d7be5-bb1d-45b0-9033-d1fbc7b099c2/full",
+    "Boroschek et al. (2010) RENADIC / SciELO (2020) — 2010 Mw 8.8 Maule Earthquake Strong-Motion Records at Constitucion (CT_EW = 0.63g, CT_NS = 0.54g). http://www.scielo.br/j/lajss/a/hTXRPS7TQqxwDwYrxHNbZBv/?format=pdf&lang=en",
+    "DS 40/2012 Reglamento del SEIA, Articulo 3 literal i.5.1 (Aridos extraction thresholds: 10,000 m3/month, 100,000 m3 total, 5 ha) & SEA Consulta de Pertinencia framework. https://www.insightconsulting.cl/blog/consulta-pertinencia-ingreso-seia",
+    "SERNAGEOMIN Portal GeoMin & Visores Mineros (Catastro Minero Online, Cartas Geologicas, Minerales Criticos). https://www.sernageomin.cl/PortalGeomin.html"
+  ]
+}

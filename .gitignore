@@ -1,5 +1,13 @@
 __pycache__/
 *.pyc
 .DS_Store
-discoveries/scouts/**/tmp_*
-*.tmp
+discoveries/wind/inspections/
+discoveries/geology/boards/
+discoveries/cadastre/CAD-*/
+discoveries/erosion/ERO-*/
+discoveries/erosion/FIRE-*/
+discoveries/erosion/POND-*/
+discoveries/erosion/WET-*/
+discoveries/heritage_eco/ECO-*/
+discoveries/heritage_eco/HER-*/
+discoveries/recon_*.png

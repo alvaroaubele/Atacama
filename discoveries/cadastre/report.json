@@ -1,0 +1,302 @@
+{
+  "domain": "cadastre",
+  "executive_summary": "Fundo Pantanillos is a ~1,100 ha coastal forestry and wind-development estate in Comuna de Constitución, Región del Maule, anchored at its historic headquarters compound (-35.443841, -72.333293) immediately south of paved Ruta L-30-M and directly west of Universidad de Chile's Estación Experimental Dr. Justo Pastor León (-35.445688, -72.294167). Verified historical and institutional records [LIT-SEIA] establish that the original León family mountain estate spanned ~1,500 ha ('cerros de Constitución') and that in 1978 the Sucesión Dr. Justo Pastor León donated 392 ha on the eastern flank (1.6 km W of Santa Olga) to Universidad de Chile (plus a separate 92.5 ha Predio Las Brisas near Nirivilo), arithmetically leaving ~1,108 ha for the remaining Fundo Pantanillos estate. Multi-epoch dual-sensor satellite forensics (Google Satellite z15/z18/z19 vs. Esri World Imagery z16/z18) [OBS-SAT] reconstruct a 1,108.9 ha operational envelope (perimeter 13.26 km) split into two road-integrated blocks across paved Ruta L-30-M: a 645.7 ha South Block climbing Cerro Pantanillos (enclosing the pre-construction Parque Eólico El Guanaco / El Maucho reference center at -35.455000, -72.334400) and a 463.2 ha North Block ascending the 500-544 m massif east of La Pitra, directly linked by an aligned perpendicular X-crossing on Ruta L-30-M at -35.441900, -72.331400. Multi-epoch comparison proves active commercial forestry operations (a freshly excavated ~90 m x 30 m logging landing in the North Block at CAD-03, a sweeping ~40-60 ha clearcut harvest front halting sharply along the western quebrada border at CAD-05, and complete post-2017 megafire plantation canopy closure along Ruta L-30-M at CAD-02) while confirming zero turbine foundations or met-mast earthworks at the wind farm center (CAD-04). CRITICAL LEGAL CAVEAT [HYP-FIELD]: Public online records do not expose the estate's SII Rol de Avalúo or Conservador de Bienes Raíces (CBR) polygon; the 1,108.9 ha boundary is strictly an operational visual/topographic estimate and NOT a legally binding cadastral survey.",
+  "key_metrics": {
+    "historic_leon_estate_area_ha": {
+      "value": 1500.0,
+      "unit": "ha",
+      "evidence_tier": "[LIT-SEIA]",
+      "notes": "Biographical record of Aníbal León Bustos managing his father Justo Pastor León's 'fundo Pantanillos en los cerros de Constitución, 1500 hectáreas de montaña'."
+    },
+    "uchile_station_official_area_ha": {
+      "value": 392.0,
+      "unit": "ha",
+      "evidence_tier": "[LIT-SEIA]",
+      "notes": "Official U. de Chile CFCN published area for Estación Experimental Pantanillos (Dr. Justo Pastor León), donated in 1978, located ~20 km from Constitución and 1.6 km W of Santa Olga (Reforestemos cites >400 ha burned in 2017)."
+    },
+    "uchile_las_brisas_separate_donation_ha": {
+      "value": 92.5,
+      "unit": "ha",
+      "evidence_tier": "[LIT-SEIA]",
+      "notes": "Separate 1978 donation by Sucesión Familia Dr. Justo Pastor León at Nirivilo intersection along Ruta L-30-M; non-contiguous with Fundo Pantanillos."
+    },
+    "implied_remaining_fundo_area_ha": {
+      "value": 1108.0,
+      "unit": "ha",
+      "evidence_tier": "[LIT-SEIA]",
+      "notes": "Arithmetic residual (1,500 ha historic estate minus 392 ha U. de Chile Estación Experimental Pantanillos donation)."
+    },
+    "estimated_operational_polygon_area_ha": {
+      "value": 1108.9,
+      "unit": "ha",
+      "evidence_tier": "[OBS-SAT] / [HYP-FIELD]",
+      "notes": "Projected WGS84 shoelace area of 16-vertex operational envelope aligned to Ruta L-30-M, Cerro Pantanillos ridge, CAD-02 east quebrada, CAD-05 west harvest border, and northern 500 m massif crest."
+    },
+    "south_of_l30m_block_area_ha": {
+      "value": 645.7,
+      "unit": "ha",
+      "evidence_tier": "[OBS-SAT] / [HYP-FIELD]",
+      "notes": "58.2% of operational envelope (perimeter 9.79 km); includes HQ compound, active clearcut coupes, Cerro Pantanillos slopes, and El Guanaco/El Maucho center."
+    },
+    "north_of_l30m_block_area_ha": {
+      "value": 463.2,
+      "unit": "ha",
+      "evidence_tier": "[OBS-SAT] / [HYP-FIELD]",
+      "notes": "41.8% of operational envelope (perimeter 8.18 km); commercial timber block north of L-30-M accessed via aligned HQ spine X-crossing."
+    },
+    "combined_perimeter_km": {
+      "value": 13.26,
+      "unit": "km",
+      "evidence_tier": "[OBS-SAT] / [HYP-FIELD]",
+      "notes": "Outer perimeter of unified operational envelope."
+    },
+    "uchile_exclusion_envelope_area_ha": {
+      "value": 406.5,
+      "unit": "ha",
+      "evidence_tier": "[OBS-SAT] / [HYP-FIELD]",
+      "notes": "Mapped adjacent eastern exclusion polygon east of CAD-02 (-72.3135) toward Santa Olga, matching official 392 ha (~380-410 ha) station footprint."
+    },
+    "hq_to_uchile_station_distance_km": {
+      "value": 3.55,
+      "unit": "km",
+      "evidence_tier": "[OBS-SAT]",
+      "notes": "Great-circle distance between Fundo Pantanillos HQ pin (-35.443841, -72.333293) and U. de Chile station pin (-35.445688, -72.294167); CAD-02 transition lies near midpoint (1.81 km E of HQ, 1.75 km W of U. de Chile)."
+    },
+    "hq_to_el_guanaco_center_distance_km": {
+      "value": 1.24,
+      "unit": "km",
+      "evidence_tier": "[LIT-SEIA] / [OBS-SAT]",
+      "notes": "Distance from HQ pin to GEM/SEIA Parque Eólico El Guanaco reference coordinates (-35.4550, -72.3344)."
+    },
+    "el_guanaco_seia_direct_footprint_ha": {
+      "value": 98.3,
+      "unit": "ha",
+      "evidence_tier": "[LIT-SEIA]",
+      "notes": "Published BCN/SEA Maule PAC notice (Res. Ex. 202207001171, Oct 2022) direct intervention footprint across Constitución (turbines) plus Empedrado & San Javier (28.3 km 220 kV LAT); RCA 20240700182/2024 approved 42 x 6.6 MW = 277.2 MW (down from 48 WTGs in initial DIA) + ~20 km internal roads."
+    },
+    "estate_elevation_range_m": {
+      "value": "278 to 590",
+      "unit": "m ASL",
+      "evidence_tier": "[CALC-DEM]",
+      "notes": "From shared AWS Terrarium DEM baseline (mean 417.7 m, HQ pin 355 m, U. de Chile pin 287 m, El Guanaco center 427 m, mean slope 9.95 deg, 17.8% >15 deg)."
+    },
+    "official_sii_rol_publicly_verified": {
+      "value": "UNAVAILABLE_PUBLICLY",
+      "unit": "none",
+      "evidence_tier": "[HYP-FIELD]",
+      "notes": "No SII Rol de Avalúo or CBR Constitución Fojas/Número/Año was found in public web/SEIA snippets; must be retrieved directly via CBR Constitución / SII / CIREN."
+    }
+  },
+  "estimated_area_ha": 1108.9,
+  "estimated_area_breakdown_ha": {
+    "south_of_ruta_l30m_ha": 645.7,
+    "north_of_ruta_l30m_ha": 463.2,
+    "excluded_uchile_station_mapped_ha": 406.5,
+    "excluded_uchile_station_official_cfcn_ha": 392.0
+  },
+  "estimated_polygon_wgs84": [
+    [-35.439200, -72.337600],
+    [-35.431500, -72.335800],
+    [-35.425200, -72.332600],
+    [-35.422000, -72.325000],
+    [-35.423200, -72.316800],
+    [-35.428800, -72.312500],
+    [-35.437500, -72.312800],
+    [-35.446200, -72.313500],
+    [-35.454500, -72.315000],
+    [-35.461200, -72.318000],
+    [-35.462200, -72.326500],
+    [-35.462400, -72.337500],
+    [-35.458200, -72.346800],
+    [-35.450500, -72.350200],
+    [-35.444500, -72.351000],
+    [-35.440200, -72.344200]
+  ],
+  "estimated_subpolygons_wgs84": {
+    "south_block_wgs84": [
+      [-35.439200, -72.337600],
+      [-35.441900, -72.331400],
+      [-35.445200, -72.323000],
+      [-35.446200, -72.313500],
+      [-35.454500, -72.315000],
+      [-35.461200, -72.318000],
+      [-35.462200, -72.326500],
+      [-35.462400, -72.337500],
+      [-35.458200, -72.346800],
+      [-35.450500, -72.350200],
+      [-35.444500, -72.351000],
+      [-35.440200, -72.344200]
+    ],
+    "north_block_wgs84": [
+      [-35.439200, -72.337600],
+      [-35.431500, -72.335800],
+      [-35.425200, -72.332600],
+      [-35.422000, -72.325000],
+      [-35.423200, -72.316800],
+      [-35.428800, -72.312500],
+      [-35.437500, -72.312800],
+      [-35.446200, -72.313500],
+      [-35.445200, -72.323000],
+      [-35.441900, -72.331400]
+    ],
+    "excluded_uchile_station_wgs84": [
+      [-35.446200, -72.313500],
+      [-35.437800, -72.311800],
+      [-35.437000, -72.295200],
+      [-35.442600, -72.288800],
+      [-35.448800, -72.289600],
+      [-35.456200, -72.296200],
+      [-35.456400, -72.312200]
+    ]
+  },
+  "boundary_map_path": "discoveries/cadastre/cadastre_boundary_landuse_map.png",
+  "land_use_breakdown_est_pct": {
+    "closed_canopy_pinus_radiata_plantation": 69.4,
+    "recent_clearcut_forestry_roads_and_hq_clearing": 16.8,
+    "native_bosque_maulino_and_riparian_quebradas": 10.0,
+    "young_replanted_conifer_and_matorral": 3.8,
+    "methodology_note": "[OBS-SAT] Optical spectral-index classification on Google Satellite z15 mosaic (n=735,203 pixels inside 1,108.9 ha envelope), visually calibrated against CAD-01..CAD-05 z18/z19 dual-sensor boards. South Block split: 62.4% closed conifer, 22.7% clearcut/roads/HQ, 10.1% native/riparian, 4.7% young/matorral. North Block split: 79.1% closed conifer, 8.6% clearcut/roads, 9.8% native/riparian, 2.4% young/matorral. Note that closed-canopy 6-8 yr post-2017 replantings merge spectrally into the closed-conifer class without LiDAR height data."
+  },
+  "legal_boundary_caveat": {
+    "status": "OPERATIONAL_ESTIMATE_ONLY_NOT_LEGALLY_BINDING",
+    "evidence_tier": "[HYP-FIELD]",
+    "explanation": "The reconstructed 1,108.9 ha polygon is derived solely from visible forestry compartment edges, road connectivity across Ruta L-30-M, watershed divides, and historical area arithmetic (1,500 ha minus 392 ha U. de Chile station). Under Chilean property law, legal boundaries ('deslindes') are strictly governed by inscribed title deeds ('inscripción de dominio') and archived subdivision/survey plans at the Conservador de Bienes Raíces (CBR) de Constitución (jurisdiction: Comunas de Constitución y Empedrado). SII rural roles and CIREN layers are fiscal/reference cadastres and do not supersede CBR deeds or field GNSS boundary monuments ('deslindes y cercos').",
+    "official_retrieval_steps": [
+      "1. SII Cartografía Digital (mapas.sii.cl): Navigate to (-35.443841, -72.333293) in Comuna de Constitución (code 07102) to read exact rural Rol de Avalúo number(s) (Manzana-Predio) for both south and north blocks of Fundo Pantanillos and adjacent U. de Chile station, then download Certificado de Avalúo Fiscal Detallado via sii.cl.",
+      "2. CBR de Constitución (https://www.cbrconstitucion.cl/, Oñederra 649, Constitución; +56 9 6858 4495; atenciónpublico@cbrconstitucion.cl): Query Índice de Propiedades (Sucesión León / León Bustos / Soc. Agrícola y Forestal / current titleholder) or use Fojas/Número/Año from prior escritura to obtain: (a) Copia de Inscripción de Dominio con Vigencia, (b) Certificado de Hipotecas, Gravámenes y Prohibiciones (crucial to verify wind-farm usufructs/easements/arriendos with Atlas Energía SpA / Portafolio Alpaca), (c) Archivo de Planos (1978 U. de Chile donation subdivision plan & any subsequent SAG/DL 3.516 subdivisions), and (d) Registro de Aguas & Registro de Minas.",
+      "3. CIREN / IDE Chile Shapefile Overlay: Acquire official CIREN 'Propiedad Rural / Roles Agrícolas Región del Maule' shapefile (Comuna de Constitución) and overlay with SEIA expediente KMZ/SHP of Parque Eólico El Guanaco (RCA 20240700182/2024 on seia.sea.gob.cl, Adenda/Capítulo 1 Obras & Anexos de Predios) in QGIS (SIRGAS-Chile / EPSG:32718 UTM 18S).",
+      "4. Licensed Geodetic Survey (Topógrafo / Ingeniero Geomensor): Conduct RTK-GNSS perimeter traverse matching CBR deed deslindes, physical wire fences, and firebreaks with neighbors (U. de Chile station on E, industrial timber neighbors on W/S/N, and MOP faja fiscal along Ruta L-30-M)."
+    ]
+  },
+  "geospatial_findings": [
+    {
+      "id": "CAD-01",
+      "name": "Fundo Pantanillos HQ Compound & Aligned Ruta L-30-M Spine X-Crossing",
+      "lat": -35.443841,
+      "lon": -72.333293,
+      "google_maps_url": "https://www.google.com/maps/@-35.443841,-72.333293,400m/data=!3m1!1e3",
+      "category": "Estate Headquarters & Primary Road Access",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Dual-sensor Google z16/z18/z19 CLAHE and Esri z16/z18 confirm a persistent 6-building estate headquarters ('casas patronales' / operational yard) clustered around a circular courtyard at -35.443841, -72.333293 (L-shaped main house ~32 m x 10 m, hipped residence ~16 m x 14 m, blue-roofed warehouse ~13 m x 10 m, SE barn/galpón ~34 m x 7 m, plus northern utility shed). On both epochs at z16, a straight graded internal haul road leads 290 m NE to paved Ruta L-30-M (-35.441900, -72.331400) and continues directly straight across L-30-M into the northern forestry block, demonstrating unified estate management across both sides of the highway. SE of HQ, ~25-30 ha of open harvested/pasture terrain with dense skid trails contrast with neat young conifer rows east of the access road.",
+      "dimensions_or_metric": "6 persistent structures (~90 m courtyard span); 290 m graded spur to paved Ruta L-30-M X-crossing at 355 m ASL",
+      "strategic_implication": "Provides direct, all-weather paved highway egress onto Ruta L-30-M (Constitución-San Javier corridor) suitable for log-truck haulage and heavy wind-turbine component mobilization subject to MOP Vialidad access authorization (required under RCA 20240700182/2024).",
+      "image_path": "discoveries/cadastre/CAD-01_hq_l30m_junction/inspection_board.png"
+    },
+    {
+      "id": "CAD-02",
+      "name": "Eastern Operational Transition Zone vs. U. de Chile Estación Experimental",
+      "lat": -35.446200,
+      "lon": -72.313500,
+      "google_maps_url": "https://www.google.com/maps/@-35.446200,-72.313500,400m/data=!3m1!1e3",
+      "category": "Cadastral Boundary Transition & Post-2017 Regrowth",
+      "evidence_tier": "[OBS-SAT] / [LIT-SEIA]",
+      "visual_or_calc_evidence": "Located along paved two-lane Ruta L-30-M near the midpoint between Fundo Pantanillos HQ (1.81 km W) and U. de Chile's Estación Experimental Dr. Justo Pastor León HQ (1.75 km E at -35.445688, -72.294167). Google vs. Esri z18 reveals dramatic multi-epoch silvicultural growth: Esri (earlier post-2017 megafire epoch) shows widely spaced young planted rows (~2.5-3 m spacing) with exposed mineral-soil firebreak strips along L-30-M, whereas Google (later epoch) shows full dark-green conifer canopy closure. At z16, a sharp N-S riparian quebrada (Río Purapel headwater tributary) crosses L-30-M here, separating distinct internal contour road networks to the west (Fundo Pantanillos) and east (392 ha U. de Chile station).",
+      "dimensions_or_metric": "1.75 km W of U. de Chile HQ; ~15-20 m paved L-30-M right-of-way; full multi-epoch canopy closure across ~50+ ha roadside compartment",
+      "strategic_implication": "Defines the primary eastern operational separation from U. de Chile's academic/restoration estate; requires exact CBR 1978 donation plan verification to avoid encroaching on U. de Chile research plots or Reforestemos native Bosque Maulino plantings during forestry or wind roadworks.",
+      "image_path": "discoveries/cadastre/CAD-02_east_boundary_uchile/inspection_board.png"
+    },
+    {
+      "id": "CAD-03",
+      "name": "North-of-L-30-M Massif Active Logging Landing & Freshly Graded Spur",
+      "lat": -35.424500,
+      "lon": -72.323000,
+      "google_maps_url": "https://www.google.com/maps/@-35.424500,-72.323000,400m/data=!3m1!1e3",
+      "category": "Active Forestry Infrastructure & Multi-Epoch Earthworks",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Direct Google vs. Esri z18/z19 change detection just below PK-12 (500 m) and PK-11 (514 m) north of Ruta L-30-M. In the earlier Esri z18 epoch, only a narrow NW-SE ridge track traverses continuous medium-green timber with no southern spur. In the newer Google z18/z19 epoch, a freshly excavated bright bare-soil logging landing ('cancha de acopio', ~90 m long x 25-35 m wide) and widened haul road have been cut into the slope immediately SE of the crosshair (-35.4250, -72.3223), adjacent to large recent clearcut blocks visible 350-500 m NE and SE on z16.",
+      "dimensions_or_metric": "New ~90 m x 30 m (~0.27 ha) graded logging landing + ~6-8 m widened ridge haul road near ~480-500 m ASL",
+      "strategic_implication": "Confirms active, ongoing commercial timber harvesting and heavy-equipment road maintenance in the 463.2 ha North Block; exposed granitic maicillo cuts on high-gradient slopes require immediate post-harvest drainage cross-ditches to prevent gullying.",
+      "image_path": "discoveries/cadastre/CAD-03_north_l30m_massif/inspection_board.png"
+    },
+    {
+      "id": "CAD-04",
+      "name": "Cerro Pantanillos Mid-Slope & SEIA Parque Eólico El Guanaco Reference Center",
+      "lat": -35.455000,
+      "lon": -72.334400,
+      "google_maps_url": "https://www.google.com/maps/@-35.455000,-72.334400,400m/data=!3m1!1e3",
+      "category": "Wind Energy Overlay & Standing Plantation Compartment",
+      "evidence_tier": "[OBS-SAT] / [LIT-SEIA]",
+      "visual_or_calc_evidence": "Exact published GEM/SEIA reference center of Parque Eólico El Guanaco / El Maucho (RCA 20240700182/2024, Atlas Energía SpA, 1.24 km S of HQ at 427 m ASL). Both Google z18/z19 CLAHE and Esri z18 confirm uninterrupted, uniform contour-planted Pinus radiata rows (~3 m spacing) bisected by an existing ~4-5 m contour forestry spur road, with dense broadleaf/native vegetation occupying the incised quebrada ~150 m to the NE. Zero cleared crane pads, turbine foundations, concrete batch plants, or meteorological masts exist at this location in either epoch.",
+      "dimensions_or_metric": "427 m ASL; ~3 m plantation row spacing; ~4-5 m existing contour forestry road; 0 m2 wind civil works constructed to date",
+      "strategic_implication": "Visually verifies pre-construction status of RCA 20240700182/2024 inside the South Block operational envelope; executing wind construction here will directly invoke CONAF PAS 149 (plantation clearing), PAS 148 (adjacent quebrada native forest), and PAS 160 (rural industrial land-use change).",
+      "image_path": "discoveries/cadastre/CAD-04_south_cerro_pantanillos/inspection_board.png"
+    },
+    {
+      "id": "CAD-05",
+      "name": "Western Boundary Discontinuity & Multi-Epoch Clearcut Harvest Front (M-320 Flank)",
+      "lat": -35.444500,
+      "lon": -72.352500,
+      "google_maps_url": "https://www.google.com/maps/@-35.444500,-72.352500,400m/data=!3m1!1e3",
+      "category": "Cadastral Harvest Discontinuity & Western Perimeter",
+      "evidence_tier": "[OBS-SAT]",
+      "visual_or_calc_evidence": "Striking multi-epoch land-use divergence between Esri z16 (earlier) and Google z16 (newer) 1.74 km west of Fundo Pantanillos HQ toward Ruta M-320. In Esri z16, the entire western and southwestern terrain is covered by continuous dark-green standing timber. In Google z16, a ~40-60 ha industrial clearcut has harvested the slopes immediately west and south of -72.3525, terminating abruptly along a straight N-S riparian quebrada and compartment line right at -35.444500, -72.352500. East of this line (toward Fundo Pantanillos), Google z18/z19 shows intact closed broadleaf/mixed riparian canopy and standing conifer compartments.",
+      "dimensions_or_metric": "~40-60 ha newly clearcut neighboring harvest front stopping along a >1.2 km N-S quebrada/compartment line",
+      "strategic_implication": "Provides strong remote-sensing evidence of a distinct western ownership/management boundary separating Fundo Pantanillos from neighboring industrial forestry estates along Ruta M-320; also creates an acute windthrow and wildfire-perimeter edge requiring maintained firebreak coordination.",
+      "image_path": "discoveries/cadastre/CAD-05_west_boundary_m320/inspection_board.png"
+    }
+  ],
+  "opportunities": [
+    {
+      "title": "Dual-Use Forestry & Wind-Energy Lease Monetization (South Block)",
+      "value_driver": "Overlaying long-term wind-turbine surface easements/leases (Parque Eólico El Guanaco / El Maucho, RCA 20240700182/2024, 277.2 MW) on high-elevation Cerro Pantanillos ridges while keeping ~85-90% of the ~1,109 ha estate in commercial timber production (SEIA direct footprint is only 98.3 ha total across all project properties).",
+      "feasibility": "HIGH (RCA already approved in 2024; existing internal road spine from paved Ruta L-30-M at CAD-01 reduces civil access costs).",
+      "next_field_step": "Pull CBR Constitución Certificado de Hipotecas, Gravámenes y Prohibiciones to audit any existing option/usufruct/lease contracts with Atlas Energía SpA / Portafolio Alpaca and overlay official SEIA turbine/road KMZs against CBR deeds."
+    },
+    {
+      "title": "Integrated Highway Logistics Hub at CAD-01 (Ruta L-30-M X-Crossing)",
+      "value_driver": "The aligned perpendicular crossing at -35.441900, -72.331400 unifies timber haulage from both the 645.7 ha South Block and 463.2 ha North Block directly onto paved Ruta L-30-M (~20 km to Constitución port/CMPC-Arauco cellulose hub and direct corridor to San Javier/Ruta 5).",
+      "feasibility": "HIGH (existing graded road spine and courtyard infrastructure already operational in both satellite epochs).",
+      "next_field_step": "Verify MOP Vialidad legal access permit ('acceso a camino público') for heavy log trucks and oversized wind-turbine blades at the Ruta L-30-M crossing."
+    },
+    {
+      "title": "Cadastral Consolidation & Precision Compartmentalization via CIREN + LiDAR",
+      "value_driver": "Replacing legacy textual CBR deslindes with a certified RTK-GNSS + drone LiDAR forest stand & boundary cadastre unlocks bankable timber valuation, FSC/CERTFOR certification, carbon/native-forest PES (~111 ha riparian quebradas), and dispute-free wind-easement subdivision.",
+      "feasibility": "HIGH (low cost relative to estate value; immediate execution via CBR Constitución + SII + local geomensor).",
+      "next_field_step": "Acquire CIREN Constitución rural roles shapefile, CBR archived 1978 U. de Chile donation plan, and commission a 1-week RTK-GNSS perimeter monument survey."
+    }
+  ],
+  "risks_and_constraints": [
+    {
+      "title": "Unverified Legal Deslindes, Multi-Rol Fragmentation & Potential Title Overlaps",
+      "severity": "HIGH",
+      "regulatory_or_physical_trigger": "Historical 1978 family estate partition (1,500 ha -> 392 ha U. de Chile donation + residual Fundo Pantanillos), highway expropriation strip ('faja fiscal' of Ruta L-30-M bisecting the estate), and possible unregistered family/sucesión subdivisions.",
+      "mitigation": "Treat the 1,108.9 ha polygon strictly as a planning envelope until CBR Constitución Dominio Vigente, 1978 donation deed/plan, and SII Rol maps are verified and monumented in the field."
+    },
+    {
+      "title": "Extreme Wildfire Exposure & Perimeter Fuel Continuity (2017 Las Máquinas Legacy)",
+      "severity": "HIGH",
+      "regulatory_or_physical_trigger": "69.4% closed-canopy exotic conifer cover (and newly closed post-2017 stands right along Ruta L-30-M at CAD-02) contiguous with neighboring industrial timberlands (CAD-05) and 1.6-3.5 km from Santa Olga / San Ramón WUI settlements.",
+      "mitigation": "Establish and annually scrape 15-30 m mineral-soil perimeter firebreaks along Ruta L-30-M, the CAD-02 U. de Chile boundary, and the CAD-05 western border; maintain internal water-tank/landing access at CAD-01 and CAD-03."
+    },
+    {
+      "title": "Regulatory Permitting Friction for Land-Use Conversion (PAS 148, 149, 160 & Ley 20.283)",
+      "severity": "MEDIUM",
+      "regulatory_or_physical_trigger": "Approximately 10.0% (~111 ha) of the operational envelope comprises native Bosque Maulino / riparian quebrada corridors protected under Ley 20.283 (requiring CONAF PAS 148 and riparian buffers), while commercial plantation clearing for wind roads/pads triggers DL 701 / PAS 149 and SAG/MINVU PAS 160.",
+      "mitigation": "Exclude all incised riparian quebradas from timber clearcuts and wind-pad grading; align any future road widening with existing haul corridors verified at CAD-01, CAD-03, and CAD-04."
+    },
+    {
+      "title": "Erosion & Road Degradation from Active Clearcutting and Landing Excavation on Maicillo Soils",
+      "severity": "MEDIUM",
+      "regulatory_or_physical_trigger": "16.8% (~186 ha) of the operational envelope (22.7% in the South Block) is currently open clearcut/bare haul road/landing, including freshly cut bare granitic saprolite at CAD-03 on steep terrain (17.8% of study area >15 deg slope).",
+      "mitigation": "Enforce CONAF Plan de Manejo drainage controls (water bars, culverts, slash spreading on skid trails) before winter rains and coordinate with the RCA 20240700182/2024 annual erosion monitoring commitment."
+    }
+  ],
+  "data_gaps_for_fieldwork": [
+    "Official SII Rol(es) de Avalúo Rural (Comuna de Constitución) and Certificado de Avalúo Fiscal Detallado via mapas.sii.cl / sii.cl.",
+    "CBR de Constitución (cbrconstitucion.cl) Copia de Inscripción de Dominio Vigente, 10-year title chain, Certificado de Hipotecas, Gravámenes y Prohibiciones (including any wind-farm usufruct/arriendo/servidumbre with Atlas Energía SpA / Portafolio Alpaca), and archived 1978 U. de Chile donation subdivision plan.",
+    "Exact SEIA shapefile/KMZ of Parque Eólico El Guanaco / El Maucho (RCA 20240700182/2024, Capítulo 1 & Adendas on seia.sea.gob.cl) listing exact predios/roles affected by the 42 WTGs, 20 km internal roads, and 220 kV LAT.",
+    "CIREN 'Propiedad Rural / Roles' shapefile overlay + on-site RTK-GNSS verification of physical wire fences, corner posts, and MOP Ruta L-30-M faja fiscal right-of-way width.",
+    "Stand-level forestry inventory (species, planting year, post-2017 replant age vs. pre-2017 mature stands, CONAF Planes de Manejo vigentes) and water-rights (DGA / CBR Registro de Aguas) audit."
+  ],
+  "sources": [
+    "https://forestal.uchile.cl/facultad/estaciones-esperimentales/estacion-experimental-pantanillos-region-del-maule (U. de Chile CFCN official page: Estación Experimental Pantanillos = 392 ha donated 1978 by Dr. Justo Pastor León family; Predio Las Brisas = 92.5 ha near Nirivilo)",
+    "https://historiasdelinares.webnode.cl/personajes/anibal-leon-bustos/ (Historical biography of Aníbal León Bustos citing father Justo Pastor León's Fundo Pantanillos in cerros de Constitución as 1,500 ha)",
+    "https://reforestemos.org/landings/centro-experimental-justo-pastor-leon-pantanillos/ (Fundación Reforestemos: Estación Experimental Dr. Justo Pastor León 1.6 km from Santa Olga, >400 ha burned in 2017 megafire, Bosque Maulino restoration)",
+    "https://mascn.forestaluchile.cl/wp-content/uploads/2017/01/Mar%C3%ADa-Gabriela-Sald%C3%ADas.pdf (Saldías Peñafiel 2017 U. de Chile M.Sc. thesis on Predio Pantanillos restoration & Río Purapel hydrography)",
+    "https://www.bcn.cl/leychile/navegar?idNorma=1182490&idVersion=2022-10-06 (BCN / Diario Oficial: SEA Maule Res. Ex. 202207001171 PAC notice for DIA Parque Eólico El Guanaco, Atlas Energía SpA, 98.3 ha intervention footprint, 20 km internal roads, 28.3 km 220 kV LAT)",
+    "https://plataforma.o2b.cl/BD/Pro_1713231551_2161891759.html (SEIA RCA 20240700182/2024 integrated summary: Parque Eólico El Guanaco, 42 x 6.6 MW = 277.2 MW, 7 PAS 138/140/142/148/149/156/160, 26 voluntary commitments)",
+    "https://www.gem.wiki/El_Guanaco_wind_farm (Global Energy Monitor: El Guanaco wind farm coordinates -35.4550, -72.3344, pre-construction status, Constitución-Empedrado-San Javier)",
+    "https://www.bnamericas.com/es/perfil-proyecto/parque-eolico-el-guanaco-portafolio-alpaca (BNamericas: Parque Eólico El Maucho ex El Guanaco - Portafolio Alpaca)",
+    "https://www.cbrconstitucion.cl/ (Conservador de Bienes Raíces de Constitución: jurisdiction Constitución & Empedrado, Oñederra 649, online Oficina Virtual for Dominio Vigente, Hipotecas/Gravámenes & Archivo de Planos)"
+  ]
+}
