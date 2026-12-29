@@ -33,6 +33,11 @@ app.use(
   express.static(path.join(ROOT, 'public'), {
     maxAge: '5m',
     etag: true,
+    setHeaders: (res, filePath) => {
+      if (filePath.endsWith('.html')) {
+        res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+      }
+    },
   })
 );
 
@@ -145,7 +150,7 @@ app.get('/api/me', verifyBearerToken, async (req, res) => {
 // 2. Family-Only Protected HD 3D Assets (served ONLY after ID token + Firestore allowlist check)
 const PRIVATE_DIR = path.join(ROOT, 'private_assets');
 const ALLOWED_ASSETS = {
-  'site_data.json': { mime: 'application/json; charset=utf-8', cache: 'private, max-age=300' },
+  'site_data.json': { mime: 'application/json; charset=utf-8', cache: 'private, no-store' },
   'sat_hd.jpg': { mime: 'image/jpeg', cache: 'private, max-age=3600' },
   'dem_ao.png': { mime: 'image/png', cache: 'private, max-age=3600' },
   'rodales_official.png': { mime: 'image/png', cache: 'private, max-age=3600' },
@@ -215,6 +220,7 @@ app.delete('/api/family/:email', verifyBearerToken, requireAdmin, async (req, re
 
 // SPA fallback to portal shell
 app.get('*', (_req, res) => {
+  res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
   res.sendFile(path.join(ROOT, 'public', 'index.html'));
 });
 

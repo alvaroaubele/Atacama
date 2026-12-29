@@ -293,14 +293,15 @@ onAuthStateChanged(auth, async (user) => {
 
     if (!viewerStarted) {
       viewerStarted = true;
-      const [dataRes, satUrl, demAoUrl, rodalesUrl] = await Promise.all([
-        apiFetch('/api/assets/site_data.json'),
-        fetchProtectedBlobUrl('/api/assets/sat_hd.jpg'),
-        fetchProtectedBlobUrl('/api/assets/dem_ao.png'),
-        fetchProtectedBlobUrl('/api/assets/rodales_official.png'),
-      ]);
+      const dataRes = await apiFetch(`/api/assets/site_data.json?t=${Date.now()}`, { cache: 'no-store' });
       if (!dataRes.ok) throw new Error('Could not load estate terrain metadata.');
       const siteData = await dataRes.json();
+      const ver = encodeURIComponent(siteData.asset_version || 'rol443-v2');
+      const [satUrl, demAoUrl, rodalesUrl] = await Promise.all([
+        fetchProtectedBlobUrl(`/api/assets/sat_hd.jpg?v=${ver}`),
+        fetchProtectedBlobUrl(`/api/assets/dem_ao.png?v=${ver}`),
+        fetchProtectedBlobUrl(`/api/assets/rodales_official.png?v=${ver}`),
+      ]);
       startPbrViewer(siteData, satUrl, demAoUrl, rodalesUrl);
     }
   } catch (err) {
