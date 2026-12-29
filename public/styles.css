@@ -384,6 +384,10 @@ input[type="range"] { width: 100%; margin-top: 2px; }
   transition: background 0.12s, border-color 0.12s;
 }
 .rail-btn:hover { background: rgba(30, 41, 59, 0.96); border-color: var(--primary); }
+.rail-btn.active { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+.rail-sep { height: 1px; background: var(--border); margin: 2px 4px; opacity: 0.7; }
+#glCanvas { cursor: grab; }
+#glCanvas.dragging { cursor: grabbing; }
 #compassNeedle { transition: transform 0.08s linear; }
 
 .hud {

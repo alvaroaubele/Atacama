@@ -1625,7 +1625,10 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
 
   let lastInvVP = M4.identity();
   let lastEye = [0, 2, 5];
-  let dragging = false, panMode = false, lastX = 0, lastY = 0;
+  let dragMode = 'pan'; // 'pan' (default free map drag) or 'orbit'
+  let dragging = false, activeDragIsPan = true, lastX = 0, lastY = 0;
+  let panPlaneY = 0.14;
+  const keysDown = new Set();
 
   const welcomeToast = document.getElementById('welcomeToast');
   function dismissWelcomeToast(persist = false) {
@@ -1638,55 +1641,129 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
     document.querySelectorAll('.cam-btn.active').forEach((b) => b.classList.remove('active'));
   }
 
-  canvas.addEventListener('pointerdown', (e) => {
-    dragging = true; panMode = e.button === 2 || e.shiftKey;
-    lastX = e.clientX; lastY = e.clientY; camTarget = null;
-    clearActiveCamBtn();
-    dismissWelcomeToast(false);
-    canvas.setPointerCapture(e.pointerId);
-    if (window.innerWidth < 900 && sideOpen) { sideOpen = false; syncSidebar(); }
-  });
-  canvas.addEventListener('pointermove', (e) => {
-    if (dragging) {
-      const dx = e.clientX - lastX, dy = e.clientY - lastY;
-      lastX = e.clientX; lastY = e.clientY;
-      if (panMode) {
-        const s = cam.dist * 0.0017;
-        cam.tx -= (Math.cos(cam.yaw) * dx - Math.sin(cam.yaw) * dy) * s;
-        cam.tz -= (Math.sin(cam.yaw) * dx + Math.cos(cam.yaw) * dy) * s;
-      } else {
-        cam.yaw -= dx * 0.006;
-        cam.pitch = Math.max(0.10, Math.min(1.52, cam.pitch + dy * 0.006));
-      }
-      return;
-    }
-    // Live cursor terrain & wind speed probe
-    if (!dataReady) return;
+  function clampTargetXZ() {
+    const maxX = W_KM * 0.56, maxZ = D_KM * 0.56;
+    cam.tx = Math.max(-maxX, Math.min(maxX, cam.tx));
+    cam.tz = Math.max(-maxZ, Math.min(maxZ, cam.tz));
+  }
+
+  function getGroundYAtWorld(wx, wz) {
+    const u = Math.max(0, Math.min(1, wx / W_KM + 0.5));
+    const v = Math.max(0, Math.min(1, wz / D_KM + 0.5));
+    return elevToWorldY(sampleElevM(u, v), exag);
+  }
+
+  function screenRay(clientX, clientY) {
     const rect = canvas.getBoundingClientRect();
-    const nx = ((e.clientX - rect.left) / rect.width) * 2 - 1;
-    const ny = 1 - ((e.clientY - rect.top) / rect.height) * 2;
+    if (!rect.width || !rect.height) return null;
+    const nx = ((clientX - rect.left) / rect.width) * 2 - 1;
+    const ny = 1 - ((clientY - rect.top) / rect.height) * 2;
     const fx = lastInvVP[0]*nx + lastInvVP[4]*ny + lastInvVP[8] + lastInvVP[12];
     const fy = lastInvVP[1]*nx + lastInvVP[5]*ny + lastInvVP[9] + lastInvVP[13];
     const fz = lastInvVP[2]*nx + lastInvVP[6]*ny + lastInvVP[10] + lastInvVP[14];
     const fw = lastInvVP[3]*nx + lastInvVP[7]*ny + lastInvVP[11] + lastInvVP[15];
-    if (Math.abs(fw) < 1e-5) return;
+    if (Math.abs(fw) < 1e-5) return null;
     let rdx = fx / fw - lastEye[0], rdy = fy / fw - lastEye[1], rdz = fz / fw - lastEye[2];
-    const rl = Math.hypot(rdx, rdy, rdz) || 1; rdx /= rl; rdy /= rl; rdz /= rl;
-    // Fast coarse-to-fine raymarch against DEM heightfield
-    const probeEl = document.getElementById('hudProbe');
-    let hit = null;
-    for (let t = 0.2; t < 18.0; t += 0.14) {
-      const px = lastEye[0] + rdx * t, py = lastEye[1] + rdy * t, pz = lastEye[2] + rdz * t;
+    const rl = Math.hypot(rdx, rdy, rdz) || 1;
+    return { ro: lastEye, rd: [rdx / rl, rdy / rl, rdz / rl] };
+  }
+
+  function intersectPlaneY(clientX, clientY, planeY) {
+    const ray = screenRay(clientX, clientY);
+    if (!ray || ray.rd[1] > -0.04) return null;
+    const t = (planeY - ray.ro[1]) / ray.rd[1];
+    if (t <= 0.02 || t > 35.0) return null;
+    return [ray.ro[0] + ray.rd[0] * t, planeY, ray.ro[2] + ray.rd[2] * t];
+  }
+
+  function raycastTerrain(clientX, clientY) {
+    if (!dataReady) return null;
+    const ray = screenRay(clientX, clientY);
+    if (!ray) return null;
+    const { ro, rd } = ray;
+    let prevT = 0.05;
+    for (let t = 0.08; t < 22.0; t += 0.05 + t * 0.016) {
+      const px = ro[0] + rd[0] * t, py = ro[1] + rd[1] * t, pz = ro[2] + rd[2] * t;
       const u = px / W_KM + 0.5, v = pz / D_KM + 0.5;
-      if (u < 0 || u > 1 || v < 0 || v > 1) continue;
-      const ty = elevToWorldY(sampleElevM(u, v), exag);
-      if (py <= ty) { hit = [u, v]; break; }
+      if (u >= 0 && u <= 1 && v >= 0 && v <= 1) {
+        const ty = elevToWorldY(sampleElevM(u, v), exag);
+        if (py <= ty) {
+          // 6-step binary search for pinpoint ground intersection
+          let lo = prevT, hi = t;
+          for (let k = 0; k < 6; k++) {
+            const mid = 0.5 * (lo + hi);
+            const mx = ro[0] + rd[0] * mid, my = ro[1] + rd[1] * mid, mz = ro[2] + rd[2] * mid;
+            const mu = Math.max(0, Math.min(1, mx / W_KM + 0.5));
+            const mv = Math.max(0, Math.min(1, mz / D_KM + 0.5));
+            if (my <= elevToWorldY(sampleElevM(mu, mv), exag)) hi = mid;
+            else lo = mid;
+          }
+          const fx = ro[0] + rd[0] * hi, fz = ro[2] + rd[2] * hi;
+          const fu = Math.max(0, Math.min(1, fx / W_KM + 0.5));
+          const fv = Math.max(0, Math.min(1, fz / D_KM + 0.5));
+          return { x: fx, y: elevToWorldY(sampleElevM(fu, fv), exag), z: fz, u: fu, v: fv, onDem: true };
+        }
+      }
+      prevT = t;
     }
-    if (hit && probeEl) {
+    const p = intersectPlaneY(clientX, clientY, cam.ty);
+    if (!p) return null;
+    const fu = Math.max(0, Math.min(1, p[0] / W_KM + 0.5));
+    const fv = Math.max(0, Math.min(1, p[2] / D_KM + 0.5));
+    return { x: p[0], y: p[1], z: p[2], u: fu, v: fv, onDem: false };
+  }
+
+  function panByScreenDelta(x0, y0, x1, y1) {
+    const p0 = intersectPlaneY(x0, y0, panPlaneY);
+    const p1 = intersectPlaneY(x1, y1, panPlaneY);
+    if (p0 && p1 && Math.hypot(p1[0] - p0[0], p1[2] - p0[2]) < cam.dist * 1.35) {
+      cam.tx -= (p1[0] - p0[0]);
+      cam.tz -= (p1[2] - p0[2]);
+    } else {
+      const dx = x1 - x0, dy = y1 - y0;
+      const s = cam.dist * 0.0018;
+      const cy = Math.cos(cam.yaw), sy = Math.sin(cam.yaw);
+      cam.tx -= (cy * dx + sy * dy) * s;
+      cam.tz -= (-sy * dx + cy * dy) * s;
+    }
+    clampTargetXZ();
+  }
+
+  canvas.addEventListener('pointerdown', (e) => {
+    dragging = true;
+    const altGesture = e.button === 2 || e.button === 1 || e.shiftKey || e.ctrlKey || e.metaKey || e.altKey;
+    activeDragIsPan = dragMode === 'pan' ? !altGesture : altGesture;
+    lastX = e.clientX; lastY = e.clientY; camTarget = null;
+    const hit = raycastTerrain(e.clientX, e.clientY);
+    panPlaneY = hit ? hit.y : cam.ty;
+    clearActiveCamBtn();
+    dismissWelcomeToast(false);
+    canvas.classList.add('dragging');
+    try { canvas.setPointerCapture(e.pointerId); } catch (_e) {}
+    if (window.innerWidth < 900 && sideOpen) { sideOpen = false; syncSidebar(); }
+  });
+  canvas.addEventListener('pointermove', (e) => {
+    if (dragging) {
+      const x1 = e.clientX, y1 = e.clientY;
+      const dx = x1 - lastX, dy = y1 - lastY;
+      if (activeDragIsPan) {
+        panByScreenDelta(lastX, lastY, x1, y1);
+      } else {
+        cam.yaw -= dx * 0.006;
+        cam.pitch = Math.max(0.10, Math.min(1.52, cam.pitch + dy * 0.006));
+      }
+      lastX = x1; lastY = y1;
+      return;
+    }
+    // Live cursor terrain & wind speed probe
+    if (!dataReady) return;
+    const probeEl = document.getElementById('hudProbe');
+    const hit = raycastTerrain(e.clientX, e.clientY);
+    if (hit && hit.onDem && probeEl) {
       const c = UI_COPY[currentLang];
-      const elv = sampleElevM(hit[0], hit[1]);
-      const wsp = sampleGrid(WIND_SPD, hit[0], hit[1]);
-      const slp = sampleGrid(SLOPE_DEG, hit[0], hit[1]);
+      const elv = sampleElevM(hit.u, hit.v);
+      const wsp = sampleGrid(WIND_SPD, hit.u, hit.v);
+      const slp = sampleGrid(SLOPE_DEG, hit.u, hit.v);
       const fmtNum = (val, dec) => currentLang === 'es' ? val.toFixed(dec).replace('.', ',') : val.toFixed(dec);
       probeEl.textContent = `${c.probeElev} ${elv.toFixed(0)} m · ${c.probeWind} ${fmtNum(wsp, 1)} m/s · ${c.probeSlope} ${slp.toFixed(0)}°`;
     }
@@ -1695,18 +1772,42 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
     const probeEl = document.getElementById('hudProbe');
     if (probeEl) probeEl.textContent = `271–587 ${UI_COPY[currentLang].elevUnit}`;
   });
-  canvas.addEventListener('pointerup', () => (dragging = false));
+  const endDrag = () => { dragging = false; canvas.classList.remove('dragging'); };
+  canvas.addEventListener('pointerup', endDrag);
+  canvas.addEventListener('pointercancel', endDrag);
   canvas.addEventListener('contextmenu', (e) => e.preventDefault());
 
-  // Two-finger mobile pinch-to-zoom
+  // Double-click anywhere on the map to fly smoothly to that exact terrain point
+  canvas.addEventListener('dblclick', (e) => {
+    const hit = raycastTerrain(e.clientX, e.clientY);
+    if (!hit) return;
+    clearActiveCamBtn();
+    dismissWelcomeToast(false);
+    const maxX = W_KM * 0.56, maxZ = D_KM * 0.56;
+    const tx = Math.max(-maxX, Math.min(maxX, hit.x));
+    const tz = Math.max(-maxZ, Math.min(maxZ, hit.z));
+    camTarget = {
+      yaw: cam.yaw,
+      pitch: Math.max(0.28, Math.min(cam.pitch, 0.72)),
+      dist: Math.max(0.32, Math.min(cam.dist * 0.55, 1.45)),
+      tx,
+      ty: getGroundYAtWorld(tx, tz),
+      tz,
+    };
+  });
+
+  // Two-finger mobile pinch-to-zoom + simultaneous free pan
   const activePointers = new Map();
   let lastPinchDist = null;
+  let lastPinchMid = null;
   canvas.addEventListener('pointerdown', (e) => {
     activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
     if (activePointers.size === 2) {
       dragging = false;
       const pts = [...activePointers.values()];
       lastPinchDist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+      lastPinchMid = { x: 0.5 * (pts[0].x + pts[1].x), y: 0.5 * (pts[0].y + pts[1].y) };
+      panPlaneY = cam.ty;
     }
   });
   canvas.addEventListener('pointermove', (e) => {
@@ -1714,23 +1815,43 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
     if (activePointers.size === 2) {
       const pts = [...activePointers.values()];
       const d = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+      const mid = { x: 0.5 * (pts[0].x + pts[1].x), y: 0.5 * (pts[0].y + pts[1].y) };
+      if (lastPinchMid) panByScreenDelta(lastPinchMid.x, lastPinchMid.y, mid.x, mid.y);
       if (lastPinchDist && d > 0) {
-        cam.dist = Math.max(0.25, Math.min(15.5, cam.dist * (lastPinchDist / d)));
+        cam.dist = Math.max(0.22, Math.min(15.5, cam.dist * (lastPinchDist / d)));
         camTarget = null;
         clearActiveCamBtn();
       }
       lastPinchDist = d;
+      lastPinchMid = mid;
     }
   });
-  const clearPtr = (e) => { activePointers.delete(e.pointerId); if (activePointers.size < 2) lastPinchDist = null; };
+  const clearPtr = (e) => {
+    activePointers.delete(e.pointerId);
+    if (activePointers.size < 2) { lastPinchDist = null; lastPinchMid = null; }
+  };
   canvas.addEventListener('pointerup', clearPtr);
   canvas.addEventListener('pointercancel', clearPtr);
 
+  // Scroll-wheel zoom smoothly toward the exact terrain point under the cursor
   canvas.addEventListener('wheel', (e) => {
     e.preventDefault(); camTarget = null;
     clearActiveCamBtn();
     dismissWelcomeToast(false);
-    cam.dist = Math.max(0.25, Math.min(15.5, cam.dist * (1 + e.deltaY * 0.001)));
+    const oldDist = cam.dist;
+    const scale = Math.exp(Math.max(-180, Math.min(180, e.deltaY)) * 0.0012);
+    const newDist = Math.max(0.22, Math.min(15.5, oldDist * scale));
+    if (newDist < oldDist) {
+      const hit = raycastTerrain(e.clientX, e.clientY);
+      if (hit) {
+        const ratio = 1 - newDist / oldDist;
+        cam.tx += (hit.x - cam.tx) * ratio;
+        cam.tz += (hit.z - cam.tz) * ratio;
+        cam.ty += (hit.y - cam.ty) * ratio;
+        clampTargetXZ();
+      }
+    }
+    cam.dist = newDist;
   }, { passive: false });
 
   // =========================================================================
@@ -1962,11 +2083,44 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
   }
 
   function renderOnce(ts) {
-    const dt = lastTs ? (ts - lastTs) * 0.001 : 0.016;
+    const dt = Math.min(0.05, lastTs ? (ts - lastTs) * 0.001 : 0.016);
     lastTs = ts;
     animTime = ts * 0.001;
     resizeCanvas();
     if (!dataReady) return;
+
+    // Continuous free-roam keyboard flight (WASD / Arrow keys / Q-E / +/-)
+    if (keysDown.size > 0) {
+      let fwd = 0, right = 0, yawDelta = 0, zoomDelta = 0;
+      if (keysDown.has('w') || keysDown.has('arrowup')) fwd += 1;
+      if (keysDown.has('s') || keysDown.has('arrowdown')) fwd -= 1;
+      if (!tourActive) {
+        if (keysDown.has('a') || keysDown.has('arrowleft')) right -= 1;
+        if (keysDown.has('d') || keysDown.has('arrowright')) right += 1;
+      } else {
+        if (keysDown.has('a')) right -= 1;
+        if (keysDown.has('d')) right += 1;
+      }
+      if (keysDown.has('q')) yawDelta -= 1;
+      if (keysDown.has('e')) yawDelta += 1;
+      if (keysDown.has('=') || keysDown.has('+')) zoomDelta -= 1;
+      if (keysDown.has('-') || keysDown.has('_')) zoomDelta += 1;
+
+      if (fwd !== 0 || right !== 0 || yawDelta !== 0 || zoomDelta !== 0) {
+        camTarget = null;
+        clearActiveCamBtn();
+        dismissWelcomeToast(false);
+        const speed = Math.max(0.28, cam.dist * 0.72) * dt;
+        const sy = Math.sin(cam.yaw), cy = Math.cos(cam.yaw);
+        cam.tx += (-sy * fwd + cy * right) * speed;
+        cam.tz += (-cy * fwd - sy * right) * speed;
+        cam.yaw += yawDelta * 1.15 * dt;
+        if (zoomDelta !== 0) {
+          cam.dist = Math.max(0.22, Math.min(15.5, cam.dist * Math.exp(zoomDelta * 1.2 * dt)));
+        }
+        clampTargetXZ();
+      }
+    }
 
     if (camTarget) {
       let done = true;
@@ -1976,8 +2130,13 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
         else cam[k] = camTarget[k];
       }
       if (done) camTarget = null;
-    } else if (document.getElementById('autoOrbitChk').checked && !dragging) {
-      cam.yaw += 0.0016;
+    } else {
+      // Gently follow terrain elevation beneath the free camera target so hills never clip
+      const gY = getGroundYAtWorld(cam.tx, cam.tz);
+      cam.ty += (gY - cam.ty) * Math.min(1, dt * 7.5);
+      if (document.getElementById('autoOrbitChk').checked && !dragging) {
+        cam.yaw += 0.0016;
+      }
     }
 
     const eye = [
@@ -2366,7 +2525,24 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
     selectCamera(b.dataset.cam);
   }));
 
-  // Bottom-Right Navigation Mini-Rail (Compass, Zoom +/-, Home)
+  // Bottom-Right Navigation Mini-Rail (Pan/Orbit Mode, Compass, Zoom +/-, Home)
+  const navPanBtn = document.getElementById('navPanBtn');
+  const navOrbitBtn = document.getElementById('navOrbitBtn');
+  function setDragMode(mode) {
+    dragMode = mode === 'orbit' ? 'orbit' : 'pan';
+    if (navPanBtn) {
+      navPanBtn.classList.toggle('active', dragMode === 'pan');
+      navPanBtn.setAttribute('aria-pressed', String(dragMode === 'pan'));
+    }
+    if (navOrbitBtn) {
+      navOrbitBtn.classList.toggle('active', dragMode === 'orbit');
+      navOrbitBtn.setAttribute('aria-pressed', String(dragMode === 'orbit'));
+    }
+  }
+  if (navPanBtn) navPanBtn.addEventListener('click', () => setDragMode('pan'));
+  if (navOrbitBtn) navOrbitBtn.addEventListener('click', () => setDragMode('orbit'));
+  setDragMode('pan');
+
   const compassBtn = document.getElementById('compassBtn');
   if (compassBtn) {
     compassBtn.addEventListener('click', () => {
@@ -2379,7 +2555,7 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
     zoomInBtn.addEventListener('click', () => {
       clearActiveCamBtn();
       const base = camTarget || cam;
-      camTarget = { ...base, dist: Math.max(0.25, base.dist * 0.72) };
+      camTarget = { ...base, dist: Math.max(0.22, base.dist * 0.72) };
     });
   }
   const zoomOutBtn = document.getElementById('zoomOutBtn');
@@ -2432,6 +2608,8 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
     setTxt('lblContours', c.contours);
     setTxt('lblAutoOrbit', c.autoOrbit);
     setTxt('helpNote', c.helpNote);
+    if (navPanBtn && c.navPanTip) navPanBtn.title = c.navPanTip;
+    if (navOrbitBtn && c.navOrbitTip) navOrbitBtn.title = c.navOrbitTip;
     setTxt('welcomeToastText', c.welcomeText);
     setTxt('welcomeStartBtn', c.welcomeStart);
     setTxt('glossaryTitle', c.glossaryTitle);
@@ -2544,7 +2722,8 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
   document.getElementById('closeGlossaryBtn').addEventListener('click', () => glossaryModal.classList.add('hidden'));
   glossaryModal.addEventListener('click', (e) => { if (e.target === glossaryModal) glossaryModal.classList.add('hidden'); });
 
-  // Global Keyboard Navigation (Escape to close active overlays; Arrows to step tour)
+  // Global Keyboard Navigation (WASD / Arrows / Q-E free roam + Escape overlays + Tour stepping)
+  const ROAM_KEYS = new Set(['w', 'a', 's', 'd', 'q', 'e', 'arrowup', 'arrowdown', 'arrowleft', 'arrowright', '=', '+', '-', '_']);
   document.addEventListener('keydown', (e) => {
     if (e.target && ['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
     if (e.key === 'Escape') {
@@ -2560,12 +2739,26 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
       } else if (welcomeToast && !welcomeToast.classList.contains('hidden')) {
         dismissWelcomeToast(true);
       }
-    } else if (tourActive && e.key === 'ArrowRight') {
+      return;
+    }
+    if (tourActive && e.key === 'ArrowRight') {
       if (tourIdx < TOUR_STEPS.length - 1) applyTourStep(tourIdx + 1);
-    } else if (tourActive && e.key === 'ArrowLeft') {
+      return;
+    }
+    if (tourActive && e.key === 'ArrowLeft') {
       if (tourIdx > 0) applyTourStep(tourIdx - 1);
+      return;
+    }
+    const k = e.key.toLowerCase();
+    if (!e.ctrlKey && !e.metaKey && !e.altKey && ROAM_KEYS.has(k)) {
+      keysDown.add(k);
+      if (k.startsWith('arrow')) e.preventDefault();
     }
   });
+  document.addEventListener('keyup', (e) => {
+    keysDown.delete(e.key.toLowerCase());
+  });
+  window.addEventListener('blur', () => keysDown.clear());
 
   // =========================================================================
   // 12. Async Boot: Decode 256x256 DEM+HBAO, Compute Calibrated Wind Field
@@ -2673,6 +2866,9 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
 
   window.__PANTANILLOS_QA__ = {
     isReady: () => dataReady,
+    getCam: () => ({ ...cam }),
+    setDragMode: (m) => setDragMode(m),
+    panBy: (x0, y0, x1, y1) => { panPlaneY = cam.ty; panByScreenDelta(x0, y0, x1, y1); renderOnce(performance.now()); },
     setCamera: (name) => { selectCamera(name, true); renderOnce(performance.now()); },
     setCustomCam: (cfg) => { cam = { ...cam, ...cfg }; camTarget = null; renderOnce(performance.now()); },
     setSurface: (mode) => { selectSurface(mode); renderOnce(performance.now()); },
