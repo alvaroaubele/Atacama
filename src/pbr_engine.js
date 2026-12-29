@@ -1430,7 +1430,7 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl) {
   const satImg = new Image();
   let satReady = false;
   let currentSurface = 'satellite';
-  let currentLang = (navigator.language || '').toLowerCase().startsWith('es') ? 'es' : 'en';
+  let currentLang = 'es';
 
   function buildSurfaceTexture(mode) {
     currentSurface = mode;
