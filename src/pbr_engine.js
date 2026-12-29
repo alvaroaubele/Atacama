@@ -847,7 +847,7 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
   }
 
-  let exag = 1.8;
+  let exag = 1.0;
   function rebuildTerrainAndSkirt() {
     const span = Math.max(1e-3, DEM_MAX - DEM_MIN);
     for (let r = 0; r < N; r++) {
@@ -1572,12 +1572,12 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
   // 8. Camera Presets (Centered on Official ROL 443-6 1,008.46 ha Survey!)
   // =========================================================================
   const CAM_PRESETS = {
-    overview: { yaw: 0.45, pitch: 0.46, dist: 6.4, tx: -0.15, ty: 0.34, tz: 0.12 },
-    sewind:   { yaw: 0.55, pitch: 0.30, dist: 2.15, tx: 0.85, ty: 0.54, tz: 1.15 },
-    lat66:    { yaw: -0.35, pitch: 0.34, dist: 2.15, tx: -0.35, ty: 0.25, tz: -1.15 },
-    casco:    { yaw: 0.55, pitch: 0.34, dist: 0.72, tx: -1.38, ty: 0.18, tz: -1.08 },
-    eco01:    { yaw: 0.25, pitch: 0.38, dist: 2.40, tx: -0.45, ty: 0.34, tz: 0.55 },
-    topdown:  { yaw: 0.0, pitch: 1.48, dist: 7.4, tx: -0.18, ty: 0.30, tz: 0.06 },
+    overview: { yaw: 0.45, pitch: 0.46, dist: 6.4, tx: -0.15, ty: 0.18, tz: 0.12 },
+    sewind:   { yaw: 0.55, pitch: 0.30, dist: 2.15, tx: 0.85, ty: 0.34, tz: 1.15 },
+    lat66:    { yaw: -0.35, pitch: 0.34, dist: 2.15, tx: -0.35, ty: 0.14, tz: -1.15 },
+    casco:    { yaw: 0.55, pitch: 0.34, dist: 0.72, tx: -1.38, ty: 0.10, tz: -1.08 },
+    eco01:    { yaw: 0.25, pitch: 0.38, dist: 2.40, tx: -0.45, ty: 0.18, tz: 0.55 },
+    topdown:  { yaw: 0.0, pitch: 1.48, dist: 7.4, tx: -0.18, ty: 0.18, tz: 0.06 },
   };
   const LIGHT_PRESETS = {
     golden:  { elev: 20, azim: 298 },

@@ -235,7 +235,7 @@ export function getLayerLegendHTML(mode, lang) {
 export const TOUR_STEPS = [
   {
     id: "welcome",
-    cam: { yaw: 0.45, pitch: 0.46, dist: 6.4, tx: -0.15, ty: 0.34, tz: 0.12 },
+    cam: { yaw: 0.45, pitch: 0.46, dist: 6.4, tx: -0.15, ty: 0.18, tz: 0.12 },
     surface: "satellite",
     lighting: "golden",
     layers: { boundaries: true, turbines: true, windFlow: true, grid66: true, geology: false, erosion: true, eco: true, pins: true },
@@ -250,7 +250,7 @@ export const TOUR_STEPS = [
   },
   {
     id: "rodales",
-    cam: { yaw: 0.16, pitch: 0.92, dist: 6.8, tx: -0.15, ty: 0.32, tz: 0.08 },
+    cam: { yaw: 0.16, pitch: 0.92, dist: 6.8, tx: -0.15, ty: 0.18, tz: 0.08 },
     surface: "rodales",
     lighting: "morning",
     layers: { boundaries: true, turbines: true, windFlow: false, grid66: true, geology: false, erosion: false, eco: true, pins: true },
@@ -265,7 +265,7 @@ export const TOUR_STEPS = [
   },
   {
     id: "sewind",
-    cam: { yaw: 0.55, pitch: 0.30, dist: 2.15, tx: 0.85, ty: 0.54, tz: 1.15 },
+    cam: { yaw: 0.55, pitch: 0.30, dist: 2.15, tx: 0.85, ty: 0.34, tz: 1.15 },
     surface: "wind",
     lighting: "golden",
     layers: { boundaries: true, turbines: true, windFlow: true, grid66: true, geology: false, erosion: false, eco: true, pins: true },
@@ -280,7 +280,7 @@ export const TOUR_STEPS = [
   },
   {
     id: "lat66",
-    cam: { yaw: -0.35, pitch: 0.34, dist: 2.15, tx: -0.35, ty: 0.25, tz: -1.15 },
+    cam: { yaw: -0.35, pitch: 0.34, dist: 2.15, tx: -0.35, ty: 0.14, tz: -1.15 },
     surface: "cadastre",
     lighting: "golden",
     layers: { boundaries: true, turbines: true, windFlow: false, grid66: true, geology: false, erosion: true, eco: true, pins: true },
@@ -295,7 +295,7 @@ export const TOUR_STEPS = [
   },
   {
     id: "water_erosion",
-    cam: { yaw: 0.25, pitch: 0.38, dist: 2.40, tx: -0.45, ty: 0.34, tz: 0.55 },
+    cam: { yaw: 0.25, pitch: 0.38, dist: 2.40, tx: -0.45, ty: 0.18, tz: 0.55 },
     surface: "hydrology",
     lighting: "morning",
     layers: { boundaries: true, turbines: false, windFlow: false, grid66: false, geology: false, erosion: true, eco: true, pins: true },
@@ -310,7 +310,7 @@ export const TOUR_STEPS = [
   },
   {
     id: "heritage_eco",
-    cam: { yaw: 0.55, pitch: 0.34, dist: 0.72, tx: -1.38, ty: 0.18, tz: -1.08 },
+    cam: { yaw: 0.55, pitch: 0.34, dist: 0.72, tx: -1.38, ty: 0.10, tz: -1.08 },
     surface: "satellite",
     lighting: "golden",
     layers: { boundaries: true, turbines: true, windFlow: false, grid66: true, geology: false, erosion: true, eco: true, pins: true },
