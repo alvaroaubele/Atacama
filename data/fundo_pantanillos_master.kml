@@ -1,128 +1,128 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Fundo Pantanillos — Plano Oficial ROL SII 443-6 (1,008.46 ha)</name>
-    <description>Código de Fundo 9998 · Sucesión Aníbal León E. · CMPC Plano de Uso de Suelo (11/12/2023) · WGS84 UTM 18S Georeferenced</description>
+    <name>Fundo Pantanillos — Plano CMPC ROL SII 443-6 (1.008,46 ha)</name>
+    <description>Código de Fundo 9998 · Sucesión Aníbal León E. · Plano de Uso de Suelo CMPC (11/12/2023) · WGS84 UTM 18S</description>
     <Style id="rol443_6">
-      <LineStyle><color>ff24bffb</color><width>3</width></LineStyle>
-      <PolyStyle><color>2224bffb</color></PolyStyle>
+      <LineStyle><color>ff36c7ed</color><width>3</width></LineStyle>
+      <PolyStyle><color>1c36c7ed</color></PolyStyle>
     </Style>
     <Style id="uchile">
-      <LineStyle><color>ff99d334</color><width>2</width></LineStyle>
-      <PolyStyle><color>2299d334</color></PolyStyle>
+      <LineStyle><color>ff8ab852</color><width>2</width></LineStyle>
+      <PolyStyle><color>188ab852</color></PolyStyle>
     </Style>
     <Folder>
-      <name>Deslindes Oficiales</name>
+      <name>Deslindes de Referencia</name>
       <Placemark>
-        <name>Fundo Pantanillos — ROL SII 443-6 (1,008.46 ha Oficial)</name>
-        <description>Propietario: Sucesión Aníbal León E. | Código 9998 | Plantaciones: 820.83 ha (Pino Radiata 817.06 ha, Eucaliptus 3.77 ha) | Otros Usos: 187.63 ha (Protección Cuencas Qb 124.78 ha, Caminos 23.50 ha, LAT 7.48 ha, SC 2.10 ha)</description>
+        <name>Fundo Pantanillos — ROL SII 443-6 (1.008,46 ha)</name>
+        <description>Propietario: Sucesión Aníbal León E. | Código 9998 | Plantaciones: 820,83 ha (19 rodales Pino radiata 817,06 ha + 1 rodal Eucalipto 3,77 ha) | Otros usos: 187,63 ha (Cuencas Qb 124,78 ha, Caminos CPF 23,50 ha, Pradera VG 13,03 ha, Cosechado Cs 9,20 ha, Matorral Mf 7,54 ha, Faja LAT 7,48 ha, Casco SC 2,10 ha)</description>
         <styleUrl>#rol443_6</styleUrl>
         <Polygon><outerBoundaryIs><LinearRing><coordinates>-72.340798,-35.440083,0 -72.340054,-35.440803,0 -72.339398,-35.440915,0 -72.339053,-35.441455,0 -72.338238,-35.441666,0 -72.337669,-35.441971,0 -72.336828,-35.441675,0 -72.336753,-35.442142,0 -72.335496,-35.441847,0 -72.335130,-35.441635,0 -72.334479,-35.441583,0 -72.334118,-35.440685,0 -72.329638,-35.442736,0 -72.327612,-35.443319,0 -72.327457,-35.442866,0 -72.330435,-35.441672,0 -72.334054,-35.439838,0 -72.331395,-35.439899,0 -72.331186,-35.439627,0 -72.331251,-35.439081,0 -72.330639,-35.438317,0 -72.330544,-35.437882,0 -72.330127,-35.437326,0 -72.329237,-35.436518,0 -72.328564,-35.436185,0 -72.328258,-35.435580,0 -72.327933,-35.435522,0 -72.327709,-35.435249,0 -72.326925,-35.434990,0 -72.326631,-35.434488,0 -72.326094,-35.434259,0 -72.325386,-35.434536,0 -72.325242,-35.435131,0 -72.324522,-35.435726,0 -72.322415,-35.435527,0 -72.320874,-35.434659,0 -72.320598,-35.435028,0 -72.320179,-35.434981,0 -72.319410,-35.435218,0 -72.319308,-35.435941,0 -72.318808,-35.437444,0 -72.318152,-35.438002,0 -72.317626,-35.439314,0 -72.316950,-35.440024,0 -72.317138,-35.440931,0 -72.317527,-35.441360,0 -72.315662,-35.442311,0 -72.313747,-35.442395,0 -72.310283,-35.441777,0 -72.309450,-35.442592,0 -72.309352,-35.443214,0 -72.308586,-35.443795,0 -72.308687,-35.444026,0 -72.308361,-35.444477,0 -72.308369,-35.444719,0 -72.308028,-35.445341,0 -72.309132,-35.445601,0 -72.309587,-35.445484,0 -72.309781,-35.445730,0 -72.313027,-35.446286,0 -72.315564,-35.445945,0 -72.315652,-35.446417,0 -72.313346,-35.446967,0 -72.311855,-35.446921,0 -72.310897,-35.446747,0 -72.307729,-35.446664,0 -72.307539,-35.447219,0 -72.307672,-35.447439,0 -72.307284,-35.447888,0 -72.306925,-35.448860,0 -72.306121,-35.449656,0 -72.304395,-35.450597,0 -72.304307,-35.450913,0 -72.303836,-35.451526,0 -72.303659,-35.453100,0 -72.303724,-35.454387,0 -72.303550,-35.455413,0 -72.302431,-35.456801,0 -72.302212,-35.457317,0 -72.302233,-35.458081,0 -72.302791,-35.458590,0 -72.302979,-35.459497,0 -72.303041,-35.460898,0 -72.303185,-35.461232,0 -72.302457,-35.463468,0 -72.302548,-35.466333,0 -72.302720,-35.466770,0 -72.303503,-35.467550,0 -72.304803,-35.469590,0 -72.305017,-35.470625,0 -72.304657,-35.471164,0 -72.304663,-35.471457,0 -72.304872,-35.472187,0 -72.305398,-35.472733,0 -72.306282,-35.472804,0 -72.307571,-35.472374,0 -72.308100,-35.472361,0 -72.308746,-35.472579,0 -72.310449,-35.472808,0 -72.311573,-35.473151,0 -72.312505,-35.473630,0 -72.312790,-35.473941,0 -72.313641,-35.474088,0 -72.313798,-35.473582,0 -72.313757,-35.472945,0 -72.314057,-35.472812,0 -72.315211,-35.472710,0 -72.315799,-35.472316,0 -72.317049,-35.472129,0 -72.316453,-35.471490,0 -72.316918,-35.470929,0 -72.317595,-35.470677,0 -72.318618,-35.470788,0 -72.318983,-35.470097,0 -72.319470,-35.469942,0 -72.319842,-35.469976,0 -72.320371,-35.469517,0 -72.320338,-35.469084,0 -72.320580,-35.468351,0 -72.320740,-35.468240,0 -72.322693,-35.467952,0 -72.323559,-35.468099,0 -72.323797,-35.468410,0 -72.325217,-35.468746,0 -72.325966,-35.468649,0 -72.326335,-35.468313,0 -72.326255,-35.467434,0 -72.326795,-35.467089,0 -72.327686,-35.466956,0 -72.328864,-35.466143,0 -72.329016,-35.465777,0 -72.329221,-35.465680,0 -72.329629,-35.464633,0 -72.329740,-35.463630,0 -72.330147,-35.463079,0 -72.331085,-35.462451,0 -72.331379,-35.462012,0 -72.332008,-35.461797,0 -72.332702,-35.461978,0 -72.333142,-35.461835,0 -72.333667,-35.461019,0 -72.333990,-35.461103,0 -72.335457,-35.460945,0 -72.336294,-35.460543,0 -72.336625,-35.459940,0 -72.336593,-35.459506,0 -72.336280,-35.459105,0 -72.336497,-35.458639,0 -72.336842,-35.458570,0 -72.337242,-35.458197,0 -72.337741,-35.458183,0 -72.338199,-35.457964,0 -72.338205,-35.457290,0 -72.338668,-35.456931,0 -72.338648,-35.456600,0 -72.339790,-35.455913,0 -72.340232,-35.455248,0 -72.340628,-35.455015,0 -72.340445,-35.454438,0 -72.340546,-35.453728,0 -72.340387,-35.453368,0 -72.340039,-35.453055,0 -72.340006,-35.452660,0 -72.339305,-35.452225,0 -72.338405,-35.451945,0 -72.338817,-35.451450,0 -72.338957,-35.450996,0 -72.339623,-35.450590,0 -72.340081,-35.449913,0 -72.340002,-35.449479,0 -72.340151,-35.449190,0 -72.339710,-35.448688,0 -72.340191,-35.448440,0 -72.340360,-35.448049,0 -72.339820,-35.447203,0 -72.340568,-35.447405,0 -72.340947,-35.447210,0 -72.341263,-35.447535,0 -72.342174,-35.447720,0 -72.342535,-35.447614,0 -72.343255,-35.446993,0 -72.343397,-35.446462,0 -72.343218,-35.446216,0 -72.343327,-35.445761,0 -72.342985,-35.444812,0 -72.343005,-35.444189,0 -72.343147,-35.443657,0 -72.343545,-35.443373,0 -72.340798,-35.440083,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
       </Placemark>
       <Placemark>
-        <name>Estación Experimental Dr. Justo Pastor León — U. de Chile (392 ha, Vecino Este)</name>
+        <name>Estación Experimental Dr. Justo Pastor León — U. de Chile (392 ha, referencia esquemática)</name>
         <styleUrl>#uchile</styleUrl>
         <Polygon><outerBoundaryIs><LinearRing><coordinates>-72.307500,-35.446600,0 -72.301900,-35.440100,0 -72.295000,-35.438200,0 -72.288800,-35.442600,0 -72.289600,-35.448800,0 -72.296200,-35.456200,0 -72.302400,-35.456800,0 -72.304400,-35.450600,0 -72.307500,-35.446600,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
       </Placemark>
     </Folder>
     <Folder>
-      <name>7 Aerogeneradores Óptimos Dentro de ROL 443-6 (140 m)</name>
+      <name>Posiciones Eólicas Conceptuales (7 × 140 m)</name>
       <Placemark>
-        <name>WTG-SE1 (Z2 Meseta SE N.° 1 (585 m))</name>
-        <description>140 m hub-height utility wind turbine strictly inside official ROL 443-6</description>
+        <name>WTG-SE1 — Meseta SE · Ref. 1 (585 m)</name>
+        <description>Posición eólica referencial conceptual (140 m) dentro de ROL 443-6; sujeta a microemplazamiento y medición en terreno.</description>
         <Point><coordinates>-72.306933,-35.465176,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>WTG-SE2 (Z2 Meseta SE Norte (576 m))</name>
-        <description>140 m hub-height utility wind turbine strictly inside official ROL 443-6</description>
+        <name>WTG-SE2 — Meseta SE Norte · Ref. 2 (570 m)</name>
+        <description>Posición eólica referencial conceptual (140 m) dentro de ROL 443-6; sujeta a microemplazamiento y medición en terreno.</description>
         <Point><coordinates>-72.304950,-35.460950,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>WTG-SE3 (Z2 Meseta SE Este (578 m))</name>
-        <description>140 m hub-height utility wind turbine strictly inside official ROL 443-6</description>
+        <name>WTG-SE3 — Meseta SE Este · Ref. 3 (578 m)</name>
+        <description>Posición eólica referencial conceptual (140 m) dentro de ROL 443-6; sujeta a microemplazamiento y medición en terreno.</description>
         <Point><coordinates>-72.304300,-35.464350,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>WTG-SE4 (Z2 Meseta SE Sur (564 m))</name>
-        <description>140 m hub-height utility wind turbine strictly inside official ROL 443-6</description>
+        <name>WTG-SE4 — Meseta SE Sur · Ref. 4 (553 m)</name>
+        <description>Posición eólica referencial conceptual (140 m) dentro de ROL 443-6; sujeta a microemplazamiento y medición en terreno.</description>
         <Point><coordinates>-72.306800,-35.468250,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>WTG-Z1A (Z1 Filo Central PK-05 (542 m))</name>
-        <description>140 m hub-height utility wind turbine strictly inside official ROL 443-6</description>
+        <name>WTG-Z1A — Filo Central · Ref. 5 (542 m)</name>
+        <description>Posición eólica referencial conceptual (140 m) dentro de ROL 443-6; sujeta a microemplazamiento y medición en terreno.</description>
         <Point><coordinates>-72.324800,-35.458400,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>WTG-Z1B (Z1 Filo Central PK-08 (537 m))</name>
-        <description>140 m hub-height utility wind turbine strictly inside official ROL 443-6</description>
+        <name>WTG-Z1B — Filo Central · Ref. 6 (537 m)</name>
+        <description>Posición eólica referencial conceptual (140 m) dentro de ROL 443-6; sujeta a microemplazamiento y medición en terreno.</description>
         <Point><coordinates>-72.317867,-35.461365,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>WTG-Z1C (Z1 Filo Sur (547 m))</name>
-        <description>140 m hub-height utility wind turbine strictly inside official ROL 443-6</description>
+        <name>WTG-Z1C — Filo Central Sur · Ref. 7 (547 m)</name>
+        <description>Posición eólica referencial conceptual (140 m) dentro de ROL 443-6; sujeta a microemplazamiento y medición en terreno.</description>
         <Point><coordinates>-72.316533,-35.465812,0</coordinates></Point>
       </Placemark>
     </Folder>
     <Folder>
-      <name>12 Pines Verificados (ROL 443-6)</name>
+      <name>Puntos de Referencia (12)</name>
       <Placemark>
-        <name>PIN-01 — Casco de Fundo Pantanillos (SC 2.10 ha / HER-01)</name>
-        <description>[LIT-SURVEY] + [OBS-SAT] | CONFIRMED INSIDE official ROL 443-6 (Sector Construcciones y Huertos 'SC': 2.10 ha, 355 m ASL). Historic 6-structure León family courtyard compound directly south of EUG-199001 (3.77 ha) and the paved Ruta L-30-M entrance.</description>
+        <name>PIN-01 — Pantanillos Estate Casco</name>
+        <description>[LIT-SURVEY] + [OBS-SAT] + [CALC-DEM] | Buildings and orchards zone (SC, 2.10 ha; ~355 m ASL) inside ROL 443-6. Comprises the six historic León family structures around the central courtyard, directly south of the 1990 eucalyptus stand and the paved Ruta L-30-M entrance.</description>
         <Point><coordinates>-72.333293,-35.443841,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>PIN-02 — Rank #1 On-Estate Wind Summit — SE High Plateau (584.7 m ASL, Inside ROL 443-6!)</name>
-        <description>[LIT-SURVEY] + [CALC-DEM] + [CALC-ERA5] | NEW TOP DISCOVERY INSIDE official ROL 443-6 (584.7 m ASL, flat 1.1 deg summit, 463 m inside property line, stands PI-201902/PI-201301). ~42 m higher than PK-05 with strongest hub-height wind speed (&gt;7.2–8.4 m/s @ 140 m), hosting 4 utility-scale 140 m turbines (WTG-SE1..SE4) completely clear of LAT and Qb canyons.</description>
+        <name>PIN-02 — Southeast Plateau Summit (585 m)</name>
+        <description>[LIT-SURVEY] + [CALC-DEM] + [CALC-ERA5] + [HYP-FIELD] | Highest elevation on the estate (584.7 m ASL, 1.1° local slope), ~401 m inside the eastern boundary in stand PI-201902. Preliminary ERA5/DEM screening estimates ~6.2–7.1 m/s at 140 m hub height (met-mast or LiDAR campaign required); conceptual anchor for the SE wind cluster &gt;1.6 km south of the LAT corridor.</description>
         <Point><coordinates>-72.306933,-35.465176,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>PIN-03 — SE Wind Ridge North Shoulder — WTG-SE2 (576 m ASL, Inside ROL 443-6)</name>
-        <description>[LIT-SURVEY] + [CALC-DEM] | CONFIRMED INSIDE official ROL 443-6 (576 m ASL, gentle crest in stand PI-201902, 130+ m west of eastern border). Forms the northern anchor of the high-yield SE plateau wind cluster orthogonal to the dominant SSE wind corridor.</description>
+        <name>PIN-03 — Southeast Plateau North Shoulder (570 m)</name>
+        <description>[LIT-SURVEY] + [CALC-DEM] + [HYP-FIELD] | Elevated shoulder at 570.2 m ASL (8.4° slope) in stand PI-201902, ~163 m west of the eastern boundary of ROL 443-6. Northern reference position of the conceptual SE wind cluster; border proximity (&lt;1.0× tip height) and local grading require review during micro-siting.</description>
         <Point><coordinates>-72.304950,-35.460950,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>PIN-04 — Central Wind Spine Z1 — PK-05 to PK-08 &amp; 547 m South Spur (Inside ROL 443-6)</name>
-        <description>[LIT-SURVEY] + [CALC-DEM] + [CALC-ERA5] | CONFIRMED INSIDE official ROL 443-6 (PK-05 at 542.1 m, PK-08 at 537.0 m, south spur at 546.8 m; 530–827 m inside property lines). Secondary 3-turbine wind corridor (WTG-Z1A..Z1C) complementing the 585 m SE plateau for ~7x6.6 MW (~46.2 MW) total on-estate potential.</description>
+        <name>PIN-04 — Central Wind Ridge (537–547 m)</name>
+        <description>[LIT-SURVEY] + [CALC-DEM] + [CALC-ERA5] + [HYP-FIELD] | Interior ridgeline spanning 537.0–546.8 m ASL across stands PI-200701, PI-200601, and PI-201301, 463–806 m inside property boundaries. Together with the SE plateau, the seven 140 m conceptual positions define a preliminary ~33–46 MW screening envelope subject to wake spacing, wind measurement, and SEIA review.</description>
         <Point><coordinates>-72.324800,-35.458400,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>PIN-05 — Parque Eólico El Guanaco SEIA Reference Center (CAD-04, Inside ROL 443-6)</name>
-        <description>[LIT-SEIA] + [LIT-SURVEY] + [OBS-SAT] | CONFIRMED INSIDE official ROL 443-6 (427 m ASL, stand PI-201701 / 33.3 ha). Published SEIA centroid of Atlas Energía SpA RCA 20240700182/2024; satellite imagery confirms uninterrupted pine plantation with 0 civil works built — verify CBR lease/easement status.</description>
+        <name>PIN-05 — SEIA Reference — El Guanaco Wind Farm</name>
+        <description>[LIT-SEIA] + [LIT-SURVEY] + [OBS-SAT] + [HYP-FIELD] | Published administrative SEIA reference centroid for Parque Eólico El Guanaco (Atlas Energía SpA, RCA 20240700182/2024) at 427.5 m ASL in stand PI-201701 (33.3 ha sub-stand / 46.82 ha total). Archive satellite imagery shows uninterrupted pine plantation with no wind civil works constructed; verify RCA turbine coordinates and CBR title records.</description>
         <Point><coordinates>-72.334400,-35.455000,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>PIN-06 — Official High-Voltage Corridor 'LAT' (7.48 ha) Along Ruta L-30-M</name>
-        <description>[LIT-SURVEY] + [OBS-SAT] | CONFIRMED IN OFFICIAL CMPC 2023 MAP: 'LAT — Faja Línea Eléctrica Alta Tensión' totaling 7.48 ha cutting WNW–ESE right beside paved Ruta L-30-M between the northern lobe (~150 ha) and the main southern body (~858 ha). Potential grid-tie proximity while keeping all 7 wind turbines &gt;1.2 km south.</description>
+        <name>PIN-06 — High-Voltage Corridor (LAT · 7.48 ha)</name>
+        <description>[LIT-SURVEY] + [OBS-SAT] + [HYP-FIELD] | High-voltage LAT easement totaling 7.48 ha in the 2023 CMPC survey, running WNW–ESE beside paved Ruta L-30-M between the northern lobe (~140 ha) and southern body (~868 ha). All seven conceptual wind positions lie &gt;1.5 km south; voltage, concessionaire, easement width (DFL 4/2006), and CEN interconnection feasibility require verification.</description>
         <Point><coordinates>-72.320450,-35.444650,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>PIN-07 — Tranque Pantanillos Perennial Reservoir (POND-01, Northern L-30-M Margin)</name>
-        <description>[OBS-SAT] + [LIT-SURVEY] | CONFIRMED AT NW MARGIN OF NORTHERN LOBE (429 m N of Casco, immediately north of paved Ruta L-30-M beside stand PI-201901). Perennial ~105x32 m standing-water reservoir (est. 3,000–5,000 m3 [HYP-FIELD]); Tier-1 helicopter dip-site &amp; fire-truck drafting anchor covering the estate.</description>
+        <name>PIN-07 — Pantanillos Reservoir</name>
+        <description>[OBS-SAT] + [LIT-SURVEY] + [HYP-FIELD] | Perennial reservoir (~105 × 32 m; est. 3,000–5,000 m³ pending bathymetry) located 429 m north of the casco on the NW perimeter margin of the northern lobe beside Ruta L-30-M (not tabulated as Lg in CMPC 2023; verify title boundary and DGA water rights). Its 1.5 km helicopter reference ring covers ~33% of ROL 443-6 (northern lobe and casco).</description>
         <Point><coordinates>-72.332800,-35.440000,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>PIN-08 — Historic Eucalyptus Stand EUG-199001 (3.77 ha, Planted 1990)</name>
-        <description>[LIT-SURVEY] + [OBS-SAT] | CONFIRMED INSIDE official ROL 443-6 (3.77 ha, planted 1990 — the ONLY Eucalyptus globulus block on the entire 1,008.46 ha estate, contrasting with 817.06 ha of Pinus radiata). Sits immediately behind the Casco (SC 2.10 ha) and pasture VG (9.6 ha), validating sub-3 m UTM georeferencing.</description>
+        <name>PIN-08 — 1990 Eucalyptus Stand (3.77 ha)</name>
+        <description>[LIT-SURVEY] + [OBS-SAT] | Stand EUG-199001 (3.77 ha, planted 1990), the sole Eucalyptus globulus stand on the 1,008.46 ha estate alongside 817.06 ha of Pinus radiata across 19 stands. Located directly north of the casco (SC, 2.10 ha) and adjacent to the 9.8 ha western pasture polygon (VG total 13.03 ha).</description>
         <Point><coordinates>-72.333593,-35.442091,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>PIN-09 — Official Watershed Protection Network 'Qb' (124.78 ha) &amp; Upper Purapel (ECO-02)</name>
-        <description>[LIT-SURVEY] + [OBS-SAT] | CONFIRMED INSIDE official ROL 443-6: CMPC officially designates 124.78 ha (12.4% of the estate!) as 'Qb — Protección de Cuencas y Cursos de Agua' (including 41.3 ha SW, 29.9 ha central, 16.2 ha N, and 14.2 ha E native ravines). Forms the legal backbone for Ley 20.283 Art. 17 riparian protection and native Bosque Maulino conservation.</description>
-        <Point><coordinates>-72.326000,-35.452500,0</coordinates></Point>
+        <name>PIN-09 — Watershed Protection Network (Qb · 124.78 ha)</name>
+        <description>[LIT-SURVEY] + [OBS-SAT] + [HYP-FIELD] | CMPC 2023 designates 124.78 ha (12.4% of ROL 443-6) as Qb watershed protection (including 41.3 ha SW, 29.9 ha central, 16.2 ha N, and 14.2 ha E ravines). Broadleaf riparian vegetation follows canyon bottoms (species composition subject to CONAF botanical inventory), aligning with Law 20.283 Art. 17 / D.S. 82/2010 and DGA PAS 156 for channel crossings.</description>
+        <Point><coordinates>-72.318783,-35.454993,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>PIN-10 — Steepest On-Estate Maicillo Gully Scarp (41.3 deg, Inside ROL 443-6)</name>
-        <description>[CALC-DEM] + [LIT-SURVEY] | CONFIRMED INSIDE official ROL 443-6 (451 m ASL, 41.3 deg maximum on-estate slope draining into the 41.3 ha SW Qb canyon; companion 36.9 deg scarp 650 m SSE). Replaces earlier western off-property ERO-03 as the #1 internal maicillo erosion hazard during 118 mm/24h winter storms.</description>
+        <name>PIN-10 — Maicillo Slope Scarp (41.3°)</name>
+        <description>[CALC-DEM] + [LIT-SURVEY] + [CALC-ERA5] + [HYP-FIELD] | Steepest DEM-derived internal slope inside ROL 443-6 (41.3° at 451.2 m ASL; secondary 36.9° flank 751 m SSE), bordering the 41.3 ha SW Qb ravine. Indicates high potential susceptibility to rill/gully erosion in weathered granitic maicillo during intense storms (2021–2025 ERA5 max 117.8 mm/24 h) if vegetation is disturbed; field check recommended.</description>
         <Point><coordinates>-72.320800,-35.465600,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>PIN-11 — Neighboring New 2x66 kV Pylons TWR-N3/N4 (OUTSIDE ROL 443-6 — 542 m North!)</name>
-        <description>[OBS-SAT] + [LIT-SURVEY] | KEY LEGAL CORRECTION: Overlaying official ROL 443-6 proves that newly built 2x66 kV steel towers TWR-N1..N4 (DE 104-168/2025) sit 506–1,043 m NORTH OUTSIDE Fundo Pantanillos on neighboring parcels — freeing ROL 443-6's northern lobe from their 330 m turbine fall-zone!</description>
+        <name>PIN-11 — Neighboring 2×66 kV Line (North)</name>
+        <description>[OBS-SAT] + [LIT-SURVEY] + [LIT-SEIA] + [HYP-FIELD] | Steel lattice transmission pylons (consistent with the 2×66 kV Nueva Nirivilo–Constitución corridor, DE 104–168/2025) located ~545–1,045 m north of the CMPC ROL 443-6 perimeter on neighboring parcels (visible towers at ~545 m N and ~588 m NE), outside a ~330 m reference setback from the estate's northern edge.</description>
         <Point><coordinates>-72.317200,-35.430650,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>PIN-12 — Estación Experimental Dr. Justo Pastor León — U. de Chile (392 ha East Neighbor)</name>
-        <description>[LIT-SURVEY] + [OBS-SAT] | EXTERNAL EASTERN NEIGHBOR (392 ha donated by the León family to Universidad de Chile in 1978). Directly borders official ROL 443-6 along the eastern creek and PI-201801/PI-201802/PI-201902 perimeter.</description>
+        <name>PIN-12 — U. de Chile Experimental Station (392 ha)</name>
+        <description>[LIT-SURVEY] + [OBS-SAT] | Dr. Justo Pastor León Experimental Station (392 ha), eastern neighboring estate donated by the León family to Universidad de Chile in 1978. Borders ROL 443-6 along the eastern creek and stands PI-201801, PI-201802, and PI-201902 (hatched polygon is a schematic reference).</description>
         <Point><coordinates>-72.294167,-35.445688,0</coordinates></Point>
       </Placemark>
     </Folder>

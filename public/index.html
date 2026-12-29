@@ -2,22 +2,22 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Fundo Pantanillos — Gemelo Digital 3D Familiar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Fundo Pantanillos · Mapa 3D (ROL SII 443-6)</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1120'/%3E%3Cpath d='M5 24 L13 10 L19 18 L23 13 L27 24 Z' fill='%2338bdf8'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="/styles.css?v=rol443-v2" />
+  <link rel="stylesheet" href="/styles.css?v=rol443-v4" />
 </head>
 <body>
   <!-- 1. Private Family Portal Sign-In Gate -->
   <section id="authGate" class="gate-screen">
     <div class="gate-card">
-      <div class="gate-badge">Acceso Privado Familiar · ROL SII 443-6</div>
-      <h1>Fundo Pantanillos — Gemelo Digital 3D</h1>
-      <p>Recorrido 3D interactivo oficial de Fundo Pantanillos (<strong>1,008.46 ha</strong> · Sucesión Aníbal León E.): plano oficial de rodales CMPC, viento en vivo en la meseta SE (585 m), faja LAT, geología, agua y 124.78 ha de cuencas nativas.</p>
+      <div class="gate-badge">Acceso Restringido · ROL SII 443-6</div>
+      <h1>Fundo Pantanillos — Mapa 3D</h1>
+      <p>Plataforma técnica y familiar de Fundo Pantanillos (<strong>1.008,46 ha</strong> · Constitución, Maule). Integra el plano forestal CMPC (2023), relieve satelital 1:1, modelación eólica a 140 m (ERA5), faja eléctrica LAT, susceptibilidad a erosión y 124,78 ha de protección de cuencas.</p>
       <div class="gate-meta">
-        <div class="gate-stat"><strong>1,008.46 ha</strong><span>ROL 443-6 Oficial</span></div>
-        <div class="gate-stat"><strong>7 Capas HD</strong><span>Rodales + Viento 3D</span></div>
-        <div class="gate-stat"><strong>Guía ES/EN</strong><span>Tour Interactivo</span></div>
+        <div class="gate-stat"><strong>1.008,46 ha</strong><span>ROL SII 443-6</span></div>
+        <div class="gate-stat"><strong>7 Capas</strong><span>Rodales, viento y agua</span></div>
+        <div class="gate-stat"><strong>12 Puntos</strong><span>Referencia predial</span></div>
       </div>
       <button id="googleSignInBtn" class="btn btn-google" type="button">
         <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true">
@@ -30,7 +30,7 @@
       </button>
       <div id="authError" class="error-banner hidden" role="alert"></div>
       <div id="openBrowserWrap" class="hidden">
-        <a id="openBrowserLink" class="open-browser-link" href="#" target="_blank" rel="noopener noreferrer">Abrir en el Navegador para Ingresar ↗</a>
+        <a id="openBrowserLink" class="open-browser-link" href="#" target="_blank" rel="noopener noreferrer">Abrir en el navegador para ingresar ↗</a>
       </div>
     </div>
   </section>
@@ -38,69 +38,82 @@
   <!-- 2. Access Pending Screen (Signed-in Google account not yet invited) -->
   <section id="pendingGate" class="gate-screen hidden">
     <div class="gate-card">
-      <div class="gate-badge" style="color:#fbbf24; border-color:rgba(251,191,36,0.4); background:rgba(251,191,36,0.12);">Aprobación Familiar Requerida</div>
-      <h1>Acceso Restringido a la Familia</h1>
-      <p>Ingresaste como <strong id="pendingEmail" style="color:var(--fg);"></strong>, correo que aún no está en la lista familiar de Fundo Pantanillos. Pídele a Álvaro que agregue tu correo en el panel <strong>Acceso Familia</strong>.</p>
-      <button id="pendingSignOutBtn" class="btn btn-primary" style="width:100%;" type="button">Cambiar Cuenta de Google</button>
+      <div class="gate-badge" style="color:#fbbf24; border-color:rgba(251,191,36,0.4); background:rgba(251,191,36,0.12);">Autorización pendiente</div>
+      <h1>Cuenta sin acceso habilitado</h1>
+      <p>Ingresaste con <strong id="pendingEmail" style="color:var(--fg);"></strong>, correo que aún no figura en la lista autorizada de Fundo Pantanillos. Solicita al administrador que habilite tu cuenta en el panel de acceso.</p>
+      <button id="pendingSignOutBtn" class="btn btn-primary" style="width:100%;" type="button">Cambiar cuenta de Google</button>
     </div>
   </section>
 
-  <!-- 3. Authorized Hyper-Real 3D Digital Twin Application -->
+  <!-- 3. Authorized 3D Estate Map Application -->
   <div id="appShell" class="app-shell hidden">
     <header class="topbar">
       <div class="topbar-left">
-        <button id="toggleSidebarBtn" class="btn btn-sm" type="button">Capas</button>
+        <button id="toggleSidebarBtn" class="btn btn-sm btn-active" type="button" aria-expanded="true">Capas</button>
         <div class="topbar-title">
-          <h1 id="appTitle">Fundo Pantanillos — Gemelo Digital 3D</h1>
-          <p id="appSub">1,008.46 ha · ROL SII 443-6 Oficial · Sucesión Aníbal León E.</p>
+          <h1 id="appTitle">Fundo Pantanillos · Mapa 3D</h1>
+          <p id="appSub">1.008,46 ha · ROL SII 443-6 · Sucesión Aníbal León E.</p>
         </div>
       </div>
       <div class="topbar-right">
-        <button data-cam="overview" class="cam-btn active" type="button">Vista General</button>
-        <button data-cam="sewind" class="cam-btn" type="button">Meseta SE 585m</button>
-        <button data-cam="lat66" class="cam-btn" type="button">Faja LAT y Ruta</button>
-        <button data-cam="casco" class="cam-btn" type="button">Casco y Tranque</button>
-        <button data-cam="eco01" class="cam-btn" type="button">Cuencas Qb</button>
-        <button data-cam="topdown" class="cam-btn" type="button">Vista Aérea</button>
-        <div class="divider-v"></div>
-        <div class="lang-switch" aria-label="Language">
+        <div class="lang-switch" aria-label="Idioma">
           <button data-lang="es" class="lang-btn active" type="button">ES</button>
           <button data-lang="en" class="lang-btn" type="button">EN</button>
         </div>
-        <button id="familyModalBtn" class="btn btn-sm btn-primary hidden" type="button">Acceso Familia</button>
+        <button id="familyModalBtn" class="btn btn-sm btn-primary hidden" type="button">Acceso</button>
         <button id="signOutBtn" class="btn btn-sm" type="button">Salir</button>
       </div>
     </header>
 
-    <div class="stage">
+    <div id="stageEl" class="stage sidebar-open">
       <canvas id="glCanvas"></canvas>
       <div id="pinsLayer"></div>
 
+      <!-- Floating Translucent Camera Dock -->
+      <nav class="cam-dock" aria-label="Vistas 3D">
+        <button data-cam="overview" class="cam-btn active" type="button">Vista general</button>
+        <button data-cam="sewind" class="cam-btn" type="button">Meseta SE</button>
+        <button data-cam="lat66" class="cam-btn" type="button">Faja LAT</button>
+        <button data-cam="casco" class="cam-btn" type="button">Casco y tranque</button>
+        <button data-cam="eco01" class="cam-btn" type="button">Cuencas Qb</button>
+        <button data-cam="topdown" class="cam-btn" type="button">Planta</button>
+      </nav>
+
       <div id="loadingBadge" class="loading-overlay">
         <div class="loading-box">
-          <strong>Cargando Modelo 3D Oficial (ROL 443-6)...</strong>
-          <span>DEM HD + Plano CMPC 1,008.46 ha + Satélite 2048px + Viento en Vivo</span>
+          <strong>Cargando modelo del terreno...</strong>
+          <span>Relieve 1:1, imagen satelital y plano CMPC (ROL 443-6)</span>
         </div>
       </div>
 
-      <!-- Floating Family Guide & Glossary Action Bar (bottom-left above canvas) -->
+      <!-- Subtle First-Visit Opt-In Welcome Invite -->
+      <div id="welcomeToast" class="welcome-toast hidden" role="status">
+        <span id="welcomeToastText">Fundo Pantanillos · ROL SII 443-6 (1.008,46 ha)</span>
+        <button id="welcomeStartBtn" class="btn btn-sm btn-primary" type="button">Iniciar recorrido (6 pasos)</button>
+        <button id="welcomeDismissBtn" class="tour-skip" type="button" aria-label="Cerrar">✕</button>
+      </div>
+
+      <!-- Floating Mini-Legend when sidebar is collapsed on thematic layers -->
+      <div id="floatingLegend" class="floating-legend hidden"></div>
+
+      <!-- Floating Guide & Glossary Action Bar (synced to sidebar state) -->
       <div class="floating-guide-bar">
         <button id="tourOpenBtn" class="guide-pill guide-pill-primary" type="button">
-          <span>▶</span><span id="tourOpenBtnLabel">Guía Familiar</span>
+          <span>▶</span><span id="tourOpenBtnLabel">Recorrido</span>
         </button>
         <button id="glossaryOpenBtn" class="guide-pill" type="button">
-          <span>?</span><span id="glossaryOpenBtnLabel">¿Qué significa?</span>
+          <span>?</span><span id="glossaryOpenBtnLabel">Glosario</span>
         </button>
       </div>
 
-      <!-- 6-Step Interactive Guided Family Tour Card -->
+      <!-- 6-Step Guided Estate Tour Card -->
       <section id="tourCard" class="tour-card hidden" aria-live="polite">
         <div class="tour-top">
           <span id="tourBadge" class="tour-badge">Paso 1 de 6</span>
           <div id="tourDots" class="tour-dots"></div>
-          <button id="tourSkipBtn" class="tour-skip" type="button">Saltar</button>
+          <button id="tourSkipBtn" class="tour-skip" type="button">Cerrar</button>
         </div>
-        <h2 id="tourTitle">Bienvenidos a Fundo Pantanillos (ROL 443-6)</h2>
+        <h2 id="tourTitle">Fundo Pantanillos · ROL SII 443-6</h2>
         <p id="tourBody"></p>
         <div class="tour-actions">
           <button id="tourPrevBtn" class="btn btn-sm" type="button">← Anterior</button>
@@ -111,130 +124,151 @@
       <!-- Left Control Drawer -->
       <aside id="sidebar" class="sidebar">
         <div class="sidebar-mobile-head">
-          <span style="font-size:12px; font-weight:700; color:var(--muted);">CONTROLES 3D</span>
+          <span style="font-size:11.5px; font-weight:700; color:var(--muted); letter-spacing:0.05em;">CAPAS Y CONTROLES</span>
           <button id="closeSidebarBtn" class="btn btn-sm" type="button">✕</button>
         </div>
 
         <div class="sec">
-          <div id="sec1Title" class="sec-title">1. Mapa del Terreno (2048px HD)</div>
+          <div id="sec1Title" class="sec-title">1. Superficie del terreno</div>
           <div id="surfaceBtns" class="surf-grid">
-            <button data-surf="satellite" class="surf-btn active" type="button"><span>Satélite HD Real (2048px)</span><span class="dot" style="background:#34d399;"></span></button>
-            <button data-surf="rodales" class="surf-btn" type="button"><span>Plano Oficial CMPC / Rodales</span><span class="dot" style="background:#84cc16;"></span></button>
-            <button data-surf="cadastre" class="surf-btn" type="button"><span>Deslinde Oficial ROL 443-6</span><span class="dot" style="background:#22d3ee;"></span></button>
-            <button data-surf="wind" class="surf-btn" type="button"><span>Viento en Vivo y Meseta SE</span><span class="dot" style="background:#fbbf24;"></span></button>
-            <button data-surf="geology" class="surf-btn" type="button"><span>Geología y Terrazas (Maicillo)</span><span class="dot" style="background:#c084fc;"></span></button>
-            <button data-surf="erosion" class="surf-btn" type="button"><span>Erosión y Cárcavas (41°)</span><span class="dot" style="background:#f43f5e;"></span></button>
-            <button data-surf="hydrology" class="surf-btn" type="button"><span>Cuencas Qb (125 ha) y Agua</span><span class="dot" style="background:#38bdf8;"></span></button>
+            <button data-surf="satellite" class="surf-btn active" type="button"><span>Satélite</span><span class="dot" style="background:#34d399;"></span></button>
+            <button data-surf="rodales" class="surf-btn" type="button"><span>Plano CMPC / Rodales</span><span class="dot" style="background:#84cc16;"></span></button>
+            <button data-surf="cadastre" class="surf-btn" type="button"><span>Deslinde ROL 443-6</span><span class="dot" style="background:#edc75c;"></span></button>
+            <button data-surf="wind" class="surf-btn" type="button"><span>Viento modelado (140 m)</span><span class="dot" style="background:#f59e0b;"></span></button>
+            <button data-surf="geology" class="surf-btn" type="button"><span>Geología y terrazas</span><span class="dot" style="background:#c084fc;"></span></button>
+            <button data-surf="erosion" class="surf-btn" type="button"><span>Pendiente y erosión</span><span class="dot" style="background:#f43f5e;"></span></button>
+            <button data-surf="hydrology" class="surf-btn" type="button"><span>Cuencas Qb y agua</span><span class="dot" style="background:#38bdf8;"></span></button>
           </div>
+          <div id="layerLegend" class="legend-box"></div>
         </div>
 
-        <div class="sec">
-          <div id="sec2Title" class="sec-title">2. Elementos y Animaciones 3D</div>
+        <details class="sec sec-acc" open>
+          <summary id="sec2Title">2. Capas 3D</summary>
           <div class="chk-list">
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#fbbf24;"></span><span data-i18n-toggle="boundaries">Deslinde Oficial ROL 443-6 (1,008 ha)</span></span><input type="checkbox" data-layer="boundaries" checked class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#f1f5f9;"></span><span data-i18n-toggle="turbines">7 Aerogeneradores 140 m (SE + Z1)</span></span><input type="checkbox" data-layer="turbines" checked class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#f59e0b;"></span><span data-i18n-toggle="windFlow">Animación de Viento y Estelas</span></span><input type="checkbox" data-layer="windFlow" checked class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#94a3b8;"></span><span data-i18n-toggle="grid66">Faja LAT Oficial y Torres Vecinas</span></span><input type="checkbox" data-layer="grid66" checked class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#e879f9;"></span><span data-i18n-toggle="geology">Fallas Geológicas 3D</span></span><input type="checkbox" data-layer="geology" class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#38bdf8;"></span><span data-i18n-toggle="erosion">Tranque POND-01 y Escarpes 41°</span></span><input type="checkbox" data-layer="erosion" checked class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#34d399;"></span><span data-i18n-toggle="eco">Casco (SC 2.1 ha) y Quebradas Qb</span></span><input type="checkbox" data-layer="eco" checked class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#fde047;"></span><span data-i18n-toggle="pins">12 Pines Oficiales Verificados</span></span><input type="checkbox" data-layer="pins" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#edc75c;"></span><span data-i18n-toggle="boundaries">Deslinde ROL 443-6 (1.008,46 ha)</span></span><input type="checkbox" data-layer="boundaries" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#f1f5f9;"></span><span data-i18n-toggle="turbines">Posiciones eólicas ref. (7 × 140 m)</span></span><input type="checkbox" data-layer="turbines" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#f59e0b;"></span><span data-i18n-toggle="windFlow">Flujo de viento (ERA5)</span></span><input type="checkbox" data-layer="windFlow" class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#94a3b8;"></span><span data-i18n-toggle="grid66">Faja LAT y línea 2×66 kV vecina</span></span><input type="checkbox" data-layer="grid66" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#c084fc;"></span><span data-i18n-toggle="geology">Lineamientos estructurales</span></span><input type="checkbox" data-layer="geology" class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#38bdf8;"></span><span data-i18n-toggle="erosion">Tranque y escarpes (37°–41°)</span></span><input type="checkbox" data-layer="erosion" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#34d399;"></span><span data-i18n-toggle="eco">Casco (SC) y quebradas Qb</span></span><input type="checkbox" data-layer="eco" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#fde047;"></span><span data-i18n-toggle="pins">Puntos de referencia (12)</span></span><input type="checkbox" data-layer="pins" checked class="layer-chk" /></label>
           </div>
-        </div>
+        </details>
 
-        <div class="sec">
-          <div id="sec3Title" class="sec-title">3. Sol, Relieve y Contornos</div>
+        <details class="sec sec-acc">
+          <summary id="sec3Title">3. Iluminación y relieve</summary>
           <div class="light-grid">
             <button data-light="golden" class="light-btn active" type="button">Atardecer</button>
             <button data-light="morning" class="light-btn" type="button">Mañana</button>
             <button data-light="midday" class="light-btn" type="button">Mediodía</button>
           </div>
           <label class="slider-row">
-            <div class="slider-head"><span id="lblSunElev">Altura del Sol</span><span id="sunElevReadout" class="mono">20°</span></div>
-            <input id="sunElevSlider" type="range" min="8" max="75" step="1" value="20" />
+            <div class="slider-head"><span id="lblSunElev">Altura solar</span><span id="sunElevReadout" class="mono">16°</span></div>
+            <input id="sunElevSlider" type="range" min="8" max="75" step="1" value="16" />
           </label>
           <label class="slider-row">
-            <div class="slider-head"><span id="lblSunAzim">Dirección del Sol</span><span id="sunAzimReadout" class="mono">298°</span></div>
-            <input id="sunAzimSlider" type="range" min="0" max="360" step="2" value="298" />
+            <div class="slider-head"><span id="lblSunAzim">Dirección solar</span><span id="sunAzimReadout" class="mono">302°</span></div>
+            <input id="sunAzimSlider" type="range" min="0" max="360" step="2" value="302" />
           </label>
           <label class="slider-row">
-            <div class="slider-head"><span id="lblExag">Relieve Vertical</span><span id="exagReadout" class="mono">1.0×</span></div>
+            <div class="slider-head"><span id="lblExag">Relieve vertical</span><span id="exagReadout" class="mono">1.0×</span></div>
             <input id="exagSlider" type="range" min="1.0" max="3.5" step="0.1" value="1.0" />
           </label>
           <label class="chk-row" style="font-size:12px; color:var(--muted); margin-bottom:6px;">
-            <span id="lblContours">Curvas de Nivel (10m / 50m)</span>
+            <span id="lblContours">Curvas de nivel (10 m / 50 m)</span>
             <input id="contoursChk" type="checkbox" />
           </label>
-          <label class="chk-row" style="font-size:12px; color:var(--muted);">
-            <span id="lblAutoOrbit">Órbita Automática</span>
+          <label class="chk-row" style="font-size:12px; color:var(--muted); margin-bottom:8px;">
+            <span id="lblAutoOrbit">Rotación automática</span>
             <input id="autoOrbitChk" type="checkbox" />
           </label>
-          <div id="layerLegend" class="legend-box"></div>
-        </div>
+          <button id="resetVisualBtn" class="btn btn-sm" style="width:100%;" type="button">Restablecer vista</button>
+        </details>
 
         <div id="helpNote" class="help-note"></div>
       </aside>
 
       <!-- Right Pin Inspector (Bottom Sheet on Mobile) -->
-      <aside id="inspector" class="inspector hidden">
+      <aside id="inspector" class="inspector hidden" aria-live="polite">
         <div class="insp-head">
-          <div>
+          <div style="min-width:0;">
             <div class="insp-tags">
-              <span id="inspId" class="insp-id"></span>
-              <span id="inspTier" class="insp-tier"></span>
+              <span id="inspCat" class="insp-cat"></span>
+              <span id="inspStatus" class="insp-status inside">ROL 443-6</span>
             </div>
             <h2 id="inspName"></h2>
           </div>
-          <button id="closeInspector" class="btn btn-sm" type="button">✕</button>
+          <button id="closeInspector" class="btn btn-sm" type="button" aria-label="Cerrar">✕</button>
         </div>
+        <div id="inspKpis" class="insp-kpis"></div>
         <div id="inspMeta" class="insp-meta"></div>
         <p id="inspSummary" class="insp-summary"></p>
+        <div id="inspTiers" class="insp-tier-row"></div>
         <div class="insp-actions">
-          <a id="inspMaps" class="btn btn-primary btn-sm" href="#" target="_blank" rel="noopener">Google Maps ↗</a>
-          <button id="inspCopy" class="btn btn-sm" type="button">Copiar Coord.</button>
+          <a id="inspMaps" class="btn btn-primary btn-sm" href="#" target="_blank" rel="noopener">Abrir en Google Maps ↗</a>
+          <button id="inspCopy" class="btn btn-sm" type="button">Copiar coord.</button>
+        </div>
+        <div class="insp-stepper">
+          <button id="inspPrev" class="btn btn-sm" type="button">← Anterior</button>
+          <span id="inspCounter" class="mono">1 / 12</span>
+          <button id="inspNext" class="btn btn-sm" type="button">Siguiente →</button>
         </div>
       </aside>
 
+      <!-- Bottom-Right Navigation Mini-Rail (Live Compass + Zoom + Reset) -->
+      <div class="nav-rail" aria-label="Controles de cámara">
+        <button id="compassBtn" class="rail-btn" type="button" title="Orientar al Norte">
+          <svg id="compassNeedle" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+            <polygon points="12,3 15.5,12 12,10.5 8.5,12" fill="#f43f5e"/>
+            <polygon points="12,21 15.5,12 12,13.5 8.5,12" fill="#94a3b8"/>
+          </svg>
+        </button>
+        <button id="zoomInBtn" class="rail-btn" type="button" title="Acercar">+</button>
+        <button id="zoomOutBtn" class="rail-btn" type="button" title="Alejar">−</button>
+        <button id="resetViewBtn" class="rail-btn" type="button" title="Vista general">⌂</button>
+      </div>
+
       <!-- Bottom-Right Live Telemetry HUD -->
       <div class="hud">
-        <span>N ↑</span>
-        <span id="hudProbe" class="hud-probe">271–587 m</span>
-        <span id="hudMode">Satélite HD</span>
+        <span id="hudProbe" class="hud-probe">271–587 m s.n.m.</span>
+        <span class="hud-sep">·</span>
+        <span id="hudMode">Satélite</span>
       </div>
     </div>
   </div>
 
-  <!-- 4. Plain-Language Family Glossary Modal -->
-  <div id="glossaryModal" class="modal-backdrop hidden">
+  <!-- 4. Glossary & Data Provenance Modal -->
+  <div id="glossaryModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="glossaryTitle">
     <div class="modal-card modal-wide">
       <div class="modal-head">
-        <h2 id="glossaryTitle">¿Qué significa cada capa y símbolo?</h2>
-        <button id="closeGlossaryBtn" class="btn btn-sm" type="button">✕</button>
+        <h2 id="glossaryTitle">Glosario y fuentes de información</h2>
+        <button id="closeGlossaryBtn" class="btn btn-sm" type="button" aria-label="Cerrar">✕</button>
       </div>
       <div id="glossaryBody"></div>
     </div>
   </div>
 
   <!-- 5. Admin-Only Family Access Manager Modal -->
-  <div id="familyModal" class="modal-backdrop hidden">
+  <div id="familyModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="familyModalTitle">
     <div class="modal-card">
       <div class="modal-head">
-        <h2 id="familyModalTitle">Lista de Acceso Familiar</h2>
-        <button id="closeFamilyModal" class="btn btn-sm" type="button">✕</button>
+        <h2 id="familyModalTitle">Lista de acceso autorizado</h2>
+        <button id="closeFamilyModal" class="btn btn-sm" type="button" aria-label="Cerrar">✕</button>
       </div>
       <p id="familyModalDesc" style="margin:0 0 12px; font-size:12.5px; color:var(--muted); line-height:1.45;">
-        Solo las cuentas de Google listadas aquí pueden abrir el modelo 3D y los datos del Fundo Pantanillos.
+        Solo las cuentas de Google registradas aquí pueden acceder al mapa 3D y los antecedentes prediales de Fundo Pantanillos (ROL SII 443-6).
       </p>
       <form id="addFamilyForm" class="form-row">
-        <input id="newMemberEmail" class="input" type="email" required maxlength="254" placeholder="familiar@gmail.com" />
-        <input id="newMemberName" class="input" type="text" maxlength="80" placeholder="Nombre / relación (ej. Papá, Hermana)" />
-        <button id="addMemberBtn" class="btn btn-primary" type="submit">Agregar Familiar</button>
+        <input id="newMemberEmail" class="input" type="email" required maxlength="254" placeholder="correo@gmail.com" />
+        <input id="newMemberName" class="input" type="text" maxlength="80" placeholder="Nombre o relación (opcional)" />
+        <button id="addMemberBtn" class="btn btn-primary" type="submit">Agregar cuenta</button>
       </form>
       <div id="familyModalErr" class="error-banner hidden" role="alert"></div>
       <div id="familyList" class="member-list"></div>
     </div>
   </div>
 
-  <script type="module" src="/dist/portal.js?v=rol443-v3"></script>
+  <script type="module" src="/dist/portal.js?v=rol443-v4"></script>
 </body>
 </html>

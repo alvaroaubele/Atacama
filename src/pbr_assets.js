@@ -168,8 +168,15 @@ export function buildAllHyperRealAssets(gl) {
   // 1. HYPER-REAL 140m 6.6 MW WIND TURBINE ASSEMBLY
   const wtgGravelPad = (() => {
     const g = new GeomBuilder();
-    // Beveled gravel crane hardstand skirted into slope
-    g.addBox(0, -0.009, 0.004, 0.052, 0.0102, 0.038, 0.72, 0.96);
+    // Compact 36x28m crane hardstand with sloped embankment skirt down to -10m for ridge grounding
+    const tw = 0.018, td = 0.014, bw = 0.024, bd = 0.019, yt = 0.0011, yb = -0.010, zc = 0.003;
+    const t0 = [-tw, yt, -td + zc], t1 = [tw, yt, -td + zc], t2 = [tw, yt, td + zc], t3 = [-tw, yt, td + zc];
+    const b0 = [-bw, yb, -bd + zc], b1 = [bw, yb, -bd + zc], b2 = [bw, yb, bd + zc], b3 = [-bw, yb, bd + zc];
+    g.addQuad(t0, t3, t2, t1, [0, 1, 0], [0, 1, 0], [0, 1, 0], [0, 1, 0], 0.96, 0.96, 0.96, 0.96);
+    g.addQuad(b0, b1, t1, t0, null, null, null, null, 0.65, 0.65, 0.90, 0.90);
+    g.addQuad(b1, b2, t2, t1, null, null, null, null, 0.65, 0.65, 0.90, 0.90);
+    g.addQuad(b2, b3, t3, t2, null, null, null, null, 0.65, 0.65, 0.90, 0.90);
+    g.addQuad(b3, b0, t0, t3, null, null, null, null, 0.65, 0.65, 0.90, 0.90);
     return g.build(gl);
   })();
 
@@ -284,19 +291,15 @@ export function buildAllHyperRealAssets(gl) {
 
   const wtgShadowDisc = (() => {
     const g = new GeomBuilder();
-    g.addCylinder(0, 0.0015, 0, 0.018, 0.018, 0.0004, 16, true, false);
-    return g.build(gl);
-  })();
-  const wtgShadowStreak = (() => {
-    const g = new GeomBuilder();
-    g.addQuad([-0.0032, 0.0018, 0.0], [0.0032, 0.0018, 0.0], [0.0018, 0.0018, 1.0], [-0.0018, 0.0018, 1.0], [0, 1, 0], [0, 1, 0], [0, 1, 0], [0, 1, 0]);
+    g.addCylinder(0, 0.0014, 0, 0.022, 0.022, 0.0004, 18, true, false);
     return g.build(gl);
   })();
 
   // 2. HYPER-REAL 38.5m 2x66 kV EIFFEL-WAIST LATTICE PYLON
   const pylonPad = (() => {
     const g = new GeomBuilder();
-    g.addBox(0, -0.006, 0, 0.024, 0.0072, 0.020, 0.72, 0.96);
+    // Compact 15x14m footing pad skirted down to -9m so 18.8 deg hillside towers never hover
+    g.addBox(0, -0.009, 0, 0.015, 0.0102, 0.014, 0.70, 0.96);
     return g.build(gl);
   })();
 
@@ -363,62 +366,73 @@ export function buildAllHyperRealAssets(gl) {
     return g.build(gl);
   })();
 
-  // 3. HYPER-REAL 1:1 METRIC CHILEAN CASCO DE FUNDO (HER-01: ~108x78 m compound)
-  const cascoPad = (() => {
+  // 3. TERRAIN-GROUNDED CHILEAN CASCO DE FUNDO (3 independent sub-assemblies preventing 7.3° slope clipping!)
+  const cascoMainPad = (() => {
     const g = new GeomBuilder();
-    g.addBox(0, -0.0085, 0, 0.108, 0.0098, 0.078, 0.72, 0.96);
+    g.addBox(0.000, -0.0055, -0.009, 0.048, 0.0067, 0.014, 0.72, 0.96);
+    g.addBox(-0.017, -0.0055, 0.011, 0.014, 0.0067, 0.036, 0.72, 0.96);
     return g.build(gl);
   })();
-
-  const cascoAdobe = (() => {
+  const cascoMainAdobe = (() => {
     const g = new GeomBuilder();
-    // Main L-shaped Casa Patronal (4.0m single-story walls)
-    g.addBox(-0.018, 0.0012, -0.017, 0.044, 0.0040, 0.010, 0.76, 1.0);
-    g.addBox(-0.035, 0.0012,  0.004, 0.010, 0.0040, 0.033, 0.76, 1.0);
-    // Caretaker cottage (SW)
-    g.addBox(-0.014, 0.0012,  0.025, 0.018, 0.0034, 0.0095, 0.76, 1.0);
-    // Low adobe patio perimeter wall (South & West)
-    g.addBox( 0.004, 0.0012,  0.034, 0.068, 0.0018, 0.0009, 0.75, 0.95);
-    g.addBox(-0.048, 0.0012,  0.004, 0.0009, 0.0018, 0.058, 0.75, 0.95);
+    g.addBox(0.000, 0.0012, -0.009, 0.044, 0.0040, 0.010, 0.76, 1.0);
+    g.addBox(-0.017, 0.0012, 0.011, 0.010, 0.0040, 0.033, 0.76, 1.0);
     return g.build(gl);
   })();
-
-  const cascoTimber = (() => {
+  const cascoMainTimber = (() => {
     const g = new GeomBuilder();
-    // Recessed shaded corredor backdrop + 14 slender timber veranda posts
-    g.addBox(-0.017, 0.0012, -0.0114, 0.040, 0.0036, 0.0008, 0.45, 0.55);
-    g.addBox(-0.0294, 0.0012, 0.005,  0.0008, 0.0036, 0.028, 0.45, 0.55);
+    g.addBox(0.001, 0.0012, -0.0034, 0.040, 0.0036, 0.0008, 0.45, 0.55);
+    g.addBox(-0.0114, 0.0012, 0.012, 0.0008, 0.0036, 0.028, 0.45, 0.55);
     for (let i = 0; i < 9; i++) {
-      g.addBox(-0.036 + i * 0.0046, 0.0012, -0.0096, 0.00038, 0.0037, 0.00038, 0.6, 0.8);
+      g.addBox(-0.018 + i * 0.0046, 0.0012, -0.0016, 0.00038, 0.0037, 0.00038, 0.6, 0.8);
     }
     for (let i = 0; i < 6; i++) {
-      g.addBox(-0.0276, 0.0012, -0.005 + i * 0.0048, 0.00038, 0.0037, 0.00038, 0.6, 0.8);
+      g.addBox(-0.0096, 0.0012, 0.002 + i * 0.0048, 0.00038, 0.0037, 0.00038, 0.6, 0.8);
     }
-    // Separate weathered timber forestry barn (Galpon) walls East of courtyard
-    g.addBox(0.030, 0.0012, 0.005, 0.014, 0.0056, 0.032, 0.70, 0.95);
     return g.build(gl);
   })();
-
-  const cascoTerracotta = (() => {
+  const cascoMainRoof = (() => {
     const g = new GeomBuilder();
-    // Overhanging weathered Chilean clay-tile roofs covering corredor eaves
-    g.addGableRoof(-0.018, 0.0050, -0.016, 0.048, 0.0024, 0.0145, true, 0.003);
-    g.addGableRoof(-0.034, 0.0050,  0.004, 0.0145, 0.0024, 0.037, false, 0.003);
-    g.addGableRoof(-0.014, 0.0045,  0.025, 0.021, 0.0020, 0.0125, true, 0.002);
+    g.addGableRoof(0.000, 0.0050, -0.008, 0.048, 0.0024, 0.0145, true, 0.003);
+    g.addGableRoof(-0.016, 0.0050, 0.011, 0.0145, 0.0024, 0.037, false, 0.003);
     return g.build(gl);
   })();
 
-  const cascoZincRoof = (() => {
+  const cascoCottagePad = (() => {
     const g = new GeomBuilder();
-    // Weathered galvanized corrugated zinc roof on forestry galpon
-    g.addGableRoof(0.030, 0.0067, 0.005, 0.0168, 0.0026, 0.035, false, 0.0);
+    g.addBox(0, -0.0055, 0, 0.022, 0.0067, 0.013, 0.72, 0.96);
+    return g.build(gl);
+  })();
+  const cascoCottageAdobe = (() => {
+    const g = new GeomBuilder();
+    g.addBox(0, 0.0012, 0, 0.018, 0.0034, 0.0095, 0.76, 1.0);
+    return g.build(gl);
+  })();
+  const cascoCottageRoof = (() => {
+    const g = new GeomBuilder();
+    g.addGableRoof(0, 0.0045, 0, 0.021, 0.0020, 0.0125, true, 0.002);
     return g.build(gl);
   })();
 
-  // 4. HYPER-REAL INSTANCED BOSQUE MAULINO MULTI-LOBE NATIVE CROWN (Vertex-Baked AO)
+  const cascoGalponPad = (() => {
+    const g = new GeomBuilder();
+    g.addBox(0, -0.0055, 0, 0.018, 0.0067, 0.036, 0.72, 0.96);
+    return g.build(gl);
+  })();
+  const cascoGalponTimber = (() => {
+    const g = new GeomBuilder();
+    g.addBox(0, 0.0012, 0, 0.014, 0.0056, 0.032, 0.70, 0.95);
+    return g.build(gl);
+  })();
+  const cascoGalponRoof = (() => {
+    const g = new GeomBuilder();
+    g.addGableRoof(0, 0.0067, 0, 0.0168, 0.0026, 0.035, false, 0.0);
+    return g.build(gl);
+  })();
+
+  // 4. INSTANCED BOSQUE MAULINO MULTI-LOBE NATIVE CROWN (Vertex-Baked AO)
   const maulinoCrown = (() => {
     const g = new GeomBuilder();
-    // Low, irregular, multi-lobed hualo/peumo broadleaf crown hugging steep terrain (zero floating trunks!)
     g.addOrganicLobe( 0.0000, 0.0065,  0.0000, 0.0078, 0.0062, 0.0075, 5, 9, 1.2);
     g.addOrganicLobe( 0.0048, 0.0055, -0.0032, 0.0060, 0.0050, 0.0058, 4, 8, 2.9);
     g.addOrganicLobe(-0.0044, 0.0058,  0.0036, 0.0058, 0.0048, 0.0060, 4, 8, 4.7);
@@ -426,12 +440,11 @@ export function buildAllHyperRealAssets(gl) {
     return g.build(gl);
   })();
 
-  // 5. GROUNDED POND-01 NATURAL FARM RESERVOIR (105x32 m + Earthen Dam Berm + Damp Clay Collar)
+  // 5. GROUNDED TRANQUE PANTANILLOS RESERVOIR (105x32 m + Downslope Dam Berm + Deep Shore Collar)
   const pondRadiusAt = (a) => 1.0 + 0.11 * Math.sin(a * 3.0 + 0.4) + 0.06 * Math.cos(a * 2.0 - 0.5);
   const POND_RX = 0.052, POND_RZ = 0.017;
 
   const pondWater = (() => {
-    // 3 concentric rings with shoreline factor aShore01 (0 edge -> 1 deep center)
     const pos = [], shore = [];
     const segs = 36;
     const rings = [0.0, 0.48, 0.82, 1.0];
@@ -461,42 +474,45 @@ export function buildAllHyperRealAssets(gl) {
     for (let i = 0; i < segs; i++) {
       const a0 = (i / segs) * Math.PI * 2, a1 = ((i + 1) / segs) * Math.PI * 2;
       const m0 = pondRadiusAt(a0), m1 = pondRadiusAt(a1);
-      const in0 = [Math.cos(a0) * POND_RX * m0 * 0.96, -0.0008, Math.sin(a0) * POND_RZ * m0 * 0.96];
-      const in1 = [Math.cos(a1) * POND_RX * m1 * 0.96, -0.0008, Math.sin(a1) * POND_RZ * m1 * 0.96];
-      const out0 = [Math.cos(a0) * POND_RX * m0 * 1.15, 0.0007, Math.sin(a0) * POND_RZ * m0 * 1.15];
-      const out1 = [Math.cos(a1) * POND_RX * m1 * 1.15, 0.0007, Math.sin(a1) * POND_RZ * m1 * 1.15];
-      g.addQuad(in0, out0, out1, in1, null, null, null, null, 0.55, 0.85, 0.85, 0.55);
+      const in0 = [Math.cos(a0) * POND_RX * m0 * 0.96, -0.0005, Math.sin(a0) * POND_RZ * m0 * 0.96];
+      const in1 = [Math.cos(a1) * POND_RX * m1 * 0.96, -0.0005, Math.sin(a1) * POND_RZ * m1 * 0.96];
+      const rim0 = [Math.cos(a0) * POND_RX * m0 * 1.12, 0.0006, Math.sin(a0) * POND_RZ * m0 * 1.12];
+      const rim1 = [Math.cos(a1) * POND_RX * m1 * 1.12, 0.0006, Math.sin(a1) * POND_RZ * m1 * 1.12];
+      const toe0 = [Math.cos(a0) * POND_RX * m0 * 1.32, -0.0150, Math.sin(a0) * POND_RZ * m0 * 1.32];
+      const toe1 = [Math.cos(a1) * POND_RX * m1 * 1.32, -0.0150, Math.sin(a1) * POND_RZ * m1 * 1.32];
+      g.addQuad(in0, rim0, rim1, in1, null, null, null, null, 0.55, 0.85, 0.85, 0.55);
+      g.addQuad(rim0, toe0, toe1, rim1, null, null, null, null, 0.85, 0.55, 0.55, 0.85);
     }
     return g.build(gl);
   })();
 
   const pondDamBerm = (() => {
-    // Earthen embankment dam berm along the north/northeast downslope edge
+    // Earthen embankment dam berm along the DOWNSLOPE southern-west outlet arc (+0.05pi..+1.05pi)
     const g = new GeomBuilder();
-    const segs = 16;
+    const segs = 18;
     for (let i = 0; i < segs; i++) {
-      const a0 = -Math.PI * 0.92 + (i / segs) * Math.PI * 0.85;
-      const a1 = -Math.PI * 0.92 + ((i + 1) / segs) * Math.PI * 0.85;
+      const a0 = Math.PI * 0.05 + (i / segs) * Math.PI * 1.00;
+      const a1 = Math.PI * 0.05 + ((i + 1) / segs) * Math.PI * 1.00;
       const m0 = pondRadiusAt(a0), m1 = pondRadiusAt(a1);
-      const rIn = 1.06, rCrest = 1.16, rToe = 1.32;
+      const rIn = 1.03, rCrest = 1.15, rToe = 1.42;
       const c0 = Math.cos(a0), s0 = Math.sin(a0), c1 = Math.cos(a1), s1 = Math.sin(a1);
       const pI0 = [c0 * POND_RX * m0 * rIn,    0.0005, s0 * POND_RZ * m0 * rIn];
       const pI1 = [c1 * POND_RX * m1 * rIn,    0.0005, s1 * POND_RZ * m1 * rIn];
       const pC0 = [c0 * POND_RX * m0 * rCrest, 0.0026, s0 * POND_RZ * m0 * rCrest];
       const pC1 = [c1 * POND_RX * m1 * rCrest, 0.0026, s1 * POND_RZ * m1 * rCrest];
-      const pT0 = [c0 * POND_RX * m0 * rToe,  -0.0065, s0 * POND_RZ * m0 * rToe];
-      const pT1 = [c1 * POND_RX * m1 * rToe,  -0.0065, s1 * POND_RZ * m1 * rToe];
+      const pT0 = [c0 * POND_RX * m0 * rToe,  -0.0160, s0 * POND_RZ * m0 * rToe];
+      const pT1 = [c1 * POND_RX * m1 * rToe,  -0.0160, s1 * POND_RZ * m1 * rToe];
       g.addQuad(pI0, pC0, pC1, pI1, null, null, null, null, 0.72, 1.0, 1.0, 0.72);
       g.addQuad(pC0, pT0, pT1, pC1, null, null, null, null, 1.0, 0.65, 0.65, 1.0);
     }
     return g.build(gl);
   })();
 
-  // 6. DOWNWIND HELICAL AERODYNAMIC TURBINE WAKE PLUME (NNW expansion cone)
+  // 6. DOWNWIND HELICAL AERODYNAMIC TURBINE NEAR-WAKE PLUME (550 m NNW expansion cone)
   const wtgWakeCone = (() => {
     const pos = [], norm = [], uv = [];
     const rSegs = 18, aSegs = 10;
-    const L = 0.95, R0 = 0.082, R1 = 0.165;
+    const L = 0.55, R0 = 0.080, R1 = 0.135;
     for (let a = 0; a < aSegs; a++) {
       const s0 = a / aSegs, s1 = (a + 1) / aSegs;
       const z0 = -s0 * L, z1 = -s1 * L;
@@ -519,10 +535,10 @@ export function buildAllHyperRealAssets(gl) {
     return { bP, bN, bU, count: pos.length / 3 };
   })();
 
-  // 7. SLIM CADASTRE CORNER SURVEY POST
+  // 7. SLIM CADASTRE CORNER SURVEY POST (9 m x 2 m refined proportion at 1.0x relief)
   const surveyPost = (() => {
     const g = new GeomBuilder();
-    g.addCylinder(0, -0.002, 0, 0.0022, 0.0018, 0.024, 6, true, false);
+    g.addCylinder(0, -0.002, 0, 0.0010, 0.0008, 0.009, 6, true, false);
     return g.build(gl);
   })();
 
@@ -537,17 +553,21 @@ export function buildAllHyperRealAssets(gl) {
     wtgBladeWhite,
     wtgBladeTipRed,
     wtgShadowDisc,
-    wtgShadowStreak,
     pylonPad,
     pylonPiers,
     pylonSteel,
     pylonInsulators,
     aviationBall,
-    cascoPad,
-    cascoAdobe,
-    cascoTimber,
-    cascoTerracotta,
-    cascoZincRoof,
+    cascoMainPad,
+    cascoMainAdobe,
+    cascoMainTimber,
+    cascoMainRoof,
+    cascoCottagePad,
+    cascoCottageAdobe,
+    cascoCottageRoof,
+    cascoGalponPad,
+    cascoGalponTimber,
+    cascoGalponRoof,
     maulinoCrown,
     pondWater,
     pondShoreCollar,
@@ -557,14 +577,14 @@ export function buildAllHyperRealAssets(gl) {
   };
 }
 
-// Seed 115 authentic Bosque Maulino canopy instances inside ECO-01 & ECO-02 ravines
+// Seed 125 authentic coastal native crowns inside official Qb watershed canyons (matched to dark pine basemap)
 export function buildBosqueMaulinoInstances() {
   const palette = [
-    [0.16, 0.30, 0.14],
-    [0.21, 0.33, 0.15],
-    [0.14, 0.25, 0.13],
-    [0.25, 0.34, 0.16],
-    [0.18, 0.28, 0.13],
+    [0.13, 0.24, 0.11],
+    [0.16, 0.26, 0.12],
+    [0.12, 0.22, 0.10],
+    [0.19, 0.28, 0.14],
+    [0.15, 0.24, 0.11],
   ];
   const out = [];
   function seed(cLat, cLon, count, spreadLat, spreadLon, seedOffset) {
@@ -574,20 +594,20 @@ export function buildBosqueMaulinoInstances() {
       const h3 = Math.sin((i + seedOffset) * 37.719) * 43758.5453;
       const r1 = h1 - Math.floor(h1), r2 = h2 - Math.floor(h2), r3 = h3 - Math.floor(h3);
       const ang = r1 * Math.PI * 2;
-      const rad = Math.pow(r2, 0.62); // denser core, softer woodland fringe
+      const rad = Math.pow(r2, 0.62);
       const tint = palette[i % palette.length];
       out.push({
         lat: cLat + Math.cos(ang) * rad * spreadLat,
         lon: cLon + Math.sin(ang) * rad * spreadLon,
-        scale: 0.72 + r3 * 0.68,
+        scale: 0.58 + r3 * 0.52,
         rotY: ang,
         tint,
       });
     }
   }
-  seed(-35.452500, -72.326000, 32, 0.0018, 0.0022, 11);  // ECO-02 Upper Purapel Qb riparian gallery
+  seed(-35.452500, -72.326000, 32, 0.0018, 0.0022, 11);  // Upper Purapel riparian gallery
   seed(-35.455500, -72.317500, 38, 0.0024, 0.0018, 57);  // Central Qb (29.9 ha) native ravine
-  seed(-35.462800, -72.326500, 35, 0.0022, 0.0025, 113); // SW Qb (41.3 ha) native watershed canyon
+  seed(-35.462800, -72.326500, 35, 0.0022, 0.0025, 113); // SW Qb (41.3 ha) watershed canyon
   seed(-35.441800, -72.319200, 20, 0.0016, 0.0016, 179); // North Qb (16.2 ha) ravine near L-30-M
   return out;
 }
