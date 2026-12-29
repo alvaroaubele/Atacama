@@ -1,0 +1,11 @@
+{
+  "apiKey": "AIzaSyBrevbbX4MTJgZl0sVDFW0qLYXOzKmYA1w",
+  "appId": "1:284042604021:web:cc87a6f816e9086fa504bc",
+  "authDomain": "fundo-pantanillos-3d.firebaseapp.com",
+  "messagingSenderId": "284042604021",
+  "projectId": "fundo-pantanillos-3d",
+  "projectNumber": "284042604021",
+  "storageBucket": "fundo-pantanillos-3d.firebasestorage.app",
+  "version": "2",
+  "firestoreDatabaseId": "pantanillos-db"
+}

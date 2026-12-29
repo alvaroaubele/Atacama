@@ -1,0 +1,19 @@
+{
+  "name": "fundo-pantanillos-3d",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Fundo Pantanillos (~1,109 ha) Hyperrealistic Family-Only 3D Digital Twin",
+  "main": "server.js",
+  "scripts": {
+    "build": "esbuild src/portal.js --bundle --format=esm --minify --outfile=public/dist/portal.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "firebase": "^11.6.1",
+    "firebase-admin": "^13.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.2"
+  }
+}

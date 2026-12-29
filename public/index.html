@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Fundo Pantanillos — Private Family 3D Digital Twin</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1120'/%3E%3Cpath d='M5 24 L13 10 L19 18 L23 13 L27 24 Z' fill='%2338bdf8'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- 1. Private Family Portal Sign-In Gate -->
+  <section id="authGate" class="gate-screen">
+    <div class="gate-card">
+      <div class="gate-badge">Private Family Access</div>
+      <h1>Fundo Pantanillos 3D Digital Twin</h1>
+      <p>Interactive high-definition terrain, wind energy, 2×66 kV grid, geology, hydrology, and native forest intelligence portal for authorized family members.</p>
+      <div class="gate-meta">
+        <div class="gate-stat"><strong>~1,109 ha</strong><span>Constitución, Maule</span></div>
+        <div class="gate-stat"><strong>6 Layers</strong><span>2048px HD Satellite</span></div>
+        <div class="gate-stat"><strong>12 Pins</strong><span>Verified Sites</span></div>
+      </div>
+      <button id="googleSignInBtn" class="btn btn-google" type="button">
+        <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true">
+          <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+          <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+          <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+          <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+        </svg>
+        Sign in with Google
+      </button>
+      <div id="authError" class="error-banner hidden" role="alert"></div>
+      <div id="openBrowserWrap" class="hidden">
+        <a id="openBrowserLink" class="open-browser-link" href="#" target="_blank" rel="noopener noreferrer">Open in Browser to Sign In ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Access Pending Screen (Signed-in Google account not yet invited) -->
+  <section id="pendingGate" class="gate-screen hidden">
+    <div class="gate-card">
+      <div class="gate-badge" style="color:#fbbf24; border-color:rgba(251,191,36,0.4); background:rgba(251,191,36,0.12);">Family Approval Required</div>
+      <h1>Access Restricted to Family</h1>
+      <p>You signed in as <strong id="pendingEmail" style="color:var(--fg);"></strong>, which is not yet on the Fundo Pantanillos family allowlist. Please ask Alvaro to add your Google email in the Family Access panel.</p>
+      <button id="pendingSignOutBtn" class="btn btn-primary" style="width:100%;" type="button">Switch Google Account</button>
+    </div>
+  </section>
+
+  <!-- 3. Authorized 3D Digital Twin Application -->
+  <div id="appShell" class="app-shell hidden">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="toggleSidebarBtn" class="btn btn-sm" type="button">Controls</button>
+        <div class="topbar-title">
+          <h1>Fundo Pantanillos — 3D Digital Twin</h1>
+          <p>~1,109 ha · Constitución, Maule · 256×256 DEM + HBAO · 2048px z15 Satellite</p>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <button data-cam="overview" class="cam-btn active" type="button">Overview</button>
+        <button data-cam="north66" class="cam-btn" type="button">North 66 kV</button>
+        <button data-cam="z1wind" class="cam-btn" type="button">Z1 Wind Spine</button>
+        <button data-cam="casco" class="cam-btn" type="button">Casco &amp; POND-01</button>
+        <button data-cam="eco01" class="cam-btn" type="button">Bosque ECO-01</button>
+        <button data-cam="topdown" class="cam-btn" type="button">Top-Down</button>
+        <div class="divider-v"></div>
+        <button id="familyModalBtn" class="btn btn-sm btn-primary hidden" type="button">Family Access</button>
+        <button id="signOutBtn" class="btn btn-sm" type="button">Sign Out</button>
+      </div>
+    </header>
+
+    <div class="stage">
+      <canvas id="glCanvas"></canvas>
+      <div id="pinsLayer"></div>
+
+      <div id="loadingBadge" class="loading-overlay">
+        <div class="loading-box">
+          <strong>Loading HD 3D Estate Model...</strong>
+          <span>Streaming 256×256 DEM + HBAO &amp; 2048px Satellite Orthophoto</span>
+        </div>
+      </div>
+
+      <!-- Left Control Drawer -->
+      <aside id="sidebar" class="sidebar">
+        <div class="sec">
+          <div class="sec-title">1. Draped Terrain Layer (2048px)</div>
+          <div id="surfaceBtns" class="surf-grid">
+            <button data-surf="satellite" class="surf-btn active" type="button"><span>Satellite HD Orthophoto</span><span class="dot" style="background:#34d399;"></span></button>
+            <button data-surf="cadastre" class="surf-btn" type="button"><span>Cadastre (~1,109 ha) &amp; Roads</span><span class="dot" style="background:#22d3ee;"></span></button>
+            <button data-surf="wind" class="surf-btn" type="button"><span>Wind Energy &amp; 66 kV Setback</span><span class="dot" style="background:#fbbf24;"></span></button>
+            <button data-surf="geology" class="surf-btn" type="button"><span>Geology &amp; 3-Tier Etchplains</span><span class="dot" style="background:#c084fc;"></span></button>
+            <button data-surf="erosion" class="surf-btn" type="button"><span>Erosion &amp; RUSLE Slope Risk</span><span class="dot" style="background:#f43f5e;"></span></button>
+            <button data-surf="hydrology" class="surf-btn" type="button"><span>Hydrology, Wetlands &amp; Eco</span><span class="dot" style="background:#38bdf8;"></span></button>
+          </div>
+        </div>
+
+        <div class="sec">
+          <div class="sec-title">2. 3D Asset &amp; GIS Layers</div>
+          <div class="chk-list">
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#22d3ee;"></span>Estate Boundaries (~1,109 ha)</span><input type="checkbox" data-layer="boundaries" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#f1f5f9;"></span>140 m Wind Turbines (Live)</span><input type="checkbox" data-layer="turbines" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#f97316;"></span>2×66 kV Lattice Pylons &amp; Fence</span><input type="checkbox" data-layer="grid66" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#e879f9;"></span>Geology Fault Planes</span><input type="checkbox" data-layer="geology" class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#38bdf8;"></span>POND-01 Water &amp; ERO-03 Alert</span><input type="checkbox" data-layer="erosion" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#34d399;"></span>Casco &amp; Bosque Maulino</span><input type="checkbox" data-layer="eco" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#fde047;"></span>12 Verified Ground Pins</span><input type="checkbox" data-layer="pins" checked class="layer-chk" /></label>
+          </div>
+        </div>
+
+        <div class="sec">
+          <div class="sec-title">3. Atmosphere &amp; Relief</div>
+          <div class="light-grid">
+            <button data-light="golden" class="light-btn active" type="button">Golden</button>
+            <button data-light="morning" class="light-btn" type="button">Morning</button>
+            <button data-light="midday" class="light-btn" type="button">Midday</button>
+          </div>
+          <label class="slider-row">
+            <div class="slider-head"><span>Sun Elevation</span><span id="sunElevReadout" class="mono">21°</span></div>
+            <input id="sunElevSlider" type="range" min="8" max="75" step="1" value="21" />
+          </label>
+          <label class="slider-row">
+            <div class="slider-head"><span>Sun Azimuth</span><span id="sunAzimReadout" class="mono">298°</span></div>
+            <input id="sunAzimSlider" type="range" min="0" max="360" step="2" value="298" />
+          </label>
+          <label class="slider-row">
+            <div class="slider-head"><span>Vertical Exaggeration</span><span id="exagReadout" class="mono">1.8×</span></div>
+            <input id="exagSlider" type="range" min="1.0" max="3.5" step="0.1" value="1.8" />
+          </label>
+          <label class="chk-row" style="font-size:12px; color:var(--muted);">
+            <span>Cinematic Auto-Orbit</span>
+            <input id="autoOrbitChk" type="checkbox" />
+          </label>
+          <div id="layerLegend" class="legend-box"></div>
+        </div>
+
+        <div class="help-note">
+          Drag to orbit · Shift/Right-Drag to pan · Scroll or pinch to zoom · Click any pin to fly &amp; inspect. Operational boundary ~1,109 ha (CBR/SII deed verification pending).
+        </div>
+      </aside>
+
+      <!-- Right Pin Inspector -->
+      <aside id="inspector" class="inspector hidden">
+        <div class="insp-head">
+          <div>
+            <div class="insp-tags">
+              <span id="inspId" class="insp-id"></span>
+              <span id="inspTier" class="insp-tier"></span>
+            </div>
+            <h2 id="inspName"></h2>
+          </div>
+          <button id="closeInspector" class="btn btn-sm" type="button">✕</button>
+        </div>
+        <div id="inspMeta" class="insp-meta"></div>
+        <p id="inspSummary" class="insp-summary"></p>
+        <div class="insp-actions">
+          <a id="inspMaps" class="btn btn-primary btn-sm" href="#" target="_blank" rel="noopener">Open Google Maps ↗</a>
+          <button id="inspCopy" class="btn btn-sm" type="button">Copy Coords</button>
+        </div>
+      </aside>
+
+      <div class="hud">
+        <span>N ↑</span>
+        <span id="hudElev">DEM: 147–589 m</span>
+        <span>130k tris · 2048px</span>
+        <span id="hudMode">Layer: Satellite</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Admin-Only Family Access Manager Modal -->
+  <div id="familyModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2>Family Access Allowlist</h2>
+        <button id="closeFamilyModal" class="btn btn-sm" type="button">✕</button>
+      </div>
+      <p style="margin:0 0 12px; font-size:12.5px; color:var(--muted); line-height:1.45;">
+        Only Google accounts listed below can view the Fundo Pantanillos 3D model and estate data. Add or remove family members anytime.
+      </p>
+      <form id="addFamilyForm" class="form-row">
+        <input id="newMemberEmail" class="input" type="email" required maxlength="254" placeholder="family.member@gmail.com" />
+        <input id="newMemberName" class="input" type="text" maxlength="80" placeholder="Optional name / relation (e.g. Papá, Hermana)" />
+        <button id="addMemberBtn" class="btn btn-primary" type="submit">Add Family Member</button>
+      </form>
+      <div id="familyModalErr" class="error-banner hidden" role="alert"></div>
+      <div id="familyList" class="member-list"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/dist/portal.js"></script>
+</body>
+</html>

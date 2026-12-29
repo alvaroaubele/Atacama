@@ -1,0 +1,28 @@
+# Cloud Run --no-build upload filter (keeps node_modules/, server.js, public/, private_assets/, firebase-applet-config.json)
+.git/
+.gitignore
+.env*
+.venv/
+venv/
+__pycache__/
+*.pyc
+.next/cache/
+node_modules/.cache/
+.cache/
+.turbo/
+coverage/
+*.map
+*.d.ts
+*.tsbuildinfo
+
+# Exclude large research archive, raw scripts, and offline bundles from Cloud Run runtime upload
+archive/
+discoveries/
+models/
+prompts/
+scripts/
+viewer/
+data/
+.agents/
+README.md
+AGENTS.md

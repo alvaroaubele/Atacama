@@ -1,0 +1,78 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// Collection: familyMembers
+// Document ID: {memberEmail} (lowercase Google account email address, size <= 254)
+// Fields:
+//   - email: string (required, immutable, lowercase email matching document ID, size <= 254)
+//   - displayName: string (optional, friendly name or family relation label, size <= 80)
+//   - role: string (required, enum: 'admin' | 'member')
+//   - addedBy: string (required, immutable, admin email who authorized this member, size <= 254)
+//   - createdAt: string (required, immutable, ISO 8601 UTC timestamp string, size <= 40)
+//
+// ===============================================================
+// Access Matrix
+// ===============================================================
+//
+// Collection: /familyMembers/{memberEmail}
+//   - get:    Bootstrapped admin (alvaroaubelech@gmail.com, verified email)
+//             OR signed-in user with verified email matching {memberEmail} (lowercased)
+//   - list:   Bootstrapped admin ONLY (powers admin realtime onSnapshot ordered by createdAt)
+//   - create: Denied to all clients (server-only via Express + firebase-admin SDK)
+//   - update: Denied to all clients (server-only via Express + firebase-admin SDK)
+//   - delete: Denied to all clients (server-only via Express + firebase-admin SDK)
+//
+// All other collections and subcollections (/{document=**}):
+//   - read, write: Denied by default (if false)
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isAuthenticated()
+        && request.auth.token.email == 'alvaroaubelech@gmail.com'
+        && request.auth.token.email_verified == true;
+    }
+
+    function isSelfEmail(memberEmail) {
+      return isAuthenticated()
+        && request.auth.token.email_verified == true
+        && 'email' in request.auth.token
+        && request.auth.token.email is string
+        && memberEmail == request.auth.token.email.lower();
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    match /familyMembers/{memberEmail} {
+      // Admin may read any allowlist entry; verified users may read only their own entry.
+      allow get: if isAdmin() || isSelfEmail(memberEmail);
+
+      // Only the bootstrapped admin may list the family allowlist (prevents email PII enumeration).
+      allow list: if isAdmin();
+
+      // All mutations are performed exclusively by server.js using firebase-admin after ID token verification.
+      allow create, update, delete: if false;
+    }
+
+    // Default deny for all other collections and subcollections.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
