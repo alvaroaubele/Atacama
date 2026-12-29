@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Fundo Pantanillos — Private Family 3D Digital Twin</title>
+  <title>Fundo Pantanillos — Gemelo Digital 3D Familiar</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1120'/%3E%3Cpath d='M5 24 L13 10 L19 18 L23 13 L27 24 Z' fill='%2338bdf8'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
@@ -11,13 +11,13 @@
   <!-- 1. Private Family Portal Sign-In Gate -->
   <section id="authGate" class="gate-screen">
     <div class="gate-card">
-      <div class="gate-badge">Private Family Access</div>
-      <h1>Fundo Pantanillos 3D Digital Twin</h1>
-      <p>Interactive high-definition terrain, wind energy, 2×66 kV grid, geology, hydrology, and native forest intelligence portal for authorized family members.</p>
+      <div class="gate-badge">Acceso Privado Familiar · Private Family Portal</div>
+      <h1>Fundo Pantanillos — 3D Digital Twin</h1>
+      <p>Recorrido 3D interactivo en alta definición del campo (~1,109 ha, Constitución): viento en vivo, línea 2×66 kV, geología, agua, incendios y Bosque Maulino nativo.</p>
       <div class="gate-meta">
         <div class="gate-stat"><strong>~1,109 ha</strong><span>Constitución, Maule</span></div>
-        <div class="gate-stat"><strong>6 Layers</strong><span>2048px HD Satellite</span></div>
-        <div class="gate-stat"><strong>12 Pins</strong><span>Verified Sites</span></div>
+        <div class="gate-stat"><strong>6 Capas HD</strong><span>Viento y Agua en Vivo</span></div>
+        <div class="gate-stat"><strong>Guía ES/EN</strong><span>Tour Interactivo</span></div>
       </div>
       <button id="googleSignInBtn" class="btn btn-google" type="button">
         <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true">
@@ -38,33 +38,37 @@
   <!-- 2. Access Pending Screen (Signed-in Google account not yet invited) -->
   <section id="pendingGate" class="gate-screen hidden">
     <div class="gate-card">
-      <div class="gate-badge" style="color:#fbbf24; border-color:rgba(251,191,36,0.4); background:rgba(251,191,36,0.12);">Family Approval Required</div>
-      <h1>Access Restricted to Family</h1>
-      <p>You signed in as <strong id="pendingEmail" style="color:var(--fg);"></strong>, which is not yet on the Fundo Pantanillos family allowlist. Please ask Alvaro to add your Google email in the Family Access panel.</p>
-      <button id="pendingSignOutBtn" class="btn btn-primary" style="width:100%;" type="button">Switch Google Account</button>
+      <div class="gate-badge" style="color:#fbbf24; border-color:rgba(251,191,36,0.4); background:rgba(251,191,36,0.12);">Aprobación Familiar Requerida</div>
+      <h1>Acceso Restringido a la Familia</h1>
+      <p>Ingresaste como <strong id="pendingEmail" style="color:var(--fg);"></strong>, correo que aún no está en la lista familiar de Fundo Pantanillos. Pídele a Álvaro que agregue tu correo en el panel <strong>Acceso Familia</strong>.</p>
+      <button id="pendingSignOutBtn" class="btn btn-primary" style="width:100%;" type="button">Cambiar Cuenta de Google</button>
     </div>
   </section>
 
-  <!-- 3. Authorized 3D Digital Twin Application -->
+  <!-- 3. Authorized Hyper-Real 3D Digital Twin Application -->
   <div id="appShell" class="app-shell hidden">
     <header class="topbar">
       <div class="topbar-left">
-        <button id="toggleSidebarBtn" class="btn btn-sm" type="button">Controls</button>
+        <button id="toggleSidebarBtn" class="btn btn-sm" type="button">Capas</button>
         <div class="topbar-title">
-          <h1>Fundo Pantanillos — 3D Digital Twin</h1>
-          <p>~1,109 ha · Constitución, Maule · 256×256 DEM + HBAO · 2048px z15 Satellite</p>
+          <h1 id="appTitle">Fundo Pantanillos — Gemelo Digital 3D</h1>
+          <p id="appSub">~1,109 ha · Constitución, Maule · Modelo HD en Tiempo Real</p>
         </div>
       </div>
       <div class="topbar-right">
-        <button data-cam="overview" class="cam-btn active" type="button">Overview</button>
-        <button data-cam="north66" class="cam-btn" type="button">North 66 kV</button>
-        <button data-cam="z1wind" class="cam-btn" type="button">Z1 Wind Spine</button>
-        <button data-cam="casco" class="cam-btn" type="button">Casco &amp; POND-01</button>
-        <button data-cam="eco01" class="cam-btn" type="button">Bosque ECO-01</button>
-        <button data-cam="topdown" class="cam-btn" type="button">Top-Down</button>
+        <button data-cam="overview" class="cam-btn active" type="button">Vista General</button>
+        <button data-cam="north66" class="cam-btn" type="button">Línea 66 kV</button>
+        <button data-cam="z1wind" class="cam-btn" type="button">Filo Eólico Z1</button>
+        <button data-cam="casco" class="cam-btn" type="button">Casco y Tranque</button>
+        <button data-cam="eco01" class="cam-btn" type="button">Bosque Nativo</button>
+        <button data-cam="topdown" class="cam-btn" type="button">Vista Aérea</button>
         <div class="divider-v"></div>
-        <button id="familyModalBtn" class="btn btn-sm btn-primary hidden" type="button">Family Access</button>
-        <button id="signOutBtn" class="btn btn-sm" type="button">Sign Out</button>
+        <div class="lang-switch" aria-label="Language">
+          <button data-lang="es" class="lang-btn active" type="button">ES</button>
+          <button data-lang="en" class="lang-btn" type="button">EN</button>
+        </div>
+        <button id="familyModalBtn" class="btn btn-sm btn-primary hidden" type="button">Acceso Familia</button>
+        <button id="signOutBtn" class="btn btn-sm" type="button">Salir</button>
       </div>
     </header>
 
@@ -74,70 +78,103 @@
 
       <div id="loadingBadge" class="loading-overlay">
         <div class="loading-box">
-          <strong>Loading HD 3D Estate Model...</strong>
-          <span>Streaming 256×256 DEM + HBAO &amp; 2048px Satellite Orthophoto</span>
+          <strong>Cargando Modelo 3D HD...</strong>
+          <span>256×256 DEM + Sombras Solares + Satélite 2048px + Viento en Vivo</span>
         </div>
       </div>
 
+      <!-- Floating Family Guide & Glossary Action Bar (bottom-left above canvas) -->
+      <div class="floating-guide-bar">
+        <button id="tourOpenBtn" class="guide-pill guide-pill-primary" type="button">
+          <span>▶</span><span id="tourOpenBtnLabel">Guía Familiar</span>
+        </button>
+        <button id="glossaryOpenBtn" class="guide-pill" type="button">
+          <span>?</span><span id="glossaryOpenBtnLabel">¿Qué significa?</span>
+        </button>
+      </div>
+
+      <!-- 6-Step Interactive Guided Family Tour Card -->
+      <section id="tourCard" class="tour-card hidden" aria-live="polite">
+        <div class="tour-top">
+          <span id="tourBadge" class="tour-badge">Paso 1 de 6</span>
+          <div id="tourDots" class="tour-dots"></div>
+          <button id="tourSkipBtn" class="tour-skip" type="button">Saltar</button>
+        </div>
+        <h2 id="tourTitle">Bienvenidos a Fundo Pantanillos</h2>
+        <p id="tourBody"></p>
+        <div class="tour-actions">
+          <button id="tourPrevBtn" class="btn btn-sm" type="button">← Anterior</button>
+          <button id="tourNextBtn" class="btn btn-sm btn-primary" type="button">Siguiente →</button>
+        </div>
+      </section>
+
       <!-- Left Control Drawer -->
       <aside id="sidebar" class="sidebar">
+        <div class="sidebar-mobile-head">
+          <span style="font-size:12px; font-weight:700; color:var(--muted);">CONTROLES 3D</span>
+          <button id="closeSidebarBtn" class="btn btn-sm" type="button">✕</button>
+        </div>
+
         <div class="sec">
-          <div class="sec-title">1. Draped Terrain Layer (2048px)</div>
+          <div id="sec1Title" class="sec-title">1. Mapa del Terreno (2048px HD)</div>
           <div id="surfaceBtns" class="surf-grid">
-            <button data-surf="satellite" class="surf-btn active" type="button"><span>Satellite HD Orthophoto</span><span class="dot" style="background:#34d399;"></span></button>
-            <button data-surf="cadastre" class="surf-btn" type="button"><span>Cadastre (~1,109 ha) &amp; Roads</span><span class="dot" style="background:#22d3ee;"></span></button>
-            <button data-surf="wind" class="surf-btn" type="button"><span>Wind Energy &amp; 66 kV Setback</span><span class="dot" style="background:#fbbf24;"></span></button>
-            <button data-surf="geology" class="surf-btn" type="button"><span>Geology &amp; 3-Tier Etchplains</span><span class="dot" style="background:#c084fc;"></span></button>
-            <button data-surf="erosion" class="surf-btn" type="button"><span>Erosion &amp; RUSLE Slope Risk</span><span class="dot" style="background:#f43f5e;"></span></button>
-            <button data-surf="hydrology" class="surf-btn" type="button"><span>Hydrology, Wetlands &amp; Eco</span><span class="dot" style="background:#38bdf8;"></span></button>
+            <button data-surf="satellite" class="surf-btn active" type="button"><span>Satélite HD Real (2048px)</span><span class="dot" style="background:#34d399;"></span></button>
+            <button data-surf="cadastre" class="surf-btn" type="button"><span>Deslindes (~1,109 ha) y Caminos</span><span class="dot" style="background:#22d3ee;"></span></button>
+            <button data-surf="wind" class="surf-btn" type="button"><span>Viento en Vivo y Franja 66 kV</span><span class="dot" style="background:#fbbf24;"></span></button>
+            <button data-surf="geology" class="surf-btn" type="button"><span>Geología y Terrazas (Maicillo)</span><span class="dot" style="background:#c084fc;"></span></button>
+            <button data-surf="erosion" class="surf-btn" type="button"><span>Erosión y Cárcavas en Laderas</span><span class="dot" style="background:#f43f5e;"></span></button>
+            <button data-surf="hydrology" class="surf-btn" type="button"><span>Agua, Incendios y Bosque Nativo</span><span class="dot" style="background:#38bdf8;"></span></button>
           </div>
         </div>
 
         <div class="sec">
-          <div class="sec-title">2. 3D Asset &amp; GIS Layers</div>
+          <div id="sec2Title" class="sec-title">2. Elementos y Animaciones 3D</div>
           <div class="chk-list">
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#22d3ee;"></span>Estate Boundaries (~1,109 ha)</span><input type="checkbox" data-layer="boundaries" checked class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#f1f5f9;"></span>140 m Wind Turbines (Live)</span><input type="checkbox" data-layer="turbines" checked class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#f97316;"></span>2×66 kV Lattice Pylons &amp; Fence</span><input type="checkbox" data-layer="grid66" checked class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#e879f9;"></span>Geology Fault Planes</span><input type="checkbox" data-layer="geology" class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#38bdf8;"></span>POND-01 Water &amp; ERO-03 Alert</span><input type="checkbox" data-layer="erosion" checked class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#34d399;"></span>Casco &amp; Bosque Maulino</span><input type="checkbox" data-layer="eco" checked class="layer-chk" /></label>
-            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#fde047;"></span>12 Verified Ground Pins</span><input type="checkbox" data-layer="pins" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#22d3ee;"></span><span data-i18n-toggle="boundaries">Deslindes del Campo (~1,109 ha)</span></span><input type="checkbox" data-layer="boundaries" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#f1f5f9;"></span><span data-i18n-toggle="turbines">Aerogeneradores 140 m (Escala Real)</span></span><input type="checkbox" data-layer="turbines" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#fbbf24;"></span><span data-i18n-toggle="windFlow">Animación de Viento y Estelas</span></span><input type="checkbox" data-layer="windFlow" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#94a3b8;"></span><span data-i18n-toggle="grid66">Torres 2×66 kV y Resguardo 330 m</span></span><input type="checkbox" data-layer="grid66" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#e879f9;"></span><span data-i18n-toggle="geology">Fallas Geológicas 3D</span></span><input type="checkbox" data-layer="geology" class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#38bdf8;"></span><span data-i18n-toggle="erosion">Tranque POND-01, Escorrentía y ERO-03</span></span><input type="checkbox" data-layer="erosion" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#34d399;"></span><span data-i18n-toggle="eco">Casco Histórico y Bosque Maulino</span></span><input type="checkbox" data-layer="eco" checked class="layer-chk" /></label>
+            <label class="chk-row"><span class="chk-label"><span class="sq" style="background:#fde047;"></span><span data-i18n-toggle="pins">12 Pines Verificados</span></span><input type="checkbox" data-layer="pins" checked class="layer-chk" /></label>
           </div>
         </div>
 
         <div class="sec">
-          <div class="sec-title">3. Atmosphere &amp; Relief</div>
+          <div id="sec3Title" class="sec-title">3. Sol, Relieve y Contornos</div>
           <div class="light-grid">
-            <button data-light="golden" class="light-btn active" type="button">Golden</button>
-            <button data-light="morning" class="light-btn" type="button">Morning</button>
-            <button data-light="midday" class="light-btn" type="button">Midday</button>
+            <button data-light="golden" class="light-btn active" type="button">Atardecer</button>
+            <button data-light="morning" class="light-btn" type="button">Mañana</button>
+            <button data-light="midday" class="light-btn" type="button">Mediodía</button>
           </div>
           <label class="slider-row">
-            <div class="slider-head"><span>Sun Elevation</span><span id="sunElevReadout" class="mono">21°</span></div>
-            <input id="sunElevSlider" type="range" min="8" max="75" step="1" value="21" />
+            <div class="slider-head"><span id="lblSunElev">Altura del Sol</span><span id="sunElevReadout" class="mono">20°</span></div>
+            <input id="sunElevSlider" type="range" min="8" max="75" step="1" value="20" />
           </label>
           <label class="slider-row">
-            <div class="slider-head"><span>Sun Azimuth</span><span id="sunAzimReadout" class="mono">298°</span></div>
+            <div class="slider-head"><span id="lblSunAzim">Dirección del Sol</span><span id="sunAzimReadout" class="mono">298°</span></div>
             <input id="sunAzimSlider" type="range" min="0" max="360" step="2" value="298" />
           </label>
           <label class="slider-row">
-            <div class="slider-head"><span>Vertical Exaggeration</span><span id="exagReadout" class="mono">1.8×</span></div>
+            <div class="slider-head"><span id="lblExag">Relieve Vertical</span><span id="exagReadout" class="mono">1.8×</span></div>
             <input id="exagSlider" type="range" min="1.0" max="3.5" step="0.1" value="1.8" />
           </label>
+          <label class="chk-row" style="font-size:12px; color:var(--muted); margin-bottom:6px;">
+            <span id="lblContours">Curvas de Nivel (10m / 50m)</span>
+            <input id="contoursChk" type="checkbox" />
+          </label>
           <label class="chk-row" style="font-size:12px; color:var(--muted);">
-            <span>Cinematic Auto-Orbit</span>
+            <span id="lblAutoOrbit">Órbita Automática</span>
             <input id="autoOrbitChk" type="checkbox" />
           </label>
           <div id="layerLegend" class="legend-box"></div>
         </div>
 
-        <div class="help-note">
-          Drag to orbit · Shift/Right-Drag to pan · Scroll or pinch to zoom · Click any pin to fly &amp; inspect. Operational boundary ~1,109 ha (CBR/SII deed verification pending).
-        </div>
+        <div id="helpNote" class="help-note"></div>
       </aside>
 
-      <!-- Right Pin Inspector -->
+      <!-- Right Pin Inspector (Bottom Sheet on Mobile) -->
       <aside id="inspector" class="inspector hidden">
         <div class="insp-head">
           <div>
@@ -152,34 +189,45 @@
         <div id="inspMeta" class="insp-meta"></div>
         <p id="inspSummary" class="insp-summary"></p>
         <div class="insp-actions">
-          <a id="inspMaps" class="btn btn-primary btn-sm" href="#" target="_blank" rel="noopener">Open Google Maps ↗</a>
-          <button id="inspCopy" class="btn btn-sm" type="button">Copy Coords</button>
+          <a id="inspMaps" class="btn btn-primary btn-sm" href="#" target="_blank" rel="noopener">Google Maps ↗</a>
+          <button id="inspCopy" class="btn btn-sm" type="button">Copiar Coord.</button>
         </div>
       </aside>
 
+      <!-- Bottom-Right Live Telemetry HUD -->
       <div class="hud">
         <span>N ↑</span>
-        <span id="hudElev">DEM: 147–589 m</span>
-        <span>130k tris · 2048px</span>
-        <span id="hudMode">Layer: Satellite</span>
+        <span id="hudProbe" class="hud-probe">147–589 m</span>
+        <span id="hudMode">Satélite HD</span>
       </div>
     </div>
   </div>
 
-  <!-- 4. Admin-Only Family Access Manager Modal -->
+  <!-- 4. Plain-Language Family Glossary Modal -->
+  <div id="glossaryModal" class="modal-backdrop hidden">
+    <div class="modal-card modal-wide">
+      <div class="modal-head">
+        <h2 id="glossaryTitle">¿Qué significa cada capa y símbolo?</h2>
+        <button id="closeGlossaryBtn" class="btn btn-sm" type="button">✕</button>
+      </div>
+      <div id="glossaryBody"></div>
+    </div>
+  </div>
+
+  <!-- 5. Admin-Only Family Access Manager Modal -->
   <div id="familyModal" class="modal-backdrop hidden">
     <div class="modal-card">
       <div class="modal-head">
-        <h2>Family Access Allowlist</h2>
+        <h2>Acceso Familia (Allowlist)</h2>
         <button id="closeFamilyModal" class="btn btn-sm" type="button">✕</button>
       </div>
       <p style="margin:0 0 12px; font-size:12.5px; color:var(--muted); line-height:1.45;">
-        Only Google accounts listed below can view the Fundo Pantanillos 3D model and estate data. Add or remove family members anytime.
+        Solo las cuentas de Google listadas aquí pueden abrir el modelo 3D y los datos del Fundo Pantanillos.
       </p>
       <form id="addFamilyForm" class="form-row">
-        <input id="newMemberEmail" class="input" type="email" required maxlength="254" placeholder="family.member@gmail.com" />
-        <input id="newMemberName" class="input" type="text" maxlength="80" placeholder="Optional name / relation (e.g. Papá, Hermana)" />
-        <button id="addMemberBtn" class="btn btn-primary" type="submit">Add Family Member</button>
+        <input id="newMemberEmail" class="input" type="email" required maxlength="254" placeholder="familiar@gmail.com" />
+        <input id="newMemberName" class="input" type="text" maxlength="80" placeholder="Nombre / relación (ej. Papá, Hermana)" />
+        <button id="addMemberBtn" class="btn btn-primary" type="submit">Agregar Familiar</button>
       </form>
       <div id="familyModalErr" class="error-banner hidden" role="alert"></div>
       <div id="familyList" class="member-list"></div>
