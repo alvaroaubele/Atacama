@@ -16,11 +16,12 @@ A reproducible, adversarially verified multi-agent remote-sensing and technical 
 
 ---
 
-## Interactive 3D Model, Google Earth KML & Metric 3D Mesh
+## Interactive Hyperrealistic 3D PBR Model, Google Earth KML & Metric 3D Mesh
 
-- **Interactive Layer-by-Layer 3D Terrain Viewer:** [`viewer/index.html`](viewer/index.html) — Self-contained native WebGL 3D digital twin built from live AWS Terrarium DEM (`34–590 m` ASL) + Google Satellite orthophoto + official `SEREMI7_ADMIN` Maule GIS vectors. Supports 6 switchable draped terrain layers (*Satellite*, *Cadastre*, *Wind & 66 kV*, *Geology Etchplains*, *Erosion RUSLE*, *Hydrology & Eco*), 7 toggleable 3D object overlays (animated 140 m wind turbines, erected 2×66 kV steel pylons + 330 m red setback fence, conjugate faults, `POND-01` water prism, `ERO-03` beacon, `HER-01` *casco de fundo*, `ECO-01/02` sanctuaries), vertical exaggeration slider (`1.0×–3.5×`), 6 camera presets, and 12 clickable pins.
+- **Hyperrealistic HD Layer-by-Layer 3D PBR Viewer:** [`viewer/index.html`](viewer/index.html) (source: [`viewer/template_hd.html`](viewer/template_hd.html)) — Self-contained native **WebGL2 PBR** digital twin built from a live **`256×256` AWS Terrarium DEM (`130,050` triangles)** with baked 8-direction **Horizon-Based Ambient Occlusion (HBAO)**, a **`2048×2048` `z=15` Google Satellite orthophoto** (~3.6 m/px, 16× anisotropic mipmaps), procedural micro-normal relief, Rayleigh/Mie atmospheric sky dome with real-time sun elevation/azimuth sliders, geological *Batolito Costero* cross-section pedestal, and ACES Filmic tone mapping. Includes 6 switchable 2048px draped terrain layers (*Satellite HD*, *Cadastre*, *Wind & 66 kV*, *Geology Etchplains*, *Erosion RUSLE*, *Hydrology & Eco*), 7 toggleable procedural 3D asset layers (animated tapered 140 m wind turbines with swept airfoil blades & dynamic sun-tracked shadows, open-frame 4-legged 2×66 kV steel lattice pylons with 5 catenary conductors & Fresnel 330 m setback curtain, pitched-terracotta *Casco de Fundo*, organic *Bosque Maulino* tree groves, animated specular `POND-01` water, `ERO-03` hazard spire, conjugate faults), vertical exaggeration (`1.0×–3.5×`), 6 camera presets, and 12 clickable verified pins.
+- **Recursive Visual Architecture Evolution Log:** [`prompts/3d_visual_architecture_evolution.md`](prompts/3d_visual_architecture_evolution.md) — Pass 0 audit (`v1`) → Pass 1 HD WebGL2 PBR (`v2`) → Pass 2 headless Chrome visual QA & shader refinement (`v3 SOTA`).
 - **Google Earth / QGIS Master KML:** [`data/fundo_pantanillos_master.kml`](data/fundo_pantanillos_master.kml) — 5-folder KML combining the ~1,109 ha operational envelope, U. de Chile 392 ha exclusion, 2×66 kV line + 330 m setback polygon, 12 verified pins, conjugate lineaments, and official SEREMI Maule roads & hydrography.
-- **Metric 3D Mesh (Blender / QGIS / MeshLab):** [`models/fundo_pantanillos_terrain.obj`](models/fundo_pantanillos_terrain.obj) (+ `.mtl` & `1024×1024` satellite texture).
+- **Metric 3D Mesh (Blender / QGIS / MeshLab):** [`models/fundo_pantanillos_terrain.obj`](models/fundo_pantanillos_terrain.obj) (+ `.mtl`, `1024×1024` & `2048×2048` HD satellite textures).
 
 ---
 
@@ -29,15 +30,19 @@ A reproducible, adversarially verified multi-agent remote-sensing and technical 
 ```text
 Atacama/ (Focused on Fundo Pantanillos)
 ├── AGENTS.md                                  # Epistemic grounding & workspace rules
-├── README.md                                  # Executive summary, 3D viewer & KML guide
+├── README.md                                  # Executive summary, HD 3D PBR viewer & KML guide
 ├── viewer/
-│   ├── index.html                             # Standalone interactive WebGL 3D multi-layer viewer
-│   └── template.html                          # Source WebGL 3D engine template
+│   ├── index.html                             # Standalone hyperrealistic WebGL2 PBR 3D viewer (HD)
+│   ├── template_hd.html                       # Source WebGL2 PBR engine, sky dome & 3D asset template
+│   └── template.html                          # Earlier v1 WebGL1 prototype template
 ├── models/
-│   ├── fundo_pantanillos_terrain.obj/.mtl     # Metric 128x128 3D terrain mesh + satellite texture
-│   └── pantanillos_3d_payload.json            # Calibrated DEM + Satellite + vector WebGL bundle
+│   ├── fundo_pantanillos_terrain.obj/.mtl     # Metric 128x128 3D terrain mesh + satellite textures
+│   ├── fundo_pantanillos_satellite_hd.jpg     # 2048x2048 z=15 crisp Google Satellite orthophoto
+│   ├── pantanillos_3d_hd_payload.json         # 256x256 DEM+HBAO PNG + 2048px Satellite WebGL2 bundle
+│   └── pantanillos_3d_payload.json            # Earlier 96x96 WebGL1 bundle
 ├── prompts/
-│   ├── architecture_evolution.md              # Recursive v0 -> v3 SOTA prompt audit
+│   ├── 3d_visual_architecture_evolution.md    # Recursive v1 -> v2 -> v3 SOTA 3D rendering spec
+│   ├── architecture_evolution.md              # Recursive v0 -> v3 SOTA research prompt audit
 │   └── sota_swarm_prompt.md                   # Production copy-paste /swarm master prompt
 ├── .agents/skills/pantanillos-site-intelligence/
 │   └── SKILL.md                               # Reusable multi-disciplinary estate due-diligence skill
@@ -50,8 +55,9 @@ Atacama/ (Focused on Fundo Pantanillos)
 │   ├── terrain_dem.py                         # AWS Terrarium DEM, slope, TPI, RUSLE LS & TWI engine
 │   ├── wind_climate.py                        # 5-yr Open-Meteo ERA5 wind rose, Weibull & storm engine
 │   ├── imagery_inspector.py                   # Dual-sensor Google z16/18/19 + Esri z16/17-18 board builder
-│   ├── build_3d_model.py                      # KML, metric 3D OBJ mesh & WebGL payload generator
-│   └── render_3d_viewer.py                    # Standalone viewer/index.html bundler
+│   ├── build_3d_model.py                      # KML, metric 3D OBJ mesh & base WebGL payload generator
+│   ├── build_3d_hd.py                         # 256x256 DEM+HBAO PNG & 2048px z=15 HD bundle builder
+│   └── render_3d_viewer.py                    # Standalone HD viewer/index.html bundler
 ├── discoveries/
 │   ├── verified_synthesis.json                # Independent red-team cross-domain synthesis
 │   ├── baseline/                              # DEM, slope, hydrology & ERA5 wind/climate charts
