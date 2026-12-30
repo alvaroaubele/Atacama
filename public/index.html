@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Fundo Pantanillos · Mapa 3D (ROL SII 443-6)</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1120'/%3E%3Cpath d='M5 24 L13 10 L19 18 L23 13 L27 24 Z' fill='%2338bdf8'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="/styles.css?v=rol443-v5" />
+  <link rel="stylesheet" href="/styles.css?v=rol443-v6" />
 </head>
 <body>
   <!-- 1. Private Family Portal Sign-In Gate -->
@@ -96,10 +96,13 @@
       <!-- Floating Mini-Legend when sidebar is collapsed on thematic layers -->
       <div id="floatingLegend" class="floating-legend hidden"></div>
 
-      <!-- Floating Guide & Glossary Action Bar (synced to sidebar state) -->
+      <!-- Floating Guide, Research & Glossary Action Bar (synced to sidebar state) -->
       <div class="floating-guide-bar">
         <button id="tourOpenBtn" class="guide-pill guide-pill-primary" type="button">
           <span>▶</span><span id="tourOpenBtnLabel">Recorrido</span>
+        </button>
+        <button id="researchOpenBtn" class="guide-pill" type="button">
+          <span>≡</span><span id="researchOpenBtnLabel">Estudios</span>
         </button>
         <button id="glossaryOpenBtn" class="guide-pill" type="button">
           <span>?</span><span id="glossaryOpenBtnLabel">Glosario</span>
@@ -250,7 +253,22 @@
     </div>
   </div>
 
-  <!-- 4. Glossary & Data Provenance Modal -->
+  <!-- 4. Technical Studies & Research Library Modal Drawer -->
+  <div id="researchModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="researchTitle">
+    <div class="modal-card modal-research">
+      <div class="res-modal-head">
+        <div class="res-head-copy">
+          <h2 id="researchTitle">Estudios técnicos y biblioteca de fuentes</h2>
+          <p id="researchSubtitle">ROL SII 443-6 · 43 hallazgos verificados · 292 fuentes públicas · Corte dic 2026</p>
+        </div>
+        <button id="closeResearchBtn" class="btn btn-sm" type="button" aria-label="Cerrar">✕</button>
+      </div>
+      <div id="researchTabs" class="res-tabs" role="tablist" aria-label="Dominios de investigación"></div>
+      <div id="researchBody" class="res-body"></div>
+    </div>
+  </div>
+
+  <!-- 5. Glossary & Data Provenance Modal -->
   <div id="glossaryModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="glossaryTitle">
     <div class="modal-card modal-wide">
       <div class="modal-head">
@@ -261,7 +279,7 @@
     </div>
   </div>
 
-  <!-- 5. Admin-Only Family Access Manager Modal -->
+  <!-- 6. Admin-Only Family Access Manager Modal -->
   <div id="familyModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="familyModalTitle">
     <div class="modal-card">
       <div class="modal-head">
@@ -281,6 +299,6 @@
     </div>
   </div>
 
-  <script type="module" src="/dist/portal.js?v=rol443-v5"></script>
+  <script type="module" src="/dist/portal.js?v=rol443-v6"></script>
 </body>
 </html>

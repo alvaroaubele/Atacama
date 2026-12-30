@@ -1,0 +1,772 @@
+{
+  "domain": "wind_grid",
+  "summary_es": "Fundo Pantanillos (ROL SII 443-6, 1.008,46 ha, Constitución, Maule) se sitúa en el núcleo de un corredor eólico costero con más de 1.600 MW en proyectos SEIA aprobados o en evaluación. El centroide SEIA del Parque Eólico El Guanaco / El Maucho (Atlas Energía SpA, RCA 20240700182/2024: 42×6,6 MW = 277,2 MW, US$348M, perfil comercial con 190 MW BESS y LAT 220 kV de 28,3–29 km a S/E Nueva Nirivilo) cae 423,9 m al interior del polígono oficial ROL 443-6, haciendo prioritaria la auditoría del KMZ definitivo y contratos prediales. En transmisión, la Nueva Línea 2×66 kV Nueva Nirivilo–Constitución (NITE/Celeo, 36,0 km, ≥60 MVA/circuito, DE 104–168/2025) ya tiene torres construidas 543–1.041 m al norte del predio, mientras que el proyecto 2×220 kV y S/E Nueva Nirivilo 220/66 kV (90 MVA, barra 220 kV 500 MVA; MATE/Celeo, US$324M) obtuvo RCA definitiva del Comité de Ministros en octubre de 2025 con Etapa 1 prevista para 1T 2027 (sujeto a 5 reclamaciones en el 2° Tribunal Ambiental). Comercialmente, el Maule concentra solo 2,2% de los vertimientos ERNC nacionales (vs >71% en Antofagasta–Atacama) y combina viento invernal (junio 5,90 m/s ERA5) con fuerte reconocimiento de potencia BESS bajo DS 70/2023 (98%–100% para 4–5 h).",
+  "summary_en": "Fundo Pantanillos (ROL SII 443-6, 1,008.46 ha, Constitución, Maule) lies at the center of a coastal wind corridor with over 1,600 MW of approved or advancing SEIA wind capacity. The official SEIA reference centroid for Parque Eólico El Guanaco / El Maucho (Atlas Energía SpA, RCA 20240700182/2024: 42×6.6 MW = 277.2 MW, US$348M, commercially tracked with 190 MW BESS and a 28.3–29 km 220 kV LAT to S/E Nueva Nirivilo) plots 423.9 m inside the official ROL 443-6 boundary, making KMZ layout and land-contract verification the top immediate priority. On the grid side, the 36.0 km Nueva Línea 2×66 kV Nueva Nirivilo–Constitución (NITE/Celeo, ≥60 MVA/circuit, DE 104–168/2025) has newly erected lattice towers 543–1,041 m north of ROL 443-6, while S/E Nueva Nirivilo 220/66 kV (90 MVA, 500 MVA 220 kV bus) and the northern 2×220 kV MATE backbone (US$324M) received final Comité de Ministros approval in October 2025 with Stage 1 targeted for Q1 2027 (pending five appeals at the Segundo Tribunal Ambiental). Commercially, Maule accounts for only 2.2% of national ERNC curtailment (vs >71% in Antofagasta–Atacama) and pairs winter-peaking wind with 98%–100% BESS firm capacity recognition under DS 70/2023 (4–5 h).",
+  "seia_projects_table": [
+    {
+      "project_name": "Parque Eólico El Guanaco / El Maucho (Portafolio Alpaca)",
+      "developer": "Atlas Energía SpA (Atlas Renewable Energy)",
+      "communes": "Constitución, Empedrado y San Javier",
+      "technology": "Wind + BESS (commercial profile)",
+      "capacity_mw": 277.2,
+      "bess_mw": 190,
+      "turbines": "42 × up to 6.6 MW (reduced from 48 × 6.6 MW = 316.8 MW in initial DIA)",
+      "capex_musd": 348,
+      "seia_instrument": "DIA",
+      "status": "Approved — RCA 20240700182/2024 (COEVA Maule 2024-04-23); Pre-construction",
+      "interconnection": "S/E Nueva Nirivilo 220 kV via 28.3–29 km 220 kV LAT (101 towers) from S/E Elevadora El Guanaco 33/220 kV",
+      "scope": "site",
+      "tier": "[LIT-SEIA]",
+      "notes": "SEIA reference centroid (-35.4550, -72.3344) plots 423.9 m inside ROL 443-6; exact 42-WTG KMZ overlap requires verification. Includes 7 PAS (138, 140, 142, 148, 149, 156, 160) and 26 voluntary commitments (Buteo ventralis, Lapageria rosea, shadow-flicker shutdown, annual erosion monitoring).",
+      "sources": [
+        {
+          "title": "Parque Eólico El Guanaco — Ficha integrada (RCA 20240700182/2024)",
+          "author": "O2B Consultores / SEIA",
+          "year": 2026,
+          "url": "https://plataforma.o2b.cl/BD/Pro_1713231551_2161891759.html"
+        },
+        {
+          "title": "Tabla Comisión de Evaluación Sesión Ordinaria N°06/2024",
+          "author": "Servicio de Evaluación Ambiental (SEA)",
+          "year": 2024,
+          "url": "https://www.sea.gob.cl/tce/tabla-comision-de-evaluacion-1586"
+        },
+        {
+          "title": "Parque Eólico El Maucho (Ex El Guanaco) - Portafolio Alpaca",
+          "author": "BNamericas",
+          "year": 2026,
+          "url": "https://www.bnamericas.com/es/perfil-proyecto/parque-eolico-el-guanaco-portafolio-alpaca"
+        },
+        {
+          "title": "El Guanaco wind farm — Global Wind Power Tracker",
+          "author": "Global Energy Monitor",
+          "year": 2026,
+          "url": "https://www.gem.wiki/El_Guanaco_wind_farm"
+        },
+        {
+          "title": "Proyecto eólico El Guanaco inicia su proceso de evaluación ambiental",
+          "author": "Portal Minero",
+          "year": 2022,
+          "url": "https://www.portalminero.com/proyecto-eolico-el-guanaco-inicia-su-proceso-de-evaluacion-ambiental"
+        }
+      ]
+    },
+    {
+      "project_name": "Parque Eólico Cumbres del Maule",
+      "developer": "Inversiones Bosquemar SpA (Consorcio Eólico)",
+      "communes": "San Javier y Constitución",
+      "technology": "Wind",
+      "capacity_mw": 347,
+      "bess_mw": null,
+      "turbines": "Not yet filed in SEIA; 100 m lattice met mast installed at -35.507311, -72.035139 (Dec 2025)",
+      "capex_musd": null,
+      "seia_instrument": "Pre-SEIA (Provisional electrical concession granted)",
+      "status": "Development — 2-year provisional concession for 2×220 kV LAT via SEC Res. Ex. 33101 (pub. 2025-08-05)",
+      "interconnection": "S/E Nueva Nirivilo 220 kV via dedicated 2×220 kV LAT",
+      "scope": "neighbor",
+      "tier": "[LIT-PUB]",
+      "notes": "Targets the exact same S/E Nueva Nirivilo 220 kV busbar (500 MVA) as El Guanaco (277.2 MW), creating 624.2 MW of competing wind injection demand.",
+      "sources": [
+        {
+          "title": "Resolución 33101 Exenta — Concesión Provisional LAT 2×220 kV PE Cumbres del Maule - S/E Nueva Nirivilo",
+          "author": "Ministerio de Energía / SEC (BCN Ley Chile)",
+          "year": 2025,
+          "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1215559"
+        },
+        {
+          "title": "Presentan proyecto eólico birregional en el sur de Chile por US$500 millones (cartera Consorcio Eólico)",
+          "author": "La Tercera Pulso",
+          "year": 2025,
+          "url": "https://www.latercera.com/pulso-pm/noticia/presentan-proyecto-eolico-birregional-en-el-sur-de-chile-por-us500-millones/"
+        },
+        {
+          "title": "Extracto Diario Oficial — Inversiones Bosquemar SpA (aporte Primer Mástil de Medición 100 m)",
+          "author": "Diario Oficial de la República de Chile / DeQuienes",
+          "year": 2025,
+          "url": "https://dequienes.cl/diario-oficial/2025/12/20/inversiones-bosquemar-spa-77686470-6-2744686"
+        }
+      ]
+    },
+    {
+      "project_name": "Parque Eólico Viento Pacífico Verde",
+      "developer": "Vientos Pacífico Verde SpA",
+      "communes": "Constitución (Estancia La Flora) y Chanco (Pahuil)",
+      "technology": "Wind",
+      "capacity_mw": 154,
+      "bess_mw": null,
+      "turbines": "22 × up to 7 MW (9 in Constitución, 13 in Chanco); hub height up to 140 m, blade 84.4 m, tip height 225–226 m; 55.36 ha",
+      "capex_musd": 150,
+      "seia_instrument": "EIA",
+      "status": "In qualification — Filed July 2026; ICSARA issued 2026-10-02; PAC closed 2026-10-27",
+      "interconnection": "S/E Elevadora 33/220 kV in Pahuil (future 220 kV LAT to be permitted separately)",
+      "scope": "neighbor",
+      "tier": "[LIT-SEIA]",
+      "notes": "Key coastal Maule permitting benchmark: entered as full EIA due to significant collision risk for protected avifauna near Pinotalca and Ramsar Reloca wetlands; proposes AI camera auto-shutdown system.",
+      "sources": [
+        {
+          "title": "Extracto EIA Parque Eólico Viento Pacífico Verde",
+          "author": "Diario Oficial de la República de Chile / SEA Maule",
+          "year": 2026,
+          "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/07/29/44511/01/2843704.pdf"
+        },
+        {
+          "title": "Nuevo parque eólico por US$150 millones en el Maule ingresa a evaluación ambiental",
+          "author": "Revista Electricidad",
+          "year": 2026,
+          "url": "https://www.revistaei.cl/nuevo-parque-eolico-por-us150-millones-en-el-maule-ingresa-a-evaluacion-ambiental/"
+        },
+        {
+          "title": "Parque eólico de US$150 millones en Chanco y Constitución enfrenta observaciones ambientales",
+          "author": "RedMaule",
+          "year": 2026,
+          "url": "https://www.redmaule.com/parque-eolico-de-us-150-millones-en-chanco-y-constitucion-enfrenta"
+        },
+        {
+          "title": "Parque eólico de US$150 millones proyecta 22 aerogeneradores en el Maule",
+          "author": "Radio FM+ Talca",
+          "year": 2026,
+          "url": "https://radiofmmas.cl/parque-eolico-de-us150-millones-proyecta-22-aerogeneradores-en-el-maule/"
+        }
+      ]
+    },
+    {
+      "project_name": "Parque Eólico El Parrón",
+      "developer": "Inversiones Bosquemar SpA (Consorcio Eólico)",
+      "communes": "Cauquenes (road works in San Javier and Villa Alegre)",
+      "technology": "Wind",
+      "capacity_mw": 184,
+      "bess_mw": null,
+      "turbines": "23 × ~8 MW, total height ~200–250 m, 35-year life",
+      "capex_musd": 280,
+      "seia_instrument": "EIA",
+      "status": "In qualification — Filed 2026-02-24; DO extract 2026-03-12; PAC closed June 2026",
+      "interconnection": "S/E Nueva Cauquenes 220 kV (MATE) via 11.2 km 1×220 kV LAT",
+      "scope": "regional",
+      "tier": "[LIT-SEIA]",
+      "notes": "Demonstrates rapid scale-up to 8 MW class turbines in Maule dryland hills.",
+      "sources": [
+        {
+          "title": "Proyecto eólico de US$280 millones en el Maule ingresa al SEIA",
+          "author": "Revista Electricidad",
+          "year": 2026,
+          "url": "https://www.revistaei.cl/proyecto-eolico-de-us280-millones-en-el-maule-ingresa-al-seia/"
+        },
+        {
+          "title": "Extracto EIA Parque Eólico El Parrón",
+          "author": "Diario Oficial de la República de Chile",
+          "year": 2026,
+          "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/03/12/44398/01/2781333.pdf"
+        }
+      ]
+    },
+    {
+      "project_name": "Parque Eólico Loncualhue",
+      "developer": "Parque Eólico Loncualhue SpA (FRV)",
+      "communes": "Cauquenes (Maule) and Quirihue influence area (Ñuble)",
+      "technology": "Wind",
+      "capacity_mw": 316.8,
+      "bess_mw": null,
+      "turbines": "44 × up to 7.2 MW; estimated 761.9 GWh/yr (~27.45% net CF)",
+      "capex_musd": 340,
+      "seia_instrument": "DIA",
+      "status": "In qualification — Filed Aug 2023; PAC opened via SEA Res. Ex. 2025990013 (2025-03-04)",
+      "interconnection": "S/E Nueva Cauquenes 220 kV via 24.2 km 220 kV LAT",
+      "scope": "regional",
+      "tier": "[LIT-SEIA]",
+      "notes": "Provides key public Maule coastal-range net capacity factor benchmark (27.45% based on 761.9 GWh/yr / 316.8 MW).",
+      "sources": [
+        {
+          "title": "Resolución 2025990013 Exenta — Inicio PAC DIA Parque Eólico Loncualhue",
+          "author": "SEA Dirección Ejecutiva (BCN Ley Chile)",
+          "year": 2025,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1211512"
+        },
+        {
+          "title": "Entra a calificación ambiental proyecto eólico de US$340 millones para Maule y Ñuble",
+          "author": "Electrominería",
+          "year": 2023,
+          "url": "https://electromineria.cl/entra-a-calificacion-ambiental-proyecto-eolico-de-u340-millones-para-maule-y-nuble/"
+        }
+      ]
+    },
+    {
+      "project_name": "Parque Eólico El Sauzal",
+      "developer": "Inversiones Bosquemar SpA (Consorcio Eólico)",
+      "communes": "Cauquenes (12 WTGs, Maule) y Quirihue (33 WTGs, Ñuble)",
+      "technology": "Wind",
+      "capacity_mw": 360,
+      "bess_mw": null,
+      "turbines": "45 × ~8 MW across 442 ha",
+      "capex_musd": 500,
+      "seia_instrument": "EIA",
+      "status": "In qualification — Filed Mar/Apr 2025; Adenda PAC published DO 2026-10-27",
+      "interconnection": "S/E Nueva Cauquenes 220 kV via 27.9 km 220 kV LAT",
+      "scope": "regional",
+      "tier": "[LIT-SEIA]",
+      "notes": "Bi-regional anchor project evaluated by SEA Executive Directorate; planned construction start 2029.",
+      "sources": [
+        {
+          "title": "Consorcio Eólico presenta proyecto por US$ 500 millones",
+          "author": "La Discusión",
+          "year": 2025,
+          "url": "https://ladiscusion.cl/consorcio-eolico-presenta-proyecto-por-us-500-millones/"
+        },
+        {
+          "title": "Extracto Adenda EIA Parque Eólico El Sauzal",
+          "author": "Diario Oficial de la República de Chile / SEA",
+          "year": 2026,
+          "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/01/2890944.pdf"
+        }
+      ]
+    },
+    {
+      "project_name": "Central de Respaldo San Javier (Etapas I–II)",
+      "developer": "Prime Energía SpA",
+      "communes": "Constitución",
+      "technology": "Thermal backup",
+      "capacity_mw": 25,
+      "bess_mw": null,
+      "turbines": "Backup generation units; 100 m 66 kV tap-off",
+      "capex_musd": 30,
+      "seia_instrument": "DIA",
+      "status": "Operational / Built (filed Feb 2016; Stage II COD Dec 2021)",
+      "interconnection": "Tap-off to existing Línea 1×66 kV Constitución – Nirivilo",
+      "scope": "neighbor",
+      "tier": "[LIT-PUB]",
+      "notes": "Demonstrates historical 66 kV tap-off precedent on the Constitución–Nirivilo corridor.",
+      "sources": [
+        {
+          "title": "Febrero 2016: Proyectos Presentados (Central de Respaldo San Javier)",
+          "author": "Codexverde / SEIA",
+          "year": 2016,
+          "url": "https://codexverde.cl/febrero-2016-proyectos-presentados/"
+        },
+        {
+          "title": "Ocho centrales eólicas por 870 MW ingresarían a operación anticipadamente en Chile",
+          "author": "Energía Estratégica",
+          "year": 2021,
+          "url": "https://www.energiaestrategica.com/ocho-centrales-eolicas-por-870-mw-ingresarian-a-operacion-anticipadamente-en-chile"
+        }
+      ]
+    },
+    {
+      "project_name": "Cluster PMGD S/E Constitución y S/E Nirivilo (Pinares, El Cardonal, Loica, Lemu, Millahue)",
+      "developer": "Eléctrica Pinares Ltda., Icafal Lancuyen, Loica SpA, GR Alerce SpA, Blue Solar Cinco",
+      "communes": "Constitución y San Javier (Nirivilo)",
+      "technology": "Distributed Thermal & Solar PV (≤9 MW each)",
+      "capacity_mw": 41.6,
+      "bess_mw": null,
+      "turbines": "35.3+ MW across S/E Constitución 23 kV feeders (Purapel 26.1 MW incl. Central Pinares 8.5 MW; Falucho 9.2 MW) + 6.25 MW at S/E Nirivilo (Santa Olga 6.1 MW incl. El Cardonal 5 MW AC / Loica 3 MW)",
+      "capex_musd": null,
+      "seia_instrument": "DS 88/2020 PMGD",
+      "status": "Operational and under construction",
+      "interconnection": "23 kV distribution feeders of S/E Constitución and S/E Nirivilo",
+      "scope": "neighbor",
+      "tier": "[LIT-PUB]",
+      "notes": "High local DG density over 60 MVA (Constitución) and 15 MVA (Nirivilo) substations explains documented CEN zonal congestion on 1×66 kV San Javier–Constitución.",
+      "sources": [
+        {
+          "title": "S/E Constitución — Alimentadores y generación conectada",
+          "author": "mapache.ai / CGE Distribución",
+          "year": 2026,
+          "url": "https://mapache.ai/energia/subestacion/constitucion-1160"
+        },
+        {
+          "title": "S/E Nirivilo — Alimentadores y generación conectada",
+          "author": "mapache.ai / CGE Distribución",
+          "year": 2026,
+          "url": "https://mapache.ai/energia/subestacion/nirivilo-1182"
+        },
+        {
+          "title": "PMGD Central Pinares (8,5 MW, Alimentador Purapel 23 kV)",
+          "author": "Greenlight",
+          "year": 2026,
+          "url": "https://www.greenlight.cl/centrales/pmgd-central-pinares"
+        },
+        {
+          "title": "PMGD El Cardonal (5 MW AC / 8 MWp, S/E Nirivilo)",
+          "author": "Icafal Lancuyen",
+          "year": 2025,
+          "url": "https://icafal-lancuyen.cl/pmgd-el-cardonal/"
+        }
+      ]
+    },
+    {
+      "project_name": "Parque Fotovoltaico El Coipo Solar + BESS Maule",
+      "developer": "Mariquina Solar I SpA",
+      "communes": "Teno (Región del Maule)",
+      "technology": "Solar PV + BESS",
+      "capacity_mw": 145.2,
+      "bess_mw": 144,
+      "turbines": "236,088 PV modules + 720 MWh BESS (~5 h), 361.7 ha, 19.2 km 154 kV LAT",
+      "capex_musd": null,
+      "seia_instrument": "DIA",
+      "status": "In evaluation (PAC Res. Ex. 20250700156 of 2025-05-13); separate US$55M BESS approved by COEVA Maule 2026-12-24",
+      "interconnection": "154 kV Maule grid",
+      "scope": "regional",
+      "tier": "[LIT-SEIA]",
+      "notes": "Illustrates rapid regional adoption of 5-hour BESS architectures in Maule following DS 70/2023.",
+      "sources": [
+        {
+          "title": "Resolución 20250700156 Exenta — Inicio PAC DIA Parque Fotovoltaico El Coipo Solar",
+          "author": "SEA Región del Maule (BCN Ley Chile)",
+          "year": 2025,
+          "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1213206"
+        },
+        {
+          "title": "COEVA del Maule aprueba ambientalmente proyecto BESS de US$55 millones",
+          "author": "Electrominería",
+          "year": 2026,
+          "url": "https://electromineria.cl/coeva-maule-aprueba-proyecto-bess-55-millones/"
+        }
+      ]
+    }
+  ],
+  "grid_assets_table": [
+    {
+      "asset_name": "Línea 1×66 kV San Javier – Tap Nirivilo – Constitución",
+      "owner": "Transelec S.A. / CGE Transmisión S.A.",
+      "voltage_kv": "66 kV (single circuit)",
+      "capacity_mva": "Radial 66 kV line with documented thermal & PMGD congestion limits (CEN 2022–2025)",
+      "length_km": null,
+      "status": "Operational; sectioning at S/E Nueva Nirivilo (DE 198/2019) pending re-tender/coordination",
+      "distance_to_site_km": 0.0,
+      "regulatory_decree": "DE 198/2019 (Seccionamiento en S/E Nueva Nirivilo); CNE ITD Plan de Expansión 2025",
+      "tier": "[LIT-PUB]",
+      "notes": "Existing subtransmission corridor associated with 7.48 ha LAT easement along Ruta L-30-M (CMPC 2023); requires CBR easement verification.",
+      "sources": [
+        {
+          "title": "EAF 194/2014 — Desconexión línea 66 kV San Javier-Nirivilo",
+          "author": "Coordinador Eléctrico Nacional (CEN)",
+          "year": 2014,
+          "url": "https://www.coordinador.cl/wp-content/uploads/migracion-sic/EAF-194-2014.pdf"
+        },
+        {
+          "title": "Actualización Informe de Verificación de Congestiones PMGD",
+          "author": "Coordinador Eléctrico Nacional (CEN)",
+          "year": 2022,
+          "url": "https://www.coordinador.cl/wp-content/uploads/2022/03/Informe-Verificacion-Congestiones-PMGD_-mar-22.pdf"
+        },
+        {
+          "title": "Informe GO N°29/2025 Requerimientos de Mejoras de Instalaciones de Transmisión",
+          "author": "Coordinador Eléctrico Nacional (CEN)",
+          "year": 2025,
+          "url": "https://www.coordinador.cl/wp-content/uploads/2025/10/Requerimientos-Mejoras-Instalaciones-Transmision-2025_preliminar.pdf"
+        }
+      ]
+    },
+    {
+      "asset_name": "Nueva Línea 2×66 kV Nueva Nirivilo – Constitución (Tendido 1er Circuito)",
+      "owner": "Nirivilo Transmisora de Energía S.A. (NITE — Celeo Redes Chile)",
+      "voltage_kv": "66 kV (double-circuit towers, 1st circuit initial stringing)",
+      "capacity_mva": "≥60 MVA per circuit at 35°C with sun (120 MVA full double-circuit potential)",
+      "length_km": 36.0,
+      "status": "Definitive concessions granted May–Jul 2025; active tower erection visible 543–1,041 m north of ROL 443-6",
+      "distance_to_site_km": 0.54,
+      "regulatory_decree": "DE 231/2019; DS 4T/2021; DE 173/2021; DE 104, 131, 132, 133, 168 Exentos (May–Jul 2025)",
+      "tier": "[LIT-PUB]",
+      "notes": "36,003 m total length, 147 structures, CLP 8,303M line budget (US$26.6M total OC_Grupo1 package incl. substation bays). Construction term 29 months.",
+      "sources": [
+        {
+          "title": "Decreto 4T/2021 — Adjudicación Nueva Línea 2×66 kV Nueva Nirivilo - Constitución",
+          "author": "Ministerio de Energía (BCN Ley Chile)",
+          "year": 2021,
+          "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1160921"
+        },
+        {
+          "title": "Decreto 104 Exento — Concesión Definitiva Tramo 1 Nueva Línea 2×66 kV Nueva Nirivilo - Constitución",
+          "author": "Ministerio de Energía (BCN Ley Chile)",
+          "year": 2025,
+          "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1213025"
+        },
+        {
+          "title": "Decreto 168 Exento — Concesión Definitiva Tramo 5.2 Nueva Línea 2×66 kV Nueva Nirivilo - Constitución",
+          "author": "Ministerio de Energía (BCN Ley Chile)",
+          "year": 2025,
+          "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1215174"
+        },
+        {
+          "title": "NITE: New transmission project awarded in Chile (OC_Grupo1)",
+          "author": "Celeo Group",
+          "year": 2020,
+          "url": "https://www.celeogroup.com/nite-new-transmission-project-awarded-in-chile/?lang=en"
+        }
+      ]
+    },
+    {
+      "asset_name": "S/E Constitución 66/23 kV",
+      "owner": "CGE Transmisión S.A. (RUT 77.465.741-K)",
+      "voltage_kv": "66 / 23 kV",
+      "capacity_mva": "60 MVA (4 busbars, 10 distribution feeders)",
+      "length_km": null,
+      "status": "Operational since 1974; 66 kV bay expansions under DE 19T/2018 and DE 4T/2021",
+      "distance_to_site_km": 10.1,
+      "regulatory_decree": "DE 19T/2018; DE 198/2019; DS 4T/2021",
+      "tier": "[LIT-PUB]",
+      "notes": "Located at -35.363700, -72.402713. Connected 23 kV DG already totals >35.3 MW (Purapel 26.1 MW, Falucho 9.2 MW, Santa María 27 kW).",
+      "sources": [
+        {
+          "title": "S/E Constitución — Ficha técnica y alimentadores",
+          "author": "mapache.ai / CEN / CGE",
+          "year": 2026,
+          "url": "https://mapache.ai/energia/subestacion/constitucion-1160"
+        }
+      ]
+    },
+    {
+      "asset_name": "S/E Planta Constitución 66 kV",
+      "owner": "Celulosa Arauco y Constitución S.A.",
+      "voltage_kv": "66 kV",
+      "capacity_mva": "21 MVA (1 busbar, dedicated)",
+      "length_km": null,
+      "status": "Operational since 1997",
+      "distance_to_site_km": 14.5,
+      "regulatory_decree": "Dedicated industrial substation (SEN)",
+      "tier": "[LIT-PUB]",
+      "notes": "Located at -35.324971, -72.417646; industrial pulp-mill connection.",
+      "sources": [
+        {
+          "title": "S/E Planta Constitución — Ficha técnica",
+          "author": "mapache.ai / CEN",
+          "year": 2026,
+          "url": "https://mapache.ai/energia/subestacion/planta-constitucion-13"
+        }
+      ]
+    },
+    {
+      "asset_name": "S/E Nirivilo 66/23 kV (existente)",
+      "owner": "CGE Transmisión S.A.",
+      "voltage_kv": "66 / 23 kV",
+      "capacity_mva": "15 MVA (2 busbars, 2 feeders, 2 free clients)",
+      "length_km": null,
+      "status": "Operational since 2011",
+      "distance_to_site_km": 18.7,
+      "regulatory_decree": "Zonal SEN; links to S/E Nueva Nirivilo 66 kV",
+      "tier": "[LIT-PUB]",
+      "notes": "Located at -35.554204, -72.124072 (San Javier). Santa Olga feeder has 6.1 MW connected; Los Naranjos 150 kW.",
+      "sources": [
+        {
+          "title": "S/E Nirivilo — Ficha técnica",
+          "author": "mapache.ai / CEN / CGE",
+          "year": 2026,
+          "url": "https://mapache.ai/energia/subestacion/nirivilo-1182"
+        }
+      ]
+    },
+    {
+      "asset_name": "S/E Nueva Nirivilo 220/66 kV (NUP 1080)",
+      "owner": "Mataquito Transmisora de Energía S.A. (MATE — Celeo Redes / Elecnor)",
+      "voltage_kv": "220 / 66 kV",
+      "capacity_mva": "90 MVA 220/66 kV transformer; 500 MVA 220 kV bus; 200 MVA 66 kV bus",
+      "length_km": null,
+      "status": "Under advanced construction — RCA definitively approved by Comité de Ministros Oct 2025; Stage 1 COD targeted Q1 2027; 5 appeals filed 2026-09-30 at 2° Tribunal Ambiental",
+      "distance_to_site_km": 19.0,
+      "regulatory_decree": "DE 418/2017; DS 5T/2019; CNE ITF Plan de Expansión 2024 (Control de flujos 2×220 kV)",
+      "tier": "[LIT-PUB]",
+      "notes": "Primary 220 kV evacuation hub for coastal Maule wind (El Guanaco 277.2 MW + Cumbres del Maule 347 MW = 624.2 MW competing for 500 MVA bus).",
+      "sources": [
+        {
+          "title": "Auditoría Hito Relevante N°3 — Subestación Nueva Nirivilo 220/66 kV",
+          "author": "Coordinador Eléctrico Nacional (CEN)",
+          "year": 2024,
+          "url": "https://cartas.coordinador.cl/download_anexos/66df61e135635735d85567c6/0"
+        },
+        {
+          "title": "Agrupaciones indígenas y municipios piden revocar permiso ambiental de millonario proyecto de transmisión eléctrica (MATE)",
+          "author": "Leonardo Cárdenas, La Tercera Pulso",
+          "year": 2026,
+          "url": "https://www.latercera.com/pulso/noticia/agrupaciones-indigenas-y-municipios-piden-revocar-permiso-ambiental-de-millonario-proyecto-de-transmision-electrica/"
+        },
+        {
+          "title": "Informe Técnico Final Plan de Expansión Anual de Transmisión 2024",
+          "author": "Comisión Nacional de Energía (CNE)",
+          "year": 2025,
+          "url": "https://www.cne.cl/wp-content/uploads/2025/04/ITF-Plan-de-Expansion-de-la-Transmision-2024_.pdf"
+        }
+      ]
+    },
+    {
+      "asset_name": "Nueva Línea 2×220 kV Mataquito – Nueva Nirivilo – Nueva Cauquenes – Dichato – Hualqui (NUP 1077)",
+      "owner": "Mataquito Transmisora de Energía S.A. (MATE — Celeo Redes / Elecnor)",
+      "voltage_kv": "220 kV (double circuit)",
+      "capacity_mva": "450 MVA (MATE portfolio rating)",
+      "length_km": 264.3,
+      "status": "Definitive concessions DE 255/259/260/261/306 (Oct–Dec 2026); Stage 1 (Itahue–Mataquito + Nueva Nirivilo) Q1 2027, full corridor to Hualqui Q1 2030",
+      "distance_to_site_km": 19.0,
+      "regulatory_decree": "DE 418/2017; DS 5T/2019; DE 255, 259, 260, 261, 306 Exentos (Oct–Dec 2026)",
+      "tier": "[LIT-PUB]",
+      "notes": "264,295 m and 584 towers across 4 segments (Mataquito–N. Nirivilo 69.3 km; N. Nirivilo–N. Cauquenes 51.5 km; N. Cauquenes–Dichato 94.6 km; Dichato–Hualqui 49.0 km); CLP 44,921M concession budget; total MATE system US$324M and 391–406.3 km.",
+      "sources": [
+        {
+          "title": "Decreto 255 Exento — Concesión Definitiva Tramo 2.1 Nueva Línea 2×220 kV Mataquito - Hualqui",
+          "author": "Ministerio de Energía (BCN Ley Chile)",
+          "year": 2026,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1229538"
+        },
+        {
+          "title": "Decreto 306 Exento — Concesión Definitiva Nueva Línea 2×220 kV Mataquito - Hualqui",
+          "author": "Ministerio de Energía (BCN Ley Chile)",
+          "year": 2026,
+          "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1231829"
+        },
+        {
+          "title": "Mataquito Transmisora de Energía (MATE) — Project Sheet",
+          "author": "Celeo Group",
+          "year": 2026,
+          "url": "https://www.celeogroup.com/proyecto/mataquito-transmisora-de-energia-mate/?lang=en"
+        }
+      ]
+    },
+    {
+      "asset_name": "S/E Cauquenes 66 kV y S/E Nueva Cauquenes 220/66 kV",
+      "owner": "CGE Transmisión S.A. (Cauquenes) / MATE (Nueva Cauquenes)",
+      "voltage_kv": "66 kV (34 MVA) / 220/66 kV (Nueva Cauquenes 66 kV bus 200 MVA)",
+      "capacity_mva": "34 MVA existing / 200 MVA 66 kV bus planned",
+      "length_km": null,
+      "status": "Cauquenes operational (1960, 20.1 MW DG on 4 feeders); Nueva Cauquenes under execution with Oct 2026 pertinencia relocating site ~2 km north",
+      "distance_to_site_km": 54.0,
+      "regulatory_decree": "DE 418/2017; DS 5T/2019; DS 16T/2025",
+      "tier": "[LIT-PUB]",
+      "notes": "Southern Maule 220 kV wind hub targeted by Loncualhue (316.8 MW), El Parrón (184 MW) and El Sauzal (360 MW).",
+      "sources": [
+        {
+          "title": "S/E Cauquenes — Ficha técnica",
+          "author": "mapache.ai / CEN / CGE",
+          "year": 2026,
+          "url": "https://mapache.ai/energia/subestacion/cauquenes-290"
+        },
+        {
+          "title": "Auditoría Subestación Nueva Cauquenes 220/66 kV",
+          "author": "Coordinador Eléctrico Nacional (CEN)",
+          "year": 2024,
+          "url": "https://cartas.coordinador.cl/download_anexos/66df6fe43563571dfbd8fec4/0"
+        },
+        {
+          "title": "Decreto 16T/2025 — Subestación Nueva Cauquenes y Nueva Línea 2×66 kV",
+          "author": "Ministerio de Energía (BCN Ley Chile)",
+          "year": 2025,
+          "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1216388"
+        }
+      ]
+    }
+  ],
+  "key_findings": [
+    {
+      "title_es": "Centroide SEIA de Parque Eólico El Guanaco / El Maucho (277,2 MW + 190 MW BESS) cae dentro del ROL 443-6",
+      "title_en": "SEIA Centroid for Parque Eólico El Guanaco / El Maucho (277.2 MW + 190 MW BESS) Plots Inside ROL 443-6",
+      "body_es": "El Parque Eólico El Guanaco (Atlas Energía SpA, aprobado vía RCA 20240700182/2024 en abril de 2024 con 42×6,6 MW = 277,2 MW y US$348M, y rastreado en noviembre de 2026 como El Maucho — Portafolio Alpaca con 190 MW BESS adicionales) registra su punto de referencia oficial en -35,4550, -72,3344, ubicado 423,9 m al interior del polígono oficial del ROL 443-6. Dado que el proyecto abarca Constitución, Empedrado y San Javier, se requiere verificar el KMZ exacto de los 42 aerogeneradores y auditar cualquier contrato predial vigente con Atlas Energía SpA antes de negociar con terceros.",
+      "body_en": "Parque Eólico El Guanaco (Atlas Energía SpA, approved via RCA 20240700182/2024 in April 2024 for 42×6.6 MW = 277.2 MW and US$348M CAPEX, and tracked in November 2026 as El Maucho — Portafolio Alpaca with 190 MW BESS) has its official SEIA/Ministry of Energy reference coordinate at -35.4550, -72.3344, which lies 423.9 m inside the official ROL 443-6 polygon. Because the project spans Constitución, Empedrado, and San Javier, auditing the exact 42-WTG KMZ shapefile and any existing land agreements with Atlas Energía SpA is mandatory before third-party negotiations.",
+      "scope": "site",
+      "tier": "[LIT-SEIA]",
+      "sources": [
+        {
+          "title": "Parque Eólico El Guanaco — Ficha integrada (RCA 20240700182/2024)",
+          "author": "O2B Consultores / SEIA",
+          "year": 2026,
+          "url": "https://plataforma.o2b.cl/BD/Pro_1713231551_2161891759.html"
+        },
+        {
+          "title": "Parque Eólico El Maucho (Ex El Guanaco) - Portafolio Alpaca",
+          "author": "BNamericas",
+          "year": 2026,
+          "url": "https://www.bnamericas.com/es/perfil-proyecto/parque-eolico-el-guanaco-portafolio-alpaca"
+        },
+        {
+          "title": "El Guanaco wind farm — Global Wind Power Tracker",
+          "author": "Global Energy Monitor",
+          "year": 2026,
+          "url": "https://www.gem.wiki/El_Guanaco_wind_farm"
+        }
+      ]
+    },
+    {
+      "title_es": "S/E Nueva Nirivilo 220/66 kV y eje MATE destraban aprobación RCA (oct 2025) con Etapa 1 al 1T 2027, pero con 5 apelaciones judiciales y alta competencia de conexión",
+      "title_en": "S/E Nueva Nirivilo 220/66 kV and MATE 220 kV Backbone Cleared Final RCA (Oct 2025) for Q1 2027 Stage 1 COD, Facing 5 Court Appeals and Busbar Competition",
+      "body_es": "El proyecto Sistema de Transmisión Zonal Grupo 3 S/E Itahue–Hualqui de MATE/Celeo (US$324M) revirtió su rechazo de 2024 mediante aprobación definitiva del Comité de Ministros en octubre de 2025 y decretos de concesión definitiva 2×220 kV en octubre–diciembre de 2026 (DE 255/259/260/261/306). MATE proyecta finalizar S/E Nueva Nirivilo (90 MVA 220/66 kV, barra 220 kV de 500 MVA), S/E Mataquito y la línea Itahue–Mataquito en 1T 2027 (y el tramo completo a Hualqui en 1T 2030), aunque el 30 de septiembre de 2026 ingresaron cinco reclamaciones ante el Segundo Tribunal Ambiental. Además, El Guanaco (277,2 MW) y Cumbres del Maule (347 MW, Consorcio Eólico) ya suman 624,2 MW eólicos apuntando al mismo nodo 220 kV de 500 MVA.",
+      "body_en": "MATE/Celeo's US$324M Itahue–Hualqui Zonal Group 3 transmission project overturned its 2024 rejection via final Comité de Ministros approval in October 2025, followed by definitive 2×220 kV concession decrees in October–December 2026 (DE 255/259/260/261/306). MATE targets Q1 2027 completion for Stage 1 (S/E Nueva Nirivilo 90 MVA 220/66 kV with 500 MVA 220 kV bus, S/E Mataquito, and 2×220 kV Itahue–Mataquito) and Q1 2030 for the full leg to Hualqui, though five appeals were filed on September 30, 2026 before the Segundo Tribunal Ambiental. Meanwhile, El Guanaco (277.2 MW) and Cumbres del Maule (347 MW) already represent 624.2 MW of wind targeting the same 500 MVA 220 kV busbar.",
+      "scope": "regional",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Agrupaciones indígenas y municipios piden revocar permiso ambiental de millonario proyecto de transmisión eléctrica",
+          "author": "Leonardo Cárdenas, La Tercera Pulso",
+          "year": 2026,
+          "url": "https://www.latercera.com/pulso/noticia/agrupaciones-indigenas-y-municipios-piden-revocar-permiso-ambiental-de-millonario-proyecto-de-transmision-electrica/"
+        },
+        {
+          "title": "Decreto 255 Exento — Concesión Definitiva Nueva Línea 2×220 kV Mataquito - Hualqui",
+          "author": "Ministerio de Energía (BCN Ley Chile)",
+          "year": 2026,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1229538"
+        },
+        {
+          "title": "Resolución 33101 Exenta — LAT 2×220 kV PE Cumbres del Maule - S/E Nueva Nirivilo",
+          "author": "Ministerio de Energía / SEC (BCN Ley Chile)",
+          "year": 2025,
+          "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1215559"
+        }
+      ]
+    },
+    {
+      "title_es": "Nueva Línea 2×66 kV Nueva Nirivilo–Constitución avanza a 543–1.041 m al norte de Pantanillos mientras S/E Constitución registra saturación de alimentadores 23 kV",
+      "title_en": "New 2×66 kV Nueva Nirivilo–Constitución Line Advances 543–1,041 m North of Pantanillos While S/E Constitución 23 kV Feeders Are Heavily Loaded",
+      "body_es": "Nirivilo Transmisora de Energía S.A. (NITE/Celeo) obtuvo concesiones definitivas en mayo–julio de 2025 (DE 104, 131, 132, 133 y 168) para la Nueva Línea 2×66 kV Nueva Nirivilo–Constitución (36,003 km, 147 estructuras, ≥60 MVA/circuito, paquete US$26,6M), cuyas torres reticuladas ya se observan a 543–1.041 m al norte del deslinde norte del ROL 443-6. Esta obra aliviará la saturación actual de S/E Constitución (CGE Transmisión, 60 MVA, 10,1 km al NO), donde los alimentadores Purapel (26,1 MW) y Falucho (9,2 MW) ya superan 35,3 MW de generación distribuida conectada y han provocado congestiones PMGD en la línea radial 1×66 kV existente.",
+      "body_en": "Nirivilo Transmisora de Energía S.A. (NITE/Celeo) secured definitive concessions in May–July 2025 (DE 104, 131, 132, 133, and 168) for the 36.0 km, 147-tower Nueva Línea 2×66 kV Nueva Nirivilo–Constitución (≥60 MVA/circuit, US$26.6M package), with newly erected lattice towers verified 543–1,041 m north of ROL 443-6. This line will relieve congestion at S/E Constitución (CGE Transmisión, 60 MVA, 10.1 km NW), where 23 kV feeders already host >35.3 MW of distributed generation (Purapel 26.1 MW, Falucho 9.2 MW) and drove CEN-documented PMGD congestion on the existing single-circuit 1×66 kV line.",
+      "scope": "neighbor",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Decreto 104 Exento — Tramo 1 Nueva Línea 2×66 kV Nueva Nirivilo - Constitución",
+          "author": "Ministerio de Energía (BCN Ley Chile)",
+          "year": 2025,
+          "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1213025"
+        },
+        {
+          "title": "Decreto 168 Exento — Tramo 5.2 Nueva Línea 2×66 kV Nueva Nirivilo - Constitución",
+          "author": "Ministerio de Energía (BCN Ley Chile)",
+          "year": 2025,
+          "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1215174"
+        },
+        {
+          "title": "S/E Constitución — Ficha técnica y alimentadores",
+          "author": "mapache.ai / CEN / CGE",
+          "year": 2026,
+          "url": "https://mapache.ai/energia/subestacion/constitucion-1160"
+        },
+        {
+          "title": "Actualización Informe de Verificación de Congestiones PMGD",
+          "author": "Coordinador Eléctrico Nacional (CEN)",
+          "year": 2022,
+          "url": "https://www.coordinador.cl/wp-content/uploads/2022/03/Informe-Verificacion-Congestiones-PMGD_-mar-22.pdf"
+        }
+      ]
+    },
+    {
+      "title_es": "Ventaja estructural del Maule frente al Norte: solo 2,2% de vertimientos nacionales y perfil eólico invernal-nocturno",
+      "title_en": "Maule Structural Advantage Over Northern Chile: Only 2.2% of National Curtailment Plus Winter-Nocturnal Wind Profile",
+      "body_es": "Mientras los vertimientos ERNC alcanzaron 5.642 GWh en 2024 y 6.084 GWh en 2025 (concentrados en 71,5%–79,3% en Antofagasta y Atacama y 72%–74% en plantas solares), la Región del Maule registró apenas 2,2% de los vertimientos nacionales en el inicio de 2026. En Pantanillos, el reanálisis ERA5 2021–2025 muestra un régimen bimodal SSE–NNW (87,25% de la energía) con pico invernal en junio (5,90 m/s a 100 m, +29,7% potencia cúbica sobre la media anual) y fuerte cizalladura forestal (α = 0,261) que favorece torres de 130–140 m; el referente SEIA más cercano con energía declarada (Loncualhue, Cauquenes) arroja un factor de planta neto de 27,45% (761,9 GWh/año en 316,8 MW).",
+      "body_en": "While national ERNC curtailment climbed from 5,642 GWh in 2024 to 6,084 GWh in 2025 (with 71.5%–79.3% concentrated in Antofagasta and Atacama and 72%–74% from solar PV), the Maule Region accounted for just 2.2% of national curtailment in early 2026. At Pantanillos, 2021–2025 ERA5 reanalysis confirms a concentrated bimodal SSE–NNW wind axis (87.25% of annual energy), winter peaking in June (5.90 m/s at 100 m, +29.7% cubic power over annual mean), and steep forested shear (α = 0.261) rewarding 130–140 m hub heights; the closest SEIA project with published output (Loncualhue, Cauquenes) implies a 27.45% net capacity factor (761.9 GWh/yr from 316.8 MW).",
+      "scope": "regional",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Vertimiento de energías renovables suma 1.402 GWh y crece 29,3% en inicio de 2026",
+          "author": "Electrominería / Broker & Trader Energy Chile",
+          "year": 2026,
+          "url": "https://electromineria.cl/vertimiento-energias-renovables-chile-1402-gwh-aumento-2026/"
+        },
+        {
+          "title": "Vertimiento ERNC sube 8% en 2025 y sin BESS habría alcanzado 43%",
+          "author": "Electrominería / ACERA",
+          "year": 2026,
+          "url": "https://electromineria.cl/vertimiento-ernc-2025-bess-evita-alza-43/"
+        },
+        {
+          "title": "Reducir los vertimientos en Chile: una clave para aprovechar al máximo las energías renovables",
+          "author": "Ember Energy",
+          "year": 2025,
+          "url": "https://ember-energy.org/app/uploads/2025/09/ES-Reporte-Reducir-los-vertimientos-en-Chile-una-clave-para-aprovechar-al-maximo-las-energias-renovables-6.pdf"
+        },
+        {
+          "title": "Entra a calificación ambiental proyecto eólico de US$340 millones (Loncualhue 761,9 GWh/año)",
+          "author": "Electrominería",
+          "year": 2023,
+          "url": "https://electromineria.cl/entra-a-calificacion-ambiental-proyecto-eolico-de-u340-millones-para-maule-y-nuble/"
+        }
+      ]
+    },
+    {
+      "title_es": "Hibridación Eólica + BESS (DS 70/2023) supera al modelo PMGD puro ante reforma DS 88/2020 y alta sensibilidad ambiental costera",
+      "title_en": "Wind + BESS Hybridization (DS 70/2023) Outperforms Pure PMGD Amid DS 88/2020 Reform Risk and Coastal Avifauna Scrutiny",
+      "body_es": "Bajo el DS 70/2023, los sistemas BESS de 4 a 5 horas obtienen entre 98% y 100% de reconocimiento de potencia de suficiencia (frente a ~48% de ciclos combinados térmicos), impulsando más de 3 GW operativos y 7 GW en construcción en Chile a fines de 2026. En contraste, el segmento PMGD (DS 88/2020) enfrenta en 2026 revisión oficial del Precio Estabilizado, monitoreo en tiempo real y congestiones zonales en 23/66 kV. Paralelamente, el EIA de Viento Pacífico Verde (154 MW en Constitución–Chanco, jul–oct 2026) y los 26 compromisos de El Guanaco demuestran que la avifauna, el Aguilucho cola rojiza (Buteo ventralis), los humedales y la erosión de cárcavas condicionan la viabilidad ambiental y obligan a privilegiar plataformas sobre plantaciones despejadas.",
+      "body_en": "Under DS 70/2023, 4–5 hour BESS assets achieve 98%–100% firm capacity recognition (vs ~48% for combined-cycle thermal plants), driving >3 GW operating and 7 GW under construction in Chile by late 2026. By contrast, pure PMGD projects (DS 88/2020) face active 2026 regulatory reform of stabilized pricing, real-time control mandates, and local 23/66 kV congestion. Concurrently, Viento Pacífico Verde's full EIA (154 MW in Constitución–Chanco, Jul–Oct 2026) and El Guanaco's 26 voluntary commitments demonstrate that coastal avifauna, Buteo ventralis, wetlands, and gully erosion govern SEIA approval and require siting pads strictly on existing clearcut plantation crests.",
+      "scope": "regional",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Almacenamiento de energía en Chile: Lecciones para México (DS 70/2023 y reconocimiento de potencia)",
+          "author": "Energía a Debate / FTI Consulting",
+          "year": 2026,
+          "url": "https://energiaadebate.com/almacenamiento-de-energia-en-chile-lecciones-para-mexico/"
+        },
+        {
+          "title": "Reporte Mensual del Sector Energético — Abril 2026 (revisión PMGD)",
+          "author": "Comisión Nacional de Energía (CNE)",
+          "year": 2026,
+          "url": "https://www.cne.cl/wp-content/uploads/2026/04/RMensual_v202604.pdf"
+        },
+        {
+          "title": "Parque eólico de US$150 millones en Chanco y Constitución enfrenta observaciones ambientales",
+          "author": "RedMaule",
+          "year": 2026,
+          "url": "https://www.redmaule.com/parque-eolico-de-us-150-millones-en-chanco-y-constitucion-enfrenta"
+        },
+        {
+          "title": "Terrenos para proyectos solares y eólicos en Chile (estructuras contractuales DL 993 / LGUC)",
+          "author": "Punta Colorada Gestión Predial",
+          "year": 2026,
+          "url": "https://www.puntacolorada.cl/gestion-predial/solar-y-eolica/"
+        }
+      ]
+    }
+  ],
+  "glossary_additions": [
+    {
+      "term": "IAC (Informe de Autorización de Conexión)",
+      "definition_es": "Autorización formal emitida por el Coordinador Eléctrico Nacional (CEN) bajo el régimen de Acceso Abierto que asigna capacidad y punto de conexión en el Sistema Eléctrico Nacional (SEN).",
+      "definition_en": "Formal open-access connection authorization issued by Chile's National Electric Coordinator (CEN) allocating grid point and injection capacity on the SEN."
+    },
+    {
+      "term": "Potencia de Suficiencia (D.S. N° 70/2023)",
+      "definition_es": "Remuneración regulada por capacidad firme aportada al SEN en horas de demanda punta; reconoce hasta 98% de potencia máxima a sistemas BESS de 4 horas y 100% a sistemas de 5 horas o más.",
+      "definition_en": "Regulated firm-capacity payment in Chile's SEN for peak-demand adequacy; recognizes up to 98% of maximum power for 4-hour BESS and 100% for 5+ hour systems."
+    },
+    {
+      "term": "Vertimiento (Curtailment ERNC)",
+      "definition_es": "Reducción forzada de generación solar o eólica instruida por el CEN debido a congestiones de transmisión o sobreoferta horaria en el SEN (6.084 GWh nacionales en 2025; solo 2,2% en Maule a inicios de 2026).",
+      "definition_en": "Forced dispatch reduction of solar or wind generation ordered by the CEN due to transmission bottlenecks or hourly oversupply (6,084 GWh nationally in 2025; only 2.2% in Maule in early 2026)."
+    },
+    {
+      "term": "Precio Estabilizado PMGD (D.S. N° 88/2020)",
+      "definition_es": "Mecanismo de remuneración estabilizada por bloques horarios aplicable a Pequeños Medios de Generación Distribuida (≤9 MW), sujeto a revisión regulatoria y exigencias de monitoreo en tiempo real en 2026.",
+      "definition_en": "Time-block stabilized pricing regime for Small Distributed Generation (PMGD ≤9 MW) in Chile, undergoing active regulatory review and real-time control expansion in 2026."
+    },
+    {
+      "term": "Concesión Eléctrica Definitiva (DFL 4/2006 LGSE)",
+      "definition_es": "Decreto del Ministerio de Energía que otorga derecho indefinido de transporte y constituye servidumbres eléctricas obligatorias sobre predios particulares y bienes nacionales de uso público (ej. DE 104–168/2025 para 2×66 kV y DE 255–306/2026 para 2×220 kV).",
+      "definition_en": "Ministry of Energy decree granting indefinite transmission rights and mandatory electrical easements over private land and public rights-of-way (e.g., DE 104–168/2025 for 2×66 kV and DE 255–306/2026 for 2×220 kV)."
+    }
+  ],
+  "open_field_checks": [
+    {
+      "priority": "CRITICAL",
+      "item_es": "Obtener el KMZ/shapefile oficial de los 42 aerogeneradores, S/E El Guanaco, eventual patio BESS 190 MW y LAT 220 kV de la RCA 20240700182/2024 (Atlas Energía SpA) y auditar en el CBR de Constitución cualquier contrato de opción, arriendo o servidumbre vigente sobre el ROL 443-6.",
+      "item_en": "Obtain the official KMZ/shapefile of all 42 turbines, S/E El Guanaco, proposed 190 MW BESS yard, and 220 kV LAT from RCA 20240700182/2024 (Atlas Energía SpA) and audit CBR Constitución for any active option, lease, or easement over ROL 443-6.",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "priority": "HIGH",
+      "item_es": "Verificar los planos especiales de servidumbre archivados en la SEC para los 6 tramos de la Nueva Línea 2×66 kV Nueva Nirivilo–Constitución (NITE/Celeo) y las inscripciones de la franja LAT existente de 7,48 ha junto a la Ruta L-30-M.",
+      "item_en": "Verify SEC special easement plans for all 6 segments of Nueva Línea 2×66 kV Nueva Nirivilo–Constitución (NITE/Celeo) and CBR deeds for the existing 7.48 ha LAT corridor along Ruta L-30-M.",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "priority": "HIGH",
+      "item_es": "Ejecutar o auditar campaña anemométrica bancable IEC 61400-12-1 (12–24 meses, torre ≥100–120 m y/o LiDAR) en cumbres del Cordón Central y Meseta SE para validar velocidad media real, cizalladura forestal (α), intensidad de turbulencia (TI) y ángulo de flujo.",
+      "item_en": "Conduct or audit an IEC 61400-12-1 bankable wind campaign (12–24 months, ≥100–120 m mast and/or LiDAR) on Central Ridge and SE Plateau summits to confirm real mean wind speed, forest shear (α), turbulence intensity (TI), and inflow inclination.",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "priority": "MEDIUM",
+      "item_es": "Solicitar sondeo de Acceso Abierto / capacidad de inyección en CEN y CGE Transmisión para S/E Nueva Nirivilo 220 kV (considerando cola frente a 624,2 MW de El Guanaco + Cumbres del Maule), Nueva Línea 2×66 kV y S/E Constitución 66 kV.",
+      "item_en": "Request open-access hosting-capacity screening with CEN and CGE Transmisión at S/E Nueva Nirivilo 220 kV (accounting for 624.2 MW queued by El Guanaco + Cumbres del Maule), Nueva Línea 2×66 kV, and S/E Constitución 66 kV.",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "priority": "MEDIUM",
+      "item_es": "Realizar línea base estacional temprana de avifauna, presencia reproductiva de Aguilucho cola rojiza (Buteo ventralis) y demarcación de copihue (Lapageria rosea) y bosque nativo en quebradas antes de definir posiciones de aerogeneradores.",
+      "item_en": "Execute an early multi-season baseline for coastal avifauna, Buteo ventralis nesting sites, Lapageria rosea, and native forest ravines prior to finalizing turbine micro-siting.",
+      "tier": "[HYP-FIELD]"
+    }
+  ]
+}

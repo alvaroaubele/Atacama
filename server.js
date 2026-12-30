@@ -151,6 +151,7 @@ app.get('/api/me', verifyBearerToken, async (req, res) => {
 const PRIVATE_DIR = path.join(ROOT, 'private_assets');
 const ALLOWED_ASSETS = {
   'site_data.json': { mime: 'application/json; charset=utf-8', cache: 'private, no-store' },
+  'research_library.json': { mime: 'application/json; charset=utf-8', cache: 'private, no-store' },
   'sat_hd.jpg': { mime: 'image/jpeg', cache: 'private, max-age=3600' },
   'dem_ao.png': { mime: 'image/png', cache: 'private, max-age=3600' },
   'rodales_official.png': { mime: 'image/png', cache: 'private, max-age=3600' },

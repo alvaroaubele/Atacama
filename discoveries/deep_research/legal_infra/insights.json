@@ -1,0 +1,734 @@
+{
+  "domain": "legal_territorial_infrastructure_logistics",
+  "legal_cutoff_utc": "2026-12-29",
+  "property": {
+    "name": "Fundo Pantanillos",
+    "rol_sii": "443-6",
+    "cadastral_area_ha": 1008.46,
+    "survey_source": "CMPC 11/12/2023 (ROL SII 443-6)",
+    "commune": "Constitución",
+    "province": "Talca",
+    "region": "Región del Maule",
+    "country": "Chile",
+    "anchor_pin_wgs84": {
+      "lat": -35.443841,
+      "lon": -72.333293
+    },
+    "highway_access_pin_wgs84": {
+      "lat": -35.4419,
+      "lon": -72.3314,
+      "route": "Ruta L-30-M"
+    }
+  },
+  "legal_disclaimer_es": "Este archivo sistematiza normativa chilena vigente al 29 de diciembre de 2026 y antecedentes públicos de infraestructura con fines de debida diligencia preliminar. No constituye asesoría jurídica vinculante ni sustituye estudios de títulos en el Conservador de Bienes Raíces (CBR) de Constitución, consultas formales ante DGA, CONAF, SAG, SEREMI MINVU, Dirección de Vialidad del MOP o el SEA, ni ingeniería vial o hidráulica de detalle.",
+  "legal_disclaimer_en": "This dataset synthesizes Chilean statutory frameworks in force as of December 29, 2026 and public infrastructure records for preliminary due diligence. It does not constitute binding legal advice and does not substitute for formal title searches at the CBR of Constitución, filings with DGA, CONAF, SAG, SEREMI MINVU, MOP Dirección de Vialidad, or SEA, or detailed civil engineering studies.",
+  "summary_es": "Fundo Pantanillos (ROL SII 443-6, 1.008,46 ha catastrales) enfrenta directamente la Ruta L-30-M pavimentada (74,8 km interurbanos de calzada simple; estudio de concesión doble vía Código SAFI 380656 licitado en junio de 2025 por CLP 2.673 millones, sin obras iniciadas a fines de 2026) y se emplaza en área rural fuera del límite urbano del Plan Regulador Comunal (PRC) de Constitución de 1987, pero a solo 1,6–3,5 km al oeste del nuevo límite urbano de Santa Olga (Decreto Exento N° 3281/Q) en medio de la actualización del PRC bajo la Ley N° 21.741 (abril 2025). Para el traslado de aerogeneradores (aspas de 70–85 m descargables en DP World Lirquén —que ya operó aspas de 90 m en septiembre de 2025—, Puerto Coronel o DP World San Antonio), el Manual de Transportes Especiales 2026 de Vialidad MOP exige Estudio de Ruta desde 36 m, Estudio de Puentes desde 100 t, Boleta de Garantía de CLP 120 millones desde 120 t y escoltas bajo la Ley N° 21.659. En materia regulatoria multi-uso, destacan cuatro reformas clave de 2025–2026: (1) D.S. N° 17/2025 MMA (D.O. 21.01.2026), que exige >23 kV y >2 km para ingreso SEIA de líneas de alta tensión, manteniéndose el umbral >3 MW para generación (Ley 21.850, oct. 2026); (2) Ley N° 21.841 (D.O. 09.10.2026), que prorrogó hasta el 6 de abril de 2032 la inscripción CBR, anotación CPA y regularización de derechos de agua, aunque la Circular DGA N° 9/2026 fija el 16 de enero de 2028 como corte de extinción por no uso de derechos consuntivos; (3) Ley N° 21.759 (vigente desde el 2 de marzo de 2026), que elevó el umbral DGA Art. 294 para embalses fuera de cauce a >150.000 m³ o muro >7 m (manteniendo >50.000 m³ o >5 m en cauce natural); y (4) el Decreto N° 1/2025 Agricultura (D.O. 13.03.2025) sobre el D.S. N° 82/2010 (franjas de 5–30 m en cauces permanentes y no permanentes del Maule y 5 m en cárcavas), complementado por la exención de contribuciones y herencias del art. 35 de la Ley N° 20.283 para bosque nativo certificado.",
+  "summary_en": "Fundo Pantanillos (ROL SII 443-6, 1,008.46 cadastral ha) fronts paved Ruta L-30-M (74.8 km interurban single carriageway; double-carriageway concession study SAFI 380656 tendered in June 2025 for CLP 2.673 billion, with no civil works started as of late 2026) and lies in the rural zone outside Constitución's 1987 PRC urban boundary, yet just 1.6–3.5 km west of Santa Olga's newly incorporated urban boundary (Decreto Exento N° 3281/Q) amid an active PRC update under Ley 21.741 (April 2025). For heavy-haul wind logistics (70–85 m blades proven at DP World Lirquén — which handled 90 m blades in September 2025 — Puerto Coronel, and DP World San Antonio), MOP Vialidad's 2026 Special Transport Manual mandates a Route Study at >=36 m length, a Bridge Study at >=100 t GVW, a CLP 120 million guarantee bond at >=120 t GVW, and escorts under Ley 21.659. Four 2025–2026 Chilean statutory reforms reshape multi-use estate permitting: (1) D.S. 17/2025 MMA (effective Jan 21, 2026) added a >2 km length floor to the >23 kV SEIA transmission trigger, while generation >3 MW remains subject to SEIA (Ley 21.850, Oct 2026); (2) Ley 21.841 (Oct 9, 2026) extended water-right CBR registration, CPA marginal annotation, and regularization deadlines to April 6, 2032, while DGA Circular N° 9/2026 sets January 16, 2028 as the calendar cutoff for unused consumptive water-right extinction; (3) Ley 21.759 (effective March 2, 2026) raised Art. 294 DGA approval thresholds for off-stream reservoirs to >150,000 m3 or >7 m wall height (keeping >50,000 m3 or >5 m in-stream); and (4) Decreto 1/2025 Agricultura (March 13, 2025) introduced targeted linear/national-interest exemptions under D.S. 82/2010 (5–30 m buffers on both permanent and intermittent Maule streams plus 5 m gully setbacks), alongside Ley 20.283 Art. 35 property and inheritance tax exemptions for certified native forest.",
+  "regulatory_matrix": [
+    {
+      "regime": "SEIA — Centrales Generadoras (Wind / Solar / Hybrid / BESS)",
+      "statute": "Ley N° 19.300 Art. 10 lit. c y Art. 11/11 bis; D.S. N° 40/2012 Art. 3 lit. c; D.S. N° 30/2023; Ley N° 21.850 (D.O. 17.10.2026)",
+      "authority": "Servicio de Evaluación Ambiental (SEA Maule / Dirección Ejecutiva) y SMA",
+      "threshold_or_trigger": "Centrales generadoras >3 MW. Ley 21.850 difiere umbrales diferenciados por tecnología a nuevo reglamento (piso legal 3 MW) y agiliza modificaciones no sustantivas o mejoras tecnológicas dentro de áreas ya evaluadas. Escalamiento a EIA si gatilla Art. 11 (avifauna, ruido D.S. 38, erosión/agua, sitios prioritarios, patrimonio). Prohibido fraccionar (Art. 11 bis).",
+      "site_applicability": "Cualquier parque eólico conceptual dentro de ROL 443-6 (~33–46 MW sobre las 1.008,46 ha CMPC) o proyecto MGPE >3 MW ingresa obligatoriamente al SEIA. Precedente vecino: El Guanaco (277,2 MW, RCA 20240700182/2024) vía DIA con PAC; Viento Pacífico Verde escalado a EIA en julio 2026 por avifauna costera.",
+      "tier": "[LIT-LAW]",
+      "requires_counsel_or_filing": true,
+      "sources": [
+        {
+          "title": "Ley N° 19.300 sobre Bases Generales del Medio Ambiente (texto actualizado con Ley 21.850 del 17.10.2026)",
+          "author_or_org": "Biblioteca del Congreso Nacional de Chile (BCN)",
+          "year": 2026,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=30667"
+        },
+        {
+          "title": "Decreto Supremo N° 40/2012 Reglamento del SEIA (última versión 21.01.2026)",
+          "author_or_org": "Ministerio del Medio Ambiente / BCN",
+          "year": 2026,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1053563"
+        }
+      ]
+    },
+    {
+      "regime": "SEIA — Líneas de Transmisión y Subestaciones",
+      "statute": "D.S. N° 40/2012 Art. 3 lit. b.1 y b.2, modificado por D.S. N° 17/2025 MMA (D.O. N° 44.355 del 21.01.2026, CVE 2753383)",
+      "authority": "SEA Maule",
+      "threshold_or_trigger": "Líneas de transmisión eléctrica >23 kV Y longitud de trazado >2 km, y sus subestaciones asociadas.",
+      "site_applicability": "Un tap-off o arranque corto (<2 km) hacia la nueva línea 2x66 kV Nueva Nirivilo–Constitución (ubicada 543–1.041 m al norte fuera de ROL 443-6 sobre predios vecinos) no gatilla por sí solo el literal b.1 tras el D.S. 17/2025, pero cualquier central >3 MW asociada igualmente ingresa por literal c. Una LAT 220 kV hacia S/E Nueva Nirivilo (>2 km) sí ingresa por b.1.",
+      "tier": "[LIT-LAW]",
+      "requires_counsel_or_filing": true,
+      "sources": [
+        {
+          "title": "Diario Oficial N° 44.355 (CVE 2753383) — Publicación D.S. N° 17/2025 MMA modifica Reglamento del SEIA",
+          "author_or_org": "Diario Oficial de la República de Chile",
+          "year": 2026,
+          "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/01/21/44355/01/2753383.pdf"
+        },
+        {
+          "title": "Diario Oficial publica modificación de Guías y Criterios de evaluación por nuevo DS N° 17",
+          "author_or_org": "Servicio de Evaluación Ambiental (SEA)",
+          "year": 2026,
+          "url": "https://www.sea.gob.cl/noticias/diario-oficial-publica-modificacion-de-guias-y-criterios-de-evaluacion-por-nuevo-ds-ndeg17"
+        },
+        {
+          "title": "Modernización del SEIA: Ajustes en umbrales y nuevas excepciones",
+          "author_or_org": "Electrominería",
+          "year": 2026,
+          "url": "https://electromineria.cl/modernizacion-del-seia-ajustes-en-umbrales-y-nuevas-excepciones-para-agilizar-la-evaluacion-de-impacto-ambiental/"
+        }
+      ]
+    },
+    {
+      "regime": "Pequeña Escala y Almacenamiento (MGPE / PMGD / BESS)",
+      "statute": "D.S. N° 88/2019 Min. Energía, modificado por Decreto N° 1/2026 (publicado junio 2026); D.S. N° 70/2023 (potencia BESS)",
+      "authority": "Ministerio de Energía / CNE / Coordinador Eléctrico Nacional (CEN) / SEC",
+      "threshold_or_trigger": "Excedentes de potencia <=9 MW (9.000 kW). Decreto N° 1/2026 renombra el marco a MGPE, incorpora sistemas BESS, consolida el precio estabilizado por bloques horarios (Balance MEP) y exime de cargos de cliente final los retiros para carga de almacenamiento.",
+      "site_applicability": "Opción táctica de monetización rápida (<=9 MW eólico/solar/BESS) conectada vía empalme corto a la nueva línea 2x66 kV Nueva Nirivilo–Constitución (543–1.041 m al norte fuera de ROL 443-6) o a redes locales en caso de retraso de la S/E Nueva Nirivilo 220 kV.",
+      "tier": "[LIT-LAW]",
+      "requires_counsel_or_filing": true,
+      "sources": [
+        {
+          "title": "Sistemas de almacenamiento de energía mediante baterías (BESS) — Regulación en Chile",
+          "author_or_org": "Biblioteca del Congreso Nacional de Chile (BCN)",
+          "year": 2026,
+          "url": "https://www.bcn.cl/obtienearchivo?id=repositorio/10221/38849/1/BCN_BESS_almacenamiento_de_energia_ERNC_septiembre_2026_Final.pdf"
+        },
+        {
+          "title": "Norma Técnica de Coordinación y Operación del SEN (definiciones PMG y PMGD)",
+          "author_or_org": "Comisión Nacional de Energía (CNE)",
+          "year": 2021,
+          "url": "https://www.cne.cl/wp-content/uploads/2021/08/NT-de-Coordinacion-y-Operacion-del-SEN.pdf"
+        }
+      ]
+    },
+    {
+      "regime": "SEIA — Explotación Forestal e Industria Maderera",
+      "statute": "Ley N° 19.300 Art. 10 lit. m; D.S. N° 40/2012 Art. 3 lit. m (m.1–m.4)",
+      "authority": "SEA Maule / CONAF",
+      "threshold_or_trigger": "Explotación forestal de dimensiones industriales en suelos frágiles o bosque nativo (m.1); plantas astilladoras (m.2) y aserraderos/elaboradoras (m.3) con consumo >=30 m3 ssc/h; toda planta de celulosa (m.4).",
+      "site_applicability": "La silvicultura convencional de Pinus radiata con Plan de Manejo CONAF no requiere SEIA mientras no exceda los umbrales de m.1 ni instale aserraderos/astilladoras >=30 m3 ssc/h.",
+      "tier": "[LIT-LAW]",
+      "requires_counsel_or_filing": true,
+      "sources": [
+        {
+          "title": "Decreto Supremo N° 40/2012 Reglamento del SEIA",
+          "author_or_org": "Ministerio del Medio Ambiente / BCN",
+          "year": 2026,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1053563"
+        },
+        {
+          "title": "SEIA: instrumento de gestión ambiental en el sector silvoagropecuario",
+          "author_or_org": "ODEPA",
+          "year": 2013,
+          "url": "https://www.odepa.gob.cl/wp-content/uploads/2013/09/SEIA__sector_silvoagropecuario201309.pdf"
+        }
+      ]
+    },
+    {
+      "regime": "Derechos de Aprovechamiento de Aguas (DAA) — Inscripción, Catastro y No Uso",
+      "statute": "Código de Aguas; Ley N° 21.435 (2022); Ley N° 21.740 (D.O. 23.04.2025); Ley N° 21.770 (2025); Ley N° 21.841 (D.O. 09.10.2026, CVE 2884094); Circular DGA N° 9/2026",
+      "authority": "Dirección General de Aguas (DGA Maule) y Conservador de Bienes Raíces (CBR) de Constitución",
+      "threshold_or_trigger": "Inscripción CBR de DAA pre-2022 (bajo caducidad), anotación marginal del Catastro Público de Aguas (CPA) en CBR (bloquea transferencias y multa 51–100 UTM) y solicitudes de regularización (arts. 2° y 5° trans.) prorrogados hasta el 06.04.2032 (06.04.2033 pequeños productores INDAP). Extinción por no uso de derechos consuntivos: Circular DGA N° 9/2026 fija corte al 16.01.2028 (primer listado enero 2029). Ley 21.740 endurece sellado/cegamiento de captaciones ilegales.",
+      "site_applicability": "Crítico para cualquier captación en Estero Pantanillos, Tranque Pantanillos (POND-01), nacientes Purapel o pozos profundos del casco/faenas. El uso doméstico de subsistencia (art. 5 bis) no cubre riego comercial ni uso industrial/constructivo.",
+      "tier": "[LIT-LAW]",
+      "requires_counsel_or_filing": true,
+      "sources": [
+        {
+          "title": "Ley 21.841 aplaza hasta 2032 la inscripción de derechos de agua anteriores a la reforma de 2022 (incluye nota Circular DGA N° 9/2026)",
+          "author_or_org": "Expediente Ambiental",
+          "year": 2026,
+          "url": "https://expedienteambiental.cl/noticias/ley-21841-prorroga-derechos-agua/"
+        },
+        {
+          "title": "Cómo regularizar un pozo ante la DGA (guía 2026: Leyes 21.435, 21.740, 21.770 y 21.841)",
+          "author_or_org": "Cruzat Ingeniería",
+          "year": 2026,
+          "url": "https://cruzat.com/noticias/como-regularizar-pozo-derechos-de-agua-chile"
+        },
+        {
+          "title": "Derechos de agua: inscripción CBR, Catastro, multas y regularización 2026",
+          "author_or_org": "Rinconada Abogados",
+          "year": 2026,
+          "url": "https://rinconadaabogados.cl/derechos-de-agua"
+        }
+      ]
+    },
+    {
+      "regime": "Obras Hidráulicas, Tranques y Cruces de Cauces (PAS 155, 156 y 157)",
+      "statute": "Código de Aguas Arts. 41, 171 y 294; Ley N° 21.759 (vigente 02.03.2026); D.S. N° 50/2015 MOP; D.S. N° 40/2012 Arts. 155, 156 y 157",
+      "authority": "Dirección General de Aguas (DGA Maule)",
+      "threshold_or_trigger": "PAS 155 / Art. 294: embalses en cauce natural >50.000 m3 o muro >5 m; embalses fuera de cauce natural >150.000 m3 o muro >7 m (fuera de cauce entre 50.000–150.000 m3 o 5–7 m solo requieren declaración jurada previa + planos en 6 meses). PAS 156: toda modificación de cauce (alcantarillas, puentes, badenes, cruces de cable). PAS 157: obras de regularización o defensa de cauces.",
+      "site_applicability": "Tranque Pantanillos (POND-01, ~3.000–5.000 m3 estimados [HYP-FIELD]) queda muy bajo 50.000 m3 pero requiere medir altura real del muro (<5 m vs >5 m en cauce). Nuevos estanques contra incendios fuera de cauce quedan exentos de Art. 294 hasta 150.000 m3 y 7 m. Todo cruce de camino eólico/forestal sobre quebradas exige PAS 156.",
+      "tier": "[LIT-LAW]",
+      "requires_counsel_or_filing": true,
+      "sources": [
+        {
+          "title": "Ley N° 21.759 — Modifica el artículo 294 del Código de Aguas para facilitar la construcción de tranques de uso agrícola",
+          "author_or_org": "Biblioteca del Congreso Nacional de Chile (BCN)",
+          "year": 2025,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1215651"
+        },
+        {
+          "title": "Decreto Supremo N° 50/2015 MOP — Reglamento de Obras Hidráulicas Mayores (Art. 294)",
+          "author_or_org": "Ministerio de Obras Públicas / BCN",
+          "year": 2015,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1085618"
+        }
+      ]
+    },
+    {
+      "regime": "Servidumbres Eléctricas y Franjas de Seguridad",
+      "statute": "DFL N° 4/2006 (LGSE) Arts. 51–71; Pliego Técnico Normativo RPTD N° 07 (SEC Res. Ex. 33.277/2020, mod. 2022); Oficio Circular SEC N° 204702 (27.12.2023); Ley N° 21.721",
+      "authority": "Ministerio de Energía / Superintendencia de Electricidad y Combustibles (SEC) / CBR",
+      "threshold_or_trigger": "Concesión eléctrica definitiva impone servidumbre legal de tendido, ocupación y acceso con derecho a indemnización plena (Comisión Tasadora art. 63–69). RPTD N° 07 establece área de exclusión de edificaciones y plantaciones; Circular 204702 faculta a la SEC a intervenir por obstrucción de poda/mantenimiento.",
+      "site_applicability": "Aplica directamente a la faja histórica de 7,48 ha de LAT dentro de ROL 443-6 (PIN-06) a lo largo de la Ruta L-30-M; la nueva línea 2x66 kV Nueva Nirivilo–Constitución (TWR-N1..N4, PIN-11) se emplaza 543–1.041 m al norte fuera del polígono CMPC sobre predios vecinos. Requiere auditoría CBR de gravámenes de la faja interna de 7,48 ha y negociación de servidumbre vecinal si se proyecta un tap-off hacia la línea 2x66 kV.",
+      "tier": "[LIT-LAW]",
+      "requires_counsel_or_filing": true,
+      "sources": [
+        {
+          "title": "DFL N° 4/2006 — Ley General de Servicios Eléctricos (LGSE)",
+          "author_or_org": "Ministerio de Economía / BCN",
+          "year": 2026,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=258171"
+        },
+        {
+          "title": "Pliego Técnico Normativo RPTD N° 07 — Franja y Distancias de Seguridad",
+          "author_or_org": "Superintendencia de Electricidad y Combustibles (SEC)",
+          "year": 2020,
+          "url": "https://www.sec.cl/sitio-web/wp-content/uploads/2020/09/Pliego-T%C3%A9cnico-Normativo-RPTD-N%C2%B007-Franja-y-distancia-seguridad.pdf"
+        },
+        {
+          "title": "Oficio Circular N° 204702 (27.12.2023) — Poda, corta y mantención en fajas de seguridad eléctrica",
+          "author_or_org": "SEC / BCN",
+          "year": 2023,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1199514"
+        }
+      ]
+    },
+    {
+      "regime": "Bosque Nativo, Franjas Ribereñas, Cárcavas y Exenciones Tributarias (PAS 148, 149 y 150)",
+      "statute": "Ley N° 20.283 (mod. Leyes 21.600, 21.755 y 21.770); D.S. N° 82/2010 Agricultura (mod. Decreto N° 1, D.O. 13.03.2025); DL 701/1974",
+      "authority": "CONAF / Servicio de Biodiversidad y Áreas Protegidas (SBAP) / SII",
+      "threshold_or_trigger": "En Maule (Arica–Biobío), D.S. 82 rige en cauces permanentes Y no permanentes: exclusión 5 m (cauces 0,2–0,5 m2) o 10 m (>0,5 m2 y manantiales) + manejo limitado +10 m (pendiente 30–45%) o +20 m (>45%, total 30 m/lado); cárcavas >0,5 m prof. x >=10 m largo: 5 m horizontales prohibidos; suelos graníticos >=45% esclerófilo y >60%/>1.500 mm Roble-Hualo: 60% cobertura mínima. Decreto 1/2025 exime Art. 3–9 y 15 para obras lineales/interés nacional con justificación CONAF. Art. 19 (CR/EN/VU) exige informe favorable SBAP. Art. 35 exime bosque nativo certificado de contribuciones e impuesto de herencias.",
+      "site_applicability": "Gobierna directamente las ~124,78 ha de quebradas Qb (ECO-01, ECO-02) y el manejo de maicillo granítico. La certificación Art. 35 permite reducir carga tributaria y sucesoria de ROL 443-6.",
+      "tier": "[LIT-LAW]",
+      "requires_counsel_or_filing": true,
+      "sources": [
+        {
+          "title": "Ley N° 20.283 sobre Recuperación del Bosque Nativo y Fomento Forestal (actualizada con Leyes 21.600, 21.755 y 21.770)",
+          "author_or_org": "Biblioteca del Congreso Nacional de Chile (BCN)",
+          "year": 2025,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=274894"
+        },
+        {
+          "title": "Decreto Supremo N° 82/2010 — Reglamento de Suelos, Aguas y Humedales (actualizado con Decreto N° 1 del 13.03.2025)",
+          "author_or_org": "Ministerio de Agricultura / BCN",
+          "year": 2025,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1022943"
+        }
+      ]
+    },
+    {
+      "regime": "Planificación Territorial, Subdivisión Rural y Cambio de Uso (PRC, DL 3.516, Art. 55 LGUC / PAS 160)",
+      "statute": "PRC Constitución (D.A. 19/E-1987, D.E. 3281/Q Santa Olga); Ley N° 21.741 (26.04.2025); DL N° 3.516/1980; Ley N° 21.458/2022; LGUC Art. 55; DDU 455/2021 (mod. DDU 547/2026); Res. Ex. SAG 4.788/2024, 2.187/2026 y 3.853/2026",
+      "authority": "Ilustre Municipalidad de Constitución (DOM) / SEREMI MINVU Maule / SAG Maule",
+      "threshold_or_trigger": "Predio fuera del límite urbano: subdivisión rústica mínima 0,5 ha sin derecho a urbanizar ni cambiar uso (multa 200% avalúo y nulidad por infracción). Terceros Autorizados SAG vigentes en Maule desde 25.08.2025. Toda obra energética, industrial o turística requiere IFC del SAG (7,45 UTM + IVA, 30 días hábiles, caducidad 3 años) e informe favorable SEREMI MINVU (PAS 160 en SEIA).",
+      "site_applicability": "ROL SII 443-6 es rural, pero dista solo 1,6–3,5 km de Santa Olga (urbano D.E. 3281/Q) durante la actualización del PRC-C. Requiere Certificado de Ruralidad/CIP y tramitar IFC/PAS 160 para subestaciones, oficinas O&M o equipamiento turístico.",
+      "tier": "[LIT-LAW]",
+      "requires_counsel_or_filing": true,
+      "sources": [
+        {
+          "title": "Plan Regulador Comunal de Constitución (PRC-C), Incorporación Santa Olga y Aplicación Ley N° 21.741",
+          "author_or_org": "Ilustre Municipalidad de Constitución",
+          "year": 2025,
+          "url": "https://www.constitucion.cl/ipt/"
+        },
+        {
+          "title": "Circular DDU 455 (Ord. 0012/2021, mod. DDU 547/2026) — Artículo 55 LGUC",
+          "author_or_org": "Ministerio de Vivienda y Urbanismo (MINVU)",
+          "year": 2026,
+          "url": "https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-455-1.pdf"
+        },
+        {
+          "title": "Régimen legal del suelo rural en Chile: DL 3.516, Res. SAG 2.187 y 3.853/2026, Art. 55 LGUC e IFC",
+          "author_or_org": "MineMatch (compendio fuentes oficiales al 19.12.2026)",
+          "year": 2026,
+          "url": "https://minematch.cl/marco-legal/suelo-rural"
+        }
+      ]
+    },
+    {
+      "regime": "Transporte Sobredimensionado, Pesaje y Acceso a Camino Público",
+      "statute": "DFL N° 850/1997 MOP (Arts. 30, 36 y 53); D.S. N° 158/1980 MOP; Res. N° 1/1995 MTT; D.S. N° 19/1984 MOP; Manual de Autorizaciones para Transportes Especiales 2026 (Res. 4245/2026 DV); Ley N° 21.659",
+      "authority": "Dirección de Vialidad MOP / Carabineros de Chile",
+      "threshold_or_trigger": "Sin permiso: 4,20 m alto, 2,60 m ancho, 18,60 m largo semi-remolque, 45 t PBT. Estudio de Ruta >=36 m largo / >=4,5 m ancho / >=5 m alto / >=100 t; Estudio de Puentes >=100 t; Boleta de Garantía CLP 120 millones >=120 t; escolta privada Ley 21.659 (antecedentes 10 días hábiles antes). Empresas que embarquen/reciban >=60.000 t/año deben contar con sistema de pesaje.",
+      "site_applicability": "Indispensable para ingreso de aspas eólicas de 70–85 m y nacelles por Ruta L-30-M y habilitación formal del empalme en -35.4419, -72.3314; regula también la logística de camiones madereros.",
+      "tier": "[LIT-LAW]",
+      "requires_counsel_or_filing": true,
+      "sources": [
+        {
+          "title": "DFL N° 850/1997 — Ley Orgánica del MOP y Caminos Públicos",
+          "author_or_org": "Ministerio de Obras Públicas / BCN",
+          "year": 2022,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=97993"
+        },
+        {
+          "title": "Glosario de trámites en línea Dirección de Vialidad (SPS / Faja Vial)",
+          "author_or_org": "Dirección de Vialidad MOP",
+          "year": 2026,
+          "url": "https://vialidad.mop.gob.cl/uploads/sites/9/2026/10/Glosario-de-tramites-en-linea-DV.pdf"
+        },
+        {
+          "title": "Permiso de sobredimensión en Chile: límites, requisitos y plazos (Manual 2026 Res. 4245)",
+          "author_or_org": "iNG Soluciones",
+          "year": 2026,
+          "url": "https://ingsoluciones.cl/mineria-e-industria/carga-sobredimensionada-permisos-chile/"
+        }
+      ]
+    },
+    {
+      "regime": "Norma de Emisión de Ruidos en Zona Rural",
+      "statute": "D.S. N° 38/2011 MMA (Art. 9° Zona Rural; próxima actualización publicada en feb. 2026 con vigencia diferida 2028)",
+      "authority": "Superintendencia del Medio Ambiente (SMA) / SEA",
+      "threshold_or_trigger": "En zona rural, Nivel de Presión Sonora Corregido (NPC) máximo igual al menor valor entre: (a) ruido de fondo + 10 dB(A), y (b) límite de Zona III, evaluado separadamente para período diurno y nocturno.",
+      "site_applicability": "Restricción vinculante para micro-siting de aerogeneradores respecto de viviendas en corredor Ruta L-30-M (HER-03 La Pitra, San Ramón y Estación Experimental U. de Chile).",
+      "tier": "[LIT-LAW]",
+      "requires_counsel_or_filing": true,
+      "sources": [
+        {
+          "title": "Decreto Supremo N° 38/2011 — Norma de Emisión de Ruidos Generados por Fuentes que Indica",
+          "author_or_org": "Ministerio del Medio Ambiente / BCN",
+          "year": 2026,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1040928"
+        }
+      ]
+    },
+    {
+      "regime": "Prevención de Incendios Forestales, Emergencias y Responsabilidad",
+      "statute": "Ley N° 21.364 (SINAPRED/SENAPRED); D.S. N° 276/1980 Agricultura (Roce a Fuego); Proyecto de Ley de Incendios Forestales y Rurales (Boletín 16.335-14, pendiente veto nov. 2026)",
+      "authority": "CONAF / SENAPRED / Municipalidad de Constitución (COGRID Comunal)",
+      "threshold_or_trigger": "Prohibición de quemas sin aviso CONAF (D.S. 276); PCRRD/PCE comunal revisado cada 2 años (Ley 21.364). Estándares CONAF recomiendan cortafuegos >=3 m suelo mineral, fajas >=6 m herbáceas ignífugas, accesos >=4,5 m y 60 m manejo interfaz. Futura Ley de Incendios impondrá cortafuegos obligatorios y multas rurales hasta 10.000 UTM (no vigente en temporada 2026–2027 por veto sustitutivo).",
+      "site_applicability": "Exposición alta en interfaz Santa Olga–Ruta L-30-M con masa continua de Pinus radiata; el reservorio POND-01 y el mantenimiento de cortafuegos perimetrales son activos clave de mitigación y cobertura legal.",
+      "tier": "[LIT-LAW]",
+      "requires_counsel_or_filing": true,
+      "sources": [
+        {
+          "title": "Ley N° 21.364 — Sistema Nacional de Prevención y Respuesta ante Desastres (SENAPRED)",
+          "author_or_org": "Biblioteca del Congreso Nacional de Chile (BCN)",
+          "year": 2021,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1163423"
+        },
+        {
+          "title": "Decreto Supremo N° 276/1980 — Reglamento sobre Roce a Fuego",
+          "author_or_org": "Ministerio de Agricultura / BCN",
+          "year": 2016,
+          "url": "https://www.bcn.cl/leychile/Navegar?idNorma=147733"
+        },
+        {
+          "title": "La cronología de la estancada Ley de Incendios en Chile (Boletín 16.335-14, veto nov. 2026)",
+          "author_or_org": "Fundación Terram / El Desconcierto",
+          "year": 2026,
+          "url": "https://www.terram.cl/el-desconcierto-la-cronologia-de-la-estancada-ley-de-incendios-en-chile-ad-portas-de-una-temporada-de-calor-extremo-por-el-nino/"
+        },
+        {
+          "title": "Manual Medidas Prediales de Protección de Incendios Forestales",
+          "author_or_org": "CONAF / Biblioteca Digital CIREN",
+          "year": 2006,
+          "url": "https://bibliotecadigital.ciren.cl/bitstreams/0efdd6ab-9a78-40d9-8b25-5425dde91eb0/download"
+        }
+      ]
+    }
+  ],
+  "logistics_assessment": {
+    "primary_corridor": {
+      "route": "Ruta 5 Sur -> Enlace San Javier -> Ruta L-30-M -> Cruce Fundo Pantanillos (-35.4419, -72.3314)",
+      "road_class_and_geometry": "Pavimentada de calzada simple; 74,8 km tramo interurbano modelado MOP (83 km total en propuesta de concesión hasta límite urbano Constitución); TMDA 2.631–3.019 veh/día con alta proporción de camiones forestales [LIT-PUB].",
+      "upgrade_status_late_2026": "Estudio de Concesión Doble Vía (Código SAFI 380656, CLP 2.673 millones, 440 días) licitado por MOP el 16.06.2025 hacia concesión referencial de USD 600 millones; sin inicio de obras civiles a fines de 2026. Obras pasadas incluyen reposición Puente Purapel–Constitución (BIP 30071766-0) y sector Agua Buena [LIT-PUB].",
+      "safety_and_bottlenecks": "Cuarta ruta más peligrosa del Maule (~1 accidente fatal cada 40 días), con curvas cerradas, iluminación escasa y alta fricción con tráfico maderero. Requiere estudio geométrico de barrido (swept-path), verificación estructural de Puente Purapel y alcantarillas, despeje de cruces eléctricos y tránsito nocturno con escolta bajo Ley 21.659 [LIT-PUB] [HYP-FIELD]."
+    },
+    "secondary_corridors": [
+      {
+        "route": "Ruta M-50 (Cauquenes–Chanco–Constitución) y Ruta M-450 (Empedrado–Chanco)",
+        "status": "Tramo Cauquenes–Chanco pavimentado y modernizado (BIP 30062103-0, CLP 13.265 millones, Convenio MOP–GORE Maule; asignaciones complementarias en Programa MOP 2025). Empedrado–Chanco en cartera Plan Director MOP 2023 [LIT-PUB].",
+        "heavy_haul_role": "Redundancia secundaria para suministros estándar y emergencias; geometría costera/cerros menos apta que Ruta L-30-M para aspas de 70–85 m [HYP-FIELD]."
+      },
+      {
+        "route": "Ruta K-20 (Talca–Pencahue–Gualleco–Curepto–Constitución)",
+        "status": "En fase de licitación de pavimentación (abril 2024) para descongestionar tráfico hacia Constitución al norte del río Maule [LIT-PUB].",
+        "heavy_haul_role": "Alivio indirecto de tráfico liviano en Ruta L-30-M; no accede directamente al costado sur del río Maule donde está Fundo Pantanillos."
+      }
+    ],
+    "port_options_for_wind_blades": [
+      {
+        "port": "DP World Lirquén (Región del Biobío)",
+        "proven_blade_length_m": 90.0,
+        "evidence": "Descargó aspas Goldwind de 90 m en septiembre de 2025 (mayores ingresadas a Chile), además de proyectos San Gabriel y Cuel [LIT-PUB].",
+        "ranking": "Preferente / Preferred"
+      },
+      {
+        "port": "Puerto Coronel (Región del Biobío)",
+        "proven_blade_length_m": 68.5,
+        "evidence": "Descargó aspas de 68,5 m y torres para parque eólico (2018) [LIT-PUB].",
+        "ranking": "Alternativa Biobío / Secondary Biobío (verificar salida urbana Concepción para >75 m [HYP-FIELD])"
+      },
+      {
+        "port": "DP World San Antonio / Puerto San Antonio (Región de Valparaíso)",
+        "proven_blade_length_m": null,
+        "evidence": "Descarga probada de aspas, torres y grúas eólicas (2020–2022); ruta al sur por Ruta 78/66 y Ruta 5 presenta mayor congestión y frentes de obra en Ruta 66 [LIT-PUB].",
+        "ranking": "Alternativa Zona Central / Central-Zone Fallback"
+      }
+    ],
+    "forestry_log_truck_compliance": "DFL 850/1997 Art. 53 fija multa gravísima (8,01–50 UTM) y responsabilidad civil solidaria por sobrepeso >5 t, y exige sistemas de pesaje propios a centros que embarquen o reciban >=60.000 t/año [LIT-LAW].",
+    "overall_feasibility_verdict": "Condicionalmente factible [LIT-PUB]+[HYP-FIELD]: el acceso directo pavimentado a Ruta L-30-M y la aprobación ambiental del vecino Parque Eólico El Guanaco (42 x 6,6 MW) respaldan la viabilidad del corredor, pero el traslado de aspas de 70–85 m y nacelles >=100 t exige Estudio de Ruta, Estudio Estructural de Puentes (Puente Purapel), permiso de acceso vial MOP en -35.4419,-72.3314, estabilización de caminos internos en maicillo (pendiente <=10–12%) y ventanas nocturnas con escolta."
+  },
+  "key_findings": [
+    {
+      "id": "LEG-01",
+      "title_es": "Ruta L-30-M: acceso pavimentado directo, alta siniestralidad y concesión de doble vía aún en estudio (2025–2026)",
+      "title_en": "Ruta L-30-M: Direct Paved Access, High Crash Rate, and Double-Carriageway Concession Still in Study Phase (2025–2026)",
+      "body_es": "La Ruta L-30-M (74,8 km interurbanos de calzada simple según el Plan Director MOP 2023; TMDA 2.631–3.019 veh/día) entrega acceso pavimentado inmediato a Fundo Pantanillos, pero registra una de las mayores tasas de siniestralidad del Maule (~1 accidente fatal cada 40 días). Aunque el MOP licitó el 16 de junio de 2025 el estudio de concesión para doble vía en 83 km (Código SAFI 380656, CLP 2.673 millones, 440 días; inversión proyectada USD 600 millones), a fines de 2026 no existen obras iniciadas, por lo que toda planificación logística 2027–2030 debe asumir calzada simple con intenso tráfico maderero.",
+      "body_en": "Ruta L-30-M (74.8 km interurban single carriageway per MOP 2023 Master Plan; AADT 2,631–3,019 veh/day) provides immediate paved highway frontage to Fundo Pantanillos, but ranks among Maule's deadliest corridors (~1 fatal crash every 40 days). Although MOP tendered the 83 km double-carriageway concession study on June 16, 2025 (SAFI 380656, CLP 2.673 billion, 440 days; estimated USD 600M capex), no civil works have started as of late 2026, meaning all 2027–2030 wind and forestry haulage must be engineered for the existing two-lane highway.",
+      "scope": "regional",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Actualización Plan Director de Infraestructura — Informe Final Región del Maule",
+          "author_or_org": "MOP Dirección de Planeamiento",
+          "year": 2023,
+          "url": "https://planeamiento.mop.gob.cl/uploads/sites/12/2023/05/07_Informe_Final_Region_Maule.pdf"
+        },
+        {
+          "title": "Ruta de la muerte: graves accidentes reactivan exigencia de doble vía en la L-30-M (incluye licitación SAFI 380656)",
+          "author_or_org": "Diario El Centro",
+          "year": 2025,
+          "url": "https://www.diarioelcentro.cl/2025/08/07/ruta-de-la-muerte-graves-accidentes-reactivan-exigencia-de-doble-via-en-la-l-30-m/"
+        },
+        {
+          "title": "Ficha Concesión Ruta L-30-M",
+          "author_or_org": "ProyectaNegocios",
+          "year": 2025,
+          "url": "https://proyectanegocios.cl/ver-proyecto.php?id=3992"
+        }
+      ]
+    },
+    {
+      "id": "LEG-02",
+      "title_es": "Manual de Transportes Especiales 2026 y puertos eólicos probados para aspas de 70–90 m",
+      "title_en": "2026 Special Transport Manual and Proven Wind Ports for 70–90 m Blades",
+      "body_es": "DP World Lirquén demostró capacidad operativa para aspas de hasta 90 m (septiembre de 2025), posicionándose como terminal preferente frente a Puerto Coronel (68,5 m probados) y DP World San Antonio. Para ingresar aspas de 70–85 m (convoy ~80–95 m) y nacelles por Ruta L-30-M, el Manual de Autorizaciones para Transportes Especiales 2026 (Resolución N° 4245/2026 DV) exige Estudio de Ruta desde 36 m, Estudio de Puentes firmado por ingeniero civil desde 100 t, Boleta de Garantía elevada a CLP 120 millones desde 120 t y custodia bajo la Ley N° 21.659 (vigente desde noviembre de 2025, con entrega de antecedentes 10 días hábiles antes).",
+      "body_en": "DP World Lirquén demonstrated discharge capability for 90 m blades in September 2025, standing as the preferred maritime gateway alongside Puerto Coronel (68.5 m proven) and DP World San Antonio. Moving 70–85 m blades (~80–95 m convoy) and heavy nacelles along Ruta L-30-M under Vialidad's 2026 Special Transport Manual (Resolución N° 4245/2026) triggers a mandatory Route Study at >=36 m length, a Civil Structural Engineer Bridge Study at >=100 t GVW, a CLP 120 million guarantee bond at >=120 t GVW, and Ley 21.659 escort clearances (10 business days advance filing).",
+      "scope": "regional",
+      "tier": "[LIT-LAW]",
+      "sources": [
+        {
+          "title": "Para proyecto eólico Goldwind, DP World Lirquén desembarca aspas de 90 metros",
+          "author_or_org": "Empresa Océano",
+          "year": 2025,
+          "url": "https://www.empresaoceano.cl/para-proyecto-eolico-goldwind-dp-world-lirquen-desembarca-los-primeros"
+        },
+        {
+          "title": "Permiso de sobredimensión en Chile: límites, requisitos y plazos (Manual 2026 Res. 4245)",
+          "author_or_org": "iNG Soluciones",
+          "year": 2026,
+          "url": "https://ingsoluciones.cl/mineria-e-industria/carga-sobredimensionada-permisos-chile/"
+        },
+        {
+          "title": "DFL N° 850/1997 MOP — Caminos Públicos y Pesos Máximos",
+          "author_or_org": "Biblioteca del Congreso Nacional de Chile (BCN)",
+          "year": 2022,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=97993"
+        }
+      ]
+    },
+    {
+      "id": "LEG-03",
+      "title_es": "PRC Constitución 1987 en actualización bajo Ley 21.741 e incorporación urbana de la vecina Santa Olga",
+      "title_en": "1987 Constitución PRC Under Ley 21.741 Update and Urban Incorporation of Neighboring Santa Olga",
+      "body_es": "Constitución sigue regida por el PRC de 1987 (D.A. 19/E, D.O. 06.02.1988), pero incorporó formalmente la vecina localidad de Santa Olga (a 1,6–3,5 km al este de Fundo Pantanillos) al límite urbano mediante Decreto Exento N° 3281/Q con estudio de riesgos. En paralelo, el municipio y SEREMI MINVU Maule tramitan la actualización integral del PRC-C aplicando la Ley N° 21.741 (abril 2025) para zonas afectadas por catástrofes. Aunque ROL SII 443-6 permanece rural y sin PRI intercomunal, resulta indispensable obtener Certificado de Ruralidad/CIP y monitorear el expediente EAE ante eventuales fajas de interfaz.",
+      "body_en": "Constitución remains governed by its 1987 PRC (D.A. 19/E, published Feb 6, 1988), yet formally incorporated neighboring Santa Olga (1.6–3.5 km east of Fundo Pantanillos) into the urban limit via Decreto Exento N° 3281/Q alongside a risk study. Meanwhile, the municipality and SEREMI MINVU Maule are updating the PRC-C using simplified catastrophe-zone mechanisms under Ley 21.741 (April 2025). While ROL SII 443-6 remains rural without an active PRI, obtaining a formal DOM Rurality/CIP certificate and tracking the PRC EAE docket is essential.",
+      "scope": "neighbor",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Plan Regulador Comunal de Constitución (PRC-C), Incorporación Santa Olga y Aplicación Ley N° 21.741",
+          "author_or_org": "Ilustre Municipalidad de Constitución",
+          "year": 2025,
+          "url": "https://www.constitucion.cl/ipt/"
+        },
+        {
+          "title": "Plan Regional de Ordenamiento Territorial (PROT) Región del Maule — 2° Informe Ambiental EAE",
+          "author_or_org": "GORE Maule / MMA EAE",
+          "year": 2013,
+          "url": "https://eae.mma.gob.cl/storage/documents/02_2do_IA_PROT_Maule.pdf.pdf"
+        }
+      ]
+    },
+    {
+      "id": "LEG-04",
+      "title_es": "Subdivisión rural DL 3.516 con Terceros Autorizados SAG en Maule (2025–2026) y exigencia estricta de IFC (Art. 55 LGUC)",
+      "title_en": "DL 3.516 Rural Subdivision with SAG Authorized Third Parties in Maule (2025–2026) and Strict Art. 55 LGUC IFC Requirement",
+      "body_es": "En la Región del Maule, las solicitudes de subdivisión rústica (lote mínimo 0,5 ha, DL 3.516) operan mediante Terceros Autorizados del SAG desde el 25 de agosto de 2025 (Res. Ex. SAG 2.187 y 3.853/2026), con rechazo expreso a lotes fideo y revisión ambiental/sectorial caso a caso. Dividir no autoriza a construir fines energéticos, industriales ni turísticos: toda infraestructura ajena a la agricultura exige IFC favorable del SAG (7,45 UTM + IVA, 30 días hábiles, caducidad 3 años) e informe favorable de SEREMI MINVU (Circular DDU 455/547) o PAS 160 dentro del SEIA.",
+      "body_en": "In Maule, DL 3.516 rural subdivision filings (0.5 ha minimum lot size) have operated through SAG Authorized Third Parties since August 25, 2025 (SAG Res. Ex. 2.187 and 3.853/2026), enforcing case-by-case ecological screening and rejecting irregular strip lots. Subdividing confers zero right to build energy, industrial, or tourism facilities: non-agricultural structures require a favorable SAG IFC (7.45 UTM + VAT, 30 business days, 3-year validity) and SEREMI MINVU clearance (Circular DDU 455/547), or PAS 160 inside SEIA.",
+      "scope": "site",
+      "tier": "[LIT-LAW]",
+      "sources": [
+        {
+          "title": "Suelo rural en Chile: DL 3.516, Res. SAG 4.788/2024, 2.187/2026 y 3.853/2026, Art. 55 LGUC e IFC",
+          "author_or_org": "MineMatch (fuentes oficiales al 19.12.2026)",
+          "year": 2026,
+          "url": "https://minematch.cl/marco-legal/suelo-rural"
+        },
+        {
+          "title": "Circular DDU 455 (modificada por DDU 547 del 25.06.2026) — Artículo 55 LGUC",
+          "author_or_org": "Ministerio de Vivienda y Urbanismo (MINVU)",
+          "year": 2026,
+          "url": "https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-455-1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "LEG-05",
+      "title_es": "Sin superposición conocida con Bosques de Ruil de Curepto ni RN Los Ruiles, pero colindancia directa con Estación Experimental U. de Chile",
+      "title_en": "No Known Overlap with Curepto Ruil Priority Site or Los Ruiles Reserve, but Direct Contiguity with U. de Chile Experimental Station",
+      "body_es": "El Sitio Prioritario Bosques de Ruil y Hualo de Curepto se localiza al norte del río Maule (corredor Curepto–Putú–Huenchumalli), mientras la Reserva Nacional Los Ruiles (D.S. 102/2018) comprende los predios El Fin (16,4 ha a 15 km de Empedrado) y Los Ruiles (Ruta M-50 Cauquenes–Chanco). No obstante, Fundo Pantanillos colinda inmediatamente al este con las 392 ha de la Estación Experimental Dr. Justo Pastor León de la Universidad de Chile (restauración activa post-2017 con >44.000 quillayes), y requiere verificación geoespacial oficial en SIMBIO frente al Decreto Supremo de Sitios Prioritarios del artículo 8° transitorio de la Ley N° 21.600 (SBAP).",
+      "body_en": "The Bosques de Ruil y Hualo de Curepto Priority Site lies north of the Maule River (Curepto–Putú–Huenchumalli corridor), while Reserva Nacional Los Ruiles (D.S. 102/2018) comprises El Fin (16.4 ha, 15 km from Empedrado) and Los Ruiles (km 29 of Ruta M-50). However, Fundo Pantanillos directly borders Universidad de Chile's 392 ha Estación Experimental Dr. Justo Pastor León (actively restored post-2017 with >44,000 quillayes), and requires an official SIMBIO polygon intersection check against the Ley 21.600 (SBAP) Art. 8 transitional Priority Sites decree.",
+      "scope": "neighbor",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Curepto – Putú – Huenchumalli (Sitio Prioritario Bosques de Ruil y Hualo de Curepto)",
+          "author_or_org": "Ministerio del Medio Ambiente — GEF Restauración de Paisajes",
+          "year": 2026,
+          "url": "https://gefrestauracion.mma.gob.cl/curepto-putu-huenchumalli/"
+        },
+        {
+          "title": "Reserva Nacional Los Ruiles (Sectores El Fin y Los Ruiles)",
+          "author_or_org": "CONAF",
+          "year": 2024,
+          "url": "https://www.conaf.cl/parque_nacionales/reserva-nacional-los-ruiles/"
+        },
+        {
+          "title": "Estación Experimental Pantanillos — Dr. Justo Pastor León",
+          "author_or_org": "Facultad de Ciencias Forestales y de la Conservación de la Naturaleza, Universidad de Chile",
+          "year": 2023,
+          "url": "https://forestal.uchile.cl/facultad/estaciones-esperimentales/estacion-experimental-pantanillos-region-del-maule"
+        },
+        {
+          "title": "Implementación Ley para la Naturaleza (Ley 21.600 — Sitios Prioritarios Art. 8° Transitorio)",
+          "author_or_org": "Ministerio del Medio Ambiente (MMA)",
+          "year": 2025,
+          "url": "https://leyparalanaturaleza.mma.gob.cl/implementacion-ley-para-la-naturaleza/"
+        }
+      ]
+    },
+    {
+      "id": "LEG-06",
+      "title_es": "Reforma SEIA 2026 (D.S. 17/2025 y Ley 21.850) y nuevo marco MGPE/BESS (Decreto N° 1/2026)",
+      "title_en": "2026 SEIA Reform (D.S. 17/2025 & Ley 21.850) and New MGPE/BESS Framework (Decreto N° 1/2026)",
+      "body_es": "El D.S. N° 17/2025 MMA (D.O. 21.01.2026) restringió el ingreso SEIA por literal b.1 a líneas >23 kV con longitud >2 km, beneficiando eventuales arranques cortos (<2 km, vía servidumbre vecinal) hacia la línea 2x66 kV ubicada 543–1.041 m al norte fuera de ROL 443-6, mientras la generación >3 MW sigue sujeta a SEIA (con Ley 21.850 del 17.10.2026 agilizando mejoras tecnológicas en áreas con RCA). En paralelo, el Decreto N° 1/2026 del Ministerio de Energía reformó el D.S. 88/2019 creando la categoría MGPE (<=9 MW incluyendo BESS, con exención de cargos de cliente final para carga de baterías), habilitando una ruta híbrida/almacenamiento de menor escala frente a retrasos en 220 kV.",
+      "body_en": "D.S. 17/2025 MMA (effective Jan 21, 2026) narrowed SEIA literal b.1 to transmission lines >23 kV AND >2 km long, easing short tap-offs (<2 km via neighbor easement) to the new 2x66 kV corridor located 543–1,041 m north outside ROL 443-6, while >3 MW generation remains under SEIA (with Ley 21.850 of Oct 17, 2026 streamlining tech upgrades inside RCA footprints). Simultaneously, Decreto N° 1/2026 amended D.S. 88/2019 into the MGPE regime (<=9 MW including BESS, exempting battery-charging withdrawals from final-customer charges), creating a tactical near-term 66 kV pathway if 220 kV grid expansion slips.",
+      "scope": "site",
+      "tier": "[LIT-LAW]",
+      "sources": [
+        {
+          "title": "Diario Oficial N° 44.355 (21.01.2026, CVE 2753383) — D.S. N° 17/2025 MMA",
+          "author_or_org": "Diario Oficial de la República de Chile",
+          "year": 2026,
+          "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/01/21/44355/01/2753383.pdf"
+        },
+        {
+          "title": "Ley N° 19.300 actualizada con Ley N° 21.850 (17.10.2026)",
+          "author_or_org": "Biblioteca del Congreso Nacional de Chile (BCN)",
+          "year": 2026,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=30667"
+        },
+        {
+          "title": "Sistemas de almacenamiento de energía mediante baterías (BESS) — Decreto N° 1/2026 y D.S. 70/2023",
+          "author_or_org": "Biblioteca del Congreso Nacional de Chile (BCN)",
+          "year": 2026,
+          "url": "https://www.bcn.cl/obtienearchivo?id=repositorio/10221/38849/1/BCN_BESS_almacenamiento_de_energia_ERNC_septiembre_2026_Final.pdf"
+        }
+      ]
+    },
+    {
+      "id": "LEG-07",
+      "title_es": "Derechos de agua y tranques: prórroga registral a 2032 (Ley 21.841), corte de extinción por no uso en 2028 y nuevos umbrales de embalses (Ley 21.759)",
+      "title_en": "Water Rights & Ponds: 2032 Registration Extension (Ley 21.841), 2028 Non-Use Extinction Cutoff, and Higher Off-Stream Dam Thresholds (Ley 21.759)",
+      "body_es": "La Ley N° 21.841 (D.O. 09.10.2026) prorrogó hasta el 6 de abril de 2032 (2033 para pequeños productores INDAP) la inscripción CBR, la anotación marginal CPA y la regularización de derechos de agua, pero la Circular DGA N° 9/2026 fijó el 16 de enero de 2028 como vencimiento para la extinción por no uso de derechos consuntivos sin obras. Respecto a Tranque Pantanillos (POND-01) y futuros reservorios contra incendios, la Ley N° 21.759 (vigente desde el 2 de marzo de 2026) mantuvo el umbral Art. 294/PAS 155 en >50.000 m3 o muro >5 m en cauce natural, pero lo triplicó a >150.000 m3 o muro >7 m para embalses fuera de cauce.",
+      "body_en": "Ley 21.841 (Oct 9, 2026) extended water-right CBR registration, CPA marginal annotation, and regularization deadlines to April 6, 2032 (2033 for small INDAP producers), yet DGA Circular N° 9/2026 fixed January 16, 2028 as the calendar cutoff for extinction of unused consumptive rights. For Tranque Pantanillos (POND-01) and future firefighting ponds, Ley 21.759 (effective March 2, 2026) preserved the >50,000 m3 or >5 m wall Art. 294/PAS 155 trigger for in-stream dams while tripling the off-stream threshold to >150,000 m3 or >7 m wall height.",
+      "scope": "site",
+      "tier": "[LIT-LAW]",
+      "sources": [
+        {
+          "title": "Ley 21.841 aplaza hasta 2032 la inscripción de derechos de agua (y Circular DGA N° 9/2026)",
+          "author_or_org": "Expediente Ambiental",
+          "year": 2026,
+          "url": "https://expedienteambiental.cl/noticias/ley-21841-prorroga-derechos-agua/"
+        },
+        {
+          "title": "Ley N° 21.759 — Modifica el artículo 294 del Código de Aguas (tranques)",
+          "author_or_org": "Biblioteca del Congreso Nacional de Chile (BCN)",
+          "year": 2025,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1215651"
+        },
+        {
+          "title": "Cómo regularizar un pozo ante la DGA (guía 2026)",
+          "author_or_org": "Cruzat Ingeniería",
+          "year": 2026,
+          "url": "https://cruzat.com/noticias/como-regularizar-pozo-derechos-de-agua-chile"
+        }
+      ]
+    },
+    {
+      "id": "LEG-08",
+      "title_es": "D.S. 82/2010 en suelos graníticos del Maule, flexibilización 2025 para obras lineales y exención tributaria Art. 35 Ley 20.283",
+      "title_en": "D.S. 82/2010 Buffers on Maule Granitic Soils, 2025 Linear-Works Exemption, and Ley 20.283 Art. 35 Tax Relief",
+      "body_es": "En la Región del Maule, las franjas de protección del D.S. N° 82/2010 (hasta 30 m por lado en pendientes >45%, más 5 m en cárcavas >0,5 m y 60% de cobertura mínima en suelos graníticos/altas pendientes) aplican tanto a cursos permanentes como no permanentes. El Decreto N° 1/2025 Agricultura (D.O. 13.03.2025) habilitó excepciones fundadas ante CONAF para obras lineales y de interés nacional en cauces, pero cualquier intervención sobre especies CR/EN/VU (Art. 19) exige ahora informe favorable del SBAP. Adicionalmente, certificar las ~124,78 ha de bosque nativo bajo el art. 35 de la Ley 20.283 otorga exención de contribuciones e impuesto a las herencias.",
+      "body_en": "In Maule, D.S. 82/2010 riparian buffers (up to 30 m per side on >45% slopes, 5 m around >0.5 m gullies, and 60% residual cover on granitic/steep slopes) apply to both permanent and intermittent streams. Decreto 1/2025 Agricultura (March 13, 2025) carved out justified CONAF exemptions for linear and national-interest civil works, while Art. 19 threatened-species interventions now require a favorable SBAP report. Critically, certifying the ~124.78 ha of native quebrada forest under Ley 20.283 Art. 35 unlocks property-tax and inheritance-tax exemptions.",
+      "scope": "site",
+      "tier": "[LIT-LAW]",
+      "sources": [
+        {
+          "title": "Decreto Supremo N° 82/2010 — Reglamento de Suelos, Aguas y Humedales (actualizado 13.03.2025)",
+          "author_or_org": "Ministerio de Agricultura / BCN",
+          "year": 2025,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1022943"
+        },
+        {
+          "title": "Ley N° 20.283 sobre Recuperación del Bosque Nativo y Fomento Forestal",
+          "author_or_org": "Biblioteca del Congreso Nacional de Chile (BCN)",
+          "year": 2025,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=274894"
+        }
+      ]
+    },
+    {
+      "id": "LEG-09",
+      "title_es": "Ley de Incendios Forestales (Boletín 16.335-14) retenida por veto sustitutivo a fines de 2026; rigen Ley 21.364, D.S. 276 y estándares CONAF",
+      "title_en": "Wildfire Bill (Boletín 16.335-14) Delayed by Executive Veto in Late 2026; Ley 21.364, D.S. 276, and CONAF Standards Govern",
+      "body_es": "Aunque el Congreso aprobó en noviembre de 2026 el informe de Comisión Mixta del proyecto de Ley de Incendios Forestales y Rurales (Boletín 16.335-14), el anuncio de un veto sustitutivo sobre compensaciones a propietarios y la posterior etapa reglamentaria impiden su vigencia durante la temporada 2026–2027. En lo inmediato rigen la prohibición de quemas no autorizadas (D.S. 276/1980), el PCRRD/PCE comunal de Constitución (Ley 21.364), las fajas eléctricas RPTD N° 07 y las guías preventivas de CONAF (cortafuegos >=3–6 m y manejo de interfaz de 60 m), debiendo anticiparse la futura obligación legal de cortafuegos en el borde Santa Olga–L-30-M (multas proyectadas hasta 10.000 UTM).",
+      "body_en": "Although Congress approved the Mixed Commission report for the Wildfire Prevention Bill (Boletín 16.335-14) in November 2026, an announced Executive substitutive veto addressing landowner compensations plus pending regulations mean it will not take effect for the 2026–2027 fire season. Immediate compliance rests on D.S. 276/1980 (burn bans), Constitución's Ley 21.364 emergency/DRR plans, RPTD N° 07 power-line clearing, and CONAF preventive guidelines (>=3–6 m firebreaks, 60 m interface buffers), while proactively preparing for mandatory statutory firebreaks and up to 10,000 UTM rural penalties.",
+      "scope": "neighbor",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "La cronología de la estancada Ley de Incendios en Chile (Boletín 16.335-14)",
+          "author_or_org": "Fundación Terram / El Desconcierto",
+          "year": 2026,
+          "url": "https://www.terram.cl/el-desconcierto-la-cronologia-de-la-estancada-ley-de-incendios-en-chile-ad-portas-de-una-temporada-de-calor-extremo-por-el-nino/"
+        },
+        {
+          "title": "Ley de Incendios Forestales y Rurales da importante paso: alcances y multas",
+          "author_or_org": "Gobierno de Chile (Gob.cl)",
+          "year": 2024,
+          "url": "https://www.gob.cl/noticias/ley-de-incendios-forestales-y-rurales-da-importante-paso-estos-son-sus-alcances/"
+        },
+        {
+          "title": "Ley N° 21.364 — SENAPRED / Planes Comunales de Emergencia y RRD",
+          "author_or_org": "Biblioteca del Congreso Nacional de Chile (BCN)",
+          "year": 2021,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1163423"
+        }
+      ]
+    }
+  ],
+  "glossary_additions": [
+    {
+      "term_es": "PRC-C (Plan Regulador Comunal de Constitución)",
+      "term_en": "PRC-C (Constitución Municipal Regulatory Plan)",
+      "definition_es": "Instrumento de planificación urbana que fija el límite urbano y zonificación de Constitución (vigente desde 1987/1988, con incorporación de Santa Olga por D.E. 3281/Q y actualización en curso bajo Ley 21.741). Fundo Pantanillos se ubica fuera de este límite en área rural.",
+      "definition_en": "Municipal land-use plan defining urban boundaries and zoning in Constitución (1987/1988 plan, incorporating Santa Olga via D.E. 3281/Q, under update via Ley 21.741). Fundo Pantanillos sits outside this urban boundary in the rural zone."
+    },
+    {
+      "term_es": "IFC / PAS 160 (Informe Favorable para la Construcción)",
+      "term_en": "IFC / PAS 160 (Rural Non-Agricultural Construction Clearance)",
+      "definition_es": "Autorización excepcional del artículo 55 de la LGUC emitida por el SAG (7,45 UTM + IVA) y SEREMI MINVU para construir infraestructura energética, industrial o turística en suelo rural sin originar núcleos urbanos.",
+      "definition_en": "Exceptional LGUC Article 55 clearance issued by SAG (7.45 UTM + VAT) and SEREMI MINVU authorizing energy, industrial, or tourism structures on rural land without creating unauthorized urban nuclei."
+    },
+    {
+      "term_es": "PAS 148, 149 y 150 (Permisos Forestales SEIA)",
+      "term_en": "PAS 148, 149 & 150 (SEIA Forestry Permits)",
+      "definition_es": "Permisos Ambientales Sectoriales del D.S. 40/2012 administrados por CONAF (y SBAP en PAS 150) para corta de bosque nativo (148), corta de plantaciones en terrenos APF (149) e intervención excepcional de especies en categoría de conservación Art. 19 Ley 20.283 (150).",
+      "definition_en": "SEIA sectoral environmental permits administered by CONAF (and SBAP for PAS 150) governing native forest clearing (148), exotic plantation clearing on APF land (149), and exceptional intervention in threatened-species habitat under Ley 20.283 Art. 19 (150)."
+    },
+    {
+      "term_es": "PAS 155, 156 y 157 (Permisos Hidráulicos DGA)",
+      "term_en": "PAS 155, 156 & 157 (DGA Hydraulic Permits)",
+      "definition_es": "Permisos de la DGA en el SEIA para obras hidráulicas mayores del Art. 294 Código de Aguas (155, reformado por Ley 21.759 en 2026), modificaciones/cruces de cauces naturales (156) y defensas o regularizaciones de riberas (157).",
+      "definition_en": "DGA environmental permits inside SEIA for major hydraulic works under Water Code Art. 294 (155, amended by Ley 21.759 in 2026), natural watercourse crossings/modifications (156), and bank defense/regularization works (157)."
+    },
+    {
+      "term_es": "CPA (Catastro Público de Aguas)",
+      "term_en": "CPA (Public Water Registry)",
+      "definition_es": "Registro oficial gratuito llevado por la DGA donde deben inscribirse todos los derechos de aprovechamiento de aguas y cuya anotación marginal en el CBR es obligatoria antes del 6 de abril de 2032 según la Ley N° 21.841.",
+      "definition_en": "Official free DGA registry in which all Chilean water rights must be recorded, with mandatory marginal annotation on CBR titles by April 6, 2032 under Ley 21.841."
+    },
+    {
+      "term_es": "MGPE (Medios de Generación y/o Almacenamiento de Pequeña Escala)",
+      "term_en": "MGPE (Small-Scale Generation and/or Storage Assets)",
+      "definition_es": "Categoría regulatoria creada por el Decreto N° 1/2026 (reforma al D.S. 88/2019) que amplía el régimen PMGD/PMG (<=9 MW) a sistemas de almacenamiento BESS con precio estabilizado por bloques horarios.",
+      "definition_en": "Regulatory category introduced by Decreto N° 1/2026 (amending D.S. 88/2019) extending the <=9 MW PMGD/PMG framework to BESS storage assets with time-block stabilized pricing."
+    },
+    {
+      "term_es": "Franja de Seguridad Eléctrica (RPTD N° 07)",
+      "term_en": "Electrical Safety Corridor (RPTD N° 07)",
+      "definition_es": "Área de exclusión obligatoria definida por la SEC a ambos lados de líneas aéreas de alta tensión donde se prohíben edificaciones y árboles que puedan comprometer la distancia eléctrica o seguridad operativa.",
+      "definition_en": "Mandatory exclusion strip defined by SEC along overhead high-voltage lines prohibiting buildings and trees that encroach upon electrical clearance or operational safety."
+    },
+    {
+      "term_es": "SPSI (Sistema de Pesaje Internet — Vialidad MOP)",
+      "term_en": "SPSI (MOP Vialidad Online Oversize/Overweight Permit Portal)",
+      "definition_es": "Plataforma en línea de la Dirección de Vialidad para tramitar autorizaciones de transporte de carga indivisible con sobredimensión o sobrepeso (Estudio de Ruta >=36 m, Estudio de Puentes >=100 t, Boleta de Garantía CLP 120 millones >=120 t).",
+      "definition_en": "Online portal of MOP Dirección de Vialidad for indivisible oversize/overweight haulage permits (Route Study >=36 m, Bridge Study >=100 t, CLP 120M guarantee bond >=120 t)."
+    }
+  ],
+  "open_field_checks": [
+    {
+      "priority": 1,
+      "id": "CHK-LEG-01",
+      "item_es": "Estudio de títulos CBR de Constitución (Propiedad Raíz ROL 443-6 y Registro de Propiedad de Aguas) + Certificados de Hipotecas, Gravámenes y Prohibiciones para auditar: (a) deslindes exactos frente a U. de Chile y San Ramón; (b) eventuales contratos/servidumbres de Atlas Energía (El Guanaco RCA 20240700182/2024) y de la faja LAT interna de 7,48 ha (PIN-06), confirmando además deslinde norte respecto de la nueva línea 2x66 kV vecina situada a 543–1.041 m; y (c) vigencia, caudal, inscripción CPA y riesgo de extinción 2028/2032 de derechos de agua.",
+      "item_en": "Full CBR Constitución title search (Real Property ROL 443-6 & Water Property Registry) + Encumbrance Certificates to verify: (a) exact legal boundaries vs U. de Chile and San Ramón; (b) any Atlas Energía (El Guanaco RCA 20240700182/2024) options/easements and internal 7.48 ha LAT easement decrees (PIN-06), plus northern boundary confirmation relative to the new 2x66 kV corridor 543–1,041 m north outside ROL 443-6; and (c) water-right title, flow rate, CPA registration, and 2028 non-use / 2032 registration risks.",
+      "agency_or_specialist": "Abogado inmobiliario/aguas chileno + CBR Constitución + DGA Maule",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "priority": 2,
+      "id": "CHK-LEG-02",
+      "item_es": "Solicitar Certificado de Ruralidad / CIP ante DOM Constitución confirmando posición de ROL 443-6 respecto del límite urbano de Santa Olga (D.E. 3281/Q) y revisar expediente EAE de la actualización del PRC-C bajo Ley 21.741.",
+      "item_en": "Obtain formal Rurality/CIP Certificate from DOM Constitución confirming ROL 443-6 separation from Santa Olga's urban limit (D.E. 3281/Q) and monitor the active PRC-C update EAE docket under Ley 21.741.",
+      "agency_or_specialist": "DOM Constitución / Arquitecto urbanista",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "priority": 3,
+      "id": "CHK-LEG-03",
+      "item_es": "Ejecutar cruce SIG oficial del polígono CBR/SII en plataforma SIMBIO (MMA) contra el Decreto Supremo de Sitios Prioritarios (Art. 8° transitorio Ley 21.600) y realizar censo botánico en las 124,78 ha de quebradas Qb para verificar presencia de especies Art. 19 clasificadas CR/EN/VU en RCE (ruil, queule, pitao; notando que el hualo / Nothofagus glauca figura como NT en el RCE y tributa a PAS 148).",
+      "item_en": "Run official GIS intersection of the CBR/SII parcel polygon on MMA's SIMBIO platform against the Ley 21.600 Art. 8 transitional Priority Sites decree, and conduct a botanical census across the 124.78 ha Qb gullies for Art. 19 RCE-listed CR/EN/VU species (ruil, queule, pitao; noting hualo / Nothofagus glauca is RCE Near Threatened [NT] under PAS 148).",
+      "agency_or_specialist": "Especialista ambiental SEIA / Botánico forestal",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "priority": 4,
+      "id": "CHK-LEG-04",
+      "item_es": "Ejecutar estudio preliminar de ruta y barrido de curvas (AutoTURN) desde Enlace San Javier por Ruta L-30-M hasta el cruce -35.4419,-72.3314, incluyendo inspección de capacidad estructural de Puente Purapel, cruces eléctricos aéreos y proyecto de acceso a camino público ante Vialidad MOP.",
+      "item_en": "Perform preliminary Route Study and swept-path (AutoTURN) audit from San Javier interchange along Ruta L-30-M to the -35.4419,-72.3314 crossing, including Puente Purapel structural capacity check, overhead utility clearance check, and MOP Vialidad public-highway access permit design.",
+      "agency_or_specialist": "Ingeniero civil vial / Especialista transportes especiales",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "priority": 5,
+      "id": "CHK-LEG-05",
+      "item_es": "Levantar batimetría y altura de coronamiento del muro de Tranque Pantanillos (POND-01) para confirmar su estatus bajo Art. 294 Código de Aguas (Ley 21.759: umbral 5 m en cauce) y evaluar su habilitación como reservorio contra incendios en coordinación con CONAF y COGRID Constitución.",
+      "item_en": "Survey bathymetry and crest wall height of Tranque Pantanillos (POND-01) to confirm regulatory status under Water Code Art. 294 (Ley 21.759: 5 m in-stream wall trigger) and assess certification as a firefighting water reserve with CONAF and COGRID Constitución.",
+      "agency_or_specialist": "Ingeniero hidráulico / Topógrafo",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "priority": 6,
+      "id": "CHK-LEG-06",
+      "item_es": "Evaluar solicitud de declaración de bosque nativo ante CONAF (Art. 35 inc. 8° Ley 20.283) sobre las ~124,78 ha de quebradas Qb para acceder a exención del Impuesto Territorial y exclusión del Impuesto sobre Herencias.",
+      "item_en": "Evaluate filing a CONAF native forest declaration (Ley 20.283 Art. 35 par. 8) for the ~124.78 ha of Qb gullies to unlock property-tax (contribuciones) exemption and Inheritance Tax exclusion.",
+      "agency_or_specialist": "Ingeniero forestal acreditado + Abogado tributario",
+      "tier": "[HYP-FIELD]"
+    }
+  ]
+}

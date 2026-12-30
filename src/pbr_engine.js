@@ -17,8 +17,9 @@ import {
   TOUR_STEPS,
   UI_COPY,
 } from './family_tour.js';
+import { createResearchLibraryController } from './research_library.js';
 
-export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
+export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null, researchDataOrUrl = null) {
   const N = PAYLOAD.grid_n; // 256
   const W_KM = PAYLOAD.width_m / 1000.0;
   const D_KM = PAYLOAD.depth_m / 1000.0;
@@ -2586,6 +2587,8 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
   const closeSideBtn = document.getElementById('closeSidebarBtn');
   if (closeSideBtn) closeSideBtn.addEventListener('click', () => { sideOpen = false; syncSidebar(); });
 
+  let researchLib = null;
+
   // Bilingual ES / EN Localization Sync
   function applyLanguage(lang) {
     currentLang = lang === 'es' ? 'es' : 'en';
@@ -2595,6 +2598,7 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
     setTxt('appSub', c.appSub);
     setTxt('toggleSidebarBtn', c.controls);
     setTxt('tourOpenBtnLabel', c.tourBtn);
+    setTxt('researchOpenBtnLabel', c.researchBtn);
     setTxt('glossaryOpenBtnLabel', c.glossaryBtn);
     setTxt('familyModalBtn', c.familyBtn);
     setTxt('signOutBtn', c.signOut);
@@ -2641,6 +2645,7 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
       if (activePin) openInspector(activePin);
     }
     if (tourActive) renderTourCard();
+    if (researchLib && researchLib.isOpen()) researchLib.render();
   }
   document.querySelectorAll('.lang-btn').forEach((b) => b.addEventListener('click', () => applyLanguage(b.dataset.lang)));
 
@@ -2722,13 +2727,63 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
   document.getElementById('closeGlossaryBtn').addEventListener('click', () => glossaryModal.classList.add('hidden'));
   glossaryModal.addEventListener('click', (e) => { if (e.target === glossaryModal) glossaryModal.classList.add('hidden'); });
 
+  // Technical Studies & Research Library Modal Drawer
+  const researchModal = document.getElementById('researchModal');
+  researchLib = createResearchLibraryController({
+    modalEl: researchModal,
+    tabsEl: document.getElementById('researchTabs'),
+    bodyEl: document.getElementById('researchBody'),
+    titleEl: document.getElementById('researchTitle'),
+    subtitleEl: document.getElementById('researchSubtitle'),
+    getLang: () => currentLang,
+  });
+
+  if (researchDataOrUrl && typeof researchDataOrUrl === 'object') {
+    researchLib.setData(researchDataOrUrl);
+  } else {
+    const localUrl =
+      typeof researchDataOrUrl === 'string'
+        ? researchDataOrUrl
+        : typeof satUrl === 'string' &&
+          !satUrl.startsWith('blob:') &&
+          !satUrl.startsWith('data:') &&
+          !satUrl.includes('/api/assets/')
+          ? satUrl.replace(/[^/]+(\?.*)?$/, 'research_library.json')
+          : null;
+    if (localUrl) {
+      fetch(localUrl, { cache: 'no-store' })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((d) => { if (d) researchLib.setData(d); })
+        .catch(() => {});
+    }
+  }
+
+  const researchOpenBtn = document.getElementById('researchOpenBtn');
+  if (researchOpenBtn) researchOpenBtn.addEventListener('click', () => {
+    dismissWelcomeToast(false);
+    researchLib.open();
+  });
+  const closeResearchBtn = document.getElementById('closeResearchBtn');
+  if (closeResearchBtn) closeResearchBtn.addEventListener('click', () => researchLib.close());
+  if (researchModal) {
+    researchModal.addEventListener('click', (e) => {
+      if (e.target === researchModal) researchLib.close();
+    });
+  }
+
   // Global Keyboard Navigation (WASD / Arrows / Q-E free roam + Escape overlays + Tour stepping)
   const ROAM_KEYS = new Set(['w', 'a', 's', 'd', 'q', 'e', 'arrowup', 'arrowdown', 'arrowleft', 'arrowright', '=', '+', '-', '_']);
   document.addEventListener('keydown', (e) => {
     if (e.target && ['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
+    const famModal = document.getElementById('familyModal');
+    const anyModalOpen =
+      researchLib.isOpen() ||
+      (glossaryModal && !glossaryModal.classList.contains('hidden')) ||
+      (famModal && !famModal.classList.contains('hidden'));
     if (e.key === 'Escape') {
-      const famModal = document.getElementById('familyModal');
-      if (glossaryModal && !glossaryModal.classList.contains('hidden')) {
+      if (researchLib.isOpen()) {
+        researchLib.close();
+      } else if (glossaryModal && !glossaryModal.classList.contains('hidden')) {
         glossaryModal.classList.add('hidden');
       } else if (famModal && !famModal.classList.contains('hidden')) {
         famModal.classList.add('hidden');
@@ -2741,6 +2796,7 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
       }
       return;
     }
+    if (anyModalOpen) return;
     if (tourActive && e.key === 'ArrowRight') {
       if (tourIdx < TOUR_STEPS.length - 1) applyTourStep(tourIdx + 1);
       return;
@@ -2889,6 +2945,9 @@ export function startPbrViewer(PAYLOAD, satUrl, demAoUrl, rodalesUrl = null) {
     dismissWelcome: () => { dismissWelcomeToast(true); },
     openGlossary: () => glossaryModal.classList.remove('hidden'),
     closeGlossary: () => glossaryModal.classList.add('hidden'),
+    openResearch: (tab) => researchLib.open(tab),
+    closeResearch: () => researchLib.close(),
+    setResearchData: (d) => researchLib.setData(d),
     setLayer: (k, v) => {
       layers[k] = v;
       const el = document.querySelector(`.layer-chk[data-layer="${k}"]`);

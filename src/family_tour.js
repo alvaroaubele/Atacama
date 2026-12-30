@@ -7,6 +7,7 @@ export const UI_COPY = {
     appSub: "1.008,46 ha · ROL SII 443-6 · Sucesión Aníbal León E.",
     controls: "Capas",
     tourBtn: "Recorrido",
+    researchBtn: "Estudios",
     glossaryBtn: "Glosario",
     familyBtn: "Acceso",
     signOut: "Salir",
@@ -58,6 +59,7 @@ export const UI_COPY = {
     },
     lights: { golden: "Atardecer", morning: "Mañana", midday: "Mediodía" },
     glossaryTitle: "Glosario y fuentes de información",
+    researchTitle: "Estudios técnicos y biblioteca de fuentes",
     inspMaps: "Abrir en Google Maps ↗",
     inspCopy: "Copiar coord.",
     inspCopied: "Copiado",
@@ -85,6 +87,7 @@ export const UI_COPY = {
     appSub: "1,008.46 ha · ROL SII 443-6 · Sucesión Aníbal León E.",
     controls: "Layers",
     tourBtn: "Guided Tour",
+    researchBtn: "Research",
     glossaryBtn: "Glossary",
     familyBtn: "Access",
     signOut: "Sign Out",
@@ -136,6 +139,7 @@ export const UI_COPY = {
     },
     lights: { golden: "Golden Hour", morning: "Morning", midday: "Midday" },
     glossaryTitle: "Glossary & Data Provenance",
+    researchTitle: "Technical Studies & Research Library",
     inspMaps: "Open in Google Maps ↗",
     inspCopy: "Copy Coords",
     inspCopied: "Copied",
@@ -194,11 +198,11 @@ export const PIN_META_EXTRA = {
 export const PIN_TRANSLATIONS_ES = {
   "PIN-01": {
     name: "Casco de Fundo Pantanillos",
-    summary: "Sector Construcciones y Huertos (SC, 2,10 ha; ~355 m s.n.m.) al interior de ROL 443-6. Agrupa las seis edificaciones patronales de la familia León en torno al patio central, inmediatamente al sur del rodal de eucalipto (EUG-199001) y con acceso desde la Ruta L-30-M asfaltada.",
+    summary: "Sector Construcciones y Huertos (SC, 2,10 ha; ~355 m s.n.m.) al interior de ROL 443-6, que agrupa seis edificaciones de la familia León al sur del rodal EUG-199001. El fundo original (~1.500 ha) perteneció a Justo Pastor León Verdugo y fue administrado c. 1915–1921 por su hijo, el ingeniero agrónomo y exministro de Agricultura Aníbal León Bustos (1892–1975). Presenta frente directo a la Ruta L-30-M (calzada simple; estudio doble vía SAFI 380656 en curso, sin obras a fines de 2026), con verificación pendiente en terreno del estado sísmico 27F y huella 2017.",
   },
   "PIN-02": {
     name: "Cumbre Meseta Sureste (585 m)",
-    summary: "Mayor cota altitudinal del predio (584,7 m s.n.m., pendiente local 1,1°), a ~401 m al interior del deslinde oriental en el rodal PI-201902. El tamizaje preliminar ERA5/DEM estima ~6,2–7,1 m/s a 140 m (requiere medición con torre meteorológica o LiDAR); punto de referencia del bloque eólico conceptual sureste, a más de 1,6 km al sur de la faja LAT.",
+    summary: "Mayor cota altitudinal del predio (584,7 m s.n.m., pendiente local 1,1°), a ~401 m al interior del deslinde oriental en PI-201902 y a más de 1,6 km al sur de la faja LAT. El tamizaje ERA5/DEM estima ~6,2–7,1 m/s a 140 m (requiere torre anemométrica o LiDAR), en línea con referencias costeras del Maule (Loncualhue: 27,45% factor de planta neto), ventaja regional de vertimientos (2,2% nacional a inicios de 2026) y reconocimiento BESS 98%–100% bajo D.S. 70/2023. Las fundaciones requieren prospección en el contacto metamórfico–granítico y maicillo (MINVU 2025) y áridos certificados bajo Ley 21.800 desde febrero de 2027.",
   },
   "PIN-03": {
     name: "Hombro Norte Meseta Sureste (570 m)",
@@ -206,39 +210,39 @@ export const PIN_TRANSLATIONS_ES = {
   },
   "PIN-04": {
     name: "Filo Eólico Central (537–547 m)",
-    summary: "Cordón interior de cumbres entre 537,0 m y 546,8 m s.n.m. en los rodales PI-200701, PI-200601 y PI-201301, entre 463 m y 806 m al interior de los deslindes. Junto con la Meseta Sureste, las siete posiciones conceptuales de 140 m conforman un envolvente preliminar (~33–46 MW) sujeto a espaciamiento por estelas, medición en terreno y evaluación SEIA.",
+    summary: "Cordón interior de cumbres entre 537,0 m y 546,8 m s.n.m. en PI-200701, PI-200601 y PI-201301, a 463–806 m de los deslindes (envolvente preliminar ~33–46 MW junto a la Meseta SE). Su bancabilidad requiere campaña anemométrica IEC de 12 meses en paralelo a la línea base SEA 2025 de avifauna (Buteo ventralis VU) y murciélagos. El transporte sobredimensionado se rige por Res. Vialidad 4245/2026 (Estudio de Ruta ≥36 m, Puentes ≥100 t; DP World Lirquén probado con aspas de 90 m), más revisión en Catastro Minero/BOM por pedimentos REE regionales.",
   },
   "PIN-05": {
     name: "Referencia SEIA — Parque Eólico El Guanaco",
-    summary: "Centroide referencial administrativo publicado en el SEIA para Parque Eólico El Guanaco (Atlas Energía SpA, RCA 20240700182/2024) a 427,5 m s.n.m. en el rodal PI-201701 (sub-rodal 33,3 ha / 46,82 ha totales). La imagen satelital muestra plantación continua de pino sin obras civiles construidas; corresponde cotejar trazado oficial KMZ y títulos en el CBR de Constitución.",
+    summary: "Centroide referencial SEIA de Parque Eólico El Guanaco / El Maucho (Atlas Energía SpA, Portafolio Alpaca), aprobado el 23 abr 2024 (RCA 20240700182/2024) por 42×6,6 MW = 277,2 MW (US$348M), rastreado comercialmente con 190 MW BESS y LAT 220 kV de 28,3–29 km a S/E Nueva Nirivilo. El punto cae 423,9 m al interior de ROL 443-6 en el rodal PI-201701 (sub-rodal 33,3 ha), con 7 PAS (138/140/142/148/149/156/160) y 26 compromisos voluntarios. La imagen satelital muestra plantación continua sin obras civiles; corresponde verificar KMZ oficial y títulos en el CBR de Constitución.",
   },
   "PIN-06": {
     name: "Faja de Alta Tensión (LAT · 7,48 ha)",
-    summary: "Faja eléctrica LAT de 7,48 ha graficada en el plano CMPC 2023, paralela a la Ruta L-30-M asfaltada entre el lóbulo norte (~140 ha) y el cuerpo principal sur (~868 ha). Las siete posiciones eólicas conceptuales quedan a más de 1,5 km al sur; tensión nominal, titularidad, ancho de servidumbre (DFL 4/2006) y factibilidad CEN requieren verificación técnica y legal.",
+    summary: "Faja eléctrica LAT de 7,48 ha graficada en CMPC 2023 junto a la Ruta L-30-M entre el lóbulo norte (~140 ha) y el cuerpo sur (~868 ha), asociada al eje existente 1×66 kV San Javier–Tap Nirivilo–Constitución (Transelec / CGE Transmisión). La S/E Constitución (60 MVA, 10,1 km NO) registra >35,3 MW de generación distribuida en 23 kV con congestión PMGD documentada por el CEN. Las opciones de evacuación se rigen por RPTD N° 07 / Circular SEC 204702/2023, D.S. 17/2025 MMA (umbral SEIA >23 kV y >2 km desde ene 2026) y Decreto N° 1/2026 (MGPE/BESS ≤9 MW).",
   },
   "PIN-07": {
     name: "Tranque Pantanillos",
-    summary: "Embalse perenne (~105 × 32 m; volumen estimado 3.000–5.000 m³ sujeto a batimetría) ubicado 429 m al norte del casco, en el margen noroeste del lóbulo norte junto a la Ruta L-30-M (no tabulado como Lg en CMPC 2023; verificar deslinde exacto y derechos DGA). Su radio referencial de 1,5 km para helicópteros cubre ~33% de ROL 443-6 (lóbulo norte y casco).",
+    summary: "Embalse perenne (~105 × 32 m; volumen estimado 3.000–5.000 m³ sujeto a batimetría) ubicado 429 m al norte del casco junto a la Ruta L-30-M (no tabulado como Lg en CMPC 2023); su radio de 1,5 km cubre ~33% de ROL 443-6. Se emplaza en el SHAC Purapel (795,5 km², abierto en 2026 sobre basamento cristalino impermeable, mientras SHAC Cauquenes cerró en mar 2026). Conviene verificar derechos CBR/CPA antes del 16 ene 2028 (corte de extinción por no uso, Circular DGA N° 9/2026; prórroga registral Ley 21.841 al 6 abr 2032); bajo Ley 21.759 (mar 2026), estanques fuera de cauce ≤150.000 m³ y ≤7 m quedan exentos de PAS 155.",
   },
   "PIN-08": {
     name: "Rodal de Eucalipto 1990 (3,77 ha)",
-    summary: "Rodal EUG-199001 (3,77 ha, plantado en 1990), única superficie de Eucalyptus globulus del predio frente a 817,06 ha de pino radiata distribuidas en 19 rodales. Colinda al sur con el casco (SC, 2,10 ha) y al oeste con la pradera VG de 9,8 ha (13,03 ha totales de pradera en el predio).",
+    summary: "Rodal EUG-199001 (3,77 ha, plantado en 1990), única superficie de Eucalyptus globulus frente a 817,06 ha de pino radiata en 19 rodales; en Chile central el eucalipto presenta la mayor razón ET/P (0,78 vs. 0,70 en pino y 0,43 en bosque nativo). Los precios INFOR a sept 2026 alcanzan CLP $46.051/m³ aserrable y CLP $25.571/m³ pulpable (+12,3% vs. 2024), con ventaja de flete a San Ramón (<5 km) y Arauco Constitución (15,25 km). La referencia institucional del Maule se sitúa en ~US$6.092/ha (CMPC–J.P. Morgan oct 2026) y estudios UDEC/MNS 2025 favorecen manejo estructural sin poda (VPS US$704,9/ha) en rodales jóvenes.",
   },
   "PIN-09": {
     name: "Red de Protección de Cuencas (Qb · 124,78 ha)",
-    summary: "El plano CMPC 2023 delimita 124,78 ha (12,4% de ROL 443-6) como protección de cuencas y cursos de agua Qb (incluyendo quebradas de 41,3 ha SO, 29,9 ha centro, 16,2 ha norte y 14,2 ha este). En fondos de quebrada se observa vegetación ribereña latifoliada (composición sujeta a catastro CONAF), en línea con la Ley 20.283 Art. 17 / D.S. 82/2010 y DGA PAS 156.",
+    summary: "CMPC 2023 delimita 124,78 ha (12,4% de ROL 443-6) como protección de cuencas Qb en fondos de quebrada, regidas por el D.S. 82/2010 (act. 13 mar 2025: franjas de 5–30 m por ribera en cauces permanentes y no permanentes, 60% cobertura mínima en suelos graníticos ≥45% y 5 m en cárcavas). Un censo botánico debe distinguir hualo (RCE NT, PAS 148) de Monumentos Naturales D.S. 13/1995 (ruil, queule, pitao; PAS 129/150 excluyentes; RN Los Ruiles Sector El Fin a 20,20 km SSO). Esta superficie opta a exención tributaria Art. 35 Ley 20.283, fondos CONAF (CLP $43,4–102,4M), ENCCRV/FCPF y compensación interna SEIA/SBAP.",
   },
   "PIN-10": {
     name: "Escarpe de Erosión en Maicillo (41,3°)",
-    summary: "Mayor pendiente topográfica interna derivada del DEM dentro de ROL 443-6 (41,3° a 451,2 m s.n.m.; segundo escarpe de 36,9° a 751 m al SSE), en el borde de la quebrada Qb suroeste. Presenta alta susceptibilidad potencial a erosión en maicillo granítico ante lluvias intensas (máxima ERA5 2021–2025: 117,8 mm/24 h) si se altera la cobertura vegetal; requiere inspección en terreno.",
+    summary: "Mayor pendiente interna derivada del DEM en ROL 443-6 (41,3° a 451,2 m s.n.m.; segundo escarpe de 36,9° a 751 m SSE), en el contacto entre la Serie Oriental metamórfica (Pz4b, CIREN Asociación Treguaco TG-2/TG-4, Clase VIe1–VIIe1) y el Batolito Costero granítico (CPg 320–300 Ma, Alto Colorado ALT-7 y maicillo con planos espejo, MINVU 2025). Ensayos locales en Pantanillos (Pino Sanhueza 2008) registraron 46,8 ton/ha de pérdida bajo quema de residuos frente a -9,1 ton/ha de retención con residuos esparcidos sin quemar. Ante tormentas intensas (ERA5 2021–2025: 117,8 mm/24 h), se recomienda retención sin quema y zanjas de infiltración calibradas en Purapel.",
   },
   "PIN-11": {
     name: "Línea 2×66 kV en Predios Vecinos (Norte)",
-    summary: "Torres metálicas reticuladas (consistentes con la línea 2×66 kV Nueva Nirivilo–Constitución, DE 104–168/2025) situadas entre ~545 m y 1.045 m al norte del perímetro graficado de ROL 443-6 en predios vecinos (torres visibles a ~545 m N y ~588 m NE), fuera de un resguardo referencial de ~330 m respecto del deslinde norte.",
+    summary: "Nueva Línea 2×66 kV Nueva Nirivilo–Constitución de Nirivilo Transmisora de Energía S.A. (NITE / Celeo Redes): 36,003 km, 147 estructuras, ≥60 MVA por circuito (120 MVA doble circuito, US$26,6M), con concesiones definitivas DE 104/131/132/133/168 (may–jul 2025). Las torres visibles TWR-N1..N4 se emplazan entre 543,3 m y 1.041,0 m al norte del deslinde graficado de ROL 443-6 en predios vecinos. Conecta con S/E Nueva Nirivilo 220/66 kV (90 MVA; barra 220 kV de 500 MVA; MATE US$324M, RCA definitiva oct 2025, Etapa 1 al 1T 2027 sujeto a 5 reclamaciones ante el 2° Tribunal Ambiental).",
   },
   "PIN-12": {
     name: "Estación Experimental U. de Chile (392 ha)",
-    summary: "Estación Experimental Dr. Justo Pastor León (392 ha), predio vecino oriental donado por la familia León a la Universidad de Chile en 1978. Deslinda con ROL 443-6 a lo largo del estero este y los rodales PI-201801, PI-201802 y PI-201902 (el polígono verde achurado es una referencia esquemática).",
+    summary: "Estación Experimental Dr. Justo Pastor León (392 ha, 3,55 km al este del casco), parte de la donación dual de 1978 de la Sucesión Dr. Justo Pastor León a la Universidad de Chile junto a 92,5 ha del Predio Las Brisas. Antes de 2017 albergaba 74,4 ha de hualo, 214,8 ha de pino y 40 ha de eucalipto; el 26 ene 2017 el megaincendio Las Máquinas quemó casi la totalidad salvo 2–4 ha defendidas por CONAF Brigada Maqui 9. Posteriormente recibió hidrosiembra (may 2017), más de 80.000 árboles nativos con Fundación Reforestemos y estudios de invasión de pino (64.571–500.000 plántulas/ha) e hidrología del río Purapel.",
   },
 };
 
@@ -406,33 +410,47 @@ export function renderGlossaryHTML(lang) {
           <li><strong style="color:#edc75c">${es ? "ROL SII 443-6 (1.008,46 ha)" : "ROL SII 443-6 (1,008.46 ha)"}:</strong> ${es ? "Perímetro cartográfico CMPC 11/12/2023 (Código 9998 · Sucesión Aníbal León E.)." : "CMPC 11/12/2023 cartographic perimeter (Code 9998 · Sucesión Aníbal León E.)."}</li>
           <li><strong style="color:#86efac">${es ? "Plantaciones (820,83 ha)" : "Plantations (820.83 ha)"}:</strong> ${es ? "19 rodales de pino radiata (817,06 ha) + 1 rodal de eucalipto EUG-199001 (3,77 ha) = 20 rodales totales." : "19 Pinus radiata stands (817.06 ha) + 1 Eucalyptus stand EUG-199001 (3.77 ha) = 20 stands total."}</li>
           <li><strong style="color:#5eead4">${es ? "Cuencas Qb (124,78 ha)" : "Qb Canyons (124.78 ha)"}:</strong> ${es ? "Protección de cuencas y cursos de agua (12,4% del predio), en línea con Ley 20.283 Art. 17." : "Watershed and watercourse protection (12.4% of estate), aligned with Law 20.283 Art. 17."}</li>
-          <li><strong style="color:#52b88a">${es ? "Estación U. de Chile (392 ha)" : "U. de Chile Station (392 ha)"}:</strong> ${es ? "Predio vecino oriental donado en 1978 (referencia esquemática en verde achurado)." : "Eastern neighboring estate donated in 1978 (schematic hatched green reference)."}</li>
+          <li><strong style="color:#52b88a">${es ? "Estación U. de Chile (392 ha)" : "U. de Chile Station (392 ha)"}:</strong> ${es ? "Predio vecino oriental donado en 1978 por la Sucesión Dr. Justo Pastor León (referencia esquemática)." : "Eastern neighboring estate donated in 1978 by the Dr. Justo Pastor León estate (schematic reference)."}</li>
         </ul>
       </div>
       <div class="gloss-card">
-        <h3>${es ? "2. Capas dinámicas" : "2. Dynamic Overlays"}</h3>
+        <h3>${es ? "2. Capas dinámicas y siglas CMPC" : "2. Dynamic Overlays & CMPC Codes"}</h3>
         <ul>
-          <li><strong>${es ? "Flujo de viento (ERA5)" : "Wind Flow (ERA5)"}:</strong> ${es ? "Trazas basadas en reanálisis horario 2021–2025 + DEM a 140 m (~6,2–7,1 m/s estimados en cumbres; <4,5 m/s en quebradas)." : "Streamlines from 2021–2025 hourly reanalysis + DEM at 140 m (~6.2–7.1 m/s estimated on ridges; <4.5 m/s in valleys)."}</li>
-          <li><strong>${es ? "Red de drenaje" : "Drainage Network"}:</strong> ${es ? "Pulsos celestes siguiendo el escurrimiento natural por las quebradas Qb hacia el Río Purapel." : "Cyan pulses tracing natural downhill drainage through Qb ravines toward Río Purapel."}</li>
-          <li><strong>${es ? "Escorrentía en pendiente" : "Steep-Slope Runoff"}:</strong> ${es ? "Trayectorias en laderas internas de 37°–41° donde el maicillo es más susceptible ante tormentas invernales." : "Paths along internal 37°–41° slopes where granitic maicillo is most susceptible during winter storms."}</li>
+          <li><strong>SC (2,10 ha) / LAT (7,48 ha):</strong> ${es ? "Casco patronal (construcciones y huertos) y faja eléctrica junto a Ruta L-30-M." : "Historic casco (buildings/orchards) and high-voltage power corridor beside Ruta L-30-M."}</li>
+          <li><strong>CPF (23,50 ha) / VG (13,03 ha) / Cs (9,20 ha) / Mf (7,54 ha):</strong> ${es ? "Caminos forestales, praderas, cosechas y matorral forestal." : "Internal forestry roads, pastures, harvested areas, and forest shrubland."}</li>
+          <li><strong>${es ? "Flujo ERA5 y drenaje" : "ERA5 Flow & Drainage"}:</strong> ${es ? "Trazas horarias 2021–2025 + DEM a 140 m (~6,2–7,1 m/s en cumbres) y escurrimiento natural hacia el Río Purapel." : "2021–2025 hourly reanalysis + DEM at 140 m (~6.2–7.1 m/s on ridges) and natural drainage toward Río Purapel."}</li>
         </ul>
       </div>
       <div class="gloss-card">
-        <h3>${es ? "3. Siglas del cuadro CMPC" : "3. Official CMPC Map Codes"}</h3>
+        <h3>${es ? "3. Historia y territorio del Maule" : "3. Maule History & Territory"}</h3>
         <ul>
-          <li><strong>SC (2,10 ha):</strong> ${es ? "Sector Construcciones y Huertos — casco patronal, patio y galpón." : "Buildings and orchards — historic casco, courtyard, and forestry barn."}</li>
-          <li><strong>LAT (7,48 ha):</strong> ${es ? "Faja de Línea Eléctrica de Alta Tensión junto a Ruta L-30-M." : "High-Voltage Power Line corridor alongside paved Ruta L-30-M."}</li>
-          <li><strong>CPF (23,50 ha) / VG (13,03 ha):</strong> ${es ? "Caminos interiores forestales y praderas." : "Internal forestry roads and open pastures."}</li>
-          <li><strong>Cs (9,20 ha) / Mf (7,54 ha):</strong> ${es ? "Sectores cosechados y matorral forestal." : "Harvested areas and forest shrubland."}</li>
+          <li><strong>${es ? "D.L. 701 (1974)" : "Decree Law No. 701 (1974)"}:</strong> ${es ? "Norma de fomento forestal (sustituida por D.L. 2.565/1979) que fijó bonificaciones de hasta 75% para suelos APF." : "Forestry promotion statute (replaced by DL 2565/1979) establishing up to 75% subsidies for APF lands."}</li>
+          <li><strong>${es ? "Secano costero y falucho maulino" : "Coastal Drylands & Maule Falucho"}:</strong> ${es ? "Lomas de secano en la Cordillera de la Costa del Maule vinculadas históricamente al puerto fluvial de Constitución y sus astilleros de roble." : "Rain-fed Coastal Cordillera uplands historically linked to Constitución's river port and native-oak boatyards."}</li>
+          <li><strong>${es ? "Incendio de sexta generación / Hidrosiembra" : "Sixth-Generation Firestorm / Hydroseeding"}:</strong> ${es ? "Comportamiento extremo (ej. Las Máquinas, ene 2017) y estabilización post-fuego de laderas con pasta hidráulica de semillas." : "Extreme convective wildfire (e.g., Las Máquinas, Jan 2017) and post-fire hydraulic slope stabilization."}</li>
         </ul>
       </div>
       <div class="gloss-card">
-        <h3>${es ? "4. Fuentes de información" : "4. Data Provenance"}</h3>
+        <h3>${es ? "4. Geología, suelos e hidrología" : "4. Geology, Soils & Hydrology"}</h3>
         <ul>
-          <li><code>[LIT-SURVEY]</code> ${es ? "Plano de Uso de Suelo CMPC (ROL 443-6 · 11/12/2023)." : "Official CMPC Land-Use Survey (ROL 443-6 · 11/12/2023)."}</li>
-          <li><code>[OBS-SAT]</code> ${es ? "Observación directa en ortofoto satelital de alta resolución." : "Direct observation on high-resolution satellite orthophotography."}</li>
-          <li><code>[CALC-DEM]</code> / <code>[CALC-ERA5]</code> ${es ? "Cálculos desde modelo digital de elevación y reanálisis horario ERA5 2021–2025 (no medición directa)." : "Computed from 3D elevation grid and 2021–2025 ERA5 hourly reanalysis (not on-site measurement)."}</li>
-          <li><code>[LIT-SEIA]</code> / <code>[HYP-FIELD]</code> ${es ? "Antecedentes públicos SEIA o parámetros sujetos a validación en terreno y CBR." : "Public SEIA filings or parameters pending field and CBR verification."}</li>
+          <li><strong>${es ? "Serie Oriental (Pz4b) y Batolito Costero (CPg)" : "Eastern Series (Pz4b) & Coastal Batholith (CPg)"}:</strong> ${es ? "Contacto entre metapelitas/esquistos paleozoicos y granitoides de 320–300 Ma en el transecto del Maule." : "Contact between Paleozoic metapelites/schists and 320–300 Ma granitoids across the Maule transect."}</li>
+          <li><strong>${es ? "Asociación Treguaco / Alto Colorado / Maicillo" : "Treguaco / Alto Colorado Soils & Maicillo"}:</strong> ${es ? "Suelos CIREN (Clases VIe1–VIIe1) sobre esquistos y saprolito granítico friable (maicillo), susceptible a cárcavas y planos espejo." : "CIREN soils (Classes VIe1–VIIe1) over schists and friable granitic saprolite (maicillo), prone to gullies and slickensides."}</li>
+          <li><strong>${es ? "SHAC Purapel y Zanjas de Infiltración" : "SHAC Purapel & Infiltration Trenches"}:</strong> ${es ? "Sector hidrogeológico abierto en 2026 (795,5 km²) sobre basamento cristalino impermeable; obras en curva de nivel para control de escorrentía." : "Hydrogeological sector open in 2026 (795.5 km²) over impermeable basement; contour trenches to curb storm runoff."}</li>
+        </ul>
+      </div>
+      <div class="gloss-card">
+        <h3>${es ? "5. Minería, eólica y red eléctrica" : "5. Mining, Wind & Grid"}</h3>
+        <ul>
+          <li><strong>${es ? "Arcillas iónicas (REE) y Art. 13 Código de Minería" : "Ionic-Clay REE & Mining Code Art. 13"}:</strong> ${es ? "Tierras raras adsorbidas en saprolito granítico (sin ensayos en ROL 443-6); arenas, rocas y áridos superficiales son no concesibles (del dueño del suelo)." : "Regolith-hosted rare earths in granitic saprolite (untested on ROL 443-6); surface rock/aggregates belong to the landowner."}</li>
+          <li><strong>${es ? "Ley N° 21.800 (Áridos) y Pedimento Minero" : "Ley N° 21.800 (Aggregates) & Exploration Petition"}:</strong> ${es ? "Certificado de Origen obligatorio para áridos desde el 25 feb 2027; el pedimento de exploración otorga preferencia superficial sin autorizar explotación." : "Mandatory Certificate of Origin for aggregates from Feb 25, 2027; exploration petitions establish priority without extraction rights."}</li>
+          <li><strong>${es ? "IAC, Potencia de Suficiencia y MGPE/BESS" : "IAC, Firm Capacity & MGPE/BESS"}:</strong> ${es ? "Autorización de conexión CEN, reconocimiento de potencia firme BESS (98%–100%, D.S. 70/2023) y régimen de pequeña escala ≤9 MW (Decreto N° 1/2026)." : "CEN connection approval, 98%–100% BESS firm capacity (D.S. 70/2023), and ≤9 MW small-scale generation/storage rules (Decree N° 1/2026)."}</li>
+        </ul>
+      </div>
+      <div class="gloss-card">
+        <h3>${es ? "6. Forestal, normativa y trazabilidad" : "6. Forestry, Regulations & Provenance"}</h3>
+        <ul>
+          <li><strong>${es ? "D.S. 82/2010 (act. mar 2025) y VPS" : "D.S. 82/2010 (upd. Mar 2025) & LEV"}:</strong> ${es ? "Franjas ribereñas obligatorias (5–30 m), 60% cobertura en granitos ≥45% y Valor Potencial del Suelo forestal." : "Mandatory 5–30 m riparian buffers, 60% canopy floor on ≥45% granitic slopes, and Land Expectation Value."}</li>
+          <li><strong>PAS 129/148/150/155/156/160 y SPSI:</strong> ${es ? "Permisos ambientales sectoriales (Monumentos Naturales, bosque nativo, obras hidráulicas, IFC rural) y portal Vialidad de carga sobredimensionada." : "Sectoral environmental permits (Monumentos Naturales, native forest, hydraulic works, rural IFC) and MOP oversize-haul portal."}</li>
+          <li><code>[LIT-SURVEY]</code> <code>[LIT-HIST]</code> <code>[LIT-PUB]</code> <code>[LIT-SEIA]</code> <code>[LIT-MIN]</code> <code>[LIT-LAW]</code> <code>[OBS-SAT]</code> <code>[CALC-DEM]</code> <code>[CALC-ERA5]</code> <code>[HYP-FIELD]</code> ${es ? "— niveles de verificación asignados a cada hallazgo en Estudios." : "— verification tiers tagging every finding in the Research Library."}</li>
         </ul>
       </div>
     </div>

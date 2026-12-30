@@ -296,13 +296,22 @@ onAuthStateChanged(auth, async (user) => {
       const dataRes = await apiFetch(`/api/assets/site_data.json?t=${Date.now()}`, { cache: 'no-store' });
       if (!dataRes.ok) throw new Error('Could not load estate terrain metadata.');
       const siteData = await dataRes.json();
-      const ver = encodeURIComponent(siteData.asset_version || 'rol443-v2');
-      const [satUrl, demAoUrl, rodalesUrl] = await Promise.all([
+      const ver = encodeURIComponent(siteData.asset_version || 'rol443-v6');
+      const fetchProtectedJson = async (path) => {
+        try {
+          const r = await apiFetch(path, { cache: 'no-store' });
+          return r.ok ? await r.json() : null;
+        } catch (_e) {
+          return null;
+        }
+      };
+      const [satUrl, demAoUrl, rodalesUrl, researchData] = await Promise.all([
         fetchProtectedBlobUrl(`/api/assets/sat_hd.jpg?v=${ver}`),
         fetchProtectedBlobUrl(`/api/assets/dem_ao.png?v=${ver}`),
         fetchProtectedBlobUrl(`/api/assets/rodales_official.png?v=${ver}`),
+        fetchProtectedJson(`/api/assets/research_library.json?v=${ver}`),
       ]);
-      startPbrViewer(siteData, satUrl, demAoUrl, rodalesUrl);
+      startPbrViewer(siteData, satUrl, demAoUrl, rodalesUrl, researchData);
     }
   } catch (err) {
     console.error('Portal boot error:', err);

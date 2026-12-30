@@ -1,0 +1,518 @@
+{
+  "domain": "mining_geology_and_concessions",
+  "property": {
+    "name": "Fundo Pantanillos",
+    "rol_sii": "443-6",
+    "area_ha": 1008.46,
+    "corridor": "Constitución–Empedrado–Nirivilo, Región del Maule, Chile",
+    "bbox": {
+      "lat_min": -35.4741,
+      "lat_max": -35.4343,
+      "lon_min": -72.3435,
+      "lon_max": -72.3022
+    },
+    "elevation_m_asl": "271-587"
+  },
+  "summary_es": "Fundo Pantanillos (ROL SII 443-6, 1.008,46 ha) se emplaza sobre granitoides meteorizados (maicillo / saprolito) del Batolito Costero del Paleozoico Superior (Carbonífero–Pérmico) en el corredor Constitución–Empedrado–Nirivilo, donde el 75% de las faenas mineras activas de la Región del Maule corresponden a minería no metálica (cuarzo industrial en Empedrado y arena sílice costera en Constitución). No existen sondajes, ensayos geoquímicos ni reservas minerales probadas dentro del predio [HYP-FIELD]. A nivel distrital, la principal variable estratégica emergente es la ola 2019–2026 de solicitudes de exploración por tierras raras en arcillas iónicas (REE) en el Batolito Costero entre Maule y Biobío —impulsada por la aprobación ambiental del Módulo Penco de Aclara (RCA N° 202608101184, junio 2026), los pedimentos de NeoRe SpA / Chilean Cobalt (proyecto La Marigen, que declara abarcar Constitución y Empedrado) y nuevas solicitudes en Cauquenes vinculadas a Minería Activa (julio–septiembre 2026)—, aunque científicamente el maicillo granodiorítico común no garantiza enriquecimiento económico en REE sin fases parentales fértiles y preservación saprolítica específica. En el ámbito legal, el artículo 13 del Código de Minería reserva al dueño superficial los áridos y el maicillo de construcción (sujetos desde febrero 2027 a la nueva Ley N° 21.800 de trazabilidad y franja de 100 m), mientras que las tierras raras, el cuarzo de alta pureza y el oro sí son concesibles por terceros; no obstante, las reformas de las Leyes 21.420 y 21.649 (nuevo artículo 94) blindan significativamente a proyectos eólicos y forestales frente a denuncias de obra nueva especulativas sin servidumbre constituida.",
+  "summary_en": "Fundo Pantanillos (ROL SII 443-6, 1,008.46 ha) overlies weathered granitoids (maicillo / saprolite) of the Late Paleozoic (Carboniferous–Permian) Coastal Batholith in the Constitución–Empedrado–Nirivilo corridor, where 75% of active mines in the Maule Region are non-metallic operations (industrial quartz in Empedrado and coastal silica sands in Constitución). No drill holes, geochemical assays, or proven mineral reserves exist on the estate [HYP-FIELD]. Regionally, the dominant emerging strategic variable is the 2019–2026 wave of ionic-adsorption rare earth element (REE) exploration staking across the Maule–Biobío Coastal Batholith — catalyzed by environmental approval of Aclara's Penco Module (RCA N° 202608101184, June 2026), NeoRe SpA / Chilean Cobalt's 'La Marigen' footprint (which reports coverage in Constitución and Empedrado), and new July–September 2026 Cauquenes petitions linked to Minería Activa — yet geologically, ordinary calc-alkaline Coastal Batholith maicillo does not guarantee economic REE grades without fertile parent granitoid phases and thick regolith preservation. Legally, Article 13 of Chile's Mining Code reserves surface clays and construction aggregates/maicillo to the surface landowner (subject from February 2027 to the new Ley N° 21.800 traceability and 100 m buffer regime), whereas REEs, high-purity vein quartz, and gold remain concessible by third parties; critically, Ley 21.420 and Ley 21.649 reforms (amended Article 94) substantially protect wind and forestry developments from speculative stop-work injunctions filed by paper-miners lacking a constituted mining easement.",
+  "mineral_commodities_matrix": [
+    {
+      "commodity": "Ionic-Adsorption Rare Earth Elements (REE / Tierras Raras en Arcillas Iónicas)",
+      "geological_setting": "Supergene Miocene–Quaternary kaolinitic/halloysitic saprolite (10–40 m thick) weathered from REE-bearing (monazite/allanite) felsic phases of the Carboniferous–Permian Coastal Batholith.",
+      "regional_evidence": "Benchmark Penco Module (Aclara / REE UNO SpA, Biobío, ~160 km SSW) holds 35.8 Mt M&I @ 2,095 ppm TREO (59.5 ppm Dy, 8.9 ppm Tb, 412 ppm NdPr) and obtained Stage 1 favorable RCA N° 202608101184 on June 19, 2026. SERNAGEOMIN IR-24-119 (2024) classifies REE as Group 3 critical minerals with Coastal Batholith regolith as primary target. Across Maule–La Araucanía, 422 active REE applications cover >132,600 ha (Dec 2026), including NeoRe SpA / Chilean Cobalt's 'La Marigen' (92 pending applications, 27,600 ha in SERNAGEOMIN registry spanning Cobquecura, Chanco, Constitución, Curepto, and Empedrado, with zero SEIA filings) and 210 July–Sept 2026 petitions in Cauquenes/Ñuble/Biobío linked to Minería Activa. Bulk calc-alkaline Coastal Batholith granodiorite is not uniformly enriched.",
+      "site_status": "Untested [HYP-FIELD]. No assays, auger/sonic drilling, or proven mineralization on ROL SII 443-6; requires immediate Catastro Minero/BOM overlap check and optional roadcut/auger ICP-MS total + ammonium-sulfate leachable REE screening.",
+      "tier": "[LIT-MIN]",
+      "sources": [
+        {
+          "title": "Aclara Updates Penco Module Preliminary Economic Assessment (NI 43-101, effective Sept 18, 2026)",
+          "author_or_org": "Aclara Resources Inc. / CNW",
+          "year": 2026,
+          "url": "https://www.newswire.ca/news-releases/aclara-updates-penco-module-preliminary-economic-assessment-871833748.html"
+        },
+        {
+          "title": "Resolución 202608101184 — Notificación RCA Favorable EIA Proyecto Extracción de Arcillas para Concentrado de Tierras Raras (REE UNO SpA)",
+          "author_or_org": "SEA Región del Biobío / BCN Ley Chile",
+          "year": 2026,
+          "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1225578&idVersion=2026-06-30"
+        },
+        {
+          "title": "Potencial geológico de minerales críticos y/o estratégicos en Chile (Informe Registrado IR-24-119)",
+          "author_or_org": "Gajardo, A. et al. / SERNAGEOMIN",
+          "year": 2024,
+          "url": "https://www.minmineria.gob.cl/estrategiademineralescriticos/doctos_descarga/Estudio-Potencial.pdf"
+        },
+        {
+          "title": "In Southern Chile, rare-earth mining companies target an area larger than Mexico City",
+          "author_or_org": "Ascencio, C. / Mongabay",
+          "year": 2026,
+          "url": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/"
+        },
+        {
+          "title": "La historia detrás de las concesiones mineras de Cobquecura (Informe SAT/IDSS)",
+          "author_or_org": "Cobquecura Libres, Dignos y Vivos",
+          "year": 2026,
+          "url": "https://www.cobquecuralibresdignosyvivos.cl/blogs/tierras-raras/index.html"
+        }
+      ]
+    },
+    {
+      "commodity": "High-Purity Industrial Quartz (Cuarzo Industrial)",
+      "geological_setting": "Hydrothermal and pegmatitic massive quartz veins intruding Paleozoic Coastal Batholith granitoids and Eastern Series metamorphic contacts.",
+      "regional_evidence": "Migrin S.A. actively operates Mina y Planta Las Piedras in Empedrado (Sector El Litre, Fundo Galumávida) on 200 ha of mining claims (RCA N° 214/2009; US$1M optimization DIA admitted by SEA Maule in May 2024), supplying XRF-certified quartz flux to Codelco and Anglo American and high-purity silica to Cristal Chile, Henkel, ceramics, and refractories.",
+      "site_status": "Untested [HYP-FIELD]. Geological setting is directly analogous to neighboring Empedrado, but no commercial quartz veins have been mapped or assayed on Fundo Pantanillos.",
+      "tier": "[LIT-SEIA]",
+      "sources": [
+        {
+          "title": "Proyecto minero emplazado en Región del Maule inicia proceso de evaluación ambiental (Migrin S.A. Planta Las Piedras)",
+          "author_or_org": "Minería Chilena (MCH)",
+          "year": 2024,
+          "url": "https://www.mch.cl/proyecto-minero-emplazado-en-region-del-maule-inicia-proceso-de-evaluacion-ambiental/"
+        },
+        {
+          "title": "Cuarzo: ficha técnica, granulometría y formatos — Mina Las Piedras",
+          "author_or_org": "Migrin S.A.",
+          "year": 2026,
+          "url": "https://www.migrin.cl/productos/cuarzo"
+        },
+        {
+          "title": "Principales faenas mineras Metálicas y No metálicas de la Región del Maule",
+          "author_or_org": "Asociación Gremial Minera del Maule",
+          "year": 2025,
+          "url": "https://www.asomineramaule.cl/post/principales-faenas-mineras-met%C3%A1licas-y-no-met%C3%A1licas-de-la-regi%C3%B3n-del-maule"
+        }
+      ]
+    },
+    {
+      "commodity": "Kaolin, Plastic Ceramic Clays & Feldspar Pegmatites (Caolín, Arcillas Plásticas, Feldespato)",
+      "geological_setting": "Supergene Miocene kaolinization of Coastal Batholith feldspars/micas, concentrated economically in Late Tertiary clastic sedimentary basins (mantos up to 20 m) and locally in granitic pegmatites.",
+      "regional_evidence": "SERNAGEOMIN/UdeC mapped a 20 km x 5–10 km NW belt north of Cauquenes (Minas Tenequín, San Miguel 2, San José, Arenal, Urano) assaying 19.37–32.46% Al2O3, 42.87–66.89% SiO2, and 1.64–9.14% Fe2O3. Carboniferous Batholith pegmatites (feldspar/quartz/mica/minor REE) are documented primarily further south in Biobío.",
+      "site_status": "Untested [HYP-FIELD]. Residual kaolinite exists within Pantanillos maicillo/gullies, but upland iron-oxide staining typically limits ceramic-grade brightness unless clean sedimentary lenses or bleached pegmatite pockets are discovered via XRD/XRF.",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Geología de yacimientos de arcillas plásticas para la elaboración de cerámica blanca y refractarios en las regiones VI y VII, Chile",
+          "author_or_org": "Carrasco, R., Gajardo, A., & Mendoza, J.L. / SERNAGEOMIN & UdeC (10° Congreso Geológico Chileno)",
+          "year": 2003,
+          "url": "https://bibliotecadigital.ciren.cl/bitstreams/6266b134-e8f7-40ef-99b3-1cd1f87bed36/download"
+        },
+        {
+          "title": "Metalogénesis asociada al magmatismo Carbonífero del centro sur de Chile",
+          "author_or_org": "Crisóstomo Toledo, E. / Universidad de Concepción",
+          "year": 2018,
+          "url": "https://www.researchgate.net/publication/323243636_Metalogenesis_asociada_al_magmatismo_Carbonifero_del_centro_sur_de_Chile"
+        }
+      ]
+    },
+    {
+      "commodity": "Granitic Maicillo & Construction Aggregates (Áridos / Empréstitos)",
+      "geological_setting": "In-situ weathered granitic grus (maicillo: 76–93% sand, 6–15% silt, 1–14% clay) mantling upland ridges and roadcuts; structural fluvial/crushed rock aggregates occur off-site along the Río Maule valley.",
+      "regional_evidence": "Non-concessible under Art. 13 Código de Minería (owned by surface landowner). Commercial Río Maule plants supply regional structural concrete (e.g., Extracción de Áridos en Río Maule, Isla N°2, >824,000 m3 in SEIA evaluation 2026). From Feb 25, 2027, Ley N° 21.800 enforces DOH technical permits, 100 m watercourse buffers even on private land, mandatory Certificado de Origen, closure plans, and Ley 21.595 economic-crime penalties. DS 40 Art. 3 i.5.1 triggers SEIA at >=10,000 m3/month, >=100,000 m3 total, or >=5 ha.",
+      "site_status": "Present on site (maicillo) [LIT-PUB] / [HYP-FIELD]. Suitable only for engineered road sub-base and balanced cut-fill (after Proctor/CBR and stabilization testing); unsuitable for NCh 163 wind-turbine structural concrete, which must be sourced off-site with full Ley 21.800 Certificado de Origen traceability.",
+      "tier": "[LIT-SEIA]",
+      "sources": [
+        {
+          "title": "Ley N° 21.800 — Regula la extracción de áridos y modifica los cuerpos legales que indica",
+          "author_or_org": "Biblioteca del Congreso Nacional de Chile (BCN)",
+          "year": 2026,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1221719"
+        },
+        {
+          "title": "Artículo 13, Ley N° 18.248 (Código de Minería)",
+          "author_or_org": "BCN / Folium",
+          "year": 2026,
+          "url": "https://folium.cl/ley/ley-18248/articulo-13"
+        },
+        {
+          "title": "Decreto Supremo N° 40/2012 — Reglamento del Sistema de Evaluación de Impacto Ambiental",
+          "author_or_org": "Ministerio del Medio Ambiente / BCN",
+          "year": 2013,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1053563"
+        },
+        {
+          "title": "Extracción de Áridos en Río Maule, Isla N°2 (Expediente PAC SEIA)",
+          "author_or_org": "Servicio de Evaluación Ambiental (SEA)",
+          "year": 2026,
+          "url": "https://www.sea.gob.cl/portal-de-participacion-ciudadana-y-consulta-indigena/proyecto/extraccion-de-aridos-en-rio-maule"
+        }
+      ]
+    },
+    {
+      "commodity": "Coastal Silica Sands (Arenas Silíceas Litorales)",
+      "geological_setting": "Quaternary marine terrace and coastal dune quartz-rich sand deposits along the littoral plain (0–50 m ASL).",
+      "regional_evidence": "Minera Faro Carranza S.A. operates Yacimiento Los Carros 1/18 and Fundo Estancia Flora (Constitución/Chanco); received favorable SEA RCA in May 2024 (US$3.5M) expanding extraction from 4,200 to 17,500 t/month for glass, fibrocement, and foundry industries.",
+      "site_status": "Geologically absent on site [LIT-PUB] / [HYP-FIELD]. Fundo Pantanillos is an upland granitoid estate (271–587 m ASL, ~15 km inland) without littoral terrace sand deposits.",
+      "tier": "[LIT-SEIA]",
+      "sources": [
+        {
+          "title": "SEA califica favorablemente proyecto minero emplazado en la Región del Maule (Minera Faro Carranza S.A. — Los Carros 1/18)",
+          "author_or_org": "Minería Chilena (MCH)",
+          "year": 2024,
+          "url": "https://www.mch.cl/sea-califica-favorablemente-proyecto-minero-emplazado-en-la-region-del-maule/"
+        },
+        {
+          "title": "Proyecto de minera de arena sílice en Constitución recibe aprobación ambiental para expansión",
+          "author_or_org": "Diario El Centro",
+          "year": 2024,
+          "url": "https://www.diarioelcentro.cl/2024/05/13/proyecto-de-minera-de-arena-silice-recibe-aprobacion-ambiental-para-expansion/"
+        }
+      ]
+    },
+    {
+      "commodity": "Gold — Alluvial Placers & Structural Veins (Oro — Lavaderos y Vetas)",
+      "geological_setting": "Structurally controlled quartz veins in Coastal Batholith / Eastern Series contact zones and derived Quaternary alluvial placers in coastal quebradas.",
+      "regional_evidence": "Historical 19th–20th century gold placers (lavaderos de oro) and artisanal mines in Nirivilo (~24 km east of Empedrado). ENAMI's 2018 Estudio de Diagnóstico Distrital Nirivilo (EGM Servicios Geológicos, 282 samples across 3,500 ha) returned 0.61–1.78 g/t Au across Veta Claudio (3.70 g/t reported in a 47 m adit), Mauro, Sur, and La Plata, but noted results fell below promoter expectations and lacked confirmatory drilling; no large-scale SEIA mine or NI 43-101 reserve has materialized through 2026.",
+      "site_status": "Untested, low-to-moderate reconnaissance priority [HYP-FIELD]. No historic workings recorded on ROL SII 443-6; merits opportunistic vein fire-assay and quebrada stream-sediment panning during baseline fieldwork.",
+      "tier": "[LIT-MIN]",
+      "sources": [
+        {
+          "title": "Enami confirma la presencia de oro en la Región del Maule (Estudio Distrital Nirivilo)",
+          "author_or_org": "Revista Nueva Minería & Energía",
+          "year": 2018,
+          "url": "https://www.nuevamineria.com/revista/enami-confirma-la-presencia-de-oro-en-la-region-del-maule/"
+        },
+        {
+          "title": "La región aurífera de Nirivilo (Maule), por Ernesto Muñoz Maluschka — Boletín Minero",
+          "author_or_org": "SONAMI / Memoria Chilena",
+          "year": 1931,
+          "url": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0072840.pdf"
+        },
+        {
+          "title": "Puerto de Constitución (monografía histórica — subdelegación de Nirivilo y lavaderos de oro)",
+          "author_or_org": "Memoria Chilena",
+          "year": 1893,
+          "url": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0065777.pdf"
+        }
+      ]
+    },
+    {
+      "commodity": "Coastal Black Sands — Iron, Titanium, Vanadium, Zircon (Arenas Negras Fe–Ti–V–Zr)",
+      "geological_setting": "Quaternary littoral beach and coastal eolian paleodune heavy-mineral placers (titanomagnetite/ilmenite) derived from Andean volcanic detritus winnowed along the Pacific shore.",
+      "regional_evidence": "At Putú dunes (~20 km north of Constitución), South American Iron & Steel Corp. (ASX: SAY) reported a 200 Mt Inferred Resource (magnetic concentrates @ 58.3% Fe, 11.21% TiO2, 0.53% V2O5, 2.46% SiO2; 10–16% mass yield). Operations were halted by SERNAGEOMIN and the Chilean Supreme Court (Aug 2014) for lacking an EIA, followed by designation of the 520 ha Santuario de la Naturaleza Humedales Costeros de Putú–Huenchullami (Feb 2018).",
+      "site_status": "Geologically absent on site [LIT-PUB] / [HYP-FIELD]. Upland weathered granitoids at 271–587 m ASL ~15 km inland have zero littoral black-sand placer potential.",
+      "tier": "[LIT-MIN]",
+      "sources": [
+        {
+          "title": "Putú Iron Sands Project Update & Trial Production Results (ASX Announcement)",
+          "author_or_org": "South American Iron & Steel Corporation Ltd (ASX: SAY)",
+          "year": 2013,
+          "url": "https://www.asx.com.au/asxpdf/20130725/pdf/42h7qv3bhmx16l.pdf"
+        },
+        {
+          "title": "Putú: la comunidad que luchó por su tierra y venció a una minera transnacional",
+          "author_or_org": "Valdivia, V. / Interferencia",
+          "year": 2019,
+          "url": "https://interferencia.cl/articulos/putu-la-comunidad-que-lucho-por-su-tierra-y-vencio-una-minera-transnacional"
+        },
+        {
+          "title": "Comuna de Pelluhue — Recursos Naturales (depósitos de arenas negras costeras)",
+          "author_or_org": "CIREN / SIT Rural",
+          "year": 2024,
+          "url": "https://www.sitrural.cl/wp-content/uploads/2024/07/Pelluhue_rec_nat.pdf"
+        }
+      ]
+    },
+    {
+      "commodity": "Base & Polymetallic Veins / Skarns (Cu–Au–Ag–Fe–Zn)",
+      "geological_setting": "Mesozoic volcanic/intrusive-hosted epithermal veins (eastern Coastal Cordillera flank, north of Río Maule) or Western Series metamorphic-hosted stratabound sulfides; absent in carbonate-free Paleozoic granitoids.",
+      "regional_evidence": "SCM Paicaví S.A. actively operates Complejo Minero Chépica (Minas Colín y Chépica, Pencahue, ~30–40 km NE) producing Au–Ag–Cu concentrates from epithermal veins (~15,000 m historic drilling). Regional Jurassic–Cretaceous Cu–Au–Fe belts terminate/shift east north of ~35°20'S.",
+      "site_status": "Low prospectivity [LIT-PUB] / [HYP-FIELD]. No carbonate skarn host rocks or Mesozoic epithermal volcanic centers are mapped on Fundo Pantanillos.",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Principales faenas mineras Metálicas y No metálicas de la Región del Maule (SCM Paicaví — Chépica)",
+          "author_or_org": "Asociación Gremial Minera del Maule",
+          "year": 2025,
+          "url": "https://www.asomineramaule.cl/post/principales-faenas-mineras-met%C3%A1licas-y-no-met%C3%A1licas-de-la-regi%C3%B3n-del-maule"
+        },
+        {
+          "title": "Franjas metalogénicas de edad jurásica y cretácica en la Cordillera de la Costa de Chile Central (32°–35°20'S)",
+          "author_or_org": "Gröpper, J. / Universidad de Chile",
+          "year": 2011,
+          "url": "https://repositorio.uchile.cl/bitstream/handle/2250/104269/cf-gropper_j.pdf?sequence=3&isAllowed=y"
+        },
+        {
+          "title": "Modelo estructural del distrito minero Chépica, Región del Maule, Chile",
+          "author_or_org": "ResearchGate (Thesis, Advisor J.P. Radic)",
+          "year": 2022,
+          "url": "https://www.researchgate.net/publication/366158547_Modelo_estructural_del_distrito_minero_Chepica_aplicado_a_la_prospeccion_regional_mediante_tecnicas_de_teledeteccion_region_del_Maule_Chile"
+        }
+      ]
+    }
+  ],
+  "key_findings": [
+    {
+      "title_es": "Ola de pedimentos por tierras raras (REE) alcanza Constitución y Empedrado, pero el potencial en Pantanillos sigue sin probarse",
+      "title_en": "Ionic-clay REE exploration staking reaches Constitución and Empedrado, but Pantanillos remains geochemically untested",
+      "body_es": "Al cierre de 2026 existen 422 solicitudes mineras activas por tierras raras (>132.600 ha) entre Maule y La Araucanía, destacando la aprobación ambiental del Módulo Penco de Aclara en Biobío (RCA N° 202608101184, junio 2026; 35,8 Mt M&I @ 2.095 ppm TREO) y el portafolio 'La Marigen' de NeoRe SpA / Chilean Cobalt (92 solicitudes en SERNAGEOMIN, 27.600 ha, que declara cobertura en Cobquecura, Chanco, Constitución, Curepto y Empedrado, sin ingresos al SEIA), además de 210 nuevos pedimentos en Cauquenes–Ñuble–Biobío vinculados a Minería Activa (julio–septiembre 2026). Sin embargo, la literatura geológica indica que las granodioritas calcoalcalinas comunes del Batolito Costero no son uniformemente fértiles en REE sin fases parentales enriquecidas en monacita/alanita y perfiles saprolíticos profundos preservados; en ROL SII 443-6 no existen ensayos ni sondajes que acrediten mineralización económica [HYP-FIELD].",
+      "body_en": "As of late 2026, 422 active rare-earth concession applications (>132,600 ha) span Maule to La Araucanía, anchored by Stage 1 environmental approval of Aclara's Penco Module in Biobío (RCA N° 202608101184, June 2026; 35.8 Mt M&I @ 2,095 ppm TREO), NeoRe SpA / Chilean Cobalt's 'La Marigen' portfolio (92 pending applications totaling 27,600 ha in SERNAGEOMIN's registry reporting coverage across Cobquecura, Chanco, Constitución, Curepto, and Empedrado, with zero SEIA filings), and 210 July–September 2026 petitions across Cauquenes–Ñuble–Biobío linked to Minería Activa. Scientifically, however, ordinary calc-alkaline Coastal Batholith granodiorites are not uniformly REE-fertile without monazite/allanite-bearing parent phases and preserved deep saprolite; zero assays or drill holes confirm economic mineralization inside ROL SII 443-6 [HYP-FIELD].",
+      "scope": "regional",
+      "tier": "[LIT-MIN]",
+      "sources": [
+        {
+          "title": "In Southern Chile, rare-earth mining companies target an area larger than Mexico City",
+          "author_or_org": "Mongabay",
+          "year": 2026,
+          "url": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/"
+        },
+        {
+          "title": "Aclara Updates Penco Module Preliminary Economic Assessment",
+          "author_or_org": "Aclara Resources Inc. / CNW",
+          "year": 2026,
+          "url": "https://www.newswire.ca/news-releases/aclara-updates-penco-module-preliminary-economic-assessment-871833748.html"
+        },
+        {
+          "title": "Resolución 202608101184 (RCA Módulo Penco)",
+          "author_or_org": "SEA Biobío / BCN",
+          "year": 2026,
+          "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1225578&idVersion=2026-06-30"
+        },
+        {
+          "title": "Tierras raras: la lupa alcanza a Minería Activa por solicitudes mineras en Maule, Ñuble y Biobío",
+          "author_or_org": "Resumen.cl",
+          "year": 2026,
+          "url": "https://resumen.cl/articulos/tierras-raras-la-lupa-alcanza-a-mineria-activa-por-solicitudes-mineras-en-maule-nuble-y-biobio"
+        }
+      ]
+    },
+    {
+      "title_es": "La minería activa del corredor Constitución–Empedrado es no metálica (cuarzo industrial y arena sílice), no metálica de gran escala",
+      "title_en": "Active mining in the Constitución–Empedrado corridor is non-metallic (industrial quartz and silica sand), not large-scale metallic mining",
+      "body_es": "Nueve de las 12 faenas mineras operativas del Maule (75%) son no metálicas. En el entorno inmediato destacan Migrin S.A. en Empedrado (Mina y Planta Las Piedras, 200 ha de pertenencias de cuarzo industrial de alta pureza, RCA N° 214/2009 y DIA de optimización de US$1M admitida en mayo 2024) y Minera Faro Carranza S.A. en Constitución/Chanco (Yacimiento Los Carros 1/18, arena sílice litoral con RCA favorable en mayo 2024 por US$3,5M para escalar de 4.200 a 17.500 t/mes). En contraste, la minería de arenas negras Fe–Ti–V de Putú (SAIS) fue detenida judicialmente en 2014 y reemplazada por un Santuario de la Naturaleza en 2018 (y es geológicamente inexistente en las lomas altas de Pantanillos), mientras que el distrito aurífero histórico de Nirivilo (estudio ENAMI 2018: 0,61–1,78 g/t Au) no ha escalado a minería mediana ni cuenta con reservas auditadas.",
+      "body_en": "Nine of the Maule Region's 12 active mines (75%) are non-metallic operations. In the immediate corridor, Migrin S.A. operates Mina y Planta Las Piedras in Empedrado (200 ha high-purity industrial quartz claims, RCA N° 214/2009 plus a US$1M optimization DIA admitted in May 2024), while Minera Faro Carranza S.A. operates Los Carros 1/18 in Constitución/Chanco (coastal silica sands, favorable May 2024 RCA for US$3.5M expansion from 4,200 to 17,500 t/month). By contrast, Putú's coastal Fe–Ti–V black-sands project (SAIS) was judicially halted in 2014 and superseded by a 520 ha Nature Sanctuary in 2018 (and coastal dune sands are geologically absent on Pantanillos's upland ridges), while the historic Nirivilo gold district (ENAMI 2018 study: 0.61–1.78 g/t Au) has neither audited reserves nor medium-scale SEIA approval.",
+      "scope": "neighbor",
+      "tier": "[LIT-SEIA]",
+      "sources": [
+        {
+          "title": "Principales faenas mineras Metálicas y No metálicas de la Región del Maule",
+          "author_or_org": "Asociación Gremial Minera del Maule",
+          "year": 2025,
+          "url": "https://www.asomineramaule.cl/post/principales-faenas-mineras-met%C3%A1licas-y-no-met%C3%A1licas-de-la-regi%C3%B3n-del-maule"
+        },
+        {
+          "title": "Proyecto minero emplazado en Región del Maule inicia proceso de evaluación ambiental (Migrin Las Piedras)",
+          "author_or_org": "Minería Chilena (MCH)",
+          "year": 2024,
+          "url": "https://www.mch.cl/proyecto-minero-emplazado-en-region-del-maule-inicia-proceso-de-evaluacion-ambiental/"
+        },
+        {
+          "title": "SEA califica favorablemente proyecto minero emplazado en la Región del Maule (Minera Faro Carranza)",
+          "author_or_org": "Minería Chilena (MCH)",
+          "year": 2024,
+          "url": "https://www.mch.cl/sea-califica-favorablemente-proyecto-minero-emplazado-en-la-region-del-maule/"
+        },
+        {
+          "title": "Enami confirma la presencia de oro en la Región del Maule",
+          "author_or_org": "Revista Nueva Minería & Energía",
+          "year": 2018,
+          "url": "https://www.nuevamineria.com/revista/enami-confirma-la-presencia-de-oro-en-la-region-del-maule/"
+        },
+        {
+          "title": "Putú: la comunidad que luchó por su tierra y venció a una minera transnacional",
+          "author_or_org": "Interferencia",
+          "year": 2019,
+          "url": "https://interferencia.cl/articulos/putu-la-comunidad-que-lucho-por-su-tierra-y-vencio-una-minera-transnacional"
+        }
+      ]
+    },
+    {
+      "title_es": "Ley N° 21.800 (vigencia febrero 2027) endurece la extracción y compra de áridos para parques eólicos y caminos internos",
+      "title_en": "Ley N° 21.800 (effective February 2027) tightens aggregate extraction and procurement compliance for wind farms and estate roads",
+      "body_es": "Aunque el artículo 13 del Código de Minería asigna al dueño superficial las arcillas superficiales, arenas, rocas y maicillo de construcción (no concesibles), la Ley N° 21.800 (publicada el 24 de febrero de 2026, vigente desde el 25 de febrero de 2027) impone habilitación técnica previa de la DOH antes del permiso municipal tanto en cauces naturales como en una Zona de Regulación Anexa de 100 metros medida desde la línea de crecida centenaria —incluso en predios privados—, además de exigir Certificado de Origen georreferenciado obligatorio para cada metro cúbico transportado, Plan de Cierre con garantías y sanciones penales bajo la Ley de Delitos Económicos (Ley N° 21.595). Dado que el maicillo meteorizado no cumple la norma NCh 163 para hormigón estructural de fundaciones eólicas, cualquier obra civil en Pantanillos deberá abastecerse de plantas autorizadas del río Maule con trazabilidad certificada y mantener los empréstitos internos de sub-base fuera de la franja de 100 m y bajo los umbrales del DS 40 Art. 3 literal i.5.1.",
+      "body_en": "Although Article 13 of the Mining Code vests surface clays, sands, rocks, and construction maicillo in the surface landowner (non-concessible), Ley N° 21.800 (published February 24, 2026; effective February 25, 2027) mandates prior DOH technical authorization before municipal permitting both inside natural watercourses and within a 100-meter Annex Regulation Zone measured from the 100-year flood line — including on private land — alongside a mandatory georeferenced Certificate of Origin for every cubic meter transported, bonded closure plans, and criminal liability under Chile's Economic Crimes Law (Ley N° 21.595). Because weathered maicillo fails NCh 163 structural concrete standards for wind-turbine foundations, construction at Pantanillos must source concrete aggregates from certified Río Maule plants with valid Certificates of Origin and keep internal sub-base borrow pits outside the 100 m buffer and below DS 40 Art. 3 i.5.1 SEIA thresholds.",
+      "scope": "site",
+      "tier": "[LIT-SEIA]",
+      "sources": [
+        {
+          "title": "Ley N° 21.800 — Regula la extracción de áridos y modifica los cuerpos legales que indica",
+          "author_or_org": "BCN Ley Chile",
+          "year": 2026,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1221719"
+        },
+        {
+          "title": "Ley 21.800 regula extracción de áridos y fija trazabilidad obligatoria",
+          "author_or_org": "Diario Oficial / Actualidad Jurídica DOE",
+          "year": 2026,
+          "url": "https://actualidadjuridica.doe.cl/ley-21-800-regula-extraccion-de-aridos-y-fija-trazabilidad-obligatoria/"
+        },
+        {
+          "title": "Publicación de nueva ley que regula la extracción de áridos (Ley N° 21.800 y Ley 21.595)",
+          "author_or_org": "Montt Group",
+          "year": 2026,
+          "url": "https://monttgroup.com/en/alerta/publicacion-de-nueva-ley-que-regula-la-extraccion-de-aridos/"
+        },
+        {
+          "title": "Artículo 13, Código de Minería (Ley N° 18.248)",
+          "author_or_org": "BCN / Folium",
+          "year": 2026,
+          "url": "https://folium.cl/ley/ley-18248/articulo-13"
+        }
+      ]
+    },
+    {
+      "title_es": "Reformas del Código de Minería (Leyes 21.420 y 21.649) refuerzan la defensa del predio frente a concesionarios especulativos, pero la auditoría catastral y el blindaje defensivo siguen siendo clave",
+      "title_en": "Mining Code reforms (Ley 21.420 & Ley 21.649) strengthen surface-owner defense against speculative claims, but registry auditing and defensive staking remain essential",
+      "body_es": "Las Leyes 21.420 y 21.649 (vigentes desde enero de 2024) modificaron el artículo 94 del Código de Minería para impedir que un concesionario minero interponga denuncias de obra nueva contra proyectos eólicos o superficiales sin acreditar primero una servidumbre minera u otro derecho real constituido y peligro grave e inminente, permitiendo además al titular superficial alzar cualquier paralización mediante caución. Simultáneamente, elevaron las patentes de pertenencias ociosas (hasta 12 UTM/ha desde el año 31, salvo trabajo efectivo, SEIA o beneficio ≤500 ha del art. 142 ter) y exigieron entrega obligatoria de información geológica (art. 21). No obstante, los desarrolladores eólicos en la misma franja del Batolito Costero (UKA Chile y Andes Mainstream en Cobquecura) continúan tramitando pedimentos mineros defensivos sobre sus parques para evitar superposiciones de terceros por REE (~60,5 UTM/año para 1.008 ha en exploración), dado que una eventual minería de tierras raras a rajo abierto resulta físicamente incompatible con fundaciones eólicas y plantaciones forestales sobre las mismas lomas.",
+      "body_en": "Ley 21.420 and Ley 21.649 (effective January 2024) amended Article 94 of the Mining Code to bar mining concessionaires from filing stop-work possessory injunctions against wind or surface developments unless they already hold a constituted mining easement (or other real right) and prove grave, imminent danger, while allowing surface developers to lift any stay by posting a bond. They also introduced progressive patent hikes on idle exploitation claims (up to 12 UTM/ha from year 31 unless proving active work, SEIA admission/RCA, or <=500 ha Art. 142 ter relief) and mandatory geological data delivery (Art. 21). Even so, wind developers in the same Coastal Batholith REE belt (UKA Chile and Andes Mainstream in Cobquecura) actively file defensive exploration concessions over their turbine corridors (~60.5 UTM/yr for 1,008 ha) to preempt third-party REE overlap, since shallow bulk open-pit REE excavation is physically incompatible with wind-turbine foundations and standing forestry on identical ridges.",
+      "scope": "site",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Artículo 94, Ley N° 18.248 (Código de Minería — acciones posesorias)",
+          "author_or_org": "BCN / Folium",
+          "year": 2026,
+          "url": "https://folium.cl/ley/ley-18248/articulo-94"
+        },
+        {
+          "title": "Congreso aprueba proyecto de ley que modifica la Ley N° 21.420 y cuerpos legales del régimen minero (Ley 21.649)",
+          "author_or_org": "Carey Abogados",
+          "year": 2023,
+          "url": "https://www.carey.cl/congreso-aprueba-proyecto-de-ley-que-modifica-la-ley-n21-420-y-cuerpos-legales-del-regimen-minero/"
+        },
+        {
+          "title": "Ley N° 21.649 — Modifica disposiciones del Código de Minería y la Ley N° 21.420",
+          "author_or_org": "BCN Ley Chile",
+          "year": 2023,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1199624"
+        },
+        {
+          "title": "Las limitaciones a la constitución de servidumbres mineras",
+          "author_or_org": "Salah, M.A. / Universidad Diego Portales",
+          "year": 2017,
+          "url": "https://derechopublico.udp.cl/cms/wp-content/uploads/2025/05/Anuario-2017.11-Salah.pdf"
+        },
+        {
+          "title": "La historia detrás de las concesiones mineras de Cobquecura (Sección 11: concesiones defensivas de parques eólicos)",
+          "author_or_org": "Cobquecura Libres, Dignos y Vivos",
+          "year": 2026,
+          "url": "https://www.cobquecuralibresdignosyvivos.cl/blogs/tierras-raras/index.html"
+        }
+      ]
+    },
+    {
+      "title_es": "Arcillas caoliníticas del Maule requieren génesis sedimentaria o lixiviación limpia; el maicillo residual de loma no equivale a caolín cerámico comercial",
+      "title_en": "Commercial Maule kaolinitic clays reflect Tertiary sedimentary reworking; upland iron-stained maicillo is not equivalent to white ceramic kaolin",
+      "body_es": "El estudio de SERNAGEOMIN y la Universidad de Concepción (Carrasco, Gajardo y Mendoza, 2003) demostró que los yacimientos comerciales de arcillas plásticas caoliníticas al norte de Cauquenes (mantos de hasta 20 m; 19,37–32,46% Al2O3 y 1,64–9,14% Fe2O3) corresponden a depósitos clásticos sedimentarios del Terciario Superior originados por erosión y redepositación de saprolitos caolinizados del Batolito Costero. En lomas graníticas meteorizadas in situ como Pantanillos, la presencia de caolinita en el maicillo no garantiza calidad cerámica comercial debido a la fracción arenosa dominante (76–93% arena) y a la contaminación por óxidos de hierro [HYP-FIELD].",
+      "body_en": "SERNAGEOMIN and Universidad de Concepción research (Carrasco, Gajardo & Mendoza, 2003) showed that commercial plastic kaolinitic clay deposits north of Cauquenes (beds up to 20 m thick; 19.37–32.46% Al2O3, 1.64–9.14% Fe2O3) are Late Tertiary clastic sedimentary basins formed by reworking weathered Coastal Batholith saprolite. On in-situ weathered granitic ridges like Pantanillos, kaolinite in maicillo does not equate to ceramic-grade kaolin because coarse sand fractions (76–93%) and iron-oxide staining typically dominate unless clean sedimentary lenses are confirmed via XRD/XRF [HYP-FIELD].",
+      "scope": "regional",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Geología de yacimientos de arcillas plásticas para la elaboración de cerámica blanca y refractarios en las regiones VI y VII, Chile",
+          "author_or_org": "Carrasco, R., Gajardo, A., & Mendoza, J.L. / SERNAGEOMIN & UdeC",
+          "year": 2003,
+          "url": "https://bibliotecadigital.ciren.cl/bitstreams/6266b134-e8f7-40ef-99b3-1cd1f87bed36/download"
+        },
+        {
+          "title": "Desarrollo de superficies de aplanamiento disectadas sobre coast range en la Región del Maule, Chile Central",
+          "author_or_org": "Araya-Vergara, J.F. / Universidad de Chile",
+          "year": 2000,
+          "url": "https://investigacionesgeograficas.uchile.cl/index.php/IG/article/download/27733/29404/93321"
+        }
+      ]
+    }
+  ],
+  "glossary_additions": [
+    {
+      "term_es": "Arcillas de adsorción iónica (Tierras Raras / RH-REE)",
+      "term_en": "Ion-Adsorption Clay REE Deposit (Regolith-Hosted REE)",
+      "definition_es": "Tipo de yacimiento supergénico en el cual cationes trivalentes de tierras raras (REE3+, frecuentemente enriquecidos en tierras raras pesadas como Dy, Tb e Y) se liberan durante la meteorización química de granitoides y quedan adsorbidos débilmente en minerales de arcilla (caolinita, halloysita, illita), permitiendo su desorción con soluciones salinas suaves como sulfato de amonio.",
+      "definition_en": "Supergene regolith-hosted deposit in which trivalent rare earth cations (REE3+, often enriched in heavy REEs such as Dy, Tb, and Y) liberated during granite weathering are electrostatically adsorbed onto clay minerals (kaolinite, halloysite, illite), allowing mild salt-solution ion-exchange leaching (e.g., ammonium sulfate).",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Resource expansion with uncertainty quantification of regolith-hosted REE deposits using radiometric data",
+          "author_or_org": "Caers, J. et al. / Stanford University (EarthArXiv)",
+          "year": 2025,
+          "url": "https://eartharxiv.org/repository/object/11194/download/20361/"
+        }
+      ]
+    },
+    {
+      "term_es": "Artículo 13 del Código de Minería (Sustancias no concesibles)",
+      "term_en": "Article 13 of Chile's Mining Code (Non-Concessible Construction Materials)",
+      "definition_es": "Norma de la Ley N° 18.248 que excluye expresamente del régimen minero a las arcillas superficiales, arenas, rocas y demás materiales aplicables directamente a la construcción (como el maicillo de empréstito y los áridos), los cuales pertenecen al dueño del terreno superficial y no pueden ser objeto de concesiones mineras por terceros.",
+      "definition_en": "Provision of Ley N° 18.248 expressly excluding surface clays, sands, rocks, and other materials directly applicable to construction (such as borrow-pit maicillo and aggregates) from the Mining Code, vesting ownership exclusively in the surface landowner.",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Artículo 13, Ley N° 18.248 (Código de Minería)",
+          "author_or_org": "BCN / Folium",
+          "year": 2026,
+          "url": "https://folium.cl/ley/ley-18248/articulo-13"
+        }
+      ]
+    },
+    {
+      "term_es": "Zona de Regulación Anexa y Certificado de Origen (Ley N° 21.800)",
+      "term_en": "Annex Regulation Zone & Certificate of Origin (Ley N° 21.800)",
+      "definition_es": "Figuras creadas por la Ley N° 21.800 (vigente desde el 25 de febrero de 2027): la Zona de Regulación Anexa es una franja de 100 m paralela a todo cauce natural medida desde la línea de crecida centenaria (incluso en suelo privado) sujeta a habilitación técnica de la DOH; el Certificado de Origen es el documento obligatorio y georreferenciado que debe amparar cada m3 de árido transportado o usado en obras.",
+      "definition_en": "Regulatory instruments created by Ley N° 21.800 (effective February 25, 2027): the Annex Regulation Zone is a 100 m strip parallel to natural watercourses measured from the 100-year flood line (including private land) requiring DOH technical authorization; the Certificate of Origin is the mandatory georeferenced document tracing every cubic meter of aggregate transported or used in construction.",
+      "tier": "[LIT-SEIA]",
+      "sources": [
+        {
+          "title": "Ley N° 21.800 — Regula la extracción de áridos",
+          "author_or_org": "BCN Ley Chile",
+          "year": 2026,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1221719"
+        }
+      ]
+    },
+    {
+      "term_es": "Denuncia de Obra Nueva Minera (Artículo 94 reformado)",
+      "term_en": "Mining Stop-Work Injunction (Amended Article 94)",
+      "definition_es": "Acción posesoria que históricamente permitía a titulares de concesiones mineras paralizar obras eólicas o superficiales. Tras las Leyes 21.420 y 21.649, solo procede si el minero acredita contar con una servidumbre minera u otro derecho real constituido sobre el predio y peligro grave e inminente, pudiendo el dueño superficial levantar la suspensión mediante caución.",
+      "definition_en": "Possessory injunction historically used by mining concessionaires to halt wind-farm or surface construction. Under Ley 21.420 and Ley 21.649 amendments, it is admissible only if the concessionaire holds a constituted mining easement (or equivalent real right) and proves grave, imminent harm, and any stay can be lifted via a court-set bond.",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Artículo 94, Ley N° 18.248 (Código de Minería)",
+          "author_or_org": "BCN / Folium",
+          "year": 2026,
+          "url": "https://folium.cl/ley/ley-18248/articulo-94"
+        }
+      ]
+    },
+    {
+      "term_es": "Pedimento / Manifestación / Pertenencia Minera",
+      "term_en": "Exploration Petition / Exploitation Claim / Constituted Mining Concession",
+      "definition_es": "Etapas jurídicas del título minero en Chile: el pedimento inicia una concesión de exploración (4 años, prorrogable una vez por 4 años con entrega de información geológica, patente 3/50 UTM/ha); la manifestación y posterior mensura constituyen una pertenencia de explotación (indefinida mientras se pague patente progresiva o rebajada por trabajo efectivo / SEIA).",
+      "definition_en": "Legal stages of Chilean mining tenure: a pedimento initiates a 4-year exploration concession (extendable once by 4 years with geological data submission; patent 3/50 UTM/ha); a manifestación followed by survey (mensura) constitutes an indefinite exploitation claim (pertenencia) subject to progressive or work-rebated annual patents.",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Ley N° 21.649 y modificaciones al Código de Minería",
+          "author_or_org": "BCN Ley Chile / Carey Abogados",
+          "year": 2023,
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1199624"
+        }
+      ]
+    }
+  ],
+  "open_field_checks": [
+    {
+      "priority": "P1_IMMEDIATE",
+      "check": "Polygon-level mining title audit (SERNAGEOMIN Nuevo Catastro Minero Online + last 12 months of Boletín Oficial de Minería for Constitución and Talca/Empedrado courts + Conservador de Minas de Constitución) over ROL SII 443-6.",
+      "rationale": "NeoRe SpA ('La Marigen') and other REE explorers hold active/pending applications inside the Constitución and Empedrado communes, and newly published BOM petitions lag months behind SERNAGEOMIN's public GIS layer [LIT-MIN] [HYP-FIELD]."
+    },
+    {
+      "priority": "P1_IMMEDIATE",
+      "check": "Legal evaluation of defensive mining exploration concessions (pedimentos) over the candidate wind-farm ridge corridor in coordination with wind developers and Chilean mining counsel.",
+      "rationale": "Peer wind developers in the same Coastal Batholith REE belt (UKA Chile, Andes Mainstream in Cobquecura) file defensive exploration claims (~60.5 UTM/yr for 1,008 ha) to prevent third-party REE overlap and project-finance delays, though Art. 21 geological reporting and 1-year anti-re-staking rules under Ley 21.649 must be planned [LIT-PUB] [LIT-MIN]."
+    },
+    {
+      "priority": "P1_WIND_EPC",
+      "check": "Commercial audit of nearest Río Maule / Constitución / San Javier structural concrete aggregate suppliers for municipal permits, DOH technical authorizations, and Ley N° 21.800 Certificado de Origen readiness (effective Feb 25, 2027), plus GIS mapping of the 100 m Zona de Regulación Anexa along all estate watercourses.",
+      "rationale": "Site maicillo fails NCh 163 structural concrete standards; non-compliant aggregate sourcing or unpermitted borrow pits inside 100 m watercourse buffers trigger DGA shutdowns and Ley 21.595 economic-crime liability from Feb 2027 [LIT-SEIA] [HYP-FIELD]."
+    },
+    {
+      "priority": "P2_GEOCHEMICAL",
+      "check": "Reconnaissance saprolite geochemical sampling (15–25 composite samples from Ruta L-30-M and internal forestry roadcuts plus 3–5 hand-auger holes of 2–6 m depth across Coipué, La Meseta, and Agua Buena etchplains) analyzed by ICP-MS (total REE + pH 4–5 ammonium-sulfate leachable/desorbable REE), XRD (clay mineralogy), and XRF (Al2O3, SiO2, Fe2O3, TiO2).",
+      "rationale": "Empirically resolves both the ionic-adsorption REE hypothesis (separating leachable exchangeable REEs from inert refractory monazite/zircon) and the ceramic-grade kaolin hypothesis at minimal cost [HYP-FIELD]."
+    },
+    {
+      "priority": "P2_FIELD_MAPPING",
+      "check": "Outcrop and float mapping for massive white quartz veins (>0.5–1.0 m width), granitic pegmatites, and iron-stained structural zones during geotechnical traverses, paired with XRF SiO2/Fe2O3 assays, fire-assay Au, and 5–8 stream-sediment pan concentrates in major quebradas.",
+      "rationale": "Directly tests whether neighboring Empedrado-type industrial quartz veins (Migrin Las Piedras analogue) or Nirivilo-type auriferous structures extend into ROL SII 443-6 [HYP-FIELD]."
+    }
+  ]
+}

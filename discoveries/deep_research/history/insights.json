@@ -1,0 +1,416 @@
+{
+  "domain": "history",
+  "property": {
+    "name": "Fundo Pantanillos",
+    "rol_sii": "443-6",
+    "area_ha": 1008.46,
+    "owner_sii": "Sucesión Aníbal León E.",
+    "commune": "Constitución",
+    "region": "Región del Maule, Chile",
+    "casco_coords": [-35.443841, -72.333293],
+    "neighbor_station_coords": [-35.445688, -72.294167]
+  },
+  "summary_es": "Fundo Pantanillos (ROL 443-6, 1.008,46 ha) se inserta en un corredor histórico de la Cordillera de la Costa del Maule (Constitución–Santa Olga–Empedrado–Nirivilo) modelado por cuatro procesos documentados: (1) el legado agronómico y forestal de la familia León —cuyo patriarca Justo Pastor León Verdugo poseía el fundo original de ~1.500 ha administrado por su hijo, el ingeniero agrónomo y exministro de Agricultura Aníbal León Bustos (1892–1975), y cuya sucesión donó en 1978 a la Universidad de Chile las 392 ha del vecino predio Pantanillos y 92,5 ha del predio Las Brisas en Nirivilo—; (2) la transición económica desde estancias coloniales del Camino Real, astilleros de faluchos maulinos y el auge triguero del siglo XIX (Constitución, Puerto Mayor 1828–1883; Ramal Talca–Constitución 1892–1915) hacia una crisis severa de erosión de suelos graníticos y su posterior forestación con Pinus radiata bajo el D.L. 701 (1974) y la puesta en marcha de Celulosa Constitución (1975); (3) una frontera prehispánica incaico-promaucae en el río Maule con registros arqueológicos documentados en la desembocadura y costa, pero sin sitios arqueológicos ni Monumentos Nacionales declarados al interior del ROL 443-6 (requiere prospección en terreno bajo Ley 17.288); y (4) catástrofes recurrentes, incluidos los terremotos de 1835, 1928, 1939, 1960 y 27F (2010, Mw 8,8) y el megaincendio «Las Máquinas» de enero de 2017 (~183.946–184.000 ha), que arrasó Santa Olga y casi la totalidad de la vecina estación de la Universidad de Chile.",
+  "summary_en": "Fundo Pantanillos (ROL 443-6, 1,008.46 ha) sits within a historically layered corridor of the Maule Coastal Range (Constitución–Santa Olga–Empedrado–Nirivilo) shaped by four documented trajectories: (1) the León family agronomic and forestry lineage — whose patriarch Justo Pastor León Verdugo owned the original ~1,500 ha mountain estate managed early on by his son, agronomist and former Minister of Agriculture Aníbal León Bustos (1892–1975), and whose estate donated the adjacent 392 ha Pantanillos station and the 92.5 ha Las Brisas parcel at Nirivilo to the Universidad de Chile in 1978; (2) the regional economic transition from colonial Camino Real estancias, Maule oak falucho shipyards, and the 19th-century wheat boom (Constitución as Puerto Mayor 1828–1883; Talca–Constitución railway 1892–1915) through severe 20th-century granitic soil erosion into state-subsidized Pinus radiata forestry under Decreto Ley 701 (1974) and Celulosa Constitución (1975); (3) a pre-Hispanic Inca–Promaucae frontier along the Río Maule with published coastal and valley archaeological records but zero declared CMN monuments or registered archaeological sites inside ROL 443-6 itself (requiring a Ley 17.288 pedestrian field survey); and (4) recurring natural disasters, notably the 1835, 1928, 1939, 1960, and 2010 (27F, Mw 8.8) earthquakes and the January 2017 Las Máquinas megafire (~183,946–184,000 ha), which devastated Santa Olga and nearly all vegetated acreage of the adjacent Universidad de Chile station.",
+  "timeline": [
+    {
+      "year": "c. 250 CE",
+      "event_es": "Primeros contextos cerámicos documentados arqueológicamente en el valle y costa del río Maule.",
+      "event_en": "Earliest archaeologically documented ceramic contexts appear in the Río Maule valley and coastal belt.",
+      "source_url": "https://publicaciones.mnhn.gob.cl/668/articles-66598_archivo_01.pdf",
+      "tier": "[LIT-PUB]"
+    },
+    {
+      "year": "1000–1300 CE",
+      "event_es": "Desarrollo de complejos cerámicos del Período Intermedio Tardío en la costa del Maule, con sitios abiertos (07C001, 07C002) al norte de la desembocadura.",
+      "event_en": "Development of Late Intermediate Period coastal ceramic complexes along the Maule coast, including open sites (07C001, 07C002) north of the river mouth.",
+      "source_url": "https://publicaciones.mnhn.gob.cl/668/articles-66598_archivo_01.pdf",
+      "tier": "[LIT-PUB]"
+    },
+    {
+      "year": "Late 15th c.",
+      "event_es": "Expansión meridional del Tawantinsuyu hasta la frontera del río Maule y resistencia de las poblaciones promaucaes (Batalla del Maule).",
+      "event_en": "Southern expansion of the Tawantinsuyu (Inca Empire) to the Río Maule frontier and resistance by indigenous Promaucae groups (Battle of the Maule).",
+      "source_url": "https://repositorio.uchile.cl/bitstream/handle/2250/178083/La-conquista-y-la-ocupacion-de-la-provincia-de-los-promaucaes.pdf?sequence=1",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "1544",
+      "event_es": "Campaña de Pedro de Valdivia hacia el río Maule y desplazamiento indígena hacia la ribera sur; inicio del régimen colonial de encomiendas y estancias.",
+      "event_en": "Pedro de Valdivia's campaign to the Río Maule and indigenous displacement across the southern bank; onset of colonial encomiendas and estancias.",
+      "source_url": "https://www.museodetalca.gob.cl/sites/www.museodetalca.gob.cl/files/images/articles-85434_archivo_01.pdf",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "1598",
+      "event_es": "El levantamiento de Curalaba al sur del Biobío acelera el poblamiento hispano y la consolidación de estancias coloniales en el secano del Maule.",
+      "event_en": "The Curalaba uprising south of the Biobío accelerates Spanish migration northward and consolidates colonial estancias across the Maule coastal hills.",
+      "source_url": "https://www.museodetalca.gob.cl/sites/www.museodetalca.gob.cl/files/images/articles-85434_archivo_01.pdf",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "1782",
+      "event_es": "Origen colonial del asentamiento San José de Cuyuname en el sector que dará lugar a la localidad de Empedrado.",
+      "event_en": "Colonial settlement of San José de Cuyuname established in the area that later becomes the town of Empedrado.",
+      "source_url": "https://www.bcn.cl/leychile/navegar?idNorma=279809",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "1794",
+      "event_es": "Fundación de la Villa de Nueva Bilbao de Gardoqui (actual Constitución) el 18 de junio de 1794 bajo el gobierno de Ambrosio O'Higgins, ligada a los astilleros del Maule.",
+      "event_en": "Founding of Villa de Nueva Bilbao de Gardoqui (modern Constitución) on 18 June 1794 under Governor Ambrosio O'Higgins, linked to Río Maule river shipyards.",
+      "source_url": "https://www.bibliotecanacionaldigital.gob.cl/bnd/629/w3-article-164049.html",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "1818–1828",
+      "event_es": "Fundación del Astillero del Estado (1818) y declaración de Constitución como Puerto Mayor (1828), impulsando la construcción artesanal de faluchos de roble y el tráfico fluvial.",
+      "event_en": "Founding of the State Shipyard (1818) and declaration of Constitución as Puerto Mayor (1828), boosting artisanal oak falucho shipbuilding and river trade.",
+      "source_url": "https://www.memoriachilena.gob.cl/602/w3-article-100713.html",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "1835",
+      "event_es": "Terremoto y maremoto del 20 de febrero destruye gran parte de Constitución; el mismo año se erige la Parroquia San Ignacio de Empedrado (24 de febrero), origen urbano del pueblo.",
+      "event_en": "Earthquake and tsunami of 20 February destroys much of Constitución; the same year Parroquia San Ignacio de Empedrado is established (24 February), anchoring the town layout.",
+      "source_url": "https://www.bcn.cl/leychile/navegar?idNorma=279809",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "1848–1871",
+      "event_es": "Auge triguero y naviero del río Maule (exportaciones a California y Australia): el 70% de las naves de 1848 son de construcción local y el puerto atiende 611 embarcaciones en 1871.",
+      "event_en": "Peak Maule wheat and river-shipping boom (exports to California and Australia): 70% of vessels in 1848 are locally built and port calls peak at 611 vessels in 1871.",
+      "source_url": "https://www.memoriachilena.gob.cl/602/w3-article-100713.html",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "1874",
+      "event_es": "Nirivilo es declarado Villa (30 de octubre), consolidándose como cabecera municipal y agrícola en el camino entre San Javier y Constitución.",
+      "event_en": "Nirivilo attains Villa status (30 October), consolidating as a rural municipal center along the route between San Javier and Constitución.",
+      "source_url": "https://www.museodetalca.gob.cl/sites/www.museodetalca.gob.cl/files/images/articles-78070_archivo_01.pdf",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "1883–1886",
+      "event_es": "Constitución pierde la categoría de Puerto Mayor (1883) por la barra del Maule y el fin del ciclo triguero; en Empedrado se levanta la actual Iglesia y Casa Parroquial de San Ignacio (1884–1886).",
+      "event_en": "Constitución loses Puerto Mayor status (1883) due to the river sandbar and end of the wheat boom; in Empedrado the standing San Ignacio church and parish house are built (1884–1886).",
+      "source_url": "https://www.memoriachilena.gob.cl/602/w3-article-100713.html",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "1892–1915",
+      "event_es": "Construcción e inauguración por tramos del Ramal Ferroviario Talca–Constitución (88 km, trocha angosta, 11 estaciones por la ribera norte del Maule). Nace en Talca Aníbal León Bustos (19 de abril de 1892), hijo de Justo Pastor León Verdugo.",
+      "event_en": "Phased construction and completion of the 88 km narrow-gauge Talca–Constitución railway (11 stations along the Maule north bank). Aníbal León Bustos is born in Talca (19 April 1892), son of Justo Pastor León Verdugo.",
+      "source_url": "https://www.monumentos.gob.cl/monumentos/monumentos-historicos/ramal-ferroviario-talca-constitucion-y-su-buscarril",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "1898",
+      "event_es": "El naturalista Federico Albert inicia las plantaciones forestales de contención de dunas en Chanco, hito fundacional de la forestación costera del Maule.",
+      "event_en": "Naturalist Federico Albert begins dune-stabilization forest plantings in Chanco, a foundational milestone of coastal afforestation in the Maule Region.",
+      "source_url": "https://www.memoriachilena.gob.cl/wiki/portadaut_lacostasurdelmaule.php",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "c. 1915–1921",
+      "event_es": "Tras titularse de ingeniero agrónomo en la Universidad de Chile (1915), Aníbal León Bustos administra el Fundo Pantanillos de su padre («1.500 hectáreas de montaña» en los cerros de Constitución), además de los fundos Galumávida y Huillín.",
+      "event_en": "After graduating as an agronomist from Universidad de Chile (1915), Aníbal León Bustos manages his father's Fundo Pantanillos (recorded as 1,500 ha of coastal hill land in Constitución), along with Galumávida and Huillín.",
+      "source_url": "https://historiasdelinares.webnode.cl/personajes/anibal-leon-bustos/",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "1928",
+      "event_es": "Terremoto de Talca (1 de diciembre, Mw 7,9, epicentro en Curepto) causa más de 300 fallecidos y graves daños en Talca y Constitución, originando la primera normativa antisísmica chilena (Ley 4.563 de 1929).",
+      "event_en": "Talca earthquake (1 December, Mw 7.9, epicenter near Curepto) kills over 300 people and severely damages Talca and Constitución, prompting Chile's first seismic building legislation (Ley 4.563 of 1929).",
+      "source_url": "https://www.memoriachilena.gob.cl/602/w3-article-97866.html",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "1930–1956",
+      "event_es": "Aníbal León Bustos asume como Ingeniero Agrónomo Provincial en Linares y Maule (1930), promoviendo forestación en los cerros de Constitución y Chanco, el camino San Javier–Constitución y obras de riego; se desempeña como Ministro de Agricultura entre diciembre de 1955 y mayo de 1956.",
+      "event_en": "Aníbal León Bustos becomes Provincial Agronomist for Linares and Maule (1930), promoting afforestation in the Constitución and Chanco hills, the San Javier–Constitución road, and irrigation projects; serves as Minister of Agriculture from December 1955 to May 1956.",
+      "source_url": "https://es.wikipedia.org/wiki/An%C3%ADbal_Le%C3%B3n_Bustos",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "1939",
+      "event_es": "Terremoto de Chillán (24 de enero), el más mortífero de la historia de Chile, provoca graves daños hacia el norte hasta Cauquenes y el sur del Maule e impulsa la creación de CORFO y el perfeccionamiento de normas sísmicas.",
+      "event_en": "Chillán earthquake (24 January), Chile's deadliest historical earthquake, causes heavy damage northward into Cauquenes and southern Maule, catalyzing CORFO and modern Chilean seismic engineering codes.",
+      "source_url": "https://prs.uchile.cl/a-82-anos-de-la-catastrofe-de-chillan-el-devastador-terremoto-que-marco-un-hito-en-la-ingenieria-sismica/",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "1960",
+      "event_es": "Secuencia sísmica de Concepción y megaterremoto de Valdivia (21–22 de mayo, Mw 9,5), percibido intensamente en la Región del Maule con ruptura principal al sur de Arauco. En la década de 1960 nace el asentamiento forestal de Santa Olga junto a los aserraderos de la Ruta L-30-M.",
+      "event_en": "Concepción foreshock and Valdivia megathrust earthquake (21–22 May, Mw 9.5), strongly felt across Maule with primary rupture south of Arauco. During the 1960s, the forestry settlement of Santa Olga emerges alongside sawmills along Ruta L-30-M.",
+      "source_url": "https://www.memoriachilena.gob.cl/602/w3-article-98075.html",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "1974–1975",
+      "event_es": "Se dicta el Decreto Ley N° 701 (28 de octubre de 1974), bonificando en 75% la forestación en suelos de aptitud forestal, y entra en operación Planta Celulosa Constitución (9 de mayo de 1975), acelerando la expansión de Pinus radiata en el secano costero. Fallece Aníbal León Bustos (12 de junio de 1975).",
+      "event_en": "Decreto Ley 701 (28 October 1974) introduces 75% state afforestation subsidies, and Planta Celulosa Constitución starts operating (9 May 1975), accelerating Pinus radiata expansion across the coastal hills. Aníbal León Bustos dies on 12 June 1975.",
+      "source_url": "https://www.bcn.cl/leychile/navegar?idNorma=6294",
+      "tier": "[LIT-SEIA]"
+    },
+    {
+      "year": "1978",
+      "event_es": "La Sucesión de la Familia del Dr. Justo Pastor León dona a la Universidad de Chile (FCFCN) dos predios en el corredor: Pantanillos (392 ha, colindante al este con ROL 443-6) y Las Brisas (92,5 ha, cruce Nirivilo) para docencia e investigación forestal.",
+      "event_en": "The estate of Dr. Justo Pastor León donates two corridor properties to Universidad de Chile (FCFCN): Pantanillos (392 ha, bordering ROL 443-6 to the east) and Las Brisas (92.5 ha, at the Nirivilo junction) for forestry teaching and research.",
+      "source_url": "https://forestal.uchile.cl/facultad/estaciones-esperimentales/estacion-experimental-pantanillos-region-del-maule",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "1982–1984",
+      "event_es": "Creación de la Reserva Nacional Los Ruiles en Empedrado y Chanco (D.S. 94 de 1982) para proteger Nothofagus alessandrii, y declaratoria de la Iglesia Parroquial de Nirivilo como Monumento Histórico (D.S. 502 de 1984).",
+      "event_en": "Creation of Reserva Nacional Los Ruiles in Empedrado and Chanco (DS 94 of 1982) protecting Nothofagus alessandrii, and designation of Iglesia Parroquial de Nirivilo as a National Historic Monument (DS 502 of 1984).",
+      "source_url": "https://www.conaf.cl/parque_nacionales/reserva-nacional-los-ruiles/",
+      "tier": "[LIT-SEIA]"
+    },
+    {
+      "year": "2007–2008",
+      "event_es": "El CMN declara Monumento Histórico al Ramal Talca–Constitución (D.E. 1.030/2007) y a la Parroquia San Ignacio de Empedrado (D.E. 2.659/2008), y Santuario de la Naturaleza a Las Rocas de Constitución (D.E. 1.029/2007).",
+      "event_en": "CMN designates the Talca–Constitución railway (DE 1030/2007) and Parroquia San Ignacio de Empedrado (DE 2659/2008) as Historic Monuments, and Las Rocas de Constitución as a Nature Sanctuary (DE 1029/2007).",
+      "source_url": "https://www.bcn.cl/leychile/navegar?idNorma=279809",
+      "tier": "[LIT-SEIA]"
+    },
+    {
+      "year": "2010",
+      "event_es": "Terremoto y tsunami del 27 de febrero (27F, Mw 8,8, frente a Cobquecura): más de 100 fallecidos en Constitución (principalmente en Isla Orrego), severos daños en las iglesias de adobe de Nirivilo y Empedrado, y puesta en marcha del Plan de Reconstrucción Sustentable (PRES Constitución).",
+      "event_en": "27 February Maule earthquake and tsunami (27F, Mw 8.8, offshore Cobquecura): over 100 fatalities in Constitución (heaviest toll on Isla Orrego), severe damage to historic adobe churches in Nirivilo and Empedrado, and launch of the PRES Constitución recovery plan.",
+      "source_url": "https://www.memoriachilena.gob.cl/602/w3-article-93853.html",
+      "tier": "[LIT-HIST]"
+    },
+    {
+      "year": "2017",
+      "event_es": "Megaincendio «Las Máquinas» (enero–febrero, ~183.946–184.000 ha): la madrugada del 26 de enero destruye Santa Olga (~1.000 viviendas), consume Forestal Mallorca y quema casi toda la Estación Experimental Pantanillos (74,4 ha de hualo con severidad extrema; solo 2–4 ha alrededor de las casas y vivero se salvan con apoyo de la Brigada Maqui 9 de CONAF). En mayo se aplica hidrosiembra de emergencia contra la erosión.",
+      "event_en": "Las Máquinas megafire (January–February, ~183,946–184,000 ha): overnight on 25–26 January it destroys Santa Olga (~1,000 homes), consumes Forestal Mallorca, and burns nearly all of Estación Experimental Pantanillos (all 74.4 ha of native hualo at extreme severity; only 2–4 ha around buildings and nursery are saved by CONAF Brigada Maqui 9). Emergency hydroseeding begins in May to halt winter erosion.",
+      "source_url": "https://forestal.uchile.cl/noticias/138748/equipo-interinstitucional-esta-restaurando-la-estacion-pantanillo-",
+      "tier": "[LIT-PUB]"
+    },
+    {
+      "year": "2018–2024",
+      "event_es": "Declaratoria del Santuario Humedales Costeros de Putú–Huenchullami (D.S. 55/2018), ampliación de Reserva Nacional Los Ruiles a 324,7 ha (D.S. 102/2018), reconstrucción de Nueva Santa Olga y restauración ecológica activa en EEJPL Pantanillos (alianza U. de Chile–Fundación Reforestemos con >80.000 árboles nativos plantados entre hualo, quillay y especies del Bosque Maulino).",
+      "event_en": "Designation of Putú–Huenchullami Coastal Wetlands Nature Sanctuary (DS 55/2018), expansion of Reserva Nacional Los Ruiles to 324.7 ha (DS 102/2018), reconstruction of Nueva Santa Olga, and active ecological restoration at EEJPL Pantanillos (U. de Chile–Fundación Reforestemos alliance planting >80,000 native trees across hualo, quillay, and Bosque Maulino trials).",
+      "source_url": "https://forestal.uchile.cl/noticias/210767/el-complejo-trabajo-de-reforestacion-en-pantanillos",
+      "tier": "[LIT-PUB]"
+    }
+  ],
+  "key_findings": [
+    {
+      "title_es": "Origen familiar de Fundo Pantanillos (~1.500 ha) y liderazgo agronómico-forestal de Aníbal León Bustos",
+      "title_en": "León Family Origins of Fundo Pantanillos (~1,500 ha) and Aníbal León Bustos's Forestry Legacy",
+      "body_es": "Fuentes biográficas e históricas documentan que Justo Pastor León Verdugo (nacido en Chanco) poseía el Fundo Pantanillos en los cerros de Constitución, descrito a inicios del siglo XX como «1.500 hectáreas de montaña». Su hijo, el ingeniero agrónomo Aníbal León Bustos (1892–1975, Ministro de Agricultura 1955–1956), administró Pantanillos al inicio de su carrera y, desde 1930 como Agrónomo Provincial, promovió plantaciones forestales en los cerros de Constitución y Chanco y la conectividad vial San Javier–Constitución. La suma del predio remanente ROL 443-6 (1.008,46 ha) y la fracción donada en 1978 a la Universidad de Chile (392 ha) alcanza 1.400,46 ha, consistente con el orden de magnitud del fundo histórico, pendiente de verificación en títulos del CBR de Constitución para precisar la cadena legal hasta Sucesión Aníbal León E.",
+      "body_en": "Biographical and historical records confirm that Justo Pastor León Verdugo (born in Chanco) owned Fundo Pantanillos in the hills of Constitución, described in early 20th-century accounts as 1,500 ha of coastal mountain land. His son, agronomist Aníbal León Bustos (1892–1975, Minister of Agriculture 1955–1956), managed Pantanillos early in his career and, from 1930 onward as Provincial Agronomist, promoted coastal afforestation in Constitución and Chanco as well as the San Javier–Constitución road corridor. Combining ROL 443-6 (1,008.46 ha) with the 1978 Universidad de Chile eastern donation (392 ha) yields 1,400.46 ha, closely matching the historic holding size, though exact Conservador de Bienes Raíces (CBR) deeds must still verify the exact legal link to Sucesión Aníbal León E.",
+      "scope": "site",
+      "tier": "[LIT-HIST]",
+      "sources": [
+        "https://historiasdelinares.webnode.cl/personajes/anibal-leon-bustos/",
+        "https://es.wikipedia.org/wiki/An%C3%ADbal_Le%C3%B3n_Bustos",
+        "https://forestal.uchile.cl/facultad/estaciones-esperimentales/estacion-experimental-pantanillos-region-del-maule"
+      ]
+    },
+    {
+      "title_es": "Donación dual de 1978 a la Universidad de Chile: Predio Pantanillos (392 ha) y Predio Las Brisas (92,5 ha)",
+      "title_en": "Dual 1978 Donation to Universidad de Chile: Predio Pantanillos (392 ha) and Predio Las Brisas (92.5 ha)",
+      "body_es": "La donación realizada en 1978 por la Sucesión de la Familia del Dr. Justo Pastor León a la Facultad de Ciencias Forestales y de la Conservación de la Naturaleza (FCFCN) no comprendió únicamente las 392 ha de la Estación Experimental Pantanillos colindante por el este, sino también el Predio Las Brisas (92,5 ha) en el cruce de Nirivilo sobre la misma Ruta L-30-M, destinado a recuperación de suelos altamente degradados. Durante cuatro décadas, la estación de Pantanillos operó como principal campo de prácticas estivales y generó literatura científica sobre silvicultura y entomología de Nothofagus glauca, manejo de residuos de Pinus radiata y conservación de suelos.",
+      "body_en": "The 1978 donation by the estate of Dr. Justo Pastor León to Universidad de Chile's FCFCN comprised two properties along the San Javier–Constitución corridor: the 392 ha Estación Experimental Pantanillos bordering ROL 443-6 on the east and the 92.5 ha Predio Las Brisas at the Nirivilo intersection dedicated to severely degraded soil recovery. Over four decades, Pantanillos served as FCFCN's flagship summer field-training campus and generated peer-reviewed forestry research on Nothofagus glauca silviculture and entomology, Pinus radiata harvest-residue biodiversity, and soil conservation.",
+      "scope": "neighbor",
+      "tier": "[LIT-HIST]",
+      "sources": [
+        "https://forestal.uchile.cl/facultad/estaciones-esperimentales/estacion-experimental-pantanillos-region-del-maule",
+        "http://www.scielo.org.co/scielo.php?script=sci_arttext&pid=S0120-04882011000100009",
+        "https://revistas.unal.edu.co/index.php/refame/article/view/61765/59276",
+        "https://mascn.forestaluchile.cl/wp-content/uploads/2017/01/Mar%C3%ADa-Gabriela-Sald%C3%ADas.pdf"
+      ]
+    },
+    {
+      "title_es": "Severidad del megaincendio de 2017 y restauración ecológica en la vecina Estación Experimental Pantanillos",
+      "title_en": "2017 Megafire Severity and Active Restoration at Neighboring Estación Experimental Pantanillos",
+      "body_es": "Antes del incendio de enero de 2017, la vecina estación de 392 ha albergaba 74,4 ha de renovales de hualo (Nothofagus glauca), 214,8 ha de Pinus radiata (12–18 años), 40 ha de Eucalyptus y 10 ha de vegetación de quebrada. La madrugada del 26 de enero de 2017 el fuego rodeó las edificaciones por tres flancos; todas las 74,4 ha de bosque nativo ardieron con severidad extrema y solo 2 a 4 ha en torno a las casas, comedor y vivero se salvaron por la defensa de la Brigada Maqui 9 de CONAF y el personal del predio. En mayo de 2017 se aplicó hidrosiembra donada por empresas internacionales e IECA para frenar la erosión invernal, seguida de una alianza U. de Chile–Fundación Reforestemos que ha plantado >44.000 quillayes (18 ha) y ~36.000 árboles nativos del Bosque Maulino (20 ha de hualo y acompañantes) junto con control mecánico-químico de regeneración invasora de pino.",
+      "body_en": "Prior to January 2017, the neighboring 392 ha university station held 74.4 ha of native Nothofagus glauca (hualo) stands, 214.8 ha of 12-to-18-year-old Pinus radiata, 40 ha of Eucalyptus, and 10 ha of ravine cover. In the early hours of 26 January 2017, flames encircled the campus buildings from three sides; all 74.4 ha of native hualo burned at extreme severity, and only 2 to 4 ha around the residences, dining hall, and nursery survived thanks to CONAF Brigada Maqui 9 and station workers. Emergency hydroseeding donated via IECA in May 2017 curbed winter erosion, followed by a U. de Chile–Fundación Reforestemos restoration program planting >44,000 Quillaja saponaria (18 ha) and ~36,000 Bosque Maulino native trees (20 ha led by hualo) paired with mechanical and chemical control of invasive post-fire pine regeneration.",
+      "scope": "neighbor",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        "https://forestal.uchile.cl/noticias/138748/equipo-interinstitucional-esta-restaurando-la-estacion-pantanillo-",
+        "https://forestal.uchile.cl/noticias/210767/el-complejo-trabajo-de-reforestacion-en-pantanillos",
+        "https://reforestemos.org/landings/centro-experimental-justo-pastor-leon-pantanillos/",
+        "https://www.researchgate.net/publication/338686242_Respuesta_temprana_de_la_regeneracion_de_plantas_lenosas_despues_del_incendio_forestal_denominado_Las_Maquinas_en_la_Region_del_Maule_Chile"
+      ]
+    },
+    {
+      "title_es": "Transición económica del corredor: de estancias, faluchos y trigo a la erosión y el modelo forestal del D.L. 701",
+      "title_en": "Corridor Economic Transition: From Estancias, Shipbuilding, and Wheat to Erosion and DL 701 Forestry",
+      "body_es": "El territorio Constitución–Empedrado–Nirivilo transitó desde estancias coloniales articuladas por el Camino Real hacia un ciclo exportador fluvial en el siglo XIX (Constitución fundada en 1794 como Nueva Bilbao, Puerto Mayor 1828–1883, astilleros de faluchos de roble y exportaciones de trigo, relevadas luego por el Ramal Talca–Constitución entre 1892 y 1915). La habilitación agrícola intensiva de laderas graníticas del secano costero desencadenó severa erosión en cárcavas a mediados del siglo XX. La combinación del D.L. 701 (28 de octubre de 1974, bonificación estatal del 75%) y la inauguración de Planta Celulosa Constitución (9 de mayo de 1975) consolidó el actual paisaje de monocultivos de Pinus radiata y Eucalyptus, reduciendo el Bosque Maulino nativo a fragmentos de quebrada.",
+      "body_en": "The Constitución–Empedrado–Nirivilo corridor shifted from colonial Camino Real estancias into a 19th-century river-export hub (Constitución founded in 1794 as Nueva Bilbao, Puerto Mayor 1828–1883, oak falucho shipyards, and wheat exports, later supplemented by the 1892–1915 Talca–Constitución railway). Intensive dryland wheat clearing on steep granitic coastal soils triggered severe mid-20th-century gully erosion. Decreto Ley 701 (28 October 1974, providing a 75% state afforestation subsidy) and the startup of Planta Celulosa Constitución (9 May 1975) locked in the modern Pinus radiata and Eucalyptus plantation landscape, confining native Bosque Maulino to fragmented steep ravines.",
+      "scope": "regional",
+      "tier": "[LIT-HIST]",
+      "sources": [
+        "https://www.memoriachilena.gob.cl/602/w3-article-100713.html",
+        "https://www.bcn.cl/leychile/navegar?idNorma=6294",
+        "https://www.corma.cl/blog/a-50-anos-de-la-planta-celulosa-constitucion-una-historia-que-vale-la-pena-mirar/",
+        "https://repositorio.uchile.cl/bitstream/handle/2250/152590/la-erosion-en-chile.pdf?sequence=32&isAllowed=y",
+        "https://www.researchgate.net/publication/232259237_Rapid_deforestation_and_fragmentation_of_Chilean_Temperate_Forests"
+      ]
+    },
+    {
+      "title_es": "Entorno inmediato sobre Ruta L-30-M: origen maderero de Santa Olga y polos aserradores vecinos",
+      "title_en": "Immediate Ruta L-30-M Industrial Context: Forestry Origins of Santa Olga and Neighboring Sawmills",
+      "body_es": "Ubicada a ~1,6 km de la Estación Experimental Pantanillos y próxima a las nacientes del río Purapel, la localidad de Santa Olga surgió en la década de 1960 como asentamiento informal de trabajadores forestales, alcanzando ~5.000 habitantes (~1.000 viviendas) antes de su destrucción el 26 de enero de 2017 y posterior reconstrucción como Nueva Santa Olga. A lo largo del tramo inmediato de la Ruta L-30-M operaron aserraderos industriales directamente impactados en 2017, incluyendo la planta de Forestal Arauco en Santa Olga (nave principal resguardada con espuma retardante) y Forestal Mallorca (destruida por el fuego el 26 de enero). El vecino Aserradero San Ramón al oeste de Pantanillos carece de monografía histórica pública verificable en línea y requiere verificación local.",
+      "body_en": "Situated ~1.6 km from Estación Experimental Pantanillos near the upper Río Purapel headwaters, Santa Olga originated in the 1960s as an informal settlement for forestry workers, growing to ~5,000 residents (~1,000 homes) before its destruction on 26 January 2017 and subsequent rebuilding as Nueva Santa Olga. Industrial sawmills directly bordering the immediate Ruta L-30-M corridor were heavily struck in 2017, including Forestal Arauco's Santa Olga mill (main machinery hall saved with retardant foam) and Forestal Mallorca (destroyed by fire on 26 January). Neighboring Aserradero San Ramón immediately west of Pantanillos lacks verifiable online historical documentation and requires local verification.",
+      "scope": "neighbor",
+      "tier": "[LIT-HIST]",
+      "sources": [
+        "https://gobierno.uchile.cl/dam/jcr:350c82fc-1546-4a11-bd86-4dc8f7b192a6/La_Tormenta_de_Fuego_y_la_Nueva_Santa_Olga.pdf",
+        "https://es.wikipedia.org/wiki/Santa_Olga_(Maule)",
+        "https://www.ciperchile.cl/2017/01/31/la-grave-crisis-de-agua-en-los-pueblos-arrasados-por-el-fuego/",
+        "https://www.theclinic.cl/2017/01/27/videos-combate-los-incendios-villa-la-union-la-forestal-mallorca-la-region-del-maule/"
+      ]
+    },
+    {
+      "title_es": "Contexto prehispánico promaucae y ausencia de sitios CMN registrados dentro del ROL 443-6",
+      "title_en": "Pre-Hispanic Promaucae Context and Absence of Registered CMN Sites Inside ROL 443-6",
+      "body_es": "El río Maule constituye una frontera etnohistórica clave entre la expansión incaica y las sociedades promaucaes, con registros arqueológicos cerámicos desde ~250 d.C. y conchales costeros documentados en torno a la desembocadura (sitios 07C001, 07C002, Conchal Valenzuela). En el corredor circundante existen Monumentos Nacionales declarados en Nirivilo (Iglesia MH 1984), Empedrado (Parroquia San Ignacio MH 2008), Constitución (Ramal Talca–Constitución MH 2007; Las Rocas SN 2007; Humedales de Putú–Huenchullami SN 2018) y la Reserva Nacional Los Ruiles (1982/2018). Sin embargo, no existen sitios arqueológicos publicados ni monumentos CMN declarados dentro del polígono de Fundo Pantanillos (ROL 443-6); cualquier potencial arqueológico en quebradas o terrazas del alto Purapel es hipotético hasta ejecutar una prospección pedestre bajo Ley 17.288.",
+      "body_en": "The Río Maule forms a major ethnohistorical frontier between Inca expansion and Promaucae societies, with ceramic archaeological contexts beginning ~250 CE and coastal shell middens documented near the river mouth (sites 07C001, 07C002, Conchal Valenzuela). Declared statutory monuments in the surrounding corridor include Nirivilo Church (MH 1984), Parroquia San Ignacio de Empedrado (MH 2008), the Talca–Constitución Railway (MH 2007), Las Rocas de Constitución (SN 2007), Putú–Huenchullami Wetlands (SN 2018), and Reserva Nacional Los Ruiles (1982/2018). Crucially, zero published archaeological sites or CMN-declared monuments lie inside Fundo Pantanillos (ROL 443-6); any on-site heritage potential along upper Río Purapel terraces or boulder canyons remains hypothetical pending a Ley 17.288 pedestrian survey.",
+      "scope": "regional",
+      "tier": "[LIT-SEIA]",
+      "sources": [
+        "https://repositorio.uchile.cl/bitstream/handle/2250/178083/La-conquista-y-la-ocupacion-de-la-provincia-de-los-promaucaes.pdf?sequence=1",
+        "https://publicaciones.mnhn.gob.cl/668/articles-66598_archivo_01.pdf",
+        "https://www.monumentos.gob.cl/monumentos/monumentos-historicos/iglesia-parroquial-de-nirivilo",
+        "https://www.bcn.cl/leychile/navegar?idNorma=279809",
+        "https://www.bcn.cl/leychile/navegar?idNorma=263156",
+        "https://www.bcn.cl/leychile/navegar?idNorma=1115636"
+      ]
+    },
+    {
+      "title_es": "Sismicidad histórica de subducción (1835, 1928, 1939, 1960 y 27F de 2010) y vulnerabilidad del patrimonio rural",
+      "title_en": "Historical Subduction Seismicity (1835, 1928, 1939, 1960, and 2010 27F) and Rural Structural Vulnerability",
+      "body_es": "El corredor costero del Maule ha sufrido terremotos mayores recurrentes: 1835 (destrucción de Constitución), 1928 (Talca/Curepto Mw 7,9, detonante de la normativa sísmica nacional), 1939 (Chillán, con severos daños hasta Cauquenes y el sur del Maule), 1960 (secuencia Concepción–Valdivia Mw 9,5) y el 27 de febrero de 2010 (Mw 8,8 frente a Cobquecura, intensidades Mercalli VIII–IX en el Maule). El 27F ocasionó más de 100 fallecidos por tsunami en Constitución (concentrados en Isla Orrego), motivó el plan urbano PRES Constitución con parque fluvial de mitigación, y dañó gravemente la arquitectura histórica de adobe en Nirivilo y Empedrado. El historial de daño o refuerzo sísmico de las seis estructuras del casco de Fundo Pantanillos requiere inspección estructural en terreno.",
+      "body_en": "The Maule coastal belt has endured recurring megathrust and intraslab earthquakes: 1835 (Constitución destruction), 1928 (Talca/Curepto Mw 7.9, catalyst for Chile's seismic building code), 1939 (Chillán, causing heavy damage northward into Cauquenes and southern Maule), 1960 (Concepción–Valdivia Mw 9.5 sequence), and 27 February 2010 (Mw 8.8 off Cobquecura, Mercalli VIII–IX in Maule). The 2010 27F tsunami killed over 100 people in Constitución (heaviest loss on Isla Orrego), prompted the PRES Constitución coastal mitigation park, and heavily damaged historic adobe architecture in Nirivilo and Empedrado. Specific seismic damage or retrofit history across Fundo Pantanillos's six casco structures requires on-site structural inspection.",
+      "scope": "regional",
+      "tier": "[LIT-HIST]",
+      "sources": [
+        "https://www.memoriachilena.gob.cl/602/w3-article-97866.html",
+        "https://prs.uchile.cl/a-82-anos-de-la-catastrofe-de-chillan-el-devastador-terremoto-que-marco-un-hito-en-la-ingenieria-sismica/",
+        "https://www.memoriachilena.gob.cl/602/w3-article-98075.html",
+        "https://www.memoriachilena.gob.cl/602/w3-article-93853.html",
+        "https://landscapeasurbanismamericas.net/wp-content/uploads/2016/11/Elemental_PresConstitucion_2010.pdf"
+      ]
+    },
+    {
+      "title_es": "El megaincendio «Las Máquinas» (2017) como punto de inflexión del régimen de fuego en la Cordillera de la Costa del Maule",
+      "title_en": "The 2017 Las Máquinas Megafire as a Fire-Regime Inflection Point in the Maule Coastal Range",
+      "body_es": "El incendio «Las Máquinas» (iniciado el 20 de enero de 2017 al norte de Cauquenes) consumió ~183.946–184.000 ha entre Cauquenes, Empedrado y Constitución —el mayor incendio individual registrado en la historia de Chile— dentro de una temporada que quemó 518.174 ha a nivel nacional (54,1% en el Maule). Clasificado como tormenta de fuego de «sexta generación» bajo temperaturas >40 °C y megasequía acumulada, quemó cerca del 55% (172 ha) de los bosques remanentes de ruil (Nothofagus alessandrii) y redujo en 50% la provisión de servicios ecosistémicos en la cuenca vecina del Estero Empedrado. La huella exacta de severidad del incendio de 2017 dentro de los cuarteles de ROL 443-6 permanece pendiente de contraste con cartografía oficial CONAF y terreno.",
+      "body_en": "The Las Máquinas wildfire (ignited 20 January 2017 north of Cauquenes) burned ~183,946–184,000 ha across Cauquenes, Empedrado, and Constitución — the largest single wildfire recorded in Chilean history — within a 518,174 ha national fire season (54.1% in Maule). Classified as a sixth-generation firestorm driven by >40 °C heatwaves and multi-year megadrought, it burned roughly 55% (172 ha) of remaining endemic Nothofagus alessandrii (ruil) forests and halved ecosystem-service capacity in the adjacent Estero Empedrado watershed. Exact 2017 burn-severity boundaries inside ROL 443-6's stands require verification against official CONAF burn perimeters and field char checks.",
+      "scope": "regional",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        "https://bibliotecadigital.ciren.cl/items/d723a188-27cc-4a8f-bc53-ca7e1128aa78",
+        "https://www.cr2.cl/eng/analysis-fires-in-a-changing-climate/",
+        "https://www.mdpi.com/2073-445x/10/12/1388",
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8AADD09F6141500BCD6E2CC4AF29ABBF/S0030605322000102a.pdf/surviving_in_a_hostile_landscape_nothofagus_alessandrii_remnant_forests_threatened_by_megafires_and_exotic_pine_invasion_in_the_coastal_range_of_central_chile.pdf"
+      ]
+    }
+  ],
+  "glossary_additions": [
+    {
+      "term_es": "Falucho maulino",
+      "term_en": "Maule falucho (river cargo boat)",
+      "definition_es": "Embarcación artesanal de carga construida en madera de roble nativo por carpinteros de ribera en los astilleros del río Maule y Constitución durante el siglo XIX para transportar trigo, harina y madera hacia el puerto.",
+      "definition_en": "Artisanal native-oak cargo vessel built by riverfront shipwrights along the Río Maule and Constitución during the 19th century to transport wheat, flour, and timber downriver to port.",
+      "source_url": "https://www.bibliotecanacionaldigital.gob.cl/bnd/629/w3-article-164049.html"
+    },
+    {
+      "term_es": "Decreto Ley N° 701 (D.L. 701)",
+      "term_en": "Decree Law No. 701 (1974)",
+      "definition_es": "Norma de fomento forestal publicada el 28 de octubre de 1974 (sustituida por el D.L. 2.565 en 1979) que estableció bonificaciones estatales de hasta 75%, exenciones tributarias e inexpropiabilidad para terrenos declarados de Aptitud Preferentemente Forestal (APF).",
+      "definition_en": "Chilean forestry promotion statute published on 28 October 1974 (replaced by DL 2565 in 1979) establishing up to 75% state afforestation subsidies, tax exemptions, and non-expropriation protections for lands classified as Preferentially Forest-Suited (APF).",
+      "source_url": "https://www.bcn.cl/leychile/navegar?idNorma=6294"
+    },
+    {
+      "term_es": "Promaucaes (Purum Aucca)",
+      "term_en": "Promaucaes (Purum Aucca)",
+      "definition_es": "Denominación quechua hispanizada («enemigos no conquistados») aplicada a los grupos indígenas que habitaron Chile central hasta la frontera meridional del río Maule durante la expansión incaica del siglo XV y la conquista española del siglo XVI.",
+      "definition_en": "Hispanized Quechua ethnonym ('unconquered enemies') applied to indigenous groups inhabiting central Chile down to the Río Maule frontier during 15th-century Inca expansion and 16th-century Spanish conquest.",
+      "source_url": "https://repositorio.uchile.cl/bitstream/handle/2250/178083/La-conquista-y-la-ocupacion-de-la-provincia-de-los-promaucaes.pdf?sequence=1"
+    },
+    {
+      "term_es": "Tormenta de fuego (incendio de sexta generación)",
+      "term_en": "Sixth-generation firestorm",
+      "definition_es": "Categoría aplicada por CONAF y especialistas internacionales al megaincendio chileno de enero–febrero de 2017 («Las Máquinas»), caracterizado por liberación extrema de energía, modificación de su propia meteorología convectiva y velocidades de propagación inéditas.",
+      "definition_en": "Classification applied by CONAF and international fire specialists to the January–February 2017 Chilean megafire (Las Máquinas), defined by extreme energy release, fire-driven convective weather coupling, and unprecedented spread rates.",
+      "source_url": "https://bibliotecadigital.ciren.cl/items/d723a188-27cc-4a8f-bc53-ca7e1128aa78"
+    },
+    {
+      "term_es": "Hidrosiembra post-incendio",
+      "term_en": "Post-fire hydroseeding",
+      "definition_es": "Técnica de estabilización de laderas mediante proyección a presión de una mezcla de semillas, mulch, fertilizantes y adherentes, aplicada en mayo de 2017 en la Estación Experimental Pantanillos para frenar la erosión invernal tras el megaincendio.",
+      "definition_en": "Slope stabilization technique spraying a pressurized slurry of seeds, mulch, fertilizer, and tackifiers, deployed in May 2017 at Estación Experimental Pantanillos to curb winter soil erosion after the megafire.",
+      "source_url": "https://forestal.uchile.cl/noticias/138748/equipo-interinstitucional-esta-restaurando-la-estacion-pantanillo-"
+    },
+    {
+      "term_es": "Secano costero del Maule",
+      "term_en": "Maule Coastal Drylands (Secano Costero)",
+      "definition_es": "Unidad territorial y cultural de lomajes graníticos no regados de la Cordillera de la Costa del Maule (Constitución, Empedrado, Nirivilo, Chanco, Cauquenes), históricamente marcada por cultivos de trigo en secano, erosión severa, arquitectura en adobe y posterior forestación.",
+      "definition_en": "Unirrigated granitic hill landscape and cultural zone of the Maule Coastal Range (Constitución, Empedrado, Nirivilo, Chanco, Cauquenes), historically characterized by rainfed wheat farming, severe erosion, vernacular adobe architecture, and later industrial forestry.",
+      "source_url": "https://www.bcn.cl/leychile/navegar?idNorma=279809"
+    }
+  ],
+  "open_field_checks": [
+    {
+      "id": "HIST-FC-01",
+      "priority": "high",
+      "title_es": "Cadena de dominio en CBR Constitución y genealogía de Sucesión Aníbal León E.",
+      "title_en": "CBR Constitución Title Chain & Genealogy of Sucesión Aníbal León E.",
+      "description_es": "Revisar inscripciones de dominio y posesiones efectivas en el Conservador de Bienes Raíces de Constitución para trazar la partición exacta entre el fundo histórico de ~1.500 ha de Justo Pastor León Verdugo, la donación de 1978 a la U. de Chile (392 ha Pantanillos + 92,5 ha Las Brisas) y las 1.008,46 ha actuales de ROL 443-6 (verificando la identidad exacta de «Aníbal León E.»).",
+      "description_en": "Review title deeds and probate records at Conservador de Bienes Raíces de Constitución to confirm the exact partition linking Justo Pastor León Verdugo's ~1,500 ha historic estate, the 1978 U. de Chile donation (392 ha Pantanillos + 92.5 ha Las Brisas), and the surviving 1,008.46 ha ROL 443-6 (confirming the exact legal identity of 'Aníbal León E.').",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "id": "HIST-FC-02",
+      "priority": "medium",
+      "title_es": "Biografía documental del Dr. Justo Pastor León Verdugo",
+      "title_en": "Archival Biography of Dr. Justo Pastor León Verdugo",
+      "description_es": "Verificar en registros civiles de Chanco/Talca, archivos de la Universidad de Chile y documentación familiar la profesión exacta (título «Dr.»), fechas vitales y fecha de adquisición original de Fundo Pantanillos.",
+      "description_en": "Verify in Chanco/Talca civil registries, Universidad de Chile archives, and family papers the exact medical/academic credentials ('Dr.'), life dates, and original acquisition date of Fundo Pantanillos.",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "id": "HIST-FC-03",
+      "priority": "high",
+      "title_es": "Cartografía de severidad del incendio 2017 («Las Máquinas») dentro de ROL 443-6",
+      "title_en": "2017 Las Máquinas Burn-Severity Footprint Inside ROL 443-6",
+      "description_es": "Superponer el perímetro oficial de severidad CONAF 2017 e imágenes Sentinel-2 (enero–marzo 2017) sobre ROL 443-6 e inspeccionar en terreno cicatrices de fuego en quebradas nativas y rodales remanentes frente a la destrucción total de la estación vecina.",
+      "description_en": "Overlay the official CONAF 2017 burn-severity layer and January–March 2017 Sentinel-2 dNBR imagery onto ROL 443-6 and ground-truth char scars across native ravines and stand cohorts relative to the adjacent station burn.",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "id": "HIST-FC-04",
+      "priority": "high",
+      "title_es": "Prospección arqueológica pedestre preventiva (Ley 17.288)",
+      "title_en": "Preventive Pedestrian Archaeological Survey (Ley 17.288)",
+      "description_es": "Encargar prospección pedestre por arqueólogo acreditado en crestas, terrazas del alto río Purapel y bloques graníticos de quebradas (sector Cascada Las Raíces) antes de cualquier permiso SEIA o movimiento de tierras.",
+      "description_en": "Commission a licensed archaeologist to perform a systematic pedestrian survey across ridges, upper Río Purapel terraces, and granitic boulder outcrops (Cascada Las Raíces corridor) prior to any SEIA permitting or earthworks.",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "id": "HIST-FC-05",
+      "priority": "medium",
+      "title_es": "Datación arquitectónica y evaluación sísmica del Casco de Fundo (SC, 2,10 ha)",
+      "title_en": "Architectural Dating and Seismic Damage Audit of Casco de Fundo (SC, 2.10 ha)",
+      "description_es": "Inspeccionar las seis edificaciones del casco (-35.443841, -72.333293) para datar etapas constructivas, materialidad (adobe, madera nativa, galpones metálicos) y eventuales daños o reparaciones tras los sismos de 1928, 1939 y 2010 (27F).",
+      "description_en": "Inspect the six casco structures (-35.443841, -72.333293) to determine construction eras, materials (adobe, native timber, metal sheds), and any structural damage or retrofits following the 1928, 1939, and 2010 (27F) earthquakes.",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "id": "HIST-FC-06",
+      "priority": "low",
+      "title_es": "Historial operativo y propietario de Aserradero San Ramón",
+      "title_en": "Ownership and Operational History of Neighboring Aserradero San Ramón",
+      "description_es": "Documentar en terreno o mediante patentes municipales de Constitución la fecha de instalación, titularidad y afectación en el incendio de 2017 del vecino Aserradero San Ramón al oeste de Pantanillos.",
+      "description_en": "Document via local inquiry or Constitución municipal business registries the founding date, ownership history, and 2017 fire impact of neighboring Aserradero San Ramón west of Pantanillos.",
+      "tier": "[HYP-FIELD]"
+    }
+  ]
+}

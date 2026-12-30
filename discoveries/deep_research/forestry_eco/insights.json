@@ -1,0 +1,578 @@
+{
+  "domain": "forestry_silviculture_ecology_and_conservation_finance",
+  "property": {
+    "name": "Fundo Pantanillos",
+    "rol_sii": "443-6",
+    "cmpc_code": "9998",
+    "owner_on_cmpc_map": "Sucesión Aníbal León E.",
+    "cmpc_survey_date": "2023-12-11",
+    "commune": "Constitución",
+    "region": "Región del Maule, Chile",
+    "hq_coords_wgs84": {
+      "lat": -35.443841,
+      "lon": -72.333293,
+      "google_maps_url": "https://www.google.com/maps/@-35.443841,-72.333293,800m/data=!3m1!1e3"
+    },
+    "land_use_cmpc_2023_ha": {
+      "total_official_ha": 1008.46,
+      "plantations_total_ha": 820.83,
+      "pinus_radiata_ha": 817.06,
+      "pinus_radiata_stands": 19,
+      "pinus_radiata_planting_years": "2004-2019",
+      "eucalyptus_globulus_ha": 3.77,
+      "eucalyptus_stand_id": "EUG-199001",
+      "eucalyptus_planting_year": 1990,
+      "other_uses_total_ha": 187.63,
+      "watershed_protection_qb_ha": 124.78,
+      "watershed_qb_caveat": "Broadleaf structure confirmed optically [OBS-SAT]; species composition and legal Ley 20.283 native forest qualification pending CONAF botanical inventory [HYP-FIELD].",
+      "roads_firebreaks_cpf_ha": 23.5,
+      "pasture_vg_ha": 13.03,
+      "harvested_cs_ha": 9.2,
+      "matorral_forestal_mf_ha": 7.54,
+      "transmission_corridor_lat_ha": 7.48,
+      "casco_buildings_sc_ha": 2.1,
+      "tier": "[LIT-SURVEY]"
+    }
+  },
+  "summary_es": "Fundo Pantanillos (ROL 443-6; 1.008,46 ha oficiales según plano CMPC Código 9998 del 11/12/2023 [LIT-SURVEY]: 820,83 ha de plantaciones —817,06 ha de Pinus radiata 2004–2019 y 3,77 ha de Eucalyptus globulus EUG-199001— más 124,78 ha de protección de cuencas Qb y 62,85 ha de otros usos) se ubica a 3,55 km al oeste de la Estación Experimental Dr. Justo Pastor León de la U. de Chile (392 ha) y a 20,20 km al NNE del sector El Fin de la Reserva Nacional Los Ruiles [CALC-DEM]. En octubre de 2026, CMPC acordó vender ~60.000 ha de plantaciones en el Maule a J.P. Morgan Natural Capital por US$365,5 millones (~US$6.092/ha implícito) con contrato de suministro para Planta Maule (450.000 t/año), mientras los precios INFOR a septiembre de 2026 marcan CLP $46.051/m³ en troza aserrable y CLP $25.571/m³ en pulpable (+12,3% vs. 2024) [LIT-PUB]. En la Zona de Crecimiento 2 (secano costero del Maule, IS 28–30 m), Hidalgo/UDEC (2025) demuestra que un manejo estructural sin poda (VPS US$704,9/ha) supera financieramente a podas intensivas mal calendarizadas (US$136,7–312,6/ha) [LIT-PUB]. Ecológicamente, las 124,78 ha de protección de cuencas Qb (composición botánica y calificación legal Ley 20.283 pendientes de terreno [HYP-FIELD]) enfrentan riesgo de invasión post-incendio de P. radiata (64.571 plántulas/ha medidas en el predio vecino de la U. de Chile [LIT-PUB]) y estrictas protecciones legales (D.S. 82/2010 actualizado en marzo 2025: fajas de 5–30 m en cauces, 60% cobertura mínima en suelos graníticos >=45% pendiente, 5 m de exclusión en cárcavas; D.S. 13/1995 Monumentos Naturales ruil/queule/pitao activando PAS 129/150; más línea base de 12 meses por colisión de Buteo ventralis VU y barotrauma de murciélagos [LIT-SEIA]). El mayor valor económico del área Qb no proviene de bonos de carbono independientes (sub-escala en 124,78 ha: US$2,5k–18,7k/año [HYP-FIELD]), sino de apalancar subsidios CONAF Ley 20.283 (CLP $43,4–102,4M) + ENCCRV/FCPF en especie y utilizarlo como activo interno de compensación ambiental SEIA/SBAP para viabilizar un parque eólico en las crestas de plantación.",
+  "summary_en": "Fundo Pantanillos (ROL 443-6; 1,008.46 ha official area in CMPC Code 9998 map dated Dec 11, 2023 [LIT-SURVEY]: 820.83 ha commercial plantations — 817.06 ha Pinus radiata planted 2004–2019 and 3.77 ha Eucalyptus globulus EUG-199001 — plus 124.78 ha Qb watershed protection and 62.85 ha other uses) sits 3.55 km west of Universidad de Chile's 392 ha Estación Experimental Dr. Justo Pastor León and 20.20 km NNE of Reserva Nacional Los Ruiles (Sector El Fin) [CALC-DEM]. In October 2026, CMPC agreed to sell ~60,000 ha of Maule radiata pine timberlands to J.P. Morgan Natural Capital for US$365.5M (~US$6,092/ha implied benchmark) with a long-term off-take contract for Planta Maule (450,000 t/yr boxboard), while Sept 2026 INFOR domestic prices stand at CLP $46,051/m³ sawlogs and CLP $25,571/m³ pulpwood (+12.3% vs. 2024) [LIT-PUB]. In Coastal Maule (MNS Growth Zone 2, Site Index 28–30 m), UDEC/MNS (2025) estate economics show unpruned structural thinning regimes (LEV US$704.9/ha) outperform mistimed intensive pruning (US$136.7–312.6/ha) [LIT-PUB]. Ecologically, the 124.78 ha Qb watershed ravines (botanical composition and formal Ley 20.283 native forest qualification pending field inventory [HYP-FIELD]) face acute post-fire P. radiata invasion risk (64,571 seedlings/ha documented next door [LIT-PUB]) and strict statutory protections (D.S. 82/2010 updated March 2025: 5–30 m stream buffers, 60% canopy floor on granitic soils >=45% slope, 5 m gully buffers; D.S. 13/1995 Monumento Natural ban for ruil/queule/pitao triggering PAS 129/150; plus mandatory 12-month wind collision baselines for Vulnerable Buteo ventralis and bats [LIT-SEIA]). Standalone carbon credits on 124.78 ha are sub-scale (~US$2.5k–18.7k/yr [HYP-FIELD]), so optimal monetization stacks CONAF Ley 20.283 subsidies (~US$46k–108k), ENCCRV/FCPF in-kind grants, and internal SEIA/SBAP biodiversity offset value to de-risk wind-farm permitting.",
+  "key_findings": [
+    {
+      "title_es": "Referencia institucional del Maule (octubre 2026): CMPC vende 60.000 ha a J.P. Morgan Natural Capital en US$365,5 millones",
+      "title_en": "October 2026 Maule institutional benchmark: CMPC sells 60,000 ha to J.P. Morgan Natural Capital for US$365.5M",
+      "body_es": "El 21 de octubre de 2026, CMPC (Forestal Mininco SpA) acordó la venta de ~60.000 ha de tierras y plantaciones de Pinus radiata en el Maule a Bosques San Pedro SpA (J.P. Morgan Natural Capital) por US$365,5 millones (~US$6.092/ha implícito tierra + vuelo), reteniendo un contrato de suministro de largo plazo para Planta Maule (450.000 t/año de cartulinas en Yerbas Buenas). Aplicado referencialmente a ROL 443-6 (1.008,46 ha totales; 820,83 ha de plantaciones), equivale a US$5,00M en superficie plantada y US$6,14M a escala predial completa antes de valor eólico [HYP-FIELD], y exige verificar si existe algún contrato de vuelo o suministro CMPC vigente bajo Código 9998.",
+      "body_en": "On October 21, 2026, CMPC (Forestal Mininco SpA) agreed to sell ~60,000 ha of Maule Pinus radiata lands and plantations to Bosques San Pedro SpA (J.P. Morgan Natural Capital) for US$365.5M (~US$6,092/ha implied blended benchmark), retaining a long-term wood supply contract for Planta Maule (450,000 t/yr boxboard mill in Yerbas Buenas). Applied illustratively to ROL 443-6 (1,008.46 ha total; 820.83 ha plantations), this implies US$5.00M on planted area and US$6.14M on total estate area prior to wind upside [HYP-FIELD], and necessitates immediate title/contract due diligence on legacy CMPC Code 9998 arrangements.",
+      "scope": "regional",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/10/21/cmpc-vende-el-5-de-sus-bosques-a-jp-morgan-natural-capital-por-us365-millones-y-le-comprara-madera.shtml",
+        "https://boxboard.cmpcbiopackaging.com/es-es/Qui%C3%A9nes-Somos"
+      ]
+    },
+    {
+      "title_es": "Precios INFOR septiembre 2026 al alza en pulpable (+12,3% vs. 2024) y ventaja logística inmediata en San Ramón y Constitución",
+      "title_en": "INFOR September 2026 pulpwood prices up 12.3% vs. 2024 alongside short-haul proximity to San Ramón and Constitución mills",
+      "body_es": "Los precios nominales INFOR a septiembre de 2026 alcanzan CLP $46.051/m³ en troza aserrable y CLP $25.571/m³ en pulpable (+12,3% desde CLP $22.768 en 2024), mientras el Anuario Forestal 2026 de INFOR proyecta una contracción de 12,8% en la oferta nacional de trozas aserrables de pino radiata (de 17,32 a 15,10 millones m³/año hacia 2030). Pantanillos se ubica a <5 km del clúster de aserraderos de San Ramón (Aserradero Catalina Km 14, Camur Km 15, plantas NIMF-15) y a ~15,3 km en línea recta de Planta Celulosa Constitución y Aserradero Viñales de Arauco.",
+      "body_en": "INFOR domestic nominal prices as of September 2026 stand at CLP $46,051/m³ for sawlogs and CLP $25,571/m³ for pulpwood (+12.3% from CLP $22,768 in 2024), while INFOR's 2026 Forestry Yearbook projects a 12.8% contraction in national radiata sawlog supply (17.32M to 15.10M m³/yr by 2030). Pantanillos sits <5 km from the San Ramón sawmill cluster (Aserradero Catalina Km 14, Camur Km 15, NIMF-15 mills) and ~15.3 km straight-line from Arauco's Planta Celulosa Constitución and Aserradero Viñales.",
+      "scope": "regional",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        "https://wef.infor.cl/index.php/sector-forestal/precios-de-productos-forestales/precios-de-trozas-pino-radiata?view=comercio_pre_trozaspino",
+        "https://www.fibraforestal.cl/disponibilidad-de-madera-en-chile-llegaria-a-43-millones-de-m3-a-partir-de-2030/",
+        "https://aserraderoscatalina.cl/"
+      ]
+    },
+    {
+      "title_es": "Silvicultura en secano costero del Maule (Zona 2 MNS): el manejo estructural sin poda supera a la poda intensiva tardía",
+      "title_en": "Coastal Maule silviculture (MNS Zone 2): unpruned structural thinning outperforms mistimed intensive pruning",
+      "body_es": "En la Zona de Crecimiento 2 del MNS (secano costero VII Región, Índice de Sitio 28–30 m, IMA 18–24 m³/ha/año), la evaluación económica de predios reales por Hidalgo/UDEC (2025) muestra que la poda intensiva arrojó un Valor Potencial del Suelo (VPS) de solo US$136,7/ha (real) a US$312,6/ha (simulado), frente a US$704,9/ha bajo un esquema estructural sin poda (con raleos oportunos). Para los rodales jóvenes de Pantanillos (2015–2019, hoy de 7–11 años), evitar podas tardías y concentrar inversión en raleos estructurales maximiza retorno y reduce combustible de escalera.",
+      "body_en": "In MNS Growth Zone 2 (Coastal Maule, Site Index 28–30 m, IMA 18–24 m³/ha/yr), real-estate economic modeling by Hidalgo/UDEC (2025) shows intensive pruning yielded a Land Expectation Value (LEV) of only US$136.7/ha (actual) to US$312.6/ha (simulated optimal), compared to US$704.9/ha under an unpruned structural thinning regime. For Pantanillos' young 2015–2019 pine stands (now aged 7–11 years), avoiding late pruning and focusing on structural thinning maximizes LEV while lowering ladder-fuel wildfire risk.",
+      "scope": "regional",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        "https://mnssimulacion.cl/pdf/tesis/2025_Hidalgo_R_Habilitacion_Profesional_UDEC.pdf"
+      ]
+    },
+    {
+      "title_es": "Evidencia empírica vecina (U. de Chile Pantanillos, 3,55 km E): rebrote vigoroso de hualo pero invasión masiva de pino post-fuego",
+      "title_en": "Adjacent U. de Chile Pantanillos field trials (3.55 km E): vigorous hualo resprouting threatened by post-fire pine invasion",
+      "body_es": "Tras el megaincendio Las Máquinas (2017), los ensayos en la Estación Experimental Dr. Justo Pastor León (392 ha, 920 mm/año) registraron 10.610 plantas/ha nativas rebrotando en el bosque de Nothofagus glauca (971 cepas/ha de hualo), pero una invasión simultánea de 64.571 plántulas/ha de Pinus radiata (hasta 242.000–500.000/ha). Jeria Galdames (2023) probó que sin remoción >=50–100% de pino invasor, el crecimiento y sobrevivencia de Quillaja saponaria caen significativamente. Fundación Reforestemos estableció 80.000 árboles nativos (44.000 quillayes + 36.000 Bosque Maulino), validando fajas cortafuego verdes con quillay.",
+      "body_en": "Following the 2017 Las Máquinas megafire, trials at the adjacent 392 ha Estación Experimental Dr. Justo Pastor León (920 mm/yr) documented 10,610 resprouting native plants/ha in Nothofagus glauca forest (971 hualo/ha), alongside an explosive invasion averaging 64,571 Pinus radiata seedlings/ha (up to 242,000–500,000/ha). Jeria Galdames (2023) demonstrated that removing >=50–100% of invasive pine seedlings is necessary for Quillaja saponaria survival and growth. Fundación Reforestemos planted 80,000 native trees (44,000 quillay + 36,000 Bosque Maulino), validating quillay green firebreaks and apiculture.",
+      "scope": "neighbor",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        "https://gayanabotanica.cl/index.php/gb/article/download/117/57/1822",
+        "https://repositorio.uchile.cl/bitstream/handle/2250/215904/2023_Luciano_Jeria_Galdames.pdf?sequence=1",
+        "https://reforestemos.org/landings/centro-experimental-justo-pastor-leon-pantanillos/"
+      ]
+    },
+    {
+      "title_es": "Líneas rojas legales en quebradas graníticas (D.S. 82/2010 actualizado marzo 2025, D.S. 13/1995 y SEIA eólico)",
+      "title_en": "Statutory exclusion red lines in granitic ravines (D.S. 82/2010 updated Mar 2025, D.S. 13/1995, and wind SEIA baselines)",
+      "body_es": "En la Región del Maule, el D.S. 82/2010 (modificado por Decreto 1, D.O. 13-MAR-2025) aplica fajas de protección de 5–30 m por ribera en cauces permanentes y no permanentes, exige 60% de cobertura mínima en suelos graníticos con pendiente >=45% (Art. 7°) y prohíbe cortar bosque nativo dentro y a 5 m de cárcavas >0,5 m de profundidad y >=10 m de largo (Art. 16°). La presencia eventual de ruil (N. alessandrii), queule (G. keule) o pitao (P. punctata) —Monumentos Naturales bajo D.S. 13/1995— activaría PAS 129 y PAS 150 (Art. 19 Ley 20.283). Además, un proyecto eólico requiere 12 meses de monitoreo de avifauna (Buteo ventralis VU, límite norte reproductivo en el Maule) y murciélagos (criterio SEA 2025).",
+      "body_en": "In the Maule Region, D.S. 82/2010 (amended via Decreto 1, Mar 13, 2025) mandates 5–30 m per-bank riparian protection on both permanent and intermittent streams, enforces a 60% minimum canopy floor on granitic soils >=45% slope (Art. 7), and bans native cutting inside and within 5 m of gullies >0.5 m deep and >=10 m long (Art. 16). Any presence of ruil (N. alessandrii), queule (G. keule), or pitao (P. punctata) — all Monumentos Naturales under D.S. 13/1995 — triggers PAS 129 and PAS 150 (Art. 19 Ley 20.283). Wind development additionally mandates a 12-month SEA 2025 baseline for Vulnerable Buteo ventralis (northernmost breeding range in Maule) and barotrauma-vulnerable bats.",
+      "scope": "site",
+      "tier": "[LIT-SEIA]",
+      "sources": [
+        "https://www.bcn.cl/leychile/navegar?idNorma=1022943",
+        "https://www.bcn.cl/leychile/Navegar?idNorma=19643",
+        "https://www.conaf.cl/tramites/sistema-de-evaluacion-de-impacto-ambiental/",
+        "https://www.sea.gob.cl/sites/default/files/imce/archivos/2025/04/30/Estudio%20Significancia%20Final.pdf"
+      ]
+    },
+    {
+      "title_es": "Financiamiento de conservación en 124,78 ha Qb: subsidios CONAF + compensación SEIA/SBAP superan ampliamente al carbono independiente",
+      "title_en": "Conservation finance on 124.78 ha Qb: CONAF grants + internal SEIA/SBAP offset value far exceed standalone carbon credits",
+      "body_es": "Sobre 124,78 ha, un proyecto independiente de carbono (Verra VCS o Impuesto Verde US$5/tCO₂e bajo D.S. 4/2023) generaría solo ~499–1.248 tCO₂e/año (US$2,5k–18,7k/año brutos [HYP-FIELD]), insuficiente para cubrir costos de auditoría MRV. En cambio, apalancar el Fondo de Conservación Ley 20.283 (hasta 5–10 UTM/ha + 1,8 UTM/ha asistencia técnica = CLP $43,4–102,4M / ~US$46k–108k sobre superficie calificada), el concurso ENCCRV/PRE (Banco Mundial FCPF, ejecución en especie en el Maule) y su uso como compensación interna SEIA / Ley 21.600 (SBAP) viabiliza la RCA eólica y captura el mayor retorno neto.",
+      "body_en": "On 124.78 ha, a standalone carbon project (Verra VCS or Chile's US$5/tCO₂e Green Tax under D.S. 4/2023) yields only ~499–1,248 tCO₂e/yr (US$2.5k–18.7k/yr gross [HYP-FIELD]), which is sub-scale for standalone MRV overhead. Conversely, stacking CONAF Ley 20.283 subsidies (5–10 UTM/ha + 1.8 UTM/ha technical assistance = CLP $43.4–102.4M / ~US$46k–108k across eligible area), CONAF ENCCRV/PRE (World Bank FCPF in-kind Maule execution), and internal SEIA / Ley 21.600 (SBAP) biodiversity offset value unlocks wind-farm permitting and delivers superior net value.",
+      "scope": "site",
+      "tier": "[LIT-SEIA]",
+      "sources": [
+        "https://www.conaf.cl/conaf-lanza-fondo-con-casi-7-mil-millones-para-impulsar-el-manejo-sustentable-del-bosque-nativo/",
+        "https://www.conaf.cl/conaf-abre-concurso-publico-para-impulsar-el-manejo-y-la-restauracion-de-bosques-nativos-yenfrentar-el-cambio-climatico/",
+        "https://www.bcn.cl/leychile/navegar?idNorma=1196414",
+        "https://sbap.gob.cl/sobre-el-sbap/ley-y-reglamentos"
+      ]
+    }
+  ],
+  "biodiversity_watchlist": [
+    {
+      "scientific_name": "Nothofagus alessandrii",
+      "common_name_es": "Ruil",
+      "taxon": "Flora",
+      "mma_rce_status": "En Peligro (EN) y Rara (D.S. 151/2007)",
+      "iucn_status": "Endangered (EN)",
+      "special_decree": "Monumento Natural (D.S. 13/1995 Min. Agricultura)",
+      "seia_pas_trigger": "PAS 129 & PAS 150 (Art. 19 Ley 20.283 interés nacional) — critical siting exclusion",
+      "site_likelihood": "Low-to-Moderate (100-450 m coastal Maule S/SW/SE slopes; 20.20 km NNE of RN Los Ruiles Sector El Fin)",
+      "tier": "[LIT-SEIA]"
+    },
+    {
+      "scientific_name": "Gomortega keule",
+      "common_name_es": "Queule",
+      "taxon": "Flora",
+      "mma_rce_status": "En Peligro (EN) (D.S. 151/2007)",
+      "iucn_status": "Endangered (EN)",
+      "special_decree": "Monumento Natural (D.S. 13/1995 Min. Agricultura)",
+      "seia_pas_trigger": "PAS 129 & PAS 150 — critical siting exclusion",
+      "site_likelihood": "Low (documented range 35°47'S-37°41'S, ~40 km south, must still verify absence in SEIA baseline)",
+      "tier": "[LIT-SEIA]"
+    },
+    {
+      "scientific_name": "Pitavia punctata",
+      "common_name_es": "Pitao / Canelillo",
+      "taxon": "Flora",
+      "mma_rce_status": "En Peligro (EN) (D.S. 151/2007)",
+      "iucn_status": "Endangered (EN)",
+      "special_decree": "Monumento Natural (D.S. 13/1995 Min. Agricultura)",
+      "seia_pas_trigger": "PAS 129 & PAS 150 — critical siting exclusion",
+      "site_likelihood": "Moderate in humid coastal quebradas (co-occurs in RN Los Ruiles)",
+      "tier": "[LIT-SEIA]"
+    },
+    {
+      "scientific_name": "Nothofagus glauca",
+      "common_name_es": "Hualo / Roble maulino",
+      "taxon": "Flora",
+      "mma_rce_status": "Casi Amenazada (NT) (7th RCE Process)",
+      "iucn_status": "Vulnerable (VU)",
+      "special_decree": "Ley 20.283 native forest protection (not Monumento Natural)",
+      "seia_pas_trigger": "PAS 148 (native forest clearing & reforestation plan)",
+      "site_likelihood": "Confirmed dominant in adjacent U. de Chile Pantanillos 74.4 ha stand (3.55 km E)",
+      "tier": "[LIT-PUB]"
+    },
+    {
+      "scientific_name": "Lapageria rosea",
+      "common_name_es": "Copihue",
+      "taxon": "Flora",
+      "mma_rce_status": "Sin clasificar en RCE",
+      "iucn_status": "Not Evaluated",
+      "special_decree": "D.S. 129/1971 (mod. D.S. 121/1985) — cutting/uprooting/trade prohibited without SAG permit",
+      "seia_pas_trigger": "Avoidance / SAG authorization",
+      "site_likelihood": "High in shaded humid quebradas",
+      "tier": "[LIT-SEIA]"
+    },
+    {
+      "scientific_name": "Buteo ventralis",
+      "common_name_es": "Aguilucho de cola rojiza",
+      "taxon": "Avifauna (Raptor)",
+      "mma_rce_status": "Vulnerable (VU D1) (15th RCE Process)",
+      "iucn_status": "Vulnerable (VU)",
+      "special_decree": "Ley de Caza 19.473",
+      "seia_pas_trigger": "High wind-turbine collision sensitivity; 12-month flight-path baseline, MGI/RSI modeling, AI-camera automated curtailment",
+      "site_likelihood": "Moderate-to-High (northernmost breeding range in coastal Maule 35°S Bosque Maulino)",
+      "tier": "[LIT-SEIA]"
+    },
+    {
+      "scientific_name": "Tadarida brasiliensis / Lasiurus varius / Lasiurus villosissimus / Myotis chiloensis",
+      "common_name_es": "Murciélago cola de ratón / Murciélago colorado / Murciélago ceniciento / Oreja de ratón",
+      "taxon": "Chiroptera",
+      "mma_rce_status": "Protected native fauna (Ley de Caza 19.473)",
+      "iucn_status": "LC / DD",
+      "special_decree": "SEA 2025 Aves y Quirópteros evaluation criteria",
+      "seia_pas_trigger": "High wind-turbine barotrauma & collision mortality; multi-height acoustic detectors + cut-in curtailment / ultrasonic deterrents",
+      "site_likelihood": "High across coastal forest-plantation mosaic",
+      "tier": "[LIT-SEIA]"
+    },
+    {
+      "scientific_name": "Leopardus guigna",
+      "common_name_es": "Güiña / Kodkod",
+      "taxon": "Mammal",
+      "mma_rce_status": "Vulnerable (VU A2c; C2a(i)) (7th RCE, Los Ríos north)",
+      "iucn_status": "Vulnerable (VU)",
+      "special_decree": "Ley de Caza 19.473; CITES App. II",
+      "seia_pas_trigger": "Maintain continuous native quebrada corridors & zero-feral-dog protocols",
+      "site_likelihood": "High (confirmed in coastal Maule Bosque Maulino & RN Los Ruiles)",
+      "tier": "[LIT-SEIA]"
+    },
+    {
+      "scientific_name": "Pudu puda",
+      "common_name_es": "Pudú",
+      "taxon": "Mammal",
+      "mma_rce_status": "Vulnerable (VU A2cde) (RCE)",
+      "iucn_status": "Near Threatened (NT)",
+      "special_decree": "Ley de Caza 19.473",
+      "seia_pas_trigger": "Protect dense humid understory refugia & enforce construction traffic speed limits",
+      "site_likelihood": "Moderate (confirmed in RN Los Ruiles; northern limit 35°10'S)",
+      "tier": "[LIT-SEIA]"
+    },
+    {
+      "scientific_name": "Lycalopex culpaeus",
+      "common_name_es": "Zorro culpeo",
+      "taxon": "Mammal",
+      "mma_rce_status": "Preocupación Menor (LC) (5th RCE, mainland)",
+      "iucn_status": "Least Concern (LC)",
+      "special_decree": "Ley de Caza 19.473; CITES App. II",
+      "seia_pas_trigger": "Standard fauna controls / PAS 146 if burrow perturbation occurs",
+      "site_likelihood": "High generalist across pine-native mosaic",
+      "tier": "[LIT-SEIA]"
+    }
+  ],
+  "forestry_market_profile": {
+    "infor_domestic_prices_clp_m3": {
+      "as_of": "September 2026",
+      "sawlog_aserrable_2024": 46364,
+      "sawlog_aserrable_2025": 46643,
+      "sawlog_aserrable_2026": 46051,
+      "pulpwood_pulpable_2024": 22768,
+      "pulpwood_pulpable_2025": 24461,
+      "pulpwood_pulpable_2026": 25571,
+      "pulpwood_change_2024_2026_pct": 12.3,
+      "seedlings_containerized_clp_per_1000_jun2024": 124000,
+      "tier": "[LIT-PUB]"
+    },
+    "udec_delivered_prices_and_costs_usd_2025": {
+      "pruned_2_65m_sed_28cm_usd_m3": 67.4,
+      "sawlog_4_1m_usd_m3": 49.6,
+      "sawlog_3_3m_usd_m3": 41.6,
+      "pulpwood_usd_m3": 22.8,
+      "establishment_usd_ha": 900.0,
+      "pre_commercial_thin_usd_ha": 98.7,
+      "prunings_1_to_4_usd_ha": [155.0, 130.1, 123.1, 105.2],
+      "commercial_thin_usd_m3": 6.7,
+      "clearfell_harvest_usd_m3": 14.4,
+      "loading_and_transport_usd_m3": 13.5,
+      "mns_zone2_lev_vps_usd_ha": {
+        "actual_pruned": 136.7,
+        "simulated_optimal_pruned": 312.6,
+        "structural_unpruned": 704.9
+      },
+      "tier": "[LIT-PUB]"
+    },
+    "national_sawlog_supply_outlook": {
+      "source": "INFOR Anuario Forestal 2026 (Nov 2026)",
+      "sawlog_2024_2026_mm_m3_yr": 17.32,
+      "sawlog_2030_mm_m3_yr": 15.1,
+      "contraction_pct": -12.8,
+      "tier": "[LIT-PUB]"
+    },
+    "cmpc_jpmorgan_maule_transaction_oct2026": {
+      "date": "2026-10-21",
+      "seller": "Empresas CMPC / Forestal Mininco SpA",
+      "buyer": "Bosques San Pedro SpA (J.P. Morgan Natural Capital)",
+      "area_ha": 60000,
+      "price_usd_m": 365.5,
+      "implied_usd_per_ha": 6092,
+      "supply_agreement": "Long-term wood supply contract retained for CMPC Planta Maule (450,000 t/yr boxboard, Yerbas Buenas)",
+      "pantanillos_implied_valuations_usd_m": {
+        "pinus_radiata_817_06_ha": 4.98,
+        "all_plantations_820_83_ha": 5.0,
+        "total_official_estate_1008_46_ha": 6.14
+      },
+      "tier": "[LIT-PUB]"
+    },
+    "local_buyers_and_logistics": [
+      {
+        "buyer": "San Ramón Sawmill Cluster (Aserradero Catalina SpA Km 14, Camur Km 15, SAG NIMF-15 mills Km 13-15)",
+        "distance_km": 3.5,
+        "product": "Pinus radiata sawlogs (structural, kiln-dried, impregnated)",
+        "tier": "[LIT-PUB]"
+      },
+      {
+        "buyer": "Arauco — Planta Celulosa Constitución & Aserradero Viñales",
+        "distance_km": 15.25,
+        "product": "Pinus radiata pulpwood (unbleached kraft) & sawlogs",
+        "tier": "[CALC-DEM]"
+      },
+      {
+        "buyer": "CMPC Biopackaging — Planta Maule (Yerbas Buenas)",
+        "distance_km": 70.0,
+        "product": "450,000 t/yr boxboard (FSC-C002669 & PEFC certified)",
+        "tier": "[LIT-PUB]"
+      }
+    ],
+    "estate_yield_and_stumpage_scenarios_817ha": {
+      "coastal_maule_site_index_m": "28-30",
+      "ima_m3_ha_yr": "18-24",
+      "annual_estate_increment_m3_yr": "14,707-19,609 (central 17,158 at IMA 21)",
+      "full_rotation_stumpage_structural_usd_m": "5.15-6.62",
+      "full_rotation_stumpage_pruned_usd_m": "6.99-8.82",
+      "tier": "[HYP-FIELD]"
+    },
+    "certification_rules": {
+      "fsc_conversion_cutoff": "November 1994",
+      "certfor_pefc_conversion_cutoff": "December 31, 2010",
+      "cmpc_aavc_ha": 28010,
+      "arauco_aavc_ha": 135000,
+      "tier": "[LIT-PUB]"
+    }
+  },
+  "neighboring_landmarks_and_distances": [
+    {
+      "name": "Estación Experimental Dr. Justo Pastor León (U. de Chile FCFCN)",
+      "area_ha": 392.0,
+      "coords_wgs84": { "lat": -35.445688, "lon": -72.294167 },
+      "distance_from_hq_km": 3.55,
+      "tier": "[CALC-DEM]"
+    },
+    {
+      "name": "Reserva Nacional Los Ruiles — Sector El Fin (Empedrado)",
+      "area_ha": 16.4,
+      "coords_wgs84": { "lat": -35.625, "lon": -72.35 },
+      "distance_from_hq_km": 20.2,
+      "tier": "[CALC-DEM]"
+    },
+    {
+      "name": "Reserva Nacional Los Ruiles — Sector Los Ruiles (Chanco)",
+      "area_ha": 72.66,
+      "coords_wgs84": { "lat": -35.833056, "lon": -72.500833 },
+      "distance_from_hq_km": 45.85,
+      "tier": "[CALC-DEM]"
+    }
+  ],
+  "conservation_and_carbon_finance_124_78ha": {
+    "ley_20283_fondo_conservacion": {
+      "2026_national_pool_clp": 6975575000,
+      "2026_implied_utm_clp": 69542,
+      "preservation_ntfp_cap_utm_ha": 5.0,
+      "recovery_mgmt_cap_utm_ha": 10.0,
+      "tech_assist_cap_utm_ha": 1.8,
+      "pantanillos_ceiling_clp_m": "43.39-102.39",
+      "pantanillos_ceiling_usd_k": "45.7-107.8",
+      "tier": "[LIT-SEIA]"
+    },
+    "enccrv_pre_fcpf_world_bank": {
+      "maule_eligible": true,
+      "latest_call": "November 2026",
+      "delivery_mode": "In-kind operator execution (restoration, firebreaks, preventive silviculture, fencing)",
+      "tier": "[LIT-SEIA]"
+    },
+    "impuesto_verde_and_vcm": {
+      "green_tax_rate_usd_tco2e": 5.0,
+      "legal_basis": "Ley 20.780 Art. 8 / Ley 21.210 / D.S. 4/2023 MMA",
+      "est_sequestration_tco2e_yr": "499-1,248 (at 4-10 tCO2e/ha/yr on 124.78 ha)",
+      "gross_revenue_green_tax_usd_yr": "2,496-6,239",
+      "gross_revenue_vcm_15usd_yr": "7,487-18,717",
+      "feasibility": "Low standalone due to MRV overhead; viable only if aggregated regionally",
+      "tier": "[HYP-FIELD]"
+    },
+    "sbap_ley_21600_and_seia_offsets": {
+      "instruments": "Ley 21.600 Art. 52 Contratos de Retribución por Servicios Ecosistémicos (CRSE), Compensaciones de Biodiversidad, and Ley 20.930 Derecho Real de Conservación (DRC)",
+      "strategic_verdict": "Highest-value monetization is using the 124.78 ha Qb ravines as internal SEIA biodiversity offset/conservation asset unlocking on-site wind-farm RCA (avoiding US$500k-2M+ in off-site offset costs/delays), co-funded via Ley 20.283 + ENCCRV.",
+      "tier": "[LIT-SEIA]"
+    }
+  },
+  "glossary_additions": [
+    {
+      "term": "VPS / LEV (Valor Potencial del Suelo / Land Expectation Value)",
+      "definition_es": "Valor actual neto de una serie infinita de rotaciones forestales sobre suelo desnudo (fórmula de Faustmann); en la Zona de Crecimiento 2 del Maule costero, el manejo estructural sin poda supera US$704,9/ha frente a US$136,7–312,6/ha en esquemas podados.",
+      "definition_en": "Net present value of an infinite series of forest rotations on bare land (Faustmann formula); in Maule Coastal Growth Zone 2, unpruned structural regimes reach US$704.9/ha vs. US$136.7–312.6/ha under pruned regimes."
+    },
+    {
+      "term": "D.S. 82/2010 (Reglamento de Suelos, Aguas y Humedales, act. 13-MAR-2025)",
+      "definition_es": "Reglamento de la Ley 20.283 que fija fajas de exclusión (5–10 m) y manejo limitado (10–20 m) en cauces permanentes y no permanentes del Maule, 60% de cobertura mínima en suelos graníticos >=45% de pendiente y prohibición de corta a 5 m de cárcavas (>0,5 m profundidad, >=10 m largo).",
+      "definition_en": "Regulation under Ley 20.283 establishing 5–10 m exclusion and 10–20 m limited-management buffers on permanent and intermittent Maule streams, a 60% minimum canopy floor on granitic soils >=45% slope, and a 5 m no-cut buffer around gullies (>0.5 m deep, >=10 m long)."
+    },
+    {
+      "term": "PAS 129 / PAS 148 / PAS 149 / PAS 150 (D.S. 40/2012 RSEIA)",
+      "definition_es": "Permisos Ambientales Sectoriales evaluados por CONAF en el SEIA: corta de Monumentos Naturales como ruil/queule/pitao (PAS 129), corta de bosque nativo para obras (PAS 148), corta de plantaciones en terrenos APF (PAS 149) e intervención excepcional en hábitat de flora amenazada bajo Art. 19 Ley 20.283 (PAS 150).",
+      "definition_en": "CONAF Sectoral Environmental Permits in the SEIA: cutting Monumento Natural trees such as ruil/queule/pitao (PAS 129), native forest clearing for works (PAS 148), plantation clearing on APF land (PAS 149), and exceptional intervention in threatened flora habitat under Art. 19 Ley 20.283 (PAS 150)."
+    },
+    {
+      "term": "AAVC / HCV (Áreas de Alto Valor de Conservación)",
+      "definition_es": "Superficies con atributos biológicos, ecológicos o culturales críticos bajo los estándares FSC y CERTFOR/PEFC; su protección y la no conversión de bosque nativo (corte 1994 FSC / 2010 PEFC) condicionan el acceso a compradores industriales certificados.",
+      "definition_en": "High Conservation Value Areas under FSC and CERTFOR/PEFC standards; their protection and zero post-cutoff native forest conversion (1994 FSC / 2010 PEFC) govern access to certified tier-1 industrial buyers."
+    },
+    {
+      "term": "ENCCRV / PRE (FCPF Banco Mundial)",
+      "definition_es": "Estrategia Nacional de Cambio Climático y Recursos Vegetacionales y Programa de Reducción de Emisiones de CONAF; financia mediante concursos públicos en especie (sin transferencia de efectivo) restauración nativa y silvicultura preventiva de incendios entre Maule y Los Lagos.",
+      "definition_en": "CONAF's National Climate Change and Vegetation Resources Strategy & Emission Reductions Program (World Bank FCPF); funds in-kind native restoration and preventive wildfire silviculture across Maule–Los Lagos."
+    },
+    {
+      "term": "CRSE y DRC (Ley 21.600 SBAP / Ley 20.930)",
+      "definition_es": "Contratos de Retribución por Servicios Ecosistémicos (Art. 52 Ley SBAP) y Derecho Real de Conservación (Ley 20.930), instrumentos jurídicos que permiten formalizar y monetizar áreas de conservación privada o compensaciones de biodiversidad SEIA.",
+      "definition_en": "Ecosystem Service Retribution Contracts (Art. 52 SBAP Law) and Conservation Real Right (Ley 20.930), legal instruments enabling formal private conservation or SEIA biodiversity offset structures."
+    }
+  ],
+  "open_field_checks": [
+    {
+      "priority": 1,
+      "check": "CBR Constitución & CMPC Código 9998 Contract Audit",
+      "detail": "Reconcile exact legal title boundaries of ROL 443-6 (1,008.46 ha CMPC 2023 survey vs. 1,108.9 ha visual envelope) and verify whether any active CMPC lease, contrato de vuelo, or wood-supply agreement survives CMPC's Oct 2026 Maule sale to J.P. Morgan Natural Capital.",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "priority": 2,
+      "check": "Stratified Pre-Harvest Forest Inventory (820.83 ha Plantations)",
+      "detail": "Measure actual Site Index, standing volume (m³/ha), SED >=28 cm pruned yield, and thinning/pruning history across all 19 Pinus radiata stands (817.06 ha, 2004–2019) plus overmature E. globulus stand EUG-199001 (3.77 ha, 1990).",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "priority": 3,
+      "check": "Botanical Census, Ley 20.283 Qualification & Monumento Natural Sweep (124.78 ha Qb + 7.54 ha Mf)",
+      "detail": "Determine the exact fraction of Qb qualifying legally as Ley 20.283 native forest vs. pine-invaded scrub, GPS-map any N. alessandrii, G. keule, P. punctata, or L. rosea individuals, and delineate D.S. 82/2010 5–30 m stream and 5 m cárcava exclusion buffers.",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "priority": 4,
+      "check": "Four-Season Wind Avifauna & Bat Baseline (SEA 2025 Standard)",
+      "detail": "Deploy 12-month diurnal/nocturnal flight-path monitoring for Buteo ventralis (VU) and multi-height ultrasonic bat detectors (Tadarida brasiliensis, Lasiurus spp.) concurrently with met-mast wind campaigns.",
+      "tier": "[HYP-FIELD]"
+    },
+    {
+      "priority": 5,
+      "check": "CONAF Maule & U. de Chile Pantanillos Co-Management Outreach",
+      "detail": "Prepare Ley 20.283 Fondo de Conservación (March–July call) and ENCCRV/PRE restoration applications to co-fund invasive P. radiata seedling removal in Qb ravines and green Quillaja saponaria firebreaks along Ruta L-30-M.",
+      "tier": "[HYP-FIELD]"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Respuesta temprana de la regeneración de plantas leñosas después del incendio forestal denominado Las Máquinas en la Región del Maule, Chile",
+      "author_or_org": "Promis, A., Olivares, S., Acuña, S. & Cruz, G. (Gayana Botánica 76(2): 257-262)",
+      "year": 2019,
+      "url": "https://gayanabotanica.cl/index.php/gb/article/download/117/57/1822"
+    },
+    {
+      "title": "Interacción ecológica entre Pinus radiata (D. Don) y Quillaja saponaria Mol. en contexto de rehabilitación post-incendio en la Cordillera de la Costa, Región del Maule",
+      "author_or_org": "Jeria Galdames, L. H. / Universidad de Chile FCFCN",
+      "year": 2023,
+      "url": "https://repositorio.uchile.cl/bitstream/handle/2250/215904/2023_Luciano_Jeria_Galdames.pdf?sequence=1"
+    },
+    {
+      "title": "El complejo trabajo de reforestación de la Estación Experimental Pantanillos tras los megaincendios",
+      "author_or_org": "Universidad de Chile FCFCN (Promis, Garfias, Castillo)",
+      "year": 2023,
+      "url": "https://forestal.uchile.cl/noticias/210767/el-complejo-trabajo-de-reforestacion-en-pantanillos"
+    },
+    {
+      "title": "Centro Experimental Dr. Justo Pastor León — Pantanillos",
+      "author_or_org": "Fundación Reforestemos",
+      "year": 2024,
+      "url": "https://reforestemos.org/landings/centro-experimental-justo-pastor-leon-pantanillos/"
+    },
+    {
+      "title": "Evaluación de los retornos económicos de la poda en plantaciones de Pinus radiata D. Don en un gradiente de productividades y en distintas intensidades de manejo en la Zona Centro-Sur de Chile",
+      "author_or_org": "Hidalgo Ramírez, R. A. / Universidad de Concepción & MNS Simulación",
+      "year": 2025,
+      "url": "https://mnssimulacion.cl/pdf/tesis/2025_Hidalgo_R_Habilitacion_Profesional_UDEC.pdf"
+    },
+    {
+      "title": "Precios de trozas pino radiata — Mercado interno (2000-2026)",
+      "author_or_org": "INFOR — Estadísticas Forestales",
+      "year": 2026,
+      "url": "https://wef.infor.cl/index.php/sector-forestal/precios-de-productos-forestales/precios-de-trozas-pino-radiata?view=comercio_pre_trozaspino"
+    },
+    {
+      "title": "Disponibilidad de madera en Chile llegaría a 43 millones de m3 a partir de 2030 (Anuario Forestal 2026 INFOR)",
+      "author_or_org": "Fibra Forestal / INFOR",
+      "year": 2026,
+      "url": "https://www.fibraforestal.cl/disponibilidad-de-madera-en-chile-llegaria-a-43-millones-de-m3-a-partir-de-2030/"
+    },
+    {
+      "title": "CMPC vende el 5% de sus bosques (60.000 ha en el Maule) a JP Morgan Natural Capital por US$365,5 millones y le comprará madera",
+      "author_or_org": "BioBioChile / CMF Hecho Esencial",
+      "year": 2026,
+      "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/10/21/cmpc-vende-el-5-de-sus-bosques-a-jp-morgan-natural-capital-por-us365-millones-y-le-comprara-madera.shtml"
+    },
+    {
+      "title": "Planta Maule — CMPC Biopackaging Boxboard",
+      "author_or_org": "CMPC Biopackaging",
+      "year": 2025,
+      "url": "https://boxboard.cmpcbiopackaging.com/es-es/Qui%C3%A9nes-Somos"
+    },
+    {
+      "title": "Resumen Plan de Ordenación Manejo Forestal FSC / CERTFOR-PEFC (Forestal Mininco SpA)",
+      "author_or_org": "CMPC",
+      "year": 2026,
+      "url": "https://www.cmpc.com/assets/uploads/2026/08/RESUMEN_PDO_FORMIN_2025.pdf"
+    },
+    {
+      "title": "Aserradero Catalina SpA (Km 14, San Ramón, Constitución)",
+      "author_or_org": "Aserradero Catalina SpA",
+      "year": 2025,
+      "url": "https://aserraderoscatalina.cl/"
+    },
+    {
+      "title": "Decreto Supremo 13 (03-ABR-1995) — Declara Monumento Natural Queule, Pitao, Belloto del Sur, Belloto del Norte y Ruil",
+      "author_or_org": "Ministerio de Agricultura / BCN Ley Chile",
+      "year": 1995,
+      "url": "https://www.bcn.cl/leychile/Navegar?idNorma=19643"
+    },
+    {
+      "title": "Decreto Supremo 82 (11-FEB-2011; actualizado 13-MAR-2025) — Reglamento de Suelos, Aguas y Humedales de la Ley 20.283",
+      "author_or_org": "Ministerio de Agricultura / BCN Ley Chile",
+      "year": 2025,
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1022943"
+    },
+    {
+      "title": "Ley 20.283 sobre Recuperación del Bosque Nativo y Fomento Forestal",
+      "author_or_org": "BCN Ley Chile",
+      "year": 2025,
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=274894"
+    },
+    {
+      "title": "Decreto Supremo 40 (RSEIA) & CONAF Permisos Ambientales Sectoriales (PAS 129, 148, 149, 150, 152)",
+      "author_or_org": "MMA / CONAF / BCN Ley Chile",
+      "year": 2026,
+      "url": "https://www.conaf.cl/tramites/sistema-de-evaluacion-de-impacto-ambiental/"
+    },
+    {
+      "title": "Decreto 102 (31-AGO-2018) — Amplíase la Reserva Nacional Los Ruiles & Ficha CONAF",
+      "author_or_org": "M. Bienes Nacionales / CONAF / BCN Ley Chile",
+      "year": 2018,
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1122498"
+    },
+    {
+      "title": "Fichas Oficiales RCE (Nothofagus alessandrii, Gomortega keule, Nothofagus glauca, Pudu puda, Leopardus guigna, Buteo ventralis, Lycalopex culpaeus)",
+      "author_or_org": "Ministerio del Medio Ambiente (MMA)",
+      "year": 2023,
+      "url": "https://clasificacionespecies.mma.gob.cl/"
+    },
+    {
+      "title": "Guía para la Evaluación del Impacto Ambiental de Proyectos Eólicos en Aves Silvestres y Murciélagos (SAG) & Estudio Significancia SEA (abril 2025)",
+      "author_or_org": "SAG / SEA Chile",
+      "year": 2025,
+      "url": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2025/04/30/Estudio%20Significancia%20Final.pdf"
+    },
+    {
+      "title": "CONAF Fondo de Conservación del Bosque Nativo 2026 & Concurso Público ENCCRV/PRE (Noviembre 2026)",
+      "author_or_org": "CONAF",
+      "year": 2026,
+      "url": "https://www.conaf.cl/conaf-abre-concurso-publico-para-impulsar-el-manejo-y-la-restauracion-de-bosques-nativos-yenfrentar-el-cambio-climatico/"
+    },
+    {
+      "title": "Decreto Supremo 4 (29-SEP-2023) — Reglamento de Proyectos de Reducción de Emisiones (Impuesto Verde) & Hoja de Ruta Mercados de Carbono (Dic 2025)",
+      "author_or_org": "MMA / BCN Ley Chile",
+      "year": 2025,
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1196414"
+    },
+    {
+      "title": "Ley 21.600 (SBAP) y Reglamentos (Art. 52 Contratos de Retribución por Servicios Ecosistémicos y Compensaciones)",
+      "author_or_org": "Servicio de Biodiversidad y Áreas Protegidas (SBAP)",
+      "year": 2026,
+      "url": "https://sbap.gob.cl/sobre-el-sbap/ley-y-reglamentos"
+    },
+    {
+      "title": "Cultivo de Trufa Negra (Tuber melanosporum) en Chile — Resultados y Lecciones Aprendidas",
+      "author_or_org": "FIA / Universidad del Maule / CIREN",
+      "year": 2010,
+      "url": "https://bibliotecadigital.ciren.cl/bitstreams/ca456980-6209-4925-8a96-eeadc575b00f/download"
+    },
+    {
+      "title": "Estatus reproductivo del Aguilucho de cola rojiza (Buteo ventralis) en el norte de su distribución en Chile",
+      "author_or_org": "Figueroa, R. A. et al. / Fundación Ñankulafkén",
+      "year": 2016,
+      "url": "https://xn--ankulafken-s9a.cl/publicacion/estatus-reproductivo-del-aguilucho-de-cola-rojiza-buteo-ventralis-en-el-norte-de-su-distribucion-en-chile/"
+    }
+  ]
+}

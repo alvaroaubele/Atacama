@@ -1,0 +1,731 @@
+{
+  "domain": "geography_geomorphology_soils_hydrology_wildfire",
+  "property": {
+    "name": "Fundo Pantanillos",
+    "rol_sii": "443-6",
+    "area_ha": 1008.46,
+    "commune": "Constitución",
+    "province": "Talca",
+    "region": "Región del Maule",
+    "country": "Chile",
+    "bbox": {
+      "lat_min": -35.4741,
+      "lat_max": -35.4343,
+      "lon_min": -72.3435,
+      "lon_max": -72.3022
+    },
+    "elevation_m_asl": "271-587",
+    "casco_coords": [-35.443841, -72.333293],
+    "peak_coords": [-35.465176, -72.306933],
+    "peak_elevation_m": 584.7,
+    "contiguous_scientific_neighbor": {
+      "name": "Estación Experimental Dr. Justo Pastor León (Predio Pantanillos)",
+      "institution": "Universidad de Chile, Facultad de Ciencias Forestales y de la Conservación de la Naturaleza",
+      "coords": [-35.445688, -72.294167],
+      "area_ha_reported": "380-392"
+    }
+  },
+  "summary_es": "Fundo Pantanillos (ROL SII 443-6, 1.008,46 ha, 271–587 m s.n.m.) se emplaza en la Cordillera de la Costa del Maule (35,45°S), sobre el contacto tectonoestratigráfico entre los esquistos y filonitas de la Serie Oriental paleozoica (unidad Pz4b) y los granitoides calcoalcalinos del Batolito Costero del Sur (320–300 Ma, unidad CPg), cuya meteorización in situ genera saprolitos graníticos (maicillo) con planos de diaclasas heredadas arcillizados altamente sensibles a la saturación hídrica [LIT-PUB][LIT-SURVEY]. En el vecino contiguo Predio Pantanillos (Universidad de Chile, Ortofoto CIREN 2407), los suelos corresponden a la Asociación Treguaco (Inceptisol metamórfico franco arcillo limoso, pH 5,8, fases TG-2 Clase VIe1 y TG-4 Clase VIIe1) y a la Serie/Asociación Alto Colorado (ALT-7, franco arcillo arenosa) en el sector sur, dentro de una comuna donde el 87,23% de la superficie posee capacidad de uso no arable (Clases VI–VIII) [LIT-PUB][LIT-SURVEY]. Ensayos de terreno en Predio Pantanillos demostraron pérdidas netas de 46,8 ton/ha en cuatro meses invernales (912,5 mm) bajo quema de residuos post-cosecha frente a retención neta (-9,1 ton/ha) con residuos esparcidos sin quemar [LIT-PUB]. Hidrológicamente, el predio aporta a la cuenca puramente pluvial del río Purapel (SHAC Purapel, 795,5 km², actualmente abierto ante la DGA sobre basamento cristalino de permeabilidad muy baja a ausente), donde la expansión de Pinus radiata redujo en ~42% la escorrentía estival (Little et al., 2009), aunque estabilizó el aporte invernal de sedimentos incluso tras el megaincendio Las Máquinas de enero de 2017 (78% de la cuenca quemada) debido a regeneración masiva de plántulas de pino (hasta 500.000 ind/ha en Pantanillos) [LIT-PUB][LIT-SURVEY]. Bajo clima mediterráneo costero Csb/Csb2Shs (920 mm/año históricos; 67–86% HR modulada por vaguada costera), la megasequía 2010–2022 (-20 a -40% lluvia), las hipersequías 2019/2021 y los vientos foehn Puelche (37–41 km/h, >32–40 °C, HR 21–33%, FWI 52,4 en 2017) configuran un riesgo estructural severo de incendios y erosión en cárcavas que exige manejo sin quemas, obras de infiltración en curvas de nivel y verificación geotécnica en terreno [LIT-PUB][HYP-FIELD].",
+  "summary_en": "Fundo Pantanillos (ROL SII 443-6, 1,008.46 ha, 271–587 m ASL) sits in the Maule Coastal Cordillera (35.45°S) across the Paleozoic contact between Eastern Series low-P/T metapelites and phyllonites (unit Pz4b) and Pennsylvanian calc-alkaline granitoids of the Southern Coastal Batholith (320–300 Ma, unit CPg), where in situ weathering generates granitic saprolite (maicillo) preserving clay-coated relict joints highly susceptible to shear-strength loss upon saturation [LIT-PUB][LIT-SURVEY]. On the contiguous eastern neighbor Predio Pantanillos (Universidad de Chile, CIREN Ortofoto 2407), official mapping identifies Asociación Treguaco (metamorphic silty clay loam Inceptisol, pH 5.8, phases TG-2 Class VIe1 and TG-4 Class VIIe1) and Asociación Alto Colorado (ALT-7, sandy clay loam) in the south, within a municipality where 87.23% of land is non-arable Class VI–VIII [LIT-PUB][LIT-SURVEY]. Direct field experiments at Predio Pantanillos measured 46.8 ton/ha net winter soil loss (912.5 mm rainfall) under post-harvest slash burning versus net deposition (-9.1 ton/ha) under unburned scattered slash [LIT-PUB]. Hydrologically, the estate drains into the purely pluvial Río Purapel basin (SHAC Purapel, 795.5 km², currently open under DGA over low-to-absent permeability crystalline basement), where Pinus radiata expansion reduced summer runoff by ~42% (Little et al., 2009) while stabilizing winter sediment loads even after the January 2017 Las Máquinas megafire (78% of watershed burned) due to hyper-dense post-fire pine seedling armoring (up to 500,000 seedlings/ha at Pantanillos) [LIT-PUB][LIT-SURVEY]. Under coastal Mediterranean Csb/Csb2Shs climate (920 mm/yr historical; 67–86% RH buffered by coastal lows/fog), the 2010–2022 megadrought (-20% to -40% rainfall), 2019/2021 hyperdroughts, and easterly Puelche foehn winds (37–41 km/h, >32–40 °C, 21–33% RH, FWI 52.4 in 2017) create acute wildfire and gully-erosion hazards requiring no-burn forestry, contour infiltration works, and on-site geotechnical verification [LIT-PUB][HYP-FIELD].",
+  "soil_and_geology_profile": {
+    "tectonostratigraphic_setting": {
+      "belt": "Cordillera de la Costa del Maule (35.4°S Gondwanan Orogen transect, Constitución–Toconey)",
+      "primary_units": [
+        {
+          "code": "Pz4b (SERNAGEOMIN 2003)",
+          "name": "Serie Oriental — Eastern Pelitic Series (EPS) & Eastern Sandy Series (ESS)",
+          "lithology": "Early Carboniferous low-P/T greenschist-facies metapelites, phyllonites, mica-schists (EPS) and metasandstones, slates, metagreywackes (ESS) separated by the D3 Los Tablones Back-thrust; overprinted up to 15 km west of the batholith by andalusite–cordierite–sillimanite contact hornfels (<3 kbar, <500–650 °C, 301–296 Ma Ar-Ar muscovite).",
+          "tier": "[LIT-PUB][LIT-SURVEY]"
+        },
+        {
+          "code": "CPg (SERNAGEOMIN 2003)",
+          "name": "Batolito Costero del Sur (Santo Domingo Complex)",
+          "lithology": "Calc-alkaline hornblende-biotite tonalites, granodiorites, and subordinate granites (~20 km wide along Maule River); SHRIMP U-Pb zircon emplacement age 320–300 Ma (Pennsylvanian, Deckart et al. 2014; 305 ± 1 Ma Pb-Pb, Willner et al. 2005); εHf(i) +1.67 to -5.64, δ18O 6.4–8.6‰.",
+          "tier": "[LIT-PUB][LIT-SURVEY]"
+        },
+        {
+          "code": "Pz4a + Triassic Constitución Granite (coastal west)",
+          "name": "Serie Occidental & Granito de Constitución",
+          "lithology": "HP-LT (10–13 kbar, 540–580 °C, ca. 335–330 Ma) albite-garnet schists, metabasites, metacherts, serpentinites separated from Eastern Series by NNE-SSW Piedra del Lobo Fault (dip 75°W), intruded at coast by Late Triassic (ca. 224 Ma) post-orogenic biotite granite.",
+          "tier": "[LIT-PUB][LIT-SURVEY]"
+        }
+      ],
+      "geomorphology": "Dissected Cordillera de la Costa uplands (<700–893 m ASL) with flat summit benches and steep quebrada slopes (0–50% in Pantanillos); mature monadnock watershed morphology (Purapel Hypsometric Integral HI < 0.3).",
+      "regolith_maicillo_geotechnics": "In situ weathered granitic saprolite (maicillo / Completely Decomposed Granite) displays heterogeneous permeability and inherits parent-rock joints lined with clayey slickensides (planos espejo) whose shear strength drops sharply upon water saturation; cut slopes >60° cannot be stabilized by vegetation alone (MINVU 2025; UCSC). Exact depth to fresh bedrock and shear parameters on ROL SII 443-6 require NCh 1508 boreholes [HYP-FIELD].",
+      "seismicity_and_hazards": "Nazca–South American subduction megathrust zone; 27 Feb 2010 Mw 8.8 Maule earthquake caused coseismic mass wasting, rockfalls, and liquefaction in Constitución (SERNAGEOMIN 2010 INF-MAULE-07). Estate (271–587 m ASL, ~20 km inland) is immune to tsunami inundation (max 4 km up Maule estuary). Winter 2023 SENAPRED catalogued 32 critical flood/landslide/debris-flow points across Constitución."
+    },
+    "official_ciren_soil_series": [
+      {
+        "name": "Asociación Treguaco (phases TG-2, TG-4)",
+        "scope": "neighbor_predio_pantanillos_ciren_ortofoto_2407",
+        "usda_order": "Inceptisol (formed in situ)",
+        "parent_material": "Weathered metamorphic mica schists and gneiss in upper Cordillera de la Costa in contact with granitic formation",
+        "depth_cm": ">100 cm (series); moderately deep (TG-2, TG-4 phases)",
+        "texture": "Surface silty clay loam (franco arcillo limosa) to clay loam; subsoil silt loam to silty clay loam; friable and porous",
+        "ph": "5.8 (0–28 cm)",
+        "drainage": "Well drained (Class 5)",
+        "slope_and_erosion": "TG-2: 15–20% strongly rolling, slight sheet erosion; TG-4: 30–50% hilly/quebrada drops, moderate erosion",
+        "capability_class": "TG-2: VIe1 (Irrigation Cat. 6, Fruit E); TG-4: VIIe1",
+        "tier": "[LIT-PUB][LIT-SURVEY]"
+      },
+      {
+        "name": "Asociación / Serie Alto Colorado (phase ALT-7)",
+        "scope": "neighbor_predio_pantanillos_south_ciren_ortofoto_2407",
+        "usda_order": "Coastal upland residual soil (granitic/transitional)",
+        "parent_material": "Weathered granitic/coastal basement material",
+        "depth_cm": "Moderately deep (confirm via field calicatas on ROL 443-6)",
+        "texture": "Surface sandy clay loam (franco arcillo arenosa)",
+        "ph": "Acidic coastal upland regime (exact lab value requires CIREN sheet or field assay [HYP-FIELD])",
+        "drainage": "Well drained",
+        "slope_and_erosion": "Upland slopes in southern Predio Pantanillos",
+        "capability_class": "Forestry/conservation upland (expected VI–VII [HYP-FIELD])",
+        "tier": "[LIT-PUB]"
+      },
+      {
+        "name": "Asociación Constitución",
+        "scope": "regional_comuna_constitucion",
+        "usda_order": "Metamorphic coastal upland soils",
+        "parent_material": "Weathered metamorphic rocks (INIA; SitRural 2024)",
+        "depth_cm": "Variable shallow to moderately deep on hills",
+        "texture": "Loam to clay loam surface over reddish clayey subsoil",
+        "ph": "Acidic (regional coastal range ~5.1–5.8)",
+        "drainage": "Well drained",
+        "slope_and_erosion": "Rolling hills and steep slopes; high gully susceptibility if bare",
+        "capability_class": "Predominantly VI–VII (Constitución municipality: 64.56% Class VII, 16.11% Class VI, 6.56% Class VIII = 87.23% non-arable; CIREN 2014)",
+        "tier": "[LIT-SURVEY]"
+      },
+      {
+        "name": "Serie Cauquenes",
+        "scope": "regional_cordillera_costa_maule",
+        "usda_order": "Alfisol (Rhodoxeralfs / Haploxeralfs)",
+        "parent_material": "Deeply weathered Paleozoic granitoids (mid-slope position)",
+        "depth_cm": "Moderately deep to deep over saprolite",
+        "texture": "Sandy clay loam to clay loam over reddish clay B horizon",
+        "ph": "Moderately to strongly acidic",
+        "drainage": "Well drained",
+        "slope_and_erosion": "Classic severe gully (cárcava) erosion locus in Secano Interior",
+        "capability_class": "VI–VII on slopes",
+        "tier": "[LIT-SURVEY][LIT-PUB]"
+      },
+      {
+        "name": "Serie Pocillas",
+        "scope": "regional_cordillera_costa_maule",
+        "usda_order": "Coastal metamorphic piedmont soils",
+        "parent_material": "Strongly weathered metamorphic/porphyritic rocks with high-silica decomposed rock at depth",
+        "depth_cm": "Shallow to moderately deep",
+        "texture": "Loam to clay loam",
+        "ph": "Moderately acidic",
+        "drainage": "Moderate to well drained",
+        "slope_and_erosion": "Rolling hills and piedmonts; prone to sheet and gully erosion",
+        "capability_class": "VI–VII",
+        "tier": "[LIT-SURVEY]"
+      },
+      {
+        "name": "Serie Maule",
+        "scope": "regional_maule_cauquenes_remnant_terraces",
+        "usda_order": "Alfisol (Fine-loamy, mixed, thermic Ultic Haploxeralfs)",
+        "parent_material": "Predominantly granitic sedimentary/residual materials on remnant terraces",
+        "depth_cm": "50–75 cm on slopes; >100 cm in valleys",
+        "texture": "Sandy clay loam surface to clay at depth",
+        "ph": "Moderately acidic",
+        "drainage": "Well drained",
+        "slope_and_erosion": "Remnant terraces and gentle-to-moderate slopes",
+        "capability_class": "III–VI depending on slope phase",
+        "tier": "[LIT-SURVEY][LIT-PUB]"
+      }
+    ],
+    "municipal_capability_summary": {
+      "constitucion_ciren_2014": {
+        "total_mapped_ha": 133872.29,
+        "class_II_pct": 0.56,
+        "class_III_pct": 3.31,
+        "class_IV_pct": 6.93,
+        "class_VI_pct": 16.11,
+        "class_VII_pct": 64.56,
+        "class_VIII_pct": 6.56,
+        "non_classified_pct": 1.97,
+        "non_arable_VI_to_VIII_pct": 87.23,
+        "fruit_orchards_2022_ha": 8.14
+      },
+      "empedrado_ciren": {
+        "class_VII_pct": 69.0,
+        "typical_ph": "5.1-5.5",
+        "typical_slopes_pct": "30-50"
+      }
+    }
+  },
+  "hydrology_and_climate_metrics": {
+    "watershed_and_gauges": {
+      "major_basin": "Cuenca del Río Maule (20,886.5 km²)",
+      "subbasin": "Río Purapel (purely pluvial Coastal Cordillera regime; dries to 0 L/s in severe dry summers at Sauzal)",
+      "gauging_stations": [
+        {
+          "name": "Río Purapel en Nirivilo",
+          "area_km2": "252-264",
+          "elevation_m": "96-540",
+          "mean_precip_mm_yr": 810,
+          "regime": "Pluvial (wet-year peaks Jun–Jul, dry-year peaks Jul–Aug; minima Dec–Apr/May)"
+        },
+        {
+          "name": "Río Purapel en Sauzal (DGA 07343001-1)",
+          "area_km2": 665,
+          "elevation_m": "127-893",
+          "mean_slope_pct": 15.5,
+          "mean_precip_mm_yr": "721-790",
+          "hypsometric_integral": "<0.3 (mature monadnock)",
+          "soil_0_5cm_clsoilmaps": "43% Sandy Clay Loam, 37% Loam"
+        }
+      ]
+    },
+    "forest_hydrology_benchmarks": {
+      "little_et_al_2009_purapel": "Pinus radiata expansion from 12% to 55% (1975–2000) in Purapel en Nirivilo (252 km²) drove ~42% summer runoff decline (13.1 mm to 7.5 mm).",
+      "pizarro_et_al_2005_2006_purapel": "No statistically significant long-term change in annual peak/total runoff ratios over 40 years; contrasted with Little et al. (2009) seasonal low-flow depletion.",
+      "interception_and_et_p_ratios": "In central Chile (<1,200 mm/yr), P. radiata interception reaches 36–40% of annual rainfall (Huber et al. 2008); mean ET/P is 0.78 (Eucalyptus), 0.70 (P. radiata), 0.43 (native forest), 0.31 (grassland/shrub) (Niklitschek & Gayoso 2006).",
+      "wetland_threshold": "Mediterranean forested wetlands turn temporary when basin exotic plantation cover >18%, versus permanent when native forest >21% (Correa-Araneda et al. 2016).",
+      "silvicultural_mitigation": "35% basal-area thinning raised annual streamflow +19.7% and summer flow +40% (Lara et al. 2009); lowering P. radiata LAImax from 3.7 to 3.1 buffers drought streamflow (Galleguillos et al. 2021)."
+    },
+    "erosion_and_sediment_benchmarks": {
+      "pantanillos_erosion_pins_pino_2008": {
+        "rainfall_4mo_mm": 912.5,
+        "erosivity_R_MJ_mm_ha_h": 113.45,
+        "slope_pct": "1-3",
+        "burned_slash_T1_ton_ha": 46.8,
+        "contour_slash_rows_T2_ton_ha": 19.4,
+        "scattered_unburned_slash_T3_ton_ha": -9.1,
+        "uncalibrated_rusle_T1_ton_ha": 0.691
+      },
+      "pantanillos_flume_shear_marambio_2010": "Field mobile runoff-flume measurements of critical hydraulic shear stress (τc) across Nothofagus glauca, 1986 & 1996 P. radiata, and burned P. radiata at Predio Pantanillos (WEPP & Mancilla 2004 calibration).",
+      "purapel_sediment_pizarro_2023_2025": "Winter sediment concentration ~4.5x summer; significant declining winter trend (1986–2016) as afforestation rose 20% to >50%. Post-2017 megafire (78% basin burned, wettest year of decade) produced no sediment spike (ANCOVA -30%, p=0.15) due to dense pine seedling armoring (1,600–15,000/ha regionally; up to 500,000/ha at Pantanillos) and HI < 0.3; monitoring ended 2018.",
+      "conservation_engineering": "GIS-based contour infiltration trenches (zanjas de infiltración) explicitly parameterized for Río Purapel and field-tested at Ensayo Parrón, Constitución (Pizarro et al., CTHA)."
+    },
+    "dga_groundwater_and_decrees": {
+      "basement_permeability": "Very low to absent in metamorphic/crystalline rock (DGA 1989 Mapa Hidrogeológico — basamento impermeable).",
+      "maule_shac_total": 16,
+      "maule_basin_shacs_sit465": 8,
+      "local_shacs": [
+        {
+          "shac": "Purapel",
+          "area_km2": 795.5,
+          "status_2026": "Open (no restriction or prohibition declaration)"
+        },
+        {
+          "shac": "Maule Bajo",
+          "area_km2": 1043.9,
+          "status_2026": "Open"
+        }
+      ],
+      "nearby_restricted_shacs": [
+        {
+          "shac": "Esteros Belco y El Arenal (Cauquenes)",
+          "area_km2": 250.5,
+          "status": "Zona de Prohibición (Res. DGA N° 9, 24 May 2023, pub. 1 Jul 2023)"
+        },
+        {
+          "shac": "Cauquenes (Maule–Ñuble)",
+          "area_km2": 1568.3,
+          "status": "Área de Restricción (Res. DGA N° 3, 16 Mar 2026)"
+        },
+        {
+          "shac": "Teno–Lontué",
+          "area_km2": 4730.0,
+          "status": "Área de Restricción since 2015 (Res. DGA N° 90)"
+        }
+      ],
+      "water_scarcity_decrees_maule": [
+        "Decreto MOP N° 102 (17 Oct 2019) — Región del Maule",
+        "Decreto MOP N° 177 (25 Aug / pub. 2 Oct 2021) — Región del Maule (ICE < -0.84)",
+        "Decreto MOP N° 174 (20 Dec 2022) — Provincia de Curicó, Maule",
+        "Resolución Exenta DGA N° 2.673 (pub. 8 Aug 2025) — updated national drought criteria (IPE <= -1.04 Atacama–Maule)"
+      ]
+    },
+    "climate_fog_and_megadrought": {
+      "koppen_class": "Csb (coastal Mediterranean warm-summer); AGRIMED Csb2Shs at Pantanillos",
+      "pantanillos_normals_agrimed_2017": {
+        "jan_mean_max_c": 24.4,
+        "jul_mean_min_c": 6.3,
+        "annual_precip_mm": 920,
+        "dry_months": 5,
+        "annual_mean_rh_pct": 78,
+        "jan_min_rh_pct": 70
+      },
+      "pantanillos_ciren_distrito_6_1965_1985": {
+        "jan_max_c": 25.2,
+        "jul_min_c": 5.1,
+        "frost_free_days": 295,
+        "jun_aug_precip_mm": 675,
+        "dec_feb_precip_mm": 55,
+        "jun_aug_et_mm": 75,
+        "dec_feb_et_mm": 396,
+        "oct_mar_water_deficit_mm": 477,
+        "jun_aug_rh_pct": 86,
+        "oct_mar_rh_pct": 67
+      },
+      "megadrought_2010_2022_cr2": {
+        "mean_precip_deficit_pct": "20-40 (25-45 core central Chile)",
+        "anthropogenic_attribution_pct": "25-33",
+        "paleo_context": "Unprecedented in 600–1,000 yr SADA tree-ring reconstruction (15-yr scPDSI dry run 2007–2021)",
+        "hyperdrought_years": [2019, 2021],
+        "hyperdrought_deficit_pct": ">75 in core central Chile (triggered 500 km forest browning 2019–2020)",
+        "wet_whiplash_2023": "Extreme winter frontal storms (1,502.3 mm ERA5 on estate; Aug 2023 SENAPRED Red Alert floods in Constitución)",
+        "late_century_projection": "Up to 40% mean annual precipitation reduction (Bozkurt et al. 2018; Garreaud et al. 2025)"
+      },
+      "coastal_fog_camanchaca": {
+        "mechanism": "SE Pacific anticyclone subsidence + Humboldt upwelling + sub-synoptic coastal lows (vaguada costera) trapping marine stratocumulus at ~300–1,200 m ASL.",
+        "national_mapping": "UC Chile FONDEF 'Mapa Agua de Niebla (18°–35°S)' & AMARU model (June 2025) extends formal fog-potential coverage to Maule (35°S); season narrowing under climate change.",
+        "site_status": "Uninstrumented on ROL SII 443-6 [HYP-FIELD]."
+      },
+      "xylem_vulnerability_pantanillos": "Aristotelia chilensis measured at Predio Pantanillos: P12 = -0.798 MPa, P50 = -1.975 MPa, P88 = -3.597 MPa (limited plasticity vs. Altos de Lircay; Castillo Lagos 2025)."
+    },
+    "wildfire_meteorology_and_history": {
+      "megafire_2017_national_ha": "518,174-600,000 (14x 1985–2016 mean; Maule = 54% or 280,000–287,027 ha)",
+      "las_maquinas_2017_ha": "183,946-192,157 (ignited 20 Jan 2017; ~89% of Empedrado burned; destroyed Santa Olga 25–26 Jan 2017; burned Predio Pantanillos)",
+      "constitucion_2012_2017_cumulative": "281 fires, 81,501.7 ha (3rd highest occurrence in Maule; CONAF 2022)",
+      "megafire_2023_national_ha": ">430,000 (26 fatalities; peak hotspots shifted S to 37°–38°S; Constitución 39 fires / 121.41 ha in 2022–2023)",
+      "conaf_commune_priority_constitucion": "Prioridad alta (5th priority for wildfire prevention)",
+      "puelche_synoptic_metrics": {
+        "peak_days": ["2017-01-26 (2,676 MODIS HS, 89x avg)", "2023-02-03 (2,746 MODIS HS, 92x avg)"],
+        "upper_air_trigger": "+150 m 500 hPa geopotential anomaly, Large Jet Stream Meandering (LJM), polar Cut-Off Low (COL), migratory Argentine surface high (H1024 / H1027)",
+        "puelche_duration_h": "15 h (26 Jan 2017); 33 h (3 Feb 2023)",
+        "wind_speed_kmh": "37-41",
+        "temperatures_c": "32-34 coastal (>40 inland Maule); morning heating +3.0 to +5.5 °C/h",
+        "relative_humidity_pct": "21-33",
+        "pressure_drop_hpa": "9-10 (triggers abrupt SW/E to N wind shift and ~17 °C afternoon drop)",
+        "canadian_fwi_las_maquinas_2017": "52.4 ± 5.5 (24 Jan 2017 north of Las Máquinas)"
+      },
+      "post_fire_ecological_feedback": "Serotinous P. radiata regeneration reached 500,000 seedlings/ha at Pantanillos (Jeria Galdames 2023) and 1,600–15,000/ha regionally; repeated 5–10 yr fires risk exhausting native Nothofagus glauca resprouting before 20–30 yr seed maturity (Promis et al. 2023)."
+    }
+  },
+  "key_findings": [
+    {
+      "id": "GH-01",
+      "title_es": "Contacto geológico entre la Serie Oriental paleozoica (Pz4b) y el Batolito Costero del Sur (320–300 Ma)",
+      "title_en": "Geological contact between the Paleozoic Eastern Series (Pz4b) and the Southern Coastal Batholith (320–300 Ma)",
+      "body_es": "El transecto del río Maule (35,4°S, inmediatamente al norte del predio) muestra que la Cordillera de la Costa del sector está conformada por rocas metamórficas de bajo gradiente P/T de la Serie Oriental (subdividida en Serie Pelítica Oriental con filonitas/esquistos y Serie Arenosa Oriental separadas por el retrocabalgamiento Los Tablones) intruidas por los granitoides calcoalcalinos del Batolito Costero (Complejo Santo Domingo, 320–300 Ma U-Pb en circón, ~20 km de ancho), que generan una aureola térmica de hornfels con andalucita–cordierita–sillimanita hasta 15 km al oeste del contacto. La cartografía de suelos CIREN del predio contiguo Pantanillos confirma que el corredor se sitúa sobre esta transición metamórfico–granítica.",
+      "body_en": "The Maule River transect (35.4°S, immediately north of the estate) demonstrates that the local Coastal Cordillera consists of low-P/T Eastern Series metamorphic rocks (subdivided into phyllonitic/schistose Eastern Pelitic Series and metasandstone Eastern Sandy Series separated by the Los Tablones Back-thrust) intruded by calc-alkaline granitoids of the Coastal Batholith (Santo Domingo Complex, 320–300 Ma U-Pb zircon, ~20 km wide), generating an andalusite–cordierite–sillimanite contact hornfels aureole up to 15 km west of the margin. CIREN soil mapping on the contiguous U. de Chile Pantanillos estate confirms the corridor straddles this metamorphic–granitic transition.",
+      "scope": "regional",
+      "tier": "[LIT-PUB][LIT-SURVEY]",
+      "sources": [
+        {
+          "title": "Paleozoic Gondwanan structure along the Maule river valley between Toconey and Constitución (35.4°S, Chilean Pacific Coast)",
+          "author_or_org": "García-Sansegundo, J. et al. (Journal of South American Earth Sciences 123:104246)",
+          "year": 2023,
+          "url": "https://digital.csic.es/bitstream/10261/344339/1/garcia-sansegundo%202023.pdf"
+        },
+        {
+          "title": "U-Pb Geochronology and Hf-O Isotopes of zircons from the Pennsylvanian Coastal Batholith, South-Central Chile",
+          "author_or_org": "Deckart, K., Hervé, F. et al. (Andean Geology 41(1):49–82)",
+          "year": 2014,
+          "url": "https://www.andeangeology.cl/index.php/revista1/article/view/V41n1-a03/0"
+        },
+        {
+          "title": "Recursos Naturales — Comuna de Constitución",
+          "author_or_org": "CIREN / SitRural",
+          "year": 2024,
+          "url": "https://www.sitrural.cl/wp-content/uploads/2024/04/Constitucion_rec_nat.pdf"
+        }
+      ]
+    },
+    {
+      "id": "GH-02",
+      "title_es": "Riesgo geotécnico de saprolitos graníticos (maicillo) con planos de diaclasas heredadas y alta sismicidad",
+      "title_en": "Geotechnical hazard of granitic saprolite (maicillo) with clay-coated relict joints and high seismicity",
+      "body_es": "La meteorización in situ de los granitoides del Batolito Costero origina suelos residuales arenoso-limosos (maicillo / granito completamente descompuesto) de permeabilidad heterogénea que conservan diaclasas heredadas de la roca madre recubiertas por pátinas arcillizadas (planos espejo), cuya resistencia al corte cae bruscamente al saturarse de agua y provoca deslizamientos locales o masivos en cortes viales y taludes (MINVU 2025; UCSC). En Constitución, el terremoto Mw 8,8 del 27F de 2010 indujo remociones en masa, caídas de rocas y licuefacción (SERNAGEOMIN 2010), mientras que en el predio Pantanillos ya se han reportado derrumbes frecuentes en caminos internos y laderas descubiertas; además, por su cota (271–587 m) y distancia a la costa (~20 km), el fundo queda exento de amenaza por tsunami.",
+      "body_en": "In situ weathering of Coastal Batholith granitoids forms sandy-silty residual soils (maicillo / Completely Decomposed Granite) with heterogeneous permeability that preserve parent-rock joints lined with clayey slickenside films (planos espejo), whose shear strength drops abruptly upon water saturation, triggering local to massive slope failures on cuts and roads (MINVU 2025; UCSC). In Constitución, the 2010 Mw 8.8 earthquake triggered mass wasting, rockfalls, and liquefaction (SERNAGEOMIN 2010), and frequent slumps on internal roads and bare slopes are already documented at Predio Pantanillos; conversely, at 271–587 m ASL and ~20 km inland, Fundo Pantanillos is completely outside tsunami inundation zones.",
+      "scope": "regional",
+      "tier": "[LIT-SURVEY][LIT-PUB]",
+      "sources": [
+        {
+          "title": "Manual de recomendaciones de diseño y construcción de edificaciones en laderas de dunas y maicillos",
+          "author_or_org": "Ministerio de Vivienda y Urbanismo (MINVU)",
+          "year": 2025,
+          "url": "https://www.minvu.gob.cl/wp-content/uploads/2025/12/Manual-Edificaciones-en-Dunas-y-Maicillos-2025.pdf"
+        },
+        {
+          "title": "Estudio del efecto de vegetación en taludes para su potencial uso en taludes de maicillo en la Región de Concepción",
+          "author_or_org": "Universidad Católica de la Santísima Concepción (UCSC)",
+          "year": 2018,
+          "url": "https://tesis.ucsc.cl/bitstreams/b55c9de1-e63e-4875-824e-09106b0122b5/download"
+        },
+        {
+          "title": "Recursos Naturales — Comuna de Constitución",
+          "author_or_org": "CIREN / SitRural",
+          "year": 2024,
+          "url": "https://www.sitrural.cl/wp-content/uploads/2024/04/Constitucion_rec_nat.pdf"
+        }
+      ]
+    },
+    {
+      "id": "GH-03",
+      "title_es": "Series oficiales CIREN en Pantanillos: Asociación Treguaco (TG-2, TG-4) y Serie Alto Colorado (ALT-7)",
+      "title_en": "Official CIREN soil mapping at Pantanillos: Asociación Treguaco (TG-2, TG-4) and Alto Colorado (ALT-7)",
+      "body_es": "La cartografía directa de CIREN (Ortofoto 2407, junio 2016, compilada por Saldías 2017 y citada por Jeria Galdames 2023 y Castillo Lagos 2025) identifica en la mayor parte del vecino Predio Pantanillos la Asociación Treguaco —único Inceptisol formado in situ a partir de micasitas y gneis metamórficos muy meteorizados, profundo (>100 cm), franco arcillo limoso, friable, bien drenado (Clase 5) y pH 5,8 (0–28 cm)— en sus fases TG-2 (pendiente 15–20%, Capacidad de Uso VIe1, riego 6, frutal E) y TG-4 (pendiente 30–50%, Capacidad de Uso VIIe1), junto a la Serie/Asociación Alto Colorado (variación ALT-7, franco arcillo arenosa) en el sector sur. A escala comunal (CIREN 2014), el 87,23% de Constitución corresponde a suelos no arables Clases VI (16,11%), VII (64,56%) y VIII (6,56%), y en Empedrado la Clase VII alcanza el 69% con pH 5,1–5,5.",
+      "body_en": "Direct CIREN mapping (Ortofoto 2407, June 2016, compiled in Saldías 2017 and cited by Jeria Galdames 2023 and Castillo Lagos 2025) maps most of neighboring Predio Pantanillos as Asociación Treguaco — an in situ metamorphic Inceptisol derived from weathered mica schists and gneiss, deep (>100 cm), silty clay loam, friable, well drained (Class 5), pH 5.8 (0–28 cm) — in phases TG-2 (15–20% slope, Capability Class VIe1, irrigation 6, fruit E) and TG-4 (30–50% slope, Capability Class VIIe1), with Asociación/Serie Alto Colorado (variation ALT-7, sandy clay loam) in the southern sector. Municipally (CIREN 2014), 87.23% of Constitución is non-arable Class VI (16.11%), VII (64.56%), and VIII (6.56%), while Empedrado is 69% Class VII with pH 5.1–5.5.",
+      "scope": "neighbor",
+      "tier": "[LIT-PUB][LIT-SURVEY]",
+      "sources": [
+        {
+          "title": "Programa de investigación en restauración de bosque maulino. Caso de estudio Predio Pantanillos, Región del Maule, Chile",
+          "author_or_org": "Saldías Peñafiel, M. G. (Universidad de Chile / CIREN 2016)",
+          "year": 2017,
+          "url": "https://mascn.forestaluchile.cl/wp-content/uploads/2017/01/Mar%C3%ADa-Gabriela-Sald%C3%ADas.pdf"
+        },
+        {
+          "title": "Interacción ecológica entre Pinus radiata y Quillaja saponaria en contexto de rehabilitación post-incendio (Predio Pantanillos)",
+          "author_or_org": "Jeria Galdames, L. H. (Universidad de Chile)",
+          "year": 2023,
+          "url": "https://repositorio.uchile.cl/bitstream/handle/2250/215904/2023_Luciano_Jeria_Galdames.pdf?sequence=1"
+        },
+        {
+          "title": "Cuenca Río Cauquenes en Desembocadura — Tipos de Suelo (CIREN 1997)",
+          "author_or_org": "CHI2 / Universidad de La Frontera",
+          "year": 2023,
+          "url": "https://chi2.ufro.cl/Cauquenes/"
+        },
+        {
+          "title": "Recursos Naturales — Comuna de Constitución & Comuna de Empedrado",
+          "author_or_org": "CIREN / SitRural",
+          "year": 2024,
+          "url": "https://www.sitrural.cl/wp-content/uploads/2024/04/Constitucion_rec_nat.pdf"
+        }
+      ]
+    },
+    {
+      "id": "GH-04",
+      "title_es": "Experimentos de erosión en terreno en Predio Pantanillos: quema post-cosecha produce 46,8 ton/ha frente a retención neta con residuos esparcidos",
+      "title_en": "Field erosion experiments at Predio Pantanillos: post-harvest slash burning yields 46.8 ton/ha loss versus net retention under scattered slash",
+      "body_es": "En parcelas experimentales de clavos de erosión (13 × 13 m, 144 clavos, pendiente 1–3%) instaladas directamente en el Centro Experimental Dr. Justo Pastor León (Predio Pantanillos) durante cuatro meses invernales con 912,5 mm de lluvia (erosividad R = 113,45 MJ·mm/ha·h·período), Pino Sanhueza (2008) midió una pérdida neta de 46,8 ton/ha bajo quema de residuos post-cosecha (T1), 19,4 ton/ha con fajas de residuos contra la pendiente (T2) y -9,1 ton/ha (deposición neta superior a la socavación) con residuos esparcidos sin quemar (T3). El modelo RUSLE sin calibración forestal subestimó drásticamente las pérdidas (0,691 ton/ha en T1). Complementariamente, Marambio Henríquez (2010) midió el estrés hidráulico crítico de remoción de partículas en Pantanillos bajo renoval de Nothofagus glauca, plantaciones de pino y quema post-cosecha mediante parcelas de escurrimiento simulado.",
+      "body_en": "Using 13 × 13 m erosion-pin plots (144 pins each, 1–3% slope) installed directly inside Centro Experimental Dr. Justo Pastor León (Predio Pantanillos) over four winter months with 912.5 mm rainfall (erosivity R = 113.45 MJ·mm/ha·h·period), Pino Sanhueza (2008) measured net soil loss of 46.8 ton/ha under post-harvest slash burning (T1), 19.4 ton/ha under contour slash rows (T2), and -9.1 ton/ha (net deposition exceeding scour) under unburned scattered slash (T3). Uncalibrated RUSLE severely underpredicted losses (0.691 ton/ha for T1). Complementarily, Marambio Henríquez (2010) measured critical hydraulic shear stress for soil detachment in Pantanillos across Nothofagus glauca second-growth, pine stands, and burned clearcuts using portable runoff flumes.",
+      "scope": "neighbor",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Estimación de pérdidas de suelo en tres situaciones de manejo de residuos post-cosecha, usando el modelo RUSLE, en el Predio Pantanillos, VII Región",
+          "author_or_org": "Pino Sanhueza, S. C. (Universidad de Chile)",
+          "year": 2008,
+          "url": "https://repositorio.uchile.cl/handle/2250/105007"
+        },
+        {
+          "title": "Estrés hidráulico crítico para la remoción de partículas en suelos bajo distintas coberturas forestales, en el predio Pantanillos, VII Región",
+          "author_or_org": "Marambio Henríquez, C. A. (Universidad de Chile / INFOR)",
+          "year": 2010,
+          "url": "https://bibliotecadigital.infor.cl/entities/publication/92dabbfa-b876-43e8-96c0-7c85fdede453"
+        }
+      ]
+    },
+    {
+      "id": "GH-05",
+      "title_es": "Efecto hidrológico de plantaciones exóticas en el río Purapel: caída de ~42% en escorrentía estival y umbrales en humedales",
+      "title_en": "Hydrological impact of exotic plantations in Río Purapel: ~42% summer runoff drop and forested wetland thresholds",
+      "body_es": "En la subcuenca pluvial del río Purapel en Nirivilo (252 km²), Little et al. (2009) demostraron que el aumento de plantaciones de Pinus radiata de 12% a 55% (1975–2000) provocó una reducción aproximada de 42% en la escorrentía de verano (de 13,1 a 7,5 mm), mientras Pizarro et al. (2005, 2006) no hallaron cambios significativos en caudales anuales agregados. Las revisiones recientes para Chile central (Galleguillos et al., 2021; USDA Forest Service, 2022) explican la pérdida estival por una intercepción de dosel de 36–40% en sitios con <1.200 mm/año (Huber et al., 2008) y razones ET/P de 0,70 en pino y 0,78 en eucalipto frente a 0,43 en bosque nativo. En humedales boscosos mediterráneos, superar el 18% de plantaciones exóticas en la cuenca convierte su régimen hídrico en temporal, mientras >21% de bosque nativo mantiene permanencia (Correa-Araneda et al., 2016); raleos del 35% del área basal incrementan hasta +40% el caudal estival (Lara et al., 2009).",
+      "body_en": "In the pluvial Río Purapel en Nirivilo sub-basin (252 km²), Little et al. (2009) demonstrated that expanding Pinus radiata cover from 12% to 55% (1975–2000) reduced summer runoff by ~42% (13.1 to 7.5 mm), whereas Pizarro et al. (2005, 2006) detected no statistically significant shift in aggregate annual runoff ratios. Recent Chilean syntheses (Galleguillos et al., 2021; USDA Forest Service, 2022) reconcile this via high canopy interception (36–40% of rainfall at <1,200 mm/yr sites; Huber et al., 2008) and ET/P ratios of 0.70 for pine and 0.78 for eucalyptus versus 0.43 for native forest. In Mediterranean forested wetlands, >18% basin plantation cover shifts water regimes to intermittent, whereas >21% native forest maintains perennial flow (Correa-Araneda et al., 2016); 35% basal-area thinning boosts summer streamflow by +40% (Lara et al., 2009).",
+      "scope": "regional",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Revealing the impact of forest exotic plantations on water yield in large scale watersheds in South-Central Chile",
+          "author_or_org": "Little, C., Lara, A., McPhee, J., Urrutia, R. (Journal of Hydrology 374:162–170)",
+          "year": 2009,
+          "url": "https://www.researchgate.net/publication/222645199_Revealing_the_impact_of_forest_exotic_plantations_on_water_yield_in_large_scale_watershed_in_South-Central_Chile"
+        },
+        {
+          "title": "Forest hydrology in Chile: Past, present, and future",
+          "author_or_org": "USDA Forest Service / Iroumé, Lara, Jones et al.",
+          "year": 2022,
+          "url": "https://research.fs.usda.gov/download/treesearch/66814.pdf"
+        },
+        {
+          "title": "Hydric regime in Mediterranean freshwater forested wetlands and its relationship to exotic plantations vs. native forest",
+          "author_or_org": "Correa-Araneda, F. et al. (Limnetica 35(2):269–280)",
+          "year": 2016,
+          "url": "https://www.limnetica.com/documentos/limnetica/limnetica-35-2-p-269.pdf"
+        },
+        {
+          "title": "Land-use and forest management impacts on catchment water yield in South-Central Chile",
+          "author_or_org": "Galleguillos, M., Zambrano-Bigiarini, M. et al. (Journal of Hydrology)",
+          "year": 2021,
+          "url": "https://mzb.cl/publications_pdfs/2021/Galleguillos+al2021.pdf"
+        }
+      ]
+    },
+    {
+      "id": "GH-06",
+      "title_es": "Paradoja sedimentológica post-megaincendio 2017 en Río Purapel e ingeniería de zanjas de infiltración",
+      "title_en": "Post-2017 megafire sediment paradox in Río Purapel and contour infiltration trench engineering",
+      "body_es": "A pesar de que el megaincendio Las Máquinas de enero de 2017 quemó el 78% de la cuenca del río Purapel en Sauzal (665 km², estación DGA 07343001-1) y de que 2017 fue el invierno más lluvioso de la década 2010–2019, Pizarro et al. (2025) no observaron un aumento significativo de sedimentos en suspensión (ANCOVA -30%, p = 0,15; tendencia invernal decreciente 1991–2018), fenómeno atribuido a la madurez geomorfológica (HI < 0,3), suelos franco arcillo arenosos en cotas bajas (43% según CLSoilMaps), menor potencia fluvial de la megasequía y un rápido acorazamiento por germinación masiva de plántulas de P. radiata (1.600–15.000 ind/ha regionalmente y hasta 500.000 ind/ha en Pantanillos); sin embargo, el monitoreo sedimentométrico DGA cesó en 2018. Para el control activo de cárcavas y recarga en laderas, Pizarro et al. (Universidad de Talca) desarrollaron modelos SIG de dimensionamiento de zanjas de infiltración calibrados específicamente en la cuenca del río Purapel y validados en el Ensayo Parrón (Constitución).",
+      "body_en": "Although the January 2017 Las Máquinas megafire burned 78% of the 665 km² Purapel en Sauzal watershed (DGA station 07343001-1) and winter 2017 was the wettest year of the 2010–2019 megadrought, Pizarro et al. (2025) observed no post-fire suspended sediment spike (ANCOVA -30%, p = 0.15; declining winter trend 1991–2018), attributing this to geomorphological maturity (HI < 0.3), lower-erodibility sandy clay loam soils in lower elevations (43% via CLSoilMaps), reduced decadal stream power, and rapid soil armoring by dense P. radiata seedling germination (1,600–15,000 seedlings/ha regionally; up to 500,000/ha at Pantanillos); notably, DGA sediment monitoring ended in 2018. For active gully control and hillslope recharge, Pizarro et al. (Universidad de Talca) parameterized GIS contour infiltration trench (zanjas de infiltración) sizing specifically for the Río Purapel basin and field-tested them at Ensayo Parrón (Constitución).",
+      "scope": "regional",
+      "tier": "[LIT-PUB]",
+      "sources": [
+        {
+          "title": "Sediment Load Decreases After the Historical 2017 Megafire in Central Chile: The Purapel in Sauzal Experimental Watershed Case Study",
+          "author_or_org": "Pizarro, R., García-Chevesich, P. et al. (Sustainability 17(22):9930)",
+          "year": 2025,
+          "url": "https://www.mdpi.com/2071-1050/17/22/9930"
+        },
+        {
+          "title": "Establishment of Monterrey Pine (Pinus radiata) Plantations and Their Effects on Seasonal Sediment Yield in Central Chile",
+          "author_or_org": "Pizarro, R., García-Chevesich, P. et al. (Sustainability 15(7):6052)",
+          "year": 2023,
+          "url": "https://www.mdpi.com/2071-1050/15/7/6052"
+        },
+        {
+          "title": "Diseño de zanjas de infiltración en zonas no aforadas usando SIG (Cuenca del río Purapel)",
+          "author_or_org": "Pizarro, R. et al. (Tecnología y Ciencias del Agua / SciELO)",
+          "year": 2010,
+          "url": "https://www.scielo.org.mx/j/tca/a/9337N4krKwqSbtQCB4kVnKs/?lang=es"
+        }
+      ]
+    },
+    {
+      "id": "GH-07",
+      "title_es": "Estatus DGA: SHAC Purapel (795,5 km²) abierto pero sobre basamento impermeable, con cierre reciente de SHAC vecinos y decretos de escasez",
+      "title_en": "DGA status: SHAC Purapel (795.5 km²) remains open over impermeable basement amid tightening neighboring SHAC closures and scarcity decrees",
+      "body_es": "El Inventario Nacional de Acuíferos DGA delimita los sectores hidrogeológicos SHAC Purapel (795,5 km²) y SHAC Maule Bajo (1.043,9 km²), ambos actualmente abiertos sin restricción ni prohibición vigente a 2026; sin embargo, el Mapa Hidrogeológico DGA (1989) clasifica el basamento metamórfico/granítico de la Cordillera de la Costa (Constitución–Empedrado) como de permeabilidad muy baja a ausente, limitando el agua subterránea a fracturas y rellenos aluviales angostos. En sectores vecinos del secano del Maule la presión regulatoria ha aumentado: SHAC Esteros Belco y El Arenal (Cauquenes, 250,5 km²) es Zona de Prohibición desde julio de 2023 (Res. DGA N° 9) y SHAC Cauquenes (1.568,3 km²) fue declarado Área de Restricción el 16 de marzo de 2026 (Res. DGA N° 3). Además, la Región del Maule ha estado sujeta a Decretos MOP de Escasez Hídrica (Decreto 102/2019 y Decreto 177/2021, ICE < -0,84), rigiendo desde agosto de 2025 los nuevos umbrales de la Res. Exenta DGA N° 2.673 (IPE <= -1,04).",
+      "body_en": "The DGA National Aquifer Inventory delineates SHAC Purapel (795.5 km²) and SHAC Maule Bajo (1,043.9 km²), both open without active groundwater restriction or prohibition declarations as of 2026; however, the DGA Hydrogeological Map (1989) classifies the metamorphic/crystalline Coastal Cordillera basement (Constitución–Empedrado) as very low to absent permeability, restricting groundwater to bedrock fractures and narrow alluvial fills. Regulatory tightening is advancing nearby in Maule's drylands: SHAC Esteros Belco y El Arenal (Cauquenes, 250.5 km²) became a Prohibition Zone in July 2023 (Res. DGA N° 9) and SHAC Cauquenes (1,568.3 km²) was declared a Restriction Area on March 16, 2026 (Res. DGA N° 3). Furthermore, the Maule Region has undergone repeated MOP Water Scarcity Decrees (Decreto 102/2019 and Decreto 177/2021, ICE < -0.84), with updated drought triggers enacted via Res. Exenta DGA N° 2.673 in August 2025 (IPE <= -1.04).",
+      "scope": "regional",
+      "tier": "[LIT-SURVEY]",
+      "sources": [
+        {
+          "title": "Resolución 3 (16-Mar-2026) — Declara Área de Restricción SHAC Cauquenes, Región del Maule y Ñuble",
+          "author_or_org": "DGA / MOP — BCN Ley Chile",
+          "year": 2026,
+          "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1222325&idVersion=2026-03-16"
+        },
+        {
+          "title": "Decreto 177 (02-Oct-2021) — Declara Zona de Escasez a la Región del Maule",
+          "author_or_org": "MOP — BCN Ley Chile",
+          "year": 2021,
+          "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1165992;;;"
+        },
+        {
+          "title": "Inventario Nacional de Acuíferos de Chile (DGA 2017/2022) — Tabla Región del Maule",
+          "author_or_org": "DGA / CIREN (compilado Wikipedia)",
+          "year": 2022,
+          "url": "https://es.wikipedia.org/wiki/Inventario_nacional_de_acu%C3%ADferos_de_Chile"
+        },
+        {
+          "title": "Recursos Naturales — Comuna de Empedrado (Mapa Hidrogeológico DGA 1989)",
+          "author_or_org": "CIREN / SitRural",
+          "year": 2020,
+          "url": "https://www.sitrural.cl/wp-content/uploads/2020/06/Empedrado_rec_nat.pdf"
+        }
+      ]
+    },
+    {
+      "id": "GH-08",
+      "title_es": "Clima mediterráneo costero (Csb2Shs) y amortiguación hídrica por vaguada costera y niebla (camanchaca)",
+      "title_en": "Coastal Mediterranean climate (Csb2Shs) and moisture buffering by coastal lows (vaguada costera) and marine fog",
+      "body_es": "Predio Pantanillos presenta un clima templado cálido supratermal subhúmedo seco (Csb2Shs, AGRIMED 2017; Köppen Csb), con precipitación media histórica de 920 mm/año (70–75% concentrada entre mayo y agosto; 675 mm en jun–ago frente a 55 mm en dic–feb según CIREN Distrito 6), déficit hídrico estival oct–mar de 477 mm, 295 días libres de heladas y humedad relativa media de 78% (67–70% mínima en verano, 86% en invierno). La proximidad oceánica (~20 km) y las cotas del predio (271–587 m) lo ubican en la franja de intercepción de estratocúmulos marinos asociados a la surgencia fría y a las vaguadas costeras (Garreaud et al., 2002), moderando las temperaturas (5,9–20,6 °C media mensual 2012–2022). En junio de 2025, el Centro UC Desierto de Atacama y la DGA lanzaron el primer 'Mapa Agua de Niebla (18°–35°S)' (modelo AMARU), incorporando formalmente la costa del Maule aunque advirtiendo un acortamiento de la temporada de niebla bajo cambio climático.",
+      "body_en": "Predio Pantanillos has a temperate warm suprathermal subhumid-dry climate (Csb2Shs, AGRIMED 2017; Köppen Csb), with 920 mm/yr historical precipitation (70–75% in May–August; 675 mm Jun–Aug vs. 55 mm Dec–Feb per CIREN District 6), a 477 mm Oct–Mar water deficit, 295 frost-free days, and 78% mean annual relative humidity (67–70% summer minimum, 86% winter). Ocean proximity (~20 km) and estate elevations (271–587 m ASL) place the ridges within the marine stratocumulus interception belt driven by cold upwelling and coastal lows (Garreaud et al., 2002), buffering temperatures (5.9–20.6 °C monthly mean in 2012–2022). In June 2025, UC Chile and DGA launched the first 'Fog Water Map (18°–35°S)' (AMARU model), formally extending fog-harvesting assessment to coastal Maule while documenting a narrowing fog season under climate change.",
+      "scope": "neighbor",
+      "tier": "[LIT-PUB][LIT-SURVEY]",
+      "sources": [
+        {
+          "title": "Programa de investigación en restauración de bosque maulino (Cuadro 1 CIREN Distrito Agroclimático 6)",
+          "author_or_org": "Saldías Peñafiel, M. G. (Universidad de Chile / CIREN)",
+          "year": 2017,
+          "url": "https://mascn.forestaluchile.cl/wp-content/uploads/2017/01/Mar%C3%ADa-Gabriela-Sald%C3%ADas.pdf"
+        },
+        {
+          "title": "Coastal Lows along the Subtropical West Coast of South America: Numerical Simulation of a Typical Case",
+          "author_or_org": "Garreaud, R., Rutllant, J., Muñoz, R.",
+          "year": 2002,
+          "url": "https://www.researchgate.net/publication/260922774_Coastal_Lows_along_the_Subtropical_West_Coast_of_South_America_Numerical_Simulation_of_a_Typical_Case"
+        },
+        {
+          "title": "First Fog Water Map Created in Chile (18°–35°S, AMARU Model)",
+          "author_or_org": "Centro UC Desierto de Atacama / FONDEF IDEA",
+          "year": 2025,
+          "url": "https://www.uc.cl/en/news/first-fog-water-map-created-in-chile/"
+        },
+        {
+          "title": "Variación de la resistencia a la cavitación de Aristotelia chilensis (Altos de Lircay y Predio Pantanillos)",
+          "author_or_org": "Castillo Lagos, M. N. (Universidad de Chile)",
+          "year": 2025,
+          "url": "https://repositorio.uchile.cl/bitstream/handle/2250/206829/2025_Margaret_Castillo_Lagos.pdf?sequence=1"
+        }
+      ]
+    },
+    {
+      "id": "GH-09",
+      "title_es": "Megasequía 2010–2022, hipersequías 2019/2021, latigazo pluvial 2023 y límite hidráulico del sotobosque en Pantanillos",
+      "title_en": "2010–2022 megadrought, 2019/2021 hyperdroughts, 2023 wet whiplash, and measured native xylem vulnerability at Pantanillos",
+      "body_es": "Según CR2 (Garreaud et al., 2020, 2025), Chile central (30°–37°S) sufrió entre 2010 y 2022 una megasequía ininterrumpida con déficits medios de precipitación de 20–40% (sin análogo en 600–1.000 años de dendrocronología SADA; 25–33% atribuible a forzamiento antrópico), agravada por hipersequías (>75% déficit) en 2019 y 2021 que causaron pardeamiento forestal masivo a lo largo de 500 km. A la inversa, el invierno de 2023 registró sistemas frontales extremos con Alerta Roja SENAPRED por desbordes en Constitución (y 1.502,3 mm ERA5 en el predio), ilustrando mayor variabilidad extrema sobre una proyección climática de hasta -40% en precipitación media hacia fin de siglo. Mediciones ópticas directas de cavitación en Aristotelia chilensis en Predio Pantanillos (Castillo Lagos, 2025) registraron P50 = -1,975 MPa y P88 = -3,597 MPa sin plasticidad fenotípica significativa respecto de Altos de Lircay, evidenciando estrechos márgenes de seguridad hidráulica ante sequías extremas.",
+      "body_en": "According to CR2 (Garreaud et al., 2020, 2025), central Chile (30°–37°S) endured an uninterrupted 2010–2022 megadrought with 20–40% mean rainfall deficits (unprecedented in 600–1,000 years of SADA tree-ring records; 25–33% attributed to anthropogenic forcing), punctuated by 2019 and 2021 hyperdroughts (>75% deficit) that triggered abrupt forest browning across 500 km. Conversely, winter 2023 brought extreme frontal storms causing SENAPRED Red Alert floods in Constitución (1,502.3 mm ERA5 on the estate), demonstrating severe wet-dry whiplash superimposed on late-century projections of up to -40% mean rainfall. Direct optical xylem cavitation measurements on Aristotelia chilensis at Predio Pantanillos (Castillo Lagos, 2025) yielded P50 = -1.975 MPa and P88 = -3.597 MPa with limited phenotypic plasticity compared to wetter Altos de Lircay, highlighting tight hydraulic safety margins under extreme drought.",
+      "scope": "regional",
+      "tier": "[LIT-PUB][LIT-SURVEY]",
+      "sources": [
+        {
+          "title": "Hyperdroughts in central Chile: drivers, impacts, and projections",
+          "author_or_org": "Garreaud, R., Boisier, J. P. et al. (Hydrology and Earth System Sciences 29:5347–5369)",
+          "year": 2025,
+          "url": "https://hess.copernicus.org/articles/29/5347/2025/"
+        },
+        {
+          "title": "Variación de la resistencia a la cavitación y características morfológicas del xilema de Aristotelia chilensis en la Región del Maule",
+          "author_or_org": "Castillo Lagos, M. N. (Universidad de Chile)",
+          "year": 2025,
+          "url": "https://repositorio.uchile.cl/bitstream/handle/2250/206829/2025_Margaret_Castillo_Lagos.pdf?sequence=1"
+        },
+        {
+          "title": "Recursos Naturales — Comuna de Constitución (Alerta Roja agosto 2023)",
+          "author_or_org": "CIREN / SitRural",
+          "year": 2024,
+          "url": "https://www.sitrural.cl/wp-content/uploads/2024/04/Constitucion_rec_nat.pdf"
+        }
+      ]
+    },
+    {
+      "id": "GH-10",
+      "title_es": "Meteorología de megaincendios (2017 Las Máquinas y 2023): vientos foehn Puelche, caídas de presión y riesgo de invasión post-fuego",
+      "title_en": "Megafire weather (2017 Las Máquinas and 2023): Puelche foehn winds, pressure drops, and post-fire pine invasion risk",
+      "body_es": "El megaincendio Las Máquinas de enero de 2017 quemó 183.946–192.157 ha (~89% de Empedrado, Villa Santa Olga a ~3 km al este del predio y Predio Pantanillos), dentro de una temporada nacional de >518.174–600.000 ha (54% en Maule; 14× la media histórica; Bowman et al., 2019). Hayasaka (2024) y Valdivia et al. (2022) demuestran que los días pico del 26 de enero de 2017 (2.676 focos MODIS, 89× lo normal) y 3 de febrero de 2023 (2.746 focos, 92×) fueron gatillados por bloqueos anticiclónicos (+150 m a 500 hPa), bajas segregadas y altas migratorias en Argentina que inyectaron vientos cálidos descendentes del este (Puelche, 15 h en 2017 y 33 h en 2023) con velocidades de 37–41 km/h, temperaturas de 32–34 °C en costa (>40 °C en interior del Maule), HR de 21–33% y FWI = 52,4 ± 5,5, seguidos de caídas de 9–10 hPa con brusco giro del viento a norte. Tras el incendio de 2017, los conos serótinos de P. radiata generaron hasta 500.000 plántulas/ha en Pantanillos (Jeria Galdames, 2023); académicos de la U. de Chile advierten que una recurrencia de fuego cada 5–10 años agotaría el rebrote vegetativo del hualo (N. glauca) antes de su madurez semillera (20–30 años).",
+      "body_en": "The January 2017 Las Máquinas megafire burned 183,946–192,157 ha (~89% of Empedrado, Villa Santa Olga ~3 km east of the estate, and Predio Pantanillos) within a national >518,174–600,000 ha season (54% in Maule; 14x historical mean; Bowman et al., 2019). Hayasaka (2024) and Valdivia et al. (2022) show that peak fire days on 26 January 2017 (2,676 MODIS hotspots, 89x average) and 3 February 2023 (2,746 hotspots, 92x) were driven by blocking highs (+150 m at 500 hPa), polar cut-off lows, and Argentine migratory highs pushing hot downslope easterly Puelche foehn winds (15 h in 2017; 33 h in 2023) at 37–41 km/h, 32–34 °C at the coast (>40 °C inland Maule), 21–33% RH, and FWI = 52.4 ± 5.5, followed by 9–10 hPa pressure drops and sharp wind shifts to northerly. Post-2017 serotinous P. radiata cones produced up to 500,000 seedlings/ha at Pantanillos (Jeria Galdames, 2023); U. de Chile researchers warn that 5–10 year fire recurrence would exhaust native Nothofagus glauca vegetative resprouting before trees reach 20–30 year seed-bearing maturity.",
+      "scope": "neighbor",
+      "tier": "[LIT-PUB][LIT-SURVEY]",
+      "sources": [
+        {
+          "title": "Active Wildland Fires in Central Chile and Local Winds (Puelche)",
+          "author_or_org": "Hayasaka, H. (Remote Sensing 16(14):2605)",
+          "year": 2024,
+          "url": "https://www.mdpi.com/2072-4292/16/14/2605"
+        },
+        {
+          "title": "Human–environmental drivers and impacts of the globally extreme 2017 Chilean fires",
+          "author_or_org": "Bowman, D. M. et al. (Ambio 48:350–362)",
+          "year": 2019,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6411810/"
+        },
+        {
+          "title": "Anatomy of the Las Máquinas wildfire using remote sensing tools",
+          "author_or_org": "Valdivia, J. et al. (UAI / USM, Advances in Forest Fire Research)",
+          "year": 2022,
+          "url": "https://www.researchgate.net/publication/364768229_Anatomy_of_the_Las_Maquinas_wildfire_using_remote_sensing_tools"
+        },
+        {
+          "title": "El complejo trabajo de reforestación de la Estación Experimental Pantanillos tras los megaincendios",
+          "author_or_org": "Facultad de Ciencias Forestales, Universidad de Chile (Promis, Garfias, Castillo)",
+          "year": 2023,
+          "url": "https://forestal.uchile.cl/noticias/210767/el-complejo-trabajo-de-reforestacion-en-pantanillos"
+        },
+        {
+          "title": "Prevención de incendios forestales — Comuna de Constitución (Prioridad alta)",
+          "author_or_org": "CONAF",
+          "year": 2024,
+          "url": "https://evaluacion-prioritaria.conaf.cl/?comuna=07102"
+        }
+      ]
+    }
+  ],
+  "glossary_additions": [
+    {
+      "term_es": "Batolito Costero del Sur (Complejo Santo Domingo)",
+      "term_en": "Southern Coastal Batholith (Santo Domingo Complex)",
+      "definition_es": "Cuerpo intrusivo granitoide calcoalcalino (tonalitas, granodioritas y granitos) de edad Carbonífero Superior (320–300 Ma U-Pb en circón) que forma el núcleo ígneo de la Cordillera de la Costa entre los 32° y 38°S.",
+      "definition_en": "Late Carboniferous (320–300 Ma U-Pb zircon) calc-alkaline granitoid intrusive complex (tonalites, granodiorites, granites) forming the igneous core of Chile's Coastal Cordillera between 32° and 38°S."
+    },
+    {
+      "term_es": "Serie Oriental (Pz4b) y Aureola de Contacto",
+      "term_en": "Eastern Series (Pz4b) and Contact Aureole",
+      "definition_es": "Secuencia metasedimentaria paleozoica de bajo gradiente P/T (filonitas, pizarras, metaareniscas) del antearco gondwánico, afectada por metamorfismo térmico (hornfels con andalucita–cordierita) hasta 15 km al oeste del Batolito Costero.",
+      "definition_en": "Paleozoic low-P/T Gondwanan fore-arc metasedimentary sequence (phyllonites, slates, metasandstones) overprinted by thermal contact hornfels (andalusite–cordierite) up to 15 km west of the Coastal Batholith."
+    },
+    {
+      "term_es": "Maicillo (Saprolito Granítico / GCD)",
+      "term_en": "Maicillo (Granitic Saprolite / Completely Decomposed Granite)",
+      "definition_es": "Regolito residual arenoso-limoso originado por meteorización in situ de granitoides; conserva diaclasas heredadas con pátinas arcillosas (planos espejo) que pierden resistencia al corte al saturarse.",
+      "definition_en": "Sandy-silty residual regolith formed by in situ weathering of granitoids; preserves parent-rock joints coated with clay slickensides (planos espejo) that lose shear strength rapidly upon saturation."
+    },
+    {
+      "term_es": "Asociación Treguaco (TG-2, TG-4)",
+      "term_en": "Treguaco Soil Association (TG-2, TG-4)",
+      "definition_es": "Inceptisol bien evolucionado formado in situ sobre rocas metamórficas meteorizadas en la Cordillera de la Costa del Maule (franco arcillo limoso, pH 5,8, bien drenado, Clases VIe1 y VIIe1); cubre gran parte del vecino Predio Pantanillos.",
+      "definition_en": "Well-evolved in situ Inceptisol formed on weathered metamorphic rocks in the Maule Coastal Cordillera (silty clay loam, pH 5.8, well drained, Capability Classes VIe1 and VIIe1); covers most of neighboring Predio Pantanillos."
+    },
+    {
+      "term_es": "Asociación / Serie Alto Colorado (ALT-7)",
+      "term_en": "Alto Colorado Soil Association / Series (ALT-7)",
+      "definition_es": "Unidad edáfica costera de textura superficial franco arcillo arenosa cartografiada por CIREN (Ortofoto 2407) en el sector sur del Predio Pantanillos sobre materiales transicionales/graníticos.",
+      "definition_en": "Coastal upland soil unit with sandy clay loam surface texture mapped by CIREN (Ortofoto 2407) across the southern sector of Predio Pantanillos over transitional/granitic parent materials."
+    },
+    {
+      "term_es": "Cárcava",
+      "term_en": "Gully (Cárcava)",
+      "definition_es": "Incisión erosiva profunda y concentrada provocada por escorrentía superficial sobre suelos residuales desprotegidos o caminos en pendiente, típica de los suelos graníticos y metamórficos del secano del Maule.",
+      "definition_en": "Deep concentrated erosional channel carved by overland runoff into exposed residual soils or sloped roads, characteristic of weathered granitic and metamorphic Maule coastal uplands."
+    },
+    {
+      "term_es": "Integral Hipsométrica (HI)",
+      "term_en": "Hypsometric Integral (HI)",
+      "definition_es": "Índice morfométrico que mide la fracción de volumen topográfico remanente en una cuenca; valores HI < 0,3 (como en el río Purapel) indican cuencas geomorfológicamente maduras (tipo monadnock).",
+      "definition_en": "Morphometric index measuring the remaining topographic volume fraction in a watershed; values HI < 0.3 (as in Río Purapel) denote geomorphologically mature (monadnock) basins."
+    },
+    {
+      "term_es": "Zanjas de Infiltración",
+      "term_en": "Contour Infiltration Trenches",
+      "definition_es": "Obras lineales excavadas en curvas de nivel para interceptar la escorrentía superficial, frenar el avance de cárcavas y recargar humedad edáfica; dimensionadas con curvas IDF en la cuenca del río Purapel.",
+      "definition_en": "Linear trenches excavated along topographic contours to intercept overland runoff, halt gully headcut advance, and recharge soil moisture; sized via IDF hydrology for the Río Purapel watershed."
+    },
+    {
+      "term_es": "SHAC (Sector Hidrogeológico de Aprovechamiento Común)",
+      "term_en": "SHAC (Common-Use Hydrogeological Sector)",
+      "definition_es": "Unidad administrativa de acuífero delimitada por la DGA para evaluar disponibilidad subterránea y declarar áreas de restricción o zonas de prohibición (p. ej., SHAC Purapel de 795,5 km², actualmente abierto).",
+      "definition_en": "Administrative aquifer management unit delineated by DGA to assess groundwater availability and declare restriction or prohibition zones (e.g., SHAC Purapel, 795.5 km², currently open)."
+    },
+    {
+      "term_es": "Vaguada Costera y Camanchaca",
+      "term_en": "Coastal Low (Vaguada Costera) and Marine Fog",
+      "definition_es": "Sistema sub-sinóptico de baja presión litoral que alterna subsidencia cálida con irrupciones de nubosidad estratocumuliforme y niebla marina (300–1.200 m s.n.m.), aportando humedad estival a los bosques costeros del Maule.",
+      "definition_en": "Sub-synoptic coastal low-pressure system alternating warm subsidence with surges of marine stratocumulus and fog (300–1,200 m ASL), supplying summer moisture to coastal Maule forests."
+    },
+    {
+      "term_es": "Megasequía e Hipersequía",
+      "term_en": "Megadrought and Hyperdrought",
+      "definition_es": "Secuencia continua de años secos en Chile central (2010–2022, déficit de 20–40%) sin precedentes milenarios, que incluye años de hipersequía extrema (2019 y 2021, déficit >75%) documentados por CR2.",
+      "definition_en": "Continuous multi-year dry spell in central Chile (2010–2022, 20–40% deficit) unprecedented in millennial tree-ring records, embedding extreme hyperdrought years (2019 and 2021, >75% deficit) documented by CR2."
+    },
+    {
+      "term_es": "Viento Puelche",
+      "term_en": "Puelche Foehn Wind",
+      "definition_es": "Viento cálido, seco y descendente tipo foehn que cruza los Andes desde el este hacia Chile centro-sur bajo bloqueos anticiclónicos y altas migratorias en Argentina, principal motor meteorológico de los megaincendios de 2017 y 2023.",
+      "definition_en": "Warm, dry downslope easterly foehn wind crossing the Andes into south-central Chile under blocking highs and Argentine migratory anticyclones, acting as the primary fire-weather driver of the 2017 and 2023 megafires."
+    }
+  ],
+  "open_field_checks": [
+    {
+      "id": "FC-GH-01",
+      "priority": "high",
+      "title_es": "Campaña de calicatas edáficas y mapeo 1:10.000 del contacto Treguaco / Alto Colorado en ROL 443-6",
+      "title_en": "Soil-pit (calicata) campaign and 1:10,000 mapping of the Treguaco / Alto Colorado boundary on ROL 443-6",
+      "rationale": "CIREN Ortofoto 2407 soil data (TG-2, TG-4, ALT-7) are documented for neighboring Predio Pantanillos; exact phase boundaries, horizon depths, pH, and erodibility inside Fundo Pantanillos (1,008.46 ha) require direct soil pits and laboratory granulometry/Walkley-Black analyses [HYP-FIELD]."
+    },
+    {
+      "id": "FC-GH-02",
+      "priority": "high",
+      "title_es": "Exploración geotécnica NCh 1508 / MINVU 2025 en cumbres y cortes de maicillo",
+      "title_en": "NCh 1508 / MINVU 2025 geotechnical exploration on candidate ridge pads and maicillo cuts",
+      "rationale": "Determine saprolite (maicillo) thickness, depth to competent metamorphic/granitic bedrock, corestone presence, and saturated shear parameters along relict clay-coated joints (planos espejo) before civil road upgrades or wind-turbine foundation design [HYP-FIELD]."
+    },
+    {
+      "id": "FC-GH-03",
+      "priority": "high",
+      "title_es": "Catastro de derechos de agua DGA y evaluación hidrogeológica de Tranque Pantanillos y quebradas",
+      "title_en": "DGA water-rights registry audit and hydrogeological assessment of Tranque Pantanillos and perennial quebradas",
+      "rationale": "Confirm formal water-right inscriptions (DAA) for Tranque Pantanillos (protected as an embalse particular under Art. 314 scarcity decrees if properly regularized) and evaluate fracture-zone groundwater feasibility in the low-permeability crystalline basement under SHAC Purapel [HYP-FIELD]."
+    },
+    {
+      "id": "FC-GH-04",
+      "priority": "medium",
+      "title_es": "Levantamiento de cárcavas activas y diseño de zanjas de infiltración / diques sin quema de residuos",
+      "title_en": "Active gully (cárcava) survey and Purapel-calibrated infiltration trench / check-dam engineering",
+      "rationale": "Map active headcuts and culvert outlets on steep quebrada slopes (>30%), applying Purapel IDF infiltration-trench sizing (Pizarro et al.) and strict zero-burn scattered-slash post-harvest protocols validated at Predio Pantanillos (Pino Sanhueza 2008) [HYP-FIELD]."
+    },
+    {
+      "id": "FC-GH-05",
+      "priority": "medium",
+      "title_es": "Inventario de carga combustible de regeneración natural de P. radiata y sensores microclimáticos / niebla",
+      "title_en": "Post-fire P. radiata fuel-load inventory and ridge microclimate / fog-drip instrumentation",
+      "rationale": "Quantify natural pine seedling density (ladder fuels up to 500,000/ha documented next door) to site Puelche-oriented fuelbreaks and install a ridge weather + passive fog collector station to verify actual fog-drip contribution under the UC AMARU framework [HYP-FIELD]."
+    }
+  ]
+}
